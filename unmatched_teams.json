@@ -1,5 +1,160 @@
 {
-  "generated_at_utc": "2026-12-17T19:58:51.743322Z",
-  "count": 0,
-  "unmatched": []
+  "generated_at_utc": "2026-12-17T23:29:47.034640Z",
+  "count": 7,
+  "unmatched": [
+    {
+      "team": "FC Viktoria Köln 1904",
+      "competition": "BL3",
+      "match": "FC Viktoria Köln 1904 - Waldhof Mannheim",
+      "candidates": [
+        {
+          "key": "viktoria koln",
+          "score": 0.839,
+          "elo": 1538.0
+        },
+        {
+          "key": "koln",
+          "score": 0.78,
+          "elo": 1681.0
+        },
+        {
+          "key": "viktoria plzen",
+          "score": 0.78,
+          "elo": 1668.0
+        }
+      ]
+    },
+    {
+      "team": "Aviron Bayonnais FC",
+      "competition": "CDF",
+      "match": "Aviron Bayonnais FC - Angers",
+      "candidates": [
+        {
+          "key": "js kairouanaise",
+          "score": 0.581,
+          "elo": 1229.0
+        },
+        {
+          "key": "national bank sc",
+          "score": 0.562,
+          "elo": 1384.0
+        },
+        {
+          "key": "national bank",
+          "score": 0.552,
+          "elo": 1384.0
+        }
+      ]
+    },
+    {
+      "team": "Stade Bordelais",
+      "competition": "CDF",
+      "match": "Stade Bordelais - Lorient",
+      "candidates": [
+        {
+          "key": "stade malien",
+          "score": 0.78,
+          "elo": 1569.0
+        },
+        {
+          "key": "stade tunisien",
+          "score": 0.78,
+          "elo": 1429.0
+        },
+        {
+          "key": "stade briochin",
+          "score": 0.78,
+          "elo": 1405.0
+        }
+      ]
+    },
+    {
+      "team": "US Oberlauterbach",
+      "competition": "CDF",
+      "match": "US Oberlauterbach - Strasbourg",
+      "candidates": [
+        {
+          "key": "lautern",
+          "score": 0.571,
+          "elo": 1618.0
+        },
+        {
+          "key": "gladbach",
+          "score": 0.545,
+          "elo": 1659.0
+        },
+        {
+          "key": "unterhaching",
+          "score": 0.538,
+          "elo": 1385.0
+        }
+      ]
+    },
+    {
+      "team": "Inter Milan",
+      "competition": "SA",
+      "match": "Lecce - Inter Milan",
+      "candidates": [
+        {
+          "key": "inter miami",
+          "score": 0.78,
+          "elo": 1670.0
+        },
+        {
+          "key": "inter de limeira sp",
+          "score": 0.78,
+          "elo": 1541.0
+        },
+        {
+          "key": "inter limeira sp",
+          "score": 0.78,
+          "elo": 1541.0
+        }
+      ]
+    },
+    {
+      "team": "CA Pontarlier",
+      "competition": "CDF",
+      "match": "CA Pontarlier - Saint Etienne",
+      "candidates": [
+        {
+          "key": "montpellier",
+          "score": 0.583,
+          "elo": 1592.0
+        },
+        {
+          "key": "cf talavera",
+          "score": 0.583,
+          "elo": 1478.0
+        },
+        {
+          "key": "carlisle",
+          "score": 0.571,
+          "elo": 1327.0
+        }
+      ]
+    },
+    {
+      "team": "West Bromwich Albion",
+      "competition": "ELC",
+      "match": "West Bromwich Albion - Sheffield United",
+      "candidates": [
+        {
+          "key": "west ham",
+          "score": 0.78,
+          "elo": 1728.0
+        },
+        {
+          "key": "west brom",
+          "score": 0.78,
+          "elo": 1632.0
+        },
+        {
+          "key": "albion",
+          "score": 0.78,
+          "elo": 1535.0
+        }
+      ]
+    }
+  ]
 }
