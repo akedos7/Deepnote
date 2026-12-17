@@ -1,0 +1,22 @@
+{
+  "_note": "match_id veya 'Ev - Dep' anahtariyla motivasyon/taktik/eksik girebilirsin. Kaydedince sim_engine yalnizca o maci yeniden hesaplar.",
+  "_valid_motivations": [
+    "NEUTRAL",
+    "MUST_WIN",
+    "DRAW_OK",
+    "DEAD_RUBBER",
+    "ROTATION",
+    "CUP_HEAVY_ROTATION",
+    "DERBY",
+    "REVENGE"
+  ],
+  "_valid_styles": [
+    "BALANCED",
+    "HIGH_PRESS",
+    "POSSESSION",
+    "COUNTER",
+    "LOW_BLOCK",
+    "DIRECT"
+  ],
+  "matches": {}
+}

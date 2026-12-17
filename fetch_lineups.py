@@ -1,0 +1,503 @@
+"""
+fetch_lineups.py  -  Ilk 11, hakem ve oyuncu veritabani (API-Football, ucretsiz plan: 100 istek/gun)
+
+Her run_cycle dongusunde calisir, gunluk kotayi kendisi boler:
+  1) ESLESTIRME (gunde 1-3 istek): /fixtures?date=bugun -> bizim maclari API-Football
+     mac kimligine baglar, hakemi alir (hakem gec aciklanirsa gun icinde tekrar bakar).
+  2) ILK 11 (mac basina 1 istek): baslamaya <=55 dk kala /fixtures/lineups.
+     Once 1. oncelikli ligler; kota yeterse digerleri. Yayinlanmadiysa 3 kez dener.
+  3) MAC SONRASI (mac basina 1 istek): ilk 11'i cekilmis maclar bittikten sonra
+     /fixtures/players -> oyuncu dakika, gol, asist, reyting -> history/player_db.json
+  4) BASLANGIC DOLDURMA (artan kota): oyuncu verisi zayif takimlar icin
+     /players?team=..&season=.. (sezon toplamlari). Ilk hafta boyunca kendiliginden dolar.
+
+Her takim icin ilk 11'den su olculer cikar (matches_today.json -> "lineups"):
+  att_ratio        : sahadaki 11'in 90 dk basina gol+asist gucu / takimin duzenli 11'i (1.0 = tam kadro)
+  missing_regulars : duzenli 11'den sahada olmayan oyuncu sayisi
+  def_share        : duzenli kaleci + 4 defansin sahada olan dakika payi
+  gk_changed       : duzenli kaleci yerine baskasi mi basliyor
+  coverage         : sahadaki 11'den veritabaninda tanidigimiz oyuncu orani
+
+Bu olculer simdilik MODELI DEGISTIRMEZ (katsayi 0). grade_results.py yeterli mac
+birikince etkinin buyuklugunu veriden olcer; anlamliysa model_config.json'a
+yazilan katsayiyla sim_engine bunu kullanir.
+
+Kullanim:
+  python fetch_lineups.py           (run_cycle cagirir)
+  python fetch_lineups.py --check   (API-Football anahtarini ve sezon erisimini test et, 1-2 istek)
+.env: APIFOOTBALL_KEY=...
+"""
+import argparse
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+BASE_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(BASE_DIR))
+from grade_results import name_sim, load_dotenv, parse_utc, read_json, write_json_atomic  # noqa: E402
+from odds_budget import prio  # noqa: E402
+
+HIST = BASE_DIR / "history"
+LINEUP_DIR = HIST / "lineups"
+PLAYER_DB = HIST / "player_db.json"
+STATE_FILE = HIST / "af_state.json"
+API = "https://v3.football.api-sports.io"
+TRT = timezone(timedelta(hours=3))
+DAILY_LIMIT = 100
+SAFETY = 5                 # gunluk kotadan hic dokunulmayan
+LINEUP_OPEN_MIN = 55
+LINEUP_CLOSE_MIN = 5
+LINEUP_MAX_TRY = 3
+FINISHED_AFTER_MIN = 150
+MIN_MINUTES_RATE = 450     # 90 dk basina oran icin en az bu kadar dakika varsay (kucuk ornek sisirmesin)
+MIN_INTERVAL_SEC = 6.5     # istekler arasi bekleme (ucretsiz planin dakikalik sinirina takilmamak icin)
+MAX_PER_RUN = 30           # bir dongude en fazla istek (dongu 15 dk'da bir; gunluk 100 zaten bolunuyor)
+MAX_RUN_SEC = 240          # run_cycle 300 sn'de keser; ondan once bitir
+
+
+class AF:
+    def __init__(self, key, state):
+        self.key, self.state = key, state
+        day = datetime.now(timezone.utc).date().isoformat()      # API-Football kotasi 00:00 UTC'de sifirlanir
+        if state.get("day") != day:
+            state.update(day=day, used=0, remaining=None)
+        self.errors = []
+        self.blocked, self.n_run, self.t0, self.last_call = False, 0, time.monotonic(), 0.0
+
+    def left(self):
+        if self.blocked or self.n_run >= MAX_PER_RUN or time.monotonic() - self.t0 > MAX_RUN_SEC:
+            return 0
+        rem = self.state.get("remaining")
+        base = int(rem) if rem is not None else DAILY_LIMIT - int(self.state.get("used", 0))
+        return max(0, base - SAFETY)
+
+    blocked = False
+    n_run = 0
+    t0 = time.monotonic()
+    last_call = 0.0
+
+    def _open(self, url):
+        wait = MIN_INTERVAL_SEC - (time.monotonic() - self.last_call)
+        if wait > 0 and self.sleep_ok:
+            time.sleep(wait)
+        self.last_call = time.monotonic()
+        req = urllib.request.Request(url, headers={"x-apisports-key": self.key, "User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return {k.lower(): v for k, v in r.headers.items()}, json.loads(r.read().decode("utf-8"))
+
+    sleep_ok = True
+
+    def get(self, path, **params):
+        if self.left() <= 0:
+            return None
+        url = f"{API}/{path}?{urllib.parse.urlencode(params)}"
+        try:
+            try:
+                hd, body = self._open(url)
+            except urllib.error.HTTPError as e:
+                if e.code != 429:
+                    raise
+                # dakikalik sinir: bir dakika bekle, bir kez daha dene; yine olmazsa bu turda birak
+                self.errors.append(f"{path}: HTTP 429 (dakikalik sinir), 61 sn bekleniyor")
+                if self.sleep_ok:
+                    time.sleep(61)
+                hd, body = self._open(url)
+        except urllib.error.HTTPError as e:
+            self.errors.append(f"{path}: HTTP {e.code}" + (" -> bu turda API-Football durduruldu" if e.code == 429 else ""))
+            if e.code == 429:
+                self.blocked = True
+            return None
+        except Exception as e:
+            self.errors.append(f"{path}: {e}")
+            return None
+        self.n_run += 1
+        self.state["used"] = int(self.state.get("used", 0)) + 1
+        if hd.get("x-ratelimit-requests-remaining", "").isdigit():
+            self.state["remaining"] = int(hd["x-ratelimit-requests-remaining"])
+        errs = body.get("errors")
+        if errs and (isinstance(errs, dict) and errs or isinstance(errs, list) and errs):
+            self.errors.append(f"{path}: {errs}")
+            return None
+        return body
+
+
+def season_of(dt):
+    return dt.year if dt.month >= 7 else dt.year - 1
+
+
+def pos1(p):
+    p = (p or "").strip().upper()
+    return p[:1] if p else "?"
+
+
+# ------------------------------------------------------------- oyuncu veritabani
+def db_load():
+    return read_json(PLAYER_DB, {"players": {}, "teams": {}, "fixtures_done": []})
+
+
+def player_totals(rec):
+    """Sezon tabani (asof tarihine kadar) + o tarihten sonraki mac kayitlari."""
+    base = rec.get("base") or {}
+    asof = base.get("asof", "")
+    t = {k: float(base.get(k, 0) or 0) for k in ("minutes", "starts", "apps", "goals", "assists")}
+    rs, rn = float(base.get("rating_sum", 0) or 0), float(base.get("rating_n", 0) or 0)
+    for fx in (rec.get("fx") or {}).values():
+        if fx.get("date", "") <= asof:
+            continue
+        t["minutes"] += fx.get("min", 0)
+        t["starts"] += 1 if fx.get("start") else 0
+        t["apps"] += 1 if fx.get("min", 0) > 0 else 0
+        t["goals"] += fx.get("g", 0)
+        t["assists"] += fx.get("a", 0)
+        if fx.get("r"):
+            rs, rn = rs + fx["r"], rn + 1
+    t["rating"] = rs / rn if rn else None
+    t["rate90"] = (t["goals"] + t["assists"]) * 90.0 / max(t["minutes"], MIN_MINUTES_RATE)
+    return t
+
+
+def team_players(db, team_id):
+    tid = str(team_id)
+    return {pid: r for pid, r in db["players"].items() if str(r.get("team_id")) == tid}
+
+
+def team_features(db, team_id, start_xi):
+    """start_xi: [{id, name, pos}] -> ilk 11 olculeri."""
+    roster = team_players(db, team_id)
+    tot = {pid: player_totals(r) for pid, r in roster.items()}
+    known = [p for p in start_xi if str(p["id"]) in tot]
+    feats = {"coverage": round(len(known) / max(1, len(start_xi)), 2), "n_db": len(tot)}
+    with_min = sorted(((pid, t) for pid, t in tot.items() if t["minutes"] > 0), key=lambda x: -x[1]["minutes"])
+    if len(with_min) < 11:
+        feats["ok"] = False
+        return feats
+    regular = with_min[:11]
+    reg_ids = {pid for pid, _ in regular}
+    xi_ids = {str(p["id"]) for p in start_xi}
+    mean_rate = sum(t["rate90"] for _, t in with_min) / len(with_min)
+    rate = lambda pid: tot[pid]["rate90"] if pid in tot else 0.5 * mean_rate   # tanimadigimiz oyuncu: yari ortalama
+    reg_att = sum(t["rate90"] for _, t in regular)
+    xi_att = sum(rate(pid) for pid in xi_ids)
+    gk_reg = next((pid for pid, _ in with_min if pos1(roster[pid].get("pos")) == "G"), None)
+    gk_xi = next((str(p["id"]) for p in start_xi if pos1(p.get("pos")) == "G"), None)
+    defs = [pid for pid, _ in with_min if pos1(roster[pid].get("pos")) == "D"][:4]
+    core = ([gk_reg] if gk_reg else []) + defs
+    core_min = sum(tot[p]["minutes"] for p in core) or 1.0
+    missing = [pid for pid in reg_ids if pid not in xi_ids]
+    missing.sort(key=lambda pid: -tot[pid]["rate90"])
+    feats.update(
+        ok=True,
+        att_ratio=round(min(1.6, max(0.4, xi_att / reg_att)) if reg_att > 0 else 1.0, 3),
+        missing_regulars=len(missing),
+        missing_names=[roster[pid].get("name") for pid in missing[:4]],
+        def_share=round(sum(tot[p]["minutes"] for p in core if p in xi_ids) / core_min, 3),
+        gk_changed=bool(gk_reg and gk_xi and gk_reg != gk_xi),
+    )
+    return feats
+
+
+def ingest_fixture_players(db, fixture_id, date_iso, resp):
+    n = 0
+    for team in resp or []:
+        tid = (team.get("team") or {}).get("id")
+        for pl in team.get("players") or []:
+            p = pl.get("player") or {}
+            st = (pl.get("statistics") or [{}])[0]
+            g = st.get("games") or {}
+            pid = str(p.get("id"))
+            if not p.get("id"):
+                continue
+            rec = db["players"].setdefault(pid, {"name": p.get("name"), "team_id": tid, "pos": g.get("position")})
+            rec["team_id"] = tid
+            rec["name"] = p.get("name") or rec.get("name")
+            rec["pos"] = g.get("position") or rec.get("pos")
+            try:
+                r = float(g.get("rating")) if g.get("rating") else None
+            except ValueError:
+                r = None
+            rec.setdefault("fx", {})[str(fixture_id)] = {
+                "date": date_iso, "min": int(g.get("minutes") or 0), "start": not g.get("substitute", True),
+                "g": int((st.get("goals") or {}).get("total") or 0),
+                "a": int((st.get("goals") or {}).get("assists") or 0), "r": r}
+            n += 1
+    db["fixtures_done"].append(str(fixture_id))
+    return n
+
+
+def ingest_team_season(db, team_id, resp, today_iso):
+    n = 0
+    for item in resp or []:
+        p = item.get("player") or {}
+        stats = [s for s in item.get("statistics") or [] if (s.get("team") or {}).get("id") == team_id]
+        if not p.get("id") or not stats:
+            continue
+        agg = {"minutes": 0, "starts": 0, "apps": 0, "goals": 0, "assists": 0, "rating_sum": 0.0, "rating_n": 0}
+        pos = None
+        for s in stats:
+            g = s.get("games") or {}
+            agg["minutes"] += int(g.get("minutes") or 0)
+            agg["starts"] += int(g.get("lineups") or 0)
+            agg["apps"] += int(g.get("appearences") or 0)
+            agg["goals"] += int((s.get("goals") or {}).get("total") or 0)
+            agg["assists"] += int((s.get("goals") or {}).get("assists") or 0)
+            try:
+                if g.get("rating"):
+                    agg["rating_sum"] += float(g["rating"]) * max(1, int(g.get("appearences") or 1))
+                    agg["rating_n"] += max(1, int(g.get("appearences") or 1))
+            except ValueError:
+                pass
+            pos = pos or g.get("position")
+        rec = db["players"].setdefault(str(p["id"]), {})
+        rec.update(name=p.get("name"), team_id=team_id, pos=pos or rec.get("pos"))
+        agg["asof"] = today_iso
+        rec["base"] = agg
+        n += 1
+    return n
+
+
+# --------------------------------------------------------------------- akis
+def map_fixtures(af, matches, today_trt, state):
+    body = af.get("fixtures", date=today_trt, timezone="Europe/Istanbul")
+    if body is None:
+        return 0
+    fx = body.get("response") or []
+    hit = 0
+    for m in matches:
+        ko = parse_utc(m["kickoff_utc"])
+        best, best_sc = None, 0.0
+        for f in fx:
+            fko = parse_utc((f.get("fixture") or {}).get("date"))
+            if not fko or abs((fko - ko).total_seconds()) > 45 * 60:
+                continue
+            sh = name_sim(m["home_team"], f["teams"]["home"]["name"])
+            sa = name_sim(m["away_team"], f["teams"]["away"]["name"])
+            if max(sh, sa) < 0.75 or min(sh, sa) < 0.3:
+                continue
+            if sh + sa > best_sc:
+                best, best_sc = f, sh + sa
+        if best:
+            m["af"] = {"fixture_id": best["fixture"]["id"], "home_id": best["teams"]["home"]["id"],
+                       "away_id": best["teams"]["away"]["id"], "league_id": best["league"]["id"],
+                       "season": best["league"].get("season"),
+                       "home_name": best["teams"]["home"]["name"], "away_name": best["teams"]["away"]["name"]}
+            ref = (best.get("fixture") or {}).get("referee")
+            if ref:
+                m["referee"] = ref.split(",")[0].strip()
+            hit += 1
+    state["mapped_day"] = today_trt
+    state["mapped_at"] = datetime.now(timezone.utc).isoformat()
+    state["map_count"] = int(state.get("map_count_day") == today_trt and state.get("map_count", 0)) + 1
+    state["map_count_day"] = today_trt
+    return hit
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Ilk 11, hakem ve oyuncu veritabani (API-Football).")
+    ap.add_argument("--check", action="store_true", help="Anahtar ve sezon erisimini test et.")
+    ap.add_argument("--now", default="", help="Test icin UTC zaman (ISO).")
+    args = ap.parse_args()
+
+    load_dotenv(BASE_DIR / ".env")
+    key = (os.getenv("APIFOOTBALL_KEY") or os.getenv("API_FOOTBALL_KEY") or "").strip()
+    if not key:
+        print("fetch_lineups: APIFOOTBALL_KEY yok (.env), ilk 11/hakem adimi atlandi.")
+        return
+    HIST.mkdir(parents=True, exist_ok=True)
+    LINEUP_DIR.mkdir(parents=True, exist_ok=True)
+    state = read_json(STATE_FILE, {})
+    af = AF(key, state)
+    now = parse_utc(args.now) if args.now else datetime.now(timezone.utc)
+    today_trt = now.astimezone(TRT).date().isoformat()
+
+    if args.check:
+        st = af.get("status")
+        print("status:", json.dumps((st or {}).get("response"), ensure_ascii=False)[:400])
+        body = af.get("fixtures", date=today_trt, timezone="Europe/Istanbul")
+        n = len((body or {}).get("response") or [])
+        print(f"Bugunun mac listesi: {n} mac" + ("" if body else " (ERISIM YOK)"))
+        if body and n:
+            f = body["response"][0]
+            print(f"Ornek: {f['league']['name']} sezon {f['league']['season']} | hakem: {f['fixture'].get('referee')}")
+        for e in af.errors:
+            print("  HATA:", e)
+        write_json_atomic(STATE_FILE, state)
+        return
+
+    mpath = BASE_DIR / "matches_today.json"
+    data = read_json(mpath, {})
+    matches = data.get("matches", [])
+    db = db_load()
+    log = []
+
+    # 1) eslestirme (+ hakem gec aciklandiysa gunde en fazla 3 kez)
+    need_map = state.get("mapped_day") != today_trt
+    if not need_map:
+        soon_no_ref = [m for m in matches if m.get("af") and not m.get("referee")
+                       and 0 < (parse_utc(m["kickoff_utc"]) - now).total_seconds() / 3600 < 4]
+        unmapped = [m for m in matches if not m.get("af") and parse_utc(m["kickoff_utc"]) > now]
+        last = parse_utc(state.get("mapped_at"))
+        if (soon_no_ref or unmapped) and int(state.get("map_count", 0)) < 3 and last and (now - last) > timedelta(hours=3):
+            need_map = True
+    if need_map and matches:
+        hit = map_fixtures(af, matches, today_trt, state)
+        log.append(f"Eslestirme: {hit}/{len(matches)} mac API-Football'a baglandi, "
+                   f"hakemi belli: {sum(1 for m in matches if m.get('referee'))}")
+
+    # 2) ilk 11
+    window = []
+    for m in matches:
+        if not m.get("af") or m.get("lineup_status") in ("done", "unavailable"):
+            continue
+        to_ko = (parse_utc(m["kickoff_utc"]) - now).total_seconds() / 60
+        if LINEUP_CLOSE_MIN < to_ko <= LINEUP_OPEN_MIN:
+            window.append((prio(m.get("sport_key", "")), to_ko, m))
+    p1_left_today = sum(1 for m in matches if m.get("af") and prio(m.get("sport_key", "")) == 1
+                        and m.get("lineup_status") != "done" and parse_utc(m["kickoff_utc"]) > now)
+    for pr, to_ko, m in sorted(window, key=lambda x: (x[0], x[1])):
+        if pr > 1 and af.left() - p1_left_today < 5:
+            m["lineup_status"] = "skipped_quota"
+            continue
+        body = af.get("fixtures/lineups", fixture=m["af"]["fixture_id"])
+        resp = (body or {}).get("response") or []
+        if len(resp) == 2 and all(t.get("startXI") for t in resp):
+            fid = m["af"]["fixture_id"]
+            (LINEUP_DIR / f"{fid}.json").write_text(json.dumps(
+                {"match_id": m["match_id"], "kickoff_utc": m["kickoff_utc"], "sport_key": m.get("sport_key"),
+                 "fetched_at": now.isoformat(), "response": resp}, ensure_ascii=False), encoding="utf-8")
+            out = {}
+            for side, tid in (("home", m["af"]["home_id"]), ("away", m["af"]["away_id"])):
+                t = next((x for x in resp if (x.get("team") or {}).get("id") == tid), None)
+                if not t:
+                    continue
+                xi = [{"id": (p.get("player") or {}).get("id"), "name": (p.get("player") or {}).get("name"),
+                       "pos": (p.get("player") or {}).get("pos")} for p in t.get("startXI") or []]
+                f = team_features(db, tid, xi)
+                f.update(formation=t.get("formation"), coach=(t.get("coach") or {}).get("name"),
+                         xi=[p["name"] for p in xi])
+                out[side] = f
+            m["lineups"] = out
+            m["lineup_status"] = "done"
+            m["needs_resim"] = True
+            p1_left_today -= 1 if pr == 1 else 0
+            h, a = out.get("home", {}), out.get("away", {})
+            log.append(f"Ilk 11: {m['home_team']} - {m['away_team']} | eksik duzenli: "
+                       f"{h.get('missing_regulars', '?')}/{a.get('missing_regulars', '?')} | "
+                       f"hucum gucu: {h.get('att_ratio', '?')}/{a.get('att_ratio', '?')} | "
+                       f"kapsama: {h.get('coverage', '?')}/{a.get('coverage', '?')}")
+        elif body is not None:
+            m["lineup_try"] = int(m.get("lineup_try", 0)) + 1
+            if m["lineup_try"] >= LINEUP_MAX_TRY:
+                m["lineup_status"] = "unavailable"
+            log.append(f"Ilk 11 henuz yok: {m['home_team']} - {m['away_team']} (deneme {m['lineup_try']})")
+
+    # 3) mac sonrasi oyuncu istatistikleri
+    reserve = p1_left_today + 3
+    done = set(db.get("fixtures_done", []))
+    finished = []
+    for f in LINEUP_DIR.glob("*.json"):
+        fid = f.stem
+        if fid in done:
+            continue
+        info = read_json(f, {})
+        ko = parse_utc(info.get("kickoff_utc"))
+        if ko and (now - ko).total_seconds() / 60 > FINISHED_AFTER_MIN:
+            finished.append((prio(info.get("sport_key", "")), ko, fid))
+    got = 0
+    for _, ko, fid in sorted(finished):
+        if af.left() <= reserve:
+            break
+        body = af.get("fixtures/players", fixture=fid)
+        if body is None:
+            continue
+        ingest_fixture_players(db, fid, ko.date().isoformat(), body.get("response"))
+        got += 1
+    if got:
+        log.append(f"Mac sonrasi oyuncu verisi: {got} mac islendi")
+
+    # 4) baslangic doldurma: bugun ve yarin oynayacak takimlar, once 1. oncelik
+    teams = []
+    upcoming = matches + [m for m in read_json(BASE_DIR / "fixtures_master.json", {}).get("matches", [])
+                          if m.get("af")]
+    seen = set()
+    for m in upcoming:
+        if not m.get("af"):
+            continue
+        for tid in (m["af"]["home_id"], m["af"]["away_id"]):
+            if tid in seen:
+                continue
+            seen.add(tid)
+            t = db["teams"].get(str(tid), {})
+            stale = not t.get("asof") or (now.date() - datetime.fromisoformat(t["asof"]).date()).days >= 14
+            if stale:
+                teams.append((prio(m.get("sport_key", "")), parse_utc(m["kickoff_utc"]), tid, m["af"].get("season")))
+    filled = 0
+    for _, _, tid, season in sorted(teams):
+        if af.left() <= reserve + 2:
+            break
+        season = season or season_of(now)
+        page, pages, n = 1, 1, 0
+        while page <= pages and af.left() > reserve:
+            body = af.get("players", team=tid, season=season, page=page)
+            if body is None:
+                break
+            n += ingest_team_season(db, tid, body.get("response"), today_trt)
+            pages = int((body.get("paging") or {}).get("total") or 1)
+            page += 1
+        if page > pages:
+            db["teams"][str(tid)] = {"asof": today_trt, "players": n}
+            filled += 1
+    if filled:
+        log.append(f"Takim sezon verisi dolduruldu: {filled} takim")
+
+    # 5) ilk 11 olculerini guncel veritabaniyla yeniden hesapla (istek harcamaz)
+    for m in matches:
+        if m.get("lineup_status") != "done" or not m.get("af") or parse_utc(m["kickoff_utc"]) <= now:
+            continue
+        lf = read_json(LINEUP_DIR / f"{m['af']['fixture_id']}.json", {})
+        resp = lf.get("response") or []
+        new = {}
+        for side, tid in (("home", m["af"]["home_id"]), ("away", m["af"]["away_id"])):
+            t = next((x for x in resp if (x.get("team") or {}).get("id") == tid), None)
+            if not t:
+                continue
+            xi = [{"id": (p.get("player") or {}).get("id"), "name": (p.get("player") or {}).get("name"),
+                   "pos": (p.get("player") or {}).get("pos")} for p in t.get("startXI") or []]
+            f = team_features(db, tid, xi)
+            f.update(formation=t.get("formation"), coach=(t.get("coach") or {}).get("name"), xi=[p["name"] for p in xi])
+            new[side] = f
+        old = m.get("lineups") or {}
+        if any((new.get(s) or {}).get("coverage") != (old.get(s) or {}).get("coverage") for s in ("home", "away")):
+            m["lineups"] = new
+            m["needs_resim"] = True
+            h, a = new.get("home", {}), new.get("away", {})
+            log.append(f"Ilk 11 olculeri guncellendi: {m['home_team']} - {m['away_team']} | eksik duzenli "
+                       f"{h.get('missing_regulars', '?')}/{a.get('missing_regulars', '?')} | hucum gucu "
+                       f"{h.get('att_ratio', '?')}/{a.get('att_ratio', '?')} | eksik: {h.get('missing_names') or a.get('missing_names')}")
+
+    write_json_atomic(PLAYER_DB, db)
+    write_json_atomic(STATE_FILE, state)
+    data["matches"] = matches
+    write_json_atomic(mpath, data)
+
+    print(f"=== ILK 11 / HAKEM ({now.astimezone(TRT).strftime('%d.%m.%Y %H:%M')} TRT) ===")
+    print(f"API-Football bugun kullanilan: {state.get('used', 0)} | kalan: {state.get('remaining', '?')}"
+          f" | veritabaninda oyuncu: {len(db['players'])}, takim: {len(db['teams'])}")
+    for ln in log:
+        print("  " + ln)
+    for e in af.errors:
+        print("  HATA:", e)
+    if any("plan" in e.lower() or "season" in e.lower() for e in af.errors):
+        print("  NOT: Ucretsiz plan bu sezona erismiyor olabilir. 'python fetch_lineups.py --check' ile kontrol et.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,8 @@
+"Ajax - Getafe": {
+  "home_motivation": "MUST_WIN",
+  "away_motivation": "DRAW_OK",
+  "home_style": "POSSESSION",
+  "away_style": "LOW_BLOCK",
+  "home_missing_impact": 0.08,
+  "notes": "Getafe deplasmanda dar blokla geliyor."
+}

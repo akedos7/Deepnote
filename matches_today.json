@@ -1,0 +1,1728 @@
+{
+  "generated_at_utc": "2026-12-17T19:58:31.073509Z",
+  "date_trt": "2026-12-17",
+  "match_count": 24,
+  "active_leagues": [
+    "soccer_england_efl_cup",
+    "soccer_england_league2",
+    "soccer_spain_copa_del_rey",
+    "soccer_uefa_europa_conference_league"
+  ],
+  "matches": [
+    {
+      "match_id": "2026-12-17_CDR_andorra_cf_tenerife",
+      "odds_event_id": "d9f1d1a0a6be2c51939a08e3889c018b",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "competition": "CDR",
+      "competition_name": "Copa del Rey",
+      "kickoff_utc": "2026-12-17T18:00:00Z",
+      "kickoff_trt": "2026-12-17 21:00",
+      "kickoff_time_trt": "21:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Andorra CF",
+      "away_team": "Tenerife",
+      "status": "STARTED_OR_LIVE",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "source": null,
+        "updated_at": null
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2b761559f47dc237",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1654369,
+        "home_id": 8157,
+        "away_id": 719,
+        "league_id": 143,
+        "season": 2026,
+        "home_name": "FC Andorra",
+        "away_name": "Tenerife"
+      },
+      "referee": "German Cid Camacho",
+      "sim_hash": "d829dbd82c9fc444"
+    },
+    {
+      "match_id": "2026-12-17_CDR_cadiz_cf_sporting_gijon",
+      "odds_event_id": "1244853e66327766cb44cf0a9726fc5a",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "competition": "CDR",
+      "competition_name": "Copa del Rey",
+      "kickoff_utc": "2026-12-17T18:00:00Z",
+      "kickoff_trt": "2026-12-17 21:00",
+      "kickoff_time_trt": "21:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Cádiz CF",
+      "away_team": "Sporting Gijón",
+      "status": "STARTED_OR_LIVE",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "source": null,
+        "updated_at": null
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2b761559f47dc237",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1654374,
+        "home_id": 724,
+        "away_id": 731,
+        "league_id": 143,
+        "season": 2026,
+        "home_name": "Cadiz",
+        "away_name": "Sporting Gijon"
+      },
+      "referee": "Damaso Arcediano Monescillo",
+      "sim_hash": "d829dbd82c9fc444"
+    },
+    {
+      "match_id": "2026-12-17_CDR_granada_cf_athletic_bilbao",
+      "odds_event_id": "9cb634e04ac23379474113cebe954af6",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "competition": "CDR",
+      "competition_name": "Copa del Rey",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Granada CF",
+      "away_team": "Athletic Bilbao",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 8.09,
+        "draw": 5.2,
+        "away": 1.37,
+        "median_h2h": {
+          "home": 7.95,
+          "draw": 4.95,
+          "away": 1.36
+        },
+        "pinnacle_h2h": {
+          "away": 1.37,
+          "home": 8.09,
+          "draw": 5.2
+        },
+        "fair_probs": {
+          "home": 0.1182,
+          "draw": 0.1839,
+          "away": 0.6979
+        },
+        "overround": 0.0458,
+        "bookmaker_count": 12,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "b773211e64834dbe",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1654375,
+        "home_id": 715,
+        "away_id": 531,
+        "league_id": 143,
+        "season": 2026,
+        "home_name": "Granada CF",
+        "away_name": "Athletic Club"
+      },
+      "referee": "F. Maeso",
+      "sim_hash": "aa1751328014da5e"
+    },
+    {
+      "match_id": "2026-12-17_CDR_real_avila_real_madrid",
+      "odds_event_id": "3ba8852921e88d012be05d48575a109d",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "competition": "CDR",
+      "competition_name": "Copa del Rey",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Real Ávila",
+      "away_team": "Real Madrid",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 33.23,
+        "draw": 23.88,
+        "away": 1.04,
+        "median_h2h": {
+          "home": 33.23,
+          "draw": 17.0,
+          "away": 1.02
+        },
+        "pinnacle_h2h": {
+          "away": 1.04,
+          "home": 33.23,
+          "draw": 23.88
+        },
+        "fair_probs": {
+          "home": 0.0291,
+          "draw": 0.0405,
+          "away": 0.9304
+        },
+        "overround": 0.0335,
+        "bookmaker_count": 11,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "dc32455148bedb55",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1654376,
+        "home_id": 9736,
+        "away_id": 541,
+        "league_id": 143,
+        "season": 2026,
+        "home_name": "Real Ávila",
+        "away_name": "Real Madrid"
+      },
+      "referee": "M. Orellana",
+      "sim_hash": "354e48c9dfd1818a"
+    },
+    {
+      "match_id": "2026-12-17_ENG2_crewe_alexandra_salford_city",
+      "odds_event_id": "6e815b53c359fa20b673dc13f62a6ef5",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Crewe Alexandra",
+      "away_team": "Salford City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.26,
+        "draw": 3.75,
+        "away": 2.11,
+        "median_h2h": {
+          "home": 3.15,
+          "draw": 3.5,
+          "away": 2.12
+        },
+        "pinnacle_h2h": {
+          "home": 3.26,
+          "away": 2.11,
+          "draw": 3.75
+        },
+        "fair_probs": {
+          "home": 0.2929,
+          "draw": 0.2546,
+          "away": 0.4525
+        },
+        "overround": 0.0473,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "b33e24b4423720ed",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1563913,
+        "home_id": 1363,
+        "away_id": 1844,
+        "league_id": 42,
+        "season": 2026,
+        "home_name": "Crewe",
+        "away_name": "Salford City"
+      },
+      "sim_hash": "7f17b7f5fd059b42"
+    },
+    {
+      "match_id": "2026-12-17_UECL_ajax_getafe",
+      "odds_event_id": "227b2860f45200bd1ffd98bf92f1b785",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Ajax",
+      "away_team": "Getafe",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.44,
+        "draw": 5.05,
+        "away": 6.78,
+        "median_h2h": {
+          "home": 1.44,
+          "draw": 4.9,
+          "away": 6.6
+        },
+        "pinnacle_h2h": {
+          "home": 1.44,
+          "away": 6.78,
+          "draw": 5.05
+        },
+        "fair_probs": {
+          "home": 0.6678,
+          "draw": 0.1904,
+          "away": 0.1418
+        },
+        "overround": 0.04,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "7db35ae1b302aaf9",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636380,
+        "home_id": 194,
+        "away_id": 546,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Ajax",
+        "away_name": "Getafe"
+      },
+      "referee": "Antoni Bandic",
+      "sim_hash": "ce006692dc904390"
+    },
+    {
+      "match_id": "2026-12-17_UECL_atalanta_bc_mjallby_aif",
+      "odds_event_id": "6dc9acb91f2df51f94f63a8ddc2a6b3f",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Atalanta BC",
+      "away_team": "Mjällby AIF",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.14,
+        "draw": 9.07,
+        "away": 17.16,
+        "median_h2h": {
+          "home": 1.14,
+          "draw": 8.4,
+          "away": 17.0
+        },
+        "pinnacle_h2h": {
+          "home": 1.14,
+          "away": 17.16,
+          "draw": 9.07
+        },
+        "fair_probs": {
+          "home": 0.8388,
+          "draw": 0.1054,
+          "away": 0.0557
+        },
+        "overround": 0.0457,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "4a40cccf0da20bd5",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636384,
+        "home_id": 499,
+        "away_id": 2240,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Atalanta",
+        "away_name": "Mjallby AIF"
+      },
+      "referee": "Manfredas Lukjancukas",
+      "sim_hash": "b05e4a064e4cb2d9"
+    },
+    {
+      "match_id": "2026-12-17_UECL_fc_midtjylland_hajduk_split",
+      "odds_event_id": "9ad4edc5fa3c819130b3664c02160aff",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "FC Midtjylland",
+      "away_team": "Hajduk Split",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.55,
+        "draw": 4.35,
+        "away": 6.09,
+        "median_h2h": {
+          "home": 1.48,
+          "draw": 4.4,
+          "away": 6.25
+        },
+        "pinnacle_h2h": {
+          "home": 1.55,
+          "away": 6.09,
+          "draw": 4.35
+        },
+        "fair_probs": {
+          "home": 0.6208,
+          "draw": 0.2212,
+          "away": 0.158
+        },
+        "overround": 0.0392,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "6e4441336c7f953f",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636450,
+        "home_id": 397,
+        "away_id": 608,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "FC Midtjylland",
+        "away_name": "HNK Hajduk Split"
+      },
+      "referee": "Elcin Masiyev",
+      "sim_hash": "7d02be74ccb72b24"
+    },
+    {
+      "match_id": "2026-12-17_UECL_fc_twente_enschede_fc_kairat",
+      "odds_event_id": "769ad7f91029eea484eeac72017fe866",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "FC Twente Enschede",
+      "away_team": "FC Kairat",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.15,
+        "draw": 8.86,
+        "away": 15.8,
+        "median_h2h": {
+          "home": 1.15,
+          "draw": 7.7,
+          "away": 15.0
+        },
+        "pinnacle_h2h": {
+          "away": 15.8,
+          "home": 1.15,
+          "draw": 8.86
+        },
+        "fair_probs": {
+          "home": 0.8315,
+          "draw": 0.1079,
+          "away": 0.0605
+        },
+        "overround": 0.0457,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "260309e0b4066f3c",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636479,
+        "home_id": 415,
+        "away_id": 664,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Twente",
+        "away_name": "Kairat Almaty"
+      },
+      "referee": "Patrik Kolaric",
+      "sim_hash": "67b1f5f73966032f"
+    },
+    {
+      "match_id": "2026-12-17_UECL_fk_borac_banja_luka_riga_fc",
+      "odds_event_id": "c4529f036d46ff186e78e6caad4e0852",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "FK Borac Banja Luka",
+      "away_team": "Riga FC",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.92,
+        "draw": 3.85,
+        "away": 3.91,
+        "median_h2h": {
+          "home": 1.86,
+          "draw": 3.76,
+          "away": 3.72
+        },
+        "pinnacle_h2h": {
+          "home": 1.92,
+          "away": 3.91,
+          "draw": 3.85
+        },
+        "fair_probs": {
+          "home": 0.5026,
+          "draw": 0.2506,
+          "away": 0.2468
+        },
+        "overround": 0.0363,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e8cd0319c206df01",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636387,
+        "home_id": 3364,
+        "away_id": 10124,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Borac Banja Luka",
+        "away_name": "Riga"
+      },
+      "referee": "Willy Delajod",
+      "sim_hash": "01e1d6bad6034c38"
+    },
+    {
+      "match_id": "2026-12-17_UECL_inter_club_d_escaldes_agf_aarhus",
+      "odds_event_id": "1bd7aa1e3f60563a1a32de29f80587e9",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Inter Club d'Escaldes",
+      "away_team": "AGF Aarhus",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 8.56,
+        "draw": 5.74,
+        "away": 1.33,
+        "median_h2h": {
+          "home": 8.56,
+          "draw": 5.4,
+          "away": 1.31
+        },
+        "pinnacle_h2h": {
+          "away": 1.33,
+          "home": 8.56,
+          "draw": 5.74
+        },
+        "fair_probs": {
+          "home": 0.112,
+          "draw": 0.167,
+          "away": 0.7209
+        },
+        "overround": 0.0429,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "6bfe2c2581e1f477",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636427,
+        "home_id": 3342,
+        "away_id": 406,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Inter Club d'Escaldes",
+        "away_name": "Aarhus"
+      },
+      "referee": "Dominik Stary",
+      "sim_hash": "231f49689ad25c07"
+    },
+    {
+      "match_id": "2026-12-17_UECL_red_star_belgrade_trabzonspor",
+      "odds_event_id": "5d6ee5c808bd63367280e97a4d7c4c5a",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "kickoff_trt": "2026-12-17 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-17",
+      "home_team": "Red Star Belgrade",
+      "away_team": "Trabzonspor",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.98,
+        "draw": 3.81,
+        "away": 3.7,
+        "median_h2h": {
+          "home": 2.0,
+          "draw": 3.6,
+          "away": 3.54
+        },
+        "pinnacle_h2h": {
+          "home": 1.98,
+          "away": 3.7,
+          "draw": 3.81
+        },
+        "fair_probs": {
+          "home": 0.4867,
+          "draw": 0.2529,
+          "away": 0.2604
+        },
+        "overround": 0.0378,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "8af1faea04203cf0",
+      "needs_resim": false,
+      "sim_hash": "a4700aca8d98ae45"
+    },
+    {
+      "match_id": "2026-12-17_EFLC_fleetwood_town_everton",
+      "odds_event_id": "55386e8f44342460292aa8ab6ad76735",
+      "sport_key": "soccer_england_efl_cup",
+      "competition": "EFLC",
+      "competition_name": "EFL Cup",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "Fleetwood Town",
+      "away_team": "Everton",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 12.4,
+        "draw": 6.47,
+        "away": 1.25,
+        "median_h2h": {
+          "home": 11.55,
+          "draw": 6.1,
+          "away": 1.25
+        },
+        "pinnacle_h2h": {
+          "away": 1.25,
+          "home": 12.4,
+          "draw": 6.47
+        },
+        "fair_probs": {
+          "home": 0.0779,
+          "draw": 0.1493,
+          "away": 0.7728
+        },
+        "overround": 0.0352,
+        "bookmaker_count": 18,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "0744aa5e11f0001c",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1648238,
+        "home_id": 1336,
+        "away_id": 45,
+        "league_id": 48,
+        "season": 2026,
+        "home_name": "Fleetwood Town",
+        "away_name": "Everton"
+      },
+      "referee": "Ruebyn Ricardo",
+      "sim_hash": "4df6d97fa24e3cac"
+    },
+    {
+      "match_id": "2026-12-17_UECL_as_monaco_lincoln_red_imps_fc",
+      "odds_event_id": "ed54680a77b530cac7b71cd152fb638d",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "AS Monaco",
+      "away_team": "Lincoln Red Imps FC",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.03,
+        "draw": 20.0,
+        "away": 50.0,
+        "median_h2h": {
+          "home": 1.03,
+          "draw": 20.0,
+          "away": 50.0
+        },
+        "pinnacle_h2h": null,
+        "fair_probs": {
+          "home": 0.9327,
+          "draw": 0.048,
+          "away": 0.0192
+        },
+        "overround": 0.0409,
+        "bookmaker_count": 9,
+        "totals": null,
+        "source": "eu_median",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "7bceaf28f08a0f9f",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636455,
+        "home_id": 91,
+        "away_id": 667,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Monaco",
+        "away_name": "Lincoln Red Imps FC"
+      },
+      "referee": "Oliver Reitala",
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-4-2",
+          "coach": "Filipe Luís",
+          "xi": [
+            "L. Hrádecký",
+            "J. Teze",
+            "D. Zakaria",
+            "E. Dier",
+            "C. Mawissa Elebi",
+            "Ilies Belmokhtar",
+            "L. Camara",
+            "E. Diop",
+            "M. Detourbet",
+            "F. Balogun",
+            "M. Abline"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-5-1",
+          "coach": "Juanma Pavón",
+          "xi": [
+            "Nauzet García",
+            "G. Cardozo",
+            "B. Lopes",
+            "Christian Rutjens",
+            "Nano",
+            "Álex Mula",
+            "Joe",
+            "Mandi",
+            "Toni García",
+            "Yussef Flalhi Idrissi",
+            "K. Gómez"
+          ]
+        }
+      },
+      "lineup_status": "done",
+      "sim_hash": "1b5852298713425d"
+    },
+    {
+      "match_id": "2026-12-17_UECL_fc_lugano_sint_truiden",
+      "odds_event_id": "3c1656f648edd2a10ed8707c55655af2",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "FC Lugano",
+      "away_team": "Sint Truiden",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.23,
+        "draw": 3.68,
+        "away": 3.16,
+        "median_h2h": {
+          "home": 2.16,
+          "draw": 3.6,
+          "away": 3.1
+        },
+        "pinnacle_h2h": {
+          "home": 2.23,
+          "away": 3.16,
+          "draw": 3.68
+        },
+        "fair_probs": {
+          "home": 0.4326,
+          "draw": 0.2621,
+          "away": 0.3053
+        },
+        "overround": 0.0366,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "d3ce9ec43a24c85b",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636446,
+        "home_id": 606,
+        "away_id": 735,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "FC Lugano",
+        "away_name": "St. Truiden"
+      },
+      "referee": "Vassilis Fotias",
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "3-5-2",
+          "coach": "M. Croci-Torti",
+          "xi": [
+            "D. von Ballmoos",
+            "A. Papadopoulos",
+            "L. Mai",
+            "J. Bichsel",
+            "M. Zanotti",
+            "U. Bislimi",
+            "B. Karimov",
+            "Daniel Dos Santos",
+            "Martim Marques",
+            "R. Steffen",
+            "D. Moncada"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": "J. De Roeck",
+          "xi": [
+            "L. Kokubo",
+            "R. Vanwesemael",
+            "K. Takai",
+            "V. Musliu",
+            "T. Hata",
+            "R. Merlen",
+            "N. Ishiwatari",
+            "A. Muja",
+            "S. Shinkawa",
+            "I. Sebaoui",
+            "S. Baždar"
+          ]
+        }
+      },
+      "lineup_status": "done",
+      "sim_hash": "fe79d2c7c5d60105"
+    },
+    {
+      "match_id": "2026-12-17_UECL_fc_nordsjaelland_kups_kuopio",
+      "odds_event_id": "10fd5c497504ede7ee05ca45e9a5beef",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "FC Nordsjaelland",
+      "away_team": "KuPS Kuopio",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.1,
+        "draw": 11.09,
+        "away": 22.78,
+        "median_h2h": {
+          "home": 1.09,
+          "draw": 10.25,
+          "away": 22.5
+        },
+        "pinnacle_h2h": {
+          "home": 1.1,
+          "away": 22.78,
+          "draw": 11.09
+        },
+        "fair_probs": {
+          "home": 0.8715,
+          "draw": 0.0864,
+          "away": 0.0421
+        },
+        "overround": 0.0432,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "944058ec85d534bd",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636458,
+        "home_id": 398,
+        "away_id": 1165,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "FC Nordsjaelland",
+        "away_name": "KuPS"
+      },
+      "referee": "Mateo Erceg",
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "3-4-3",
+          "coach": "J. Olsen",
+          "xi": [
+            "A. Hansen",
+            "P. Ankersen",
+            "V. Nelsson",
+            "T. Salquist",
+            "R. Norheim",
+            "M. Brink",
+            "Justin Janssen",
+            "J. LÃ¤hteenmÃ¤ki",
+            "Ibrahim Adel",
+            "H. Boe Rasmussen",
+            "P. Amoako"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": "M. Nuutinen",
+          "xi": [
+            "J. Kreidl",
+            "S. Savolainen",
+            "K. Adams",
+            "A. Lötjönen",
+            "Jorginho",
+            "V. Gasc",
+            "J. Eskesen",
+            "J. Luyeye-Lutumba",
+            "T. Jyry",
+            "A. Aiki",
+            "P. Parzyszek"
+          ]
+        }
+      },
+      "lineup_status": "done",
+      "sim_hash": "52e1ea42d482e94c"
+    },
+    {
+      "match_id": "2026-12-17_UECL_fk_jablonec_fc_iberia_1999",
+      "odds_event_id": "a0238702c5db76bd4be4524c5416f7e3",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "FK Jablonec",
+      "away_team": "FC Iberia 1999",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.34,
+        "draw": 5.4,
+        "away": 9.27,
+        "median_h2h": {
+          "home": 1.32,
+          "draw": 5.35,
+          "away": 9.4
+        },
+        "pinnacle_h2h": {
+          "away": 9.27,
+          "home": 1.34,
+          "draw": 5.4
+        },
+        "fair_probs": {
+          "home": 0.718,
+          "draw": 0.1782,
+          "away": 0.1038
+        },
+        "overround": 0.0393,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "245ab3adc2de6e3e",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636432,
+        "home_id": 1122,
+        "away_id": 3502,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "FK Jablonec",
+        "away_name": "FC Iberia 1999"
+      },
+      "referee": "Sascha Stegemann",
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": "L. Kozel",
+          "xi": [
+            "K. Mihelak",
+            "V. Tchanturishvili",
+            "N. Tekijaški",
+            "D. Pavlović",
+            "J. Sláma",
+            "R. Sedláček",
+            "N. Okeke",
+            "S. Alioum",
+            "S. Nebyla",
+            "G. Kuol",
+            "A. Růsek"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-3-3",
+          "coach": "L. Korghalidze",
+          "xi": [
+            "G. Makaridze",
+            "G. Kobuladze",
+            "A. Amisulashvili",
+            "V. Selimović",
+            "J. Jinjolava",
+            "N. Dadiani",
+            "B. Kardava",
+            "G. Kutsia",
+            "N. Sikharulashvili",
+            "A. Dzagania",
+            "Z. Natchkebia"
+          ]
+        }
+      },
+      "lineup_status": "done",
+      "sim_hash": "4a668e983dcfb663"
+    },
+    {
+      "match_id": "2026-12-17_UECL_fk_kauno_zalgiris_sc_freiburg",
+      "odds_event_id": "85570e402012366d07aac06816743d91",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "FK Kauno Žalgiris",
+      "away_team": "SC Freiburg",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 19.81,
+        "draw": 7.61,
+        "away": 1.16,
+        "median_h2h": {
+          "home": 19.81,
+          "draw": 6.9,
+          "away": 1.16
+        },
+        "pinnacle_h2h": {
+          "home": 19.81,
+          "away": 1.16,
+          "draw": 7.61
+        },
+        "fair_probs": {
+          "home": 0.0484,
+          "draw": 0.1259,
+          "away": 0.8258
+        },
+        "overround": 0.044,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "742a8fcd7dbc8faf",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636436,
+        "home_id": 3872,
+        "away_id": 160,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Kauno Žalgiris",
+        "away_name": "SC Freiburg"
+      },
+      "referee": "Urs Schnyder",
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-1-4-1",
+          "coach": "Ž. Sopić",
+          "xi": [
+            "T. Švedkauskas",
+            "J. Moutachy",
+            "R. Lekiatas",
+            "A. Hernández",
+            "A. Tolordava",
+            "Y. Karashima",
+            "M. Burba",
+            "A. Kalik",
+            "V. Slivka",
+            "N. Edokpolor",
+            "G. Debeljuh"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": "J. Schuster",
+          "xi": [
+            "M. Backhaus",
+            "P. Treu",
+            "M. Ginter",
+            "M. Rosenfelder",
+            "J. Makengo",
+            "M. Eggestein",
+            "Y. Engelhardt",
+            "Cyriaque Kalou Irié",
+            "Y. Suzuki",
+            "V. Grifo",
+            "L. Höler"
+          ]
+        }
+      },
+      "lineup_status": "done",
+      "sim_hash": "04baef0b4ce9bd60"
+    },
+    {
+      "match_id": "2026-12-17_UECL_gent_sk_brann",
+      "odds_event_id": "1357e9782cf16f6d9cc532bd9ce260bf",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "Gent",
+      "away_team": "SK Brann",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.86,
+        "draw": 3.78,
+        "away": 4.21,
+        "median_h2h": {
+          "home": 1.85,
+          "draw": 3.75,
+          "away": 3.85
+        },
+        "pinnacle_h2h": {
+          "home": 1.86,
+          "away": 4.21,
+          "draw": 3.78
+        },
+        "fair_probs": {
+          "home": 0.5171,
+          "draw": 0.2544,
+          "away": 0.2285
+        },
+        "overround": 0.0397,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "113e508630661fb4",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636413,
+        "home_id": 631,
+        "away_id": 319,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Gent",
+        "away_name": "Brann"
+      },
+      "referee": "Nikola Dabanovic",
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-3-3",
+          "coach": "R. Demil",
+          "xi": [
+            "D. Roef",
+            "M. Volckaert",
+            "M. Paskotši",
+            "S. Van der Heyden",
+            "Tiago Araújo",
+            "B. Goore",
+            "Leonardo Lopes",
+            "M. Delorge-Knieper",
+            "A. Omgba",
+            "I. Cisse",
+            "M. Sonko"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-3-3",
+          "coach": "E. Horneland",
+          "xi": [
+            "S. Nilsen",
+            "L. Cornic",
+            "F. Knudsen",
+            "N. Kasanwirjo",
+            "V. Dragsnes",
+            "U. Mathisen",
+            "N. Jensen Wassberg",
+            "E. Guðmundsson",
+            "K. Ingason",
+            "N. Holm",
+            "N. Castro"
+          ]
+        }
+      },
+      "lineup_status": "done",
+      "sim_hash": "52e5420748c03792"
+    },
+    {
+      "match_id": "2026-12-17_UECL_pfc_cska_sofia_fc_thun",
+      "odds_event_id": "e5a9bc88e18d49fd74c1336bb8f9ba01",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "PFC CSKA Sofia",
+      "away_team": "FC Thun",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.51,
+        "draw": 4.79,
+        "away": 5.83,
+        "median_h2h": {
+          "home": 1.5,
+          "draw": 4.79,
+          "away": 5.55
+        },
+        "pinnacle_h2h": {
+          "away": 5.83,
+          "home": 1.51,
+          "draw": 4.79
+        },
+        "fair_probs": {
+          "home": 0.6352,
+          "draw": 0.2002,
+          "away": 0.1645
+        },
+        "overround": 0.0425,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "83e2a0f51eacf099",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636400,
+        "home_id": 853,
+        "away_id": 1012,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "CSKA Sofia",
+        "away_name": "FC Thun"
+      },
+      "referee": "Tobias Stieler",
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-1-3-2",
+          "coach": "Markus Gisdol",
+          "xi": [
+            "F. Lapoukhov",
+            "Tamimou Ouorou",
+            "Dinis Almeida",
+            "Facundo Santiago Rodríguez",
+            "Á. Martino",
+            "J. Gbamin",
+            "M. Ebong",
+            "Bruno Jordão",
+            "S. Sensi",
+            "S. Godoy",
+            "I. Pittas"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-4-2",
+          "coach": "Gian Luca Privitelli",
+          "xi": [
+            "T. Spycher",
+            "F. Fehr",
+            "N. Bürgy",
+            "M. Bürki",
+            "T. Strannegård",
+            "P. Kristal",
+            "J. Roth",
+            "N. Zoukit",
+            "N. Maier",
+            "R. Braschi",
+            "F. Dursun"
+          ]
+        }
+      },
+      "lineup_status": "done",
+      "sim_hash": "6ba1e4b4fafb2c96"
+    },
+    {
+      "match_id": "2026-12-17_UECL_pafos_fc_hearts",
+      "odds_event_id": "41479351149319309a91b42fafd352b6",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "Pafos FC",
+      "away_team": "Hearts",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.0,
+        "draw": 3.77,
+        "away": 2.29,
+        "median_h2h": {
+          "home": 3.0,
+          "draw": 3.7,
+          "away": 2.2
+        },
+        "pinnacle_h2h": {
+          "away": 2.29,
+          "home": 3.0,
+          "draw": 3.77
+        },
+        "fair_probs": {
+          "home": 0.322,
+          "draw": 0.2562,
+          "away": 0.4218
+        },
+        "overround": 0.0353,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "91354c5133ce8997",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636461,
+        "home_id": 3403,
+        "away_id": 254,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Pafos",
+        "away_name": "Heart Of Midlothian"
+      },
+      "referee": "Juan Martinez Munuera",
+      "sim_hash": "656aeea3d6a736b9"
+    },
+    {
+      "match_id": "2026-12-17_UECL_panathinaikos_fc_brighton_and_hove_albion",
+      "odds_event_id": "51e2451bc77c91fa96dad326642e22a9",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "Panathinaikos FC",
+      "away_team": "Brighton and Hove Albion",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 4.42,
+        "draw": 3.83,
+        "away": 1.81,
+        "median_h2h": {
+          "home": 4.4,
+          "draw": 3.83,
+          "away": 1.78
+        },
+        "pinnacle_h2h": {
+          "away": 1.81,
+          "home": 4.42,
+          "draw": 3.83
+        },
+        "fair_probs": {
+          "home": 0.2176,
+          "draw": 0.2511,
+          "away": 0.5313
+        },
+        "overround": 0.0398,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "4529a64704e1cccd",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636463,
+        "home_id": 617,
+        "away_id": 51,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Panathinaikos",
+        "away_name": "Brighton"
+      },
+      "referee": "Milos Milanovic",
+      "sim_hash": "2334e728f0df94be"
+    },
+    {
+      "match_id": "2026-12-17_UECL_sc_braga_kf_egnatia",
+      "odds_event_id": "1540d70c35405743fea662bf56aecd3b",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "SC Braga",
+      "away_team": "KF Egnatia",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.22,
+        "draw": 6.73,
+        "away": 13.16,
+        "median_h2h": {
+          "home": 1.21,
+          "draw": 6.5,
+          "away": 13.0
+        },
+        "pinnacle_h2h": {
+          "away": 13.16,
+          "home": 1.22,
+          "draw": 6.73
+        },
+        "fair_probs": {
+          "home": 0.7849,
+          "draw": 0.1423,
+          "away": 0.0728
+        },
+        "overround": 0.0442,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e083f387f5699579",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636390,
+        "home_id": 217,
+        "away_id": 3327,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "SC Braga",
+        "away_name": "Egnatia Rrogozhinë"
+      },
+      "referee": "Martin Matosa",
+      "sim_hash": "ac5542867fce7c45"
+    },
+    {
+      "match_id": "2026-12-17_UECL_universitatea_craiova_fc_copenhagen",
+      "odds_event_id": "250ed6ff49707e9c39e57916d695d6e7",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "competition": "UECL",
+      "competition_name": "UEFA Europa Conference League",
+      "kickoff_utc": "2026-12-17T20:05:00Z",
+      "kickoff_trt": "2026-12-17 23:05",
+      "kickoff_time_trt": "23:05",
+      "date_trt": "2026-12-17",
+      "home_team": "Universitatea Craiova",
+      "away_team": "FC Copenhagen",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.6,
+        "draw": 3.41,
+        "away": 2.79,
+        "median_h2h": {
+          "home": 2.6,
+          "draw": 3.35,
+          "away": 2.71
+        },
+        "pinnacle_h2h": {
+          "away": 2.79,
+          "home": 2.6,
+          "draw": 3.41
+        },
+        "fair_probs": {
+          "home": 0.3711,
+          "draw": 0.283,
+          "away": 0.3459
+        },
+        "overround": 0.0363,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-17T19:46:33.260766Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "7ef1990a42bef935",
+      "needs_resim": false,
+      "af": {
+        "fixture_id": 1636481,
+        "home_id": 632,
+        "away_id": 400,
+        "league_id": 848,
+        "season": 2026,
+        "home_name": "Universitatea Craiova",
+        "away_name": "FC Copenhagen"
+      },
+      "referee": "Damian Sylwestrzak",
+      "sim_hash": "d5c81a788b03004b"
+    }
+  ],
+  "odds_updated_at_utc": "2026-12-17T19:58:40.412435Z"
+}

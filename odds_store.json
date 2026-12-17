@@ -1,0 +1,1021 @@
+{
+  "1bd7aa1e3f60563a1a32de29f80587e9": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Inter Club d'Escaldes",
+    "away": "AGF Aarhus",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 8.56,
+      "draw": 5.74,
+      "away": 1.33,
+      "median_h2h": {
+        "home": 8.56,
+        "draw": 5.4,
+        "away": 1.31
+      },
+      "pinnacle_h2h": {
+        "away": 1.33,
+        "home": 8.56,
+        "draw": 5.74
+      },
+      "fair_probs": {
+        "home": 0.112,
+        "draw": 0.167,
+        "away": 0.7209
+      },
+      "overround": 0.0429,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "ed54680a77b530cac7b71cd152fb638d": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "AS Monaco",
+    "away": "Lincoln Red Imps FC",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.03,
+      "draw": 20.0,
+      "away": 50.0,
+      "median_h2h": {
+        "home": 1.03,
+        "draw": 20.0,
+        "away": 50.0
+      },
+      "pinnacle_h2h": null,
+      "fair_probs": {
+        "home": 0.9327,
+        "draw": 0.048,
+        "away": 0.0192
+      },
+      "overround": 0.0409,
+      "bookmaker_count": 9,
+      "totals": null,
+      "source": "eu_median",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "227b2860f45200bd1ffd98bf92f1b785": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Ajax",
+    "away": "Getafe",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.44,
+      "draw": 5.05,
+      "away": 6.78,
+      "median_h2h": {
+        "home": 1.44,
+        "draw": 4.9,
+        "away": 6.6
+      },
+      "pinnacle_h2h": {
+        "home": 1.44,
+        "away": 6.78,
+        "draw": 5.05
+      },
+      "fair_probs": {
+        "home": 0.6678,
+        "draw": 0.1904,
+        "away": 0.1418
+      },
+      "overround": 0.04,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "6dc9acb91f2df51f94f63a8ddc2a6b3f": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Atalanta BC",
+    "away": "Mjällby AIF",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.14,
+      "draw": 9.07,
+      "away": 17.16,
+      "median_h2h": {
+        "home": 1.14,
+        "draw": 8.4,
+        "away": 17.0
+      },
+      "pinnacle_h2h": {
+        "home": 1.14,
+        "away": 17.16,
+        "draw": 9.07
+      },
+      "fair_probs": {
+        "home": 0.8388,
+        "draw": 0.1054,
+        "away": 0.0557
+      },
+      "overround": 0.0457,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "51e2451bc77c91fa96dad326642e22a9": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Panathinaikos FC",
+    "away": "Brighton and Hove Albion",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 4.42,
+      "draw": 3.83,
+      "away": 1.81,
+      "median_h2h": {
+        "home": 4.4,
+        "draw": 3.83,
+        "away": 1.78
+      },
+      "pinnacle_h2h": {
+        "away": 1.81,
+        "home": 4.42,
+        "draw": 3.83
+      },
+      "fair_probs": {
+        "home": 0.2176,
+        "draw": 0.2511,
+        "away": 0.5313
+      },
+      "overround": 0.0398,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "250ed6ff49707e9c39e57916d695d6e7": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Universitatea Craiova",
+    "away": "FC Copenhagen",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 2.6,
+      "draw": 3.41,
+      "away": 2.79,
+      "median_h2h": {
+        "home": 2.6,
+        "draw": 3.35,
+        "away": 2.71
+      },
+      "pinnacle_h2h": {
+        "away": 2.79,
+        "home": 2.6,
+        "draw": 3.41
+      },
+      "fair_probs": {
+        "home": 0.3711,
+        "draw": 0.283,
+        "away": 0.3459
+      },
+      "overround": 0.0363,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "a0238702c5db76bd4be4524c5416f7e3": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "FK Jablonec",
+    "away": "FC Iberia 1999",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.34,
+      "draw": 5.4,
+      "away": 9.27,
+      "median_h2h": {
+        "home": 1.32,
+        "draw": 5.35,
+        "away": 9.4
+      },
+      "pinnacle_h2h": {
+        "away": 9.27,
+        "home": 1.34,
+        "draw": 5.4
+      },
+      "fair_probs": {
+        "home": 0.718,
+        "draw": 0.1782,
+        "away": 0.1038
+      },
+      "overround": 0.0393,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "769ad7f91029eea484eeac72017fe866": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "FC Twente Enschede",
+    "away": "FC Kairat",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.15,
+      "draw": 8.86,
+      "away": 15.8,
+      "median_h2h": {
+        "home": 1.15,
+        "draw": 7.7,
+        "away": 15.0
+      },
+      "pinnacle_h2h": {
+        "away": 15.8,
+        "home": 1.15,
+        "draw": 8.86
+      },
+      "fair_probs": {
+        "home": 0.8315,
+        "draw": 0.1079,
+        "away": 0.0605
+      },
+      "overround": 0.0457,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "3c1656f648edd2a10ed8707c55655af2": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "FC Lugano",
+    "away": "Sint Truiden",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 2.23,
+      "draw": 3.68,
+      "away": 3.16,
+      "median_h2h": {
+        "home": 2.16,
+        "draw": 3.6,
+        "away": 3.1
+      },
+      "pinnacle_h2h": {
+        "home": 2.23,
+        "away": 3.16,
+        "draw": 3.68
+      },
+      "fair_probs": {
+        "home": 0.4326,
+        "draw": 0.2621,
+        "away": 0.3053
+      },
+      "overround": 0.0366,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "9ad4edc5fa3c819130b3664c02160aff": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "FC Midtjylland",
+    "away": "Hajduk Split",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.55,
+      "draw": 4.35,
+      "away": 6.09,
+      "median_h2h": {
+        "home": 1.48,
+        "draw": 4.4,
+        "away": 6.25
+      },
+      "pinnacle_h2h": {
+        "home": 1.55,
+        "away": 6.09,
+        "draw": 4.35
+      },
+      "fair_probs": {
+        "home": 0.6208,
+        "draw": 0.2212,
+        "away": 0.158
+      },
+      "overround": 0.0392,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "10fd5c497504ede7ee05ca45e9a5beef": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "FC Nordsjaelland",
+    "away": "KuPS Kuopio",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.1,
+      "draw": 11.09,
+      "away": 22.78,
+      "median_h2h": {
+        "home": 1.09,
+        "draw": 10.25,
+        "away": 22.5
+      },
+      "pinnacle_h2h": {
+        "home": 1.1,
+        "away": 22.78,
+        "draw": 11.09
+      },
+      "fair_probs": {
+        "home": 0.8715,
+        "draw": 0.0864,
+        "away": 0.0421
+      },
+      "overround": 0.0432,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "e5a9bc88e18d49fd74c1336bb8f9ba01": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "PFC CSKA Sofia",
+    "away": "FC Thun",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.51,
+      "draw": 4.79,
+      "away": 5.83,
+      "median_h2h": {
+        "home": 1.5,
+        "draw": 4.79,
+        "away": 5.55
+      },
+      "pinnacle_h2h": {
+        "away": 5.83,
+        "home": 1.51,
+        "draw": 4.79
+      },
+      "fair_probs": {
+        "home": 0.6352,
+        "draw": 0.2002,
+        "away": 0.1645
+      },
+      "overround": 0.0425,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "c4529f036d46ff186e78e6caad4e0852": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "FK Borac Banja Luka",
+    "away": "Riga FC",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.92,
+      "draw": 3.85,
+      "away": 3.91,
+      "median_h2h": {
+        "home": 1.86,
+        "draw": 3.76,
+        "away": 3.72
+      },
+      "pinnacle_h2h": {
+        "home": 1.92,
+        "away": 3.91,
+        "draw": 3.85
+      },
+      "fair_probs": {
+        "home": 0.5026,
+        "draw": 0.2506,
+        "away": 0.2468
+      },
+      "overround": 0.0363,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "85570e402012366d07aac06816743d91": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "FK Kauno Žalgiris",
+    "away": "SC Freiburg",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 19.81,
+      "draw": 7.61,
+      "away": 1.16,
+      "median_h2h": {
+        "home": 19.81,
+        "draw": 6.9,
+        "away": 1.16
+      },
+      "pinnacle_h2h": {
+        "home": 19.81,
+        "away": 1.16,
+        "draw": 7.61
+      },
+      "fair_probs": {
+        "home": 0.0484,
+        "draw": 0.1259,
+        "away": 0.8258
+      },
+      "overround": 0.044,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "1357e9782cf16f6d9cc532bd9ce260bf": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Gent",
+    "away": "SK Brann",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.86,
+      "draw": 3.78,
+      "away": 4.21,
+      "median_h2h": {
+        "home": 1.85,
+        "draw": 3.75,
+        "away": 3.85
+      },
+      "pinnacle_h2h": {
+        "home": 1.86,
+        "away": 4.21,
+        "draw": 3.78
+      },
+      "fair_probs": {
+        "home": 0.5171,
+        "draw": 0.2544,
+        "away": 0.2285
+      },
+      "overround": 0.0397,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "41479351149319309a91b42fafd352b6": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Pafos FC",
+    "away": "Hearts",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 3.0,
+      "draw": 3.77,
+      "away": 2.29,
+      "median_h2h": {
+        "home": 3.0,
+        "draw": 3.7,
+        "away": 2.2
+      },
+      "pinnacle_h2h": {
+        "away": 2.29,
+        "home": 3.0,
+        "draw": 3.77
+      },
+      "fair_probs": {
+        "home": 0.322,
+        "draw": 0.2562,
+        "away": 0.4218
+      },
+      "overround": 0.0353,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "1540d70c35405743fea662bf56aecd3b": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "SC Braga",
+    "away": "KF Egnatia",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.22,
+      "draw": 6.73,
+      "away": 13.16,
+      "median_h2h": {
+        "home": 1.21,
+        "draw": 6.5,
+        "away": 13.0
+      },
+      "pinnacle_h2h": {
+        "away": 13.16,
+        "home": 1.22,
+        "draw": 6.73
+      },
+      "fair_probs": {
+        "home": 0.7849,
+        "draw": 0.1423,
+        "away": 0.0728
+      },
+      "overround": 0.0442,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "5d6ee5c808bd63367280e97a4d7c4c5a": {
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "home": "Red Star Belgrade",
+    "away": "Trabzonspor",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 1.98,
+      "draw": 3.81,
+      "away": 3.7,
+      "median_h2h": {
+        "home": 2.0,
+        "draw": 3.6,
+        "away": 3.54
+      },
+      "pinnacle_h2h": {
+        "home": 1.98,
+        "away": 3.7,
+        "draw": 3.81
+      },
+      "fair_probs": {
+        "home": 0.4867,
+        "draw": 0.2529,
+        "away": 0.2604
+      },
+      "overround": 0.0378,
+      "bookmaker_count": 15,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "55386e8f44342460292aa8ab6ad76735": {
+    "sport_key": "soccer_england_efl_cup",
+    "home": "Fleetwood Town",
+    "away": "Everton",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 12.4,
+      "draw": 6.47,
+      "away": 1.25,
+      "median_h2h": {
+        "home": 11.55,
+        "draw": 6.1,
+        "away": 1.25
+      },
+      "pinnacle_h2h": {
+        "away": 1.25,
+        "home": 12.4,
+        "draw": 6.47
+      },
+      "fair_probs": {
+        "home": 0.0779,
+        "draw": 0.1493,
+        "away": 0.7728
+      },
+      "overround": 0.0352,
+      "bookmaker_count": 18,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "9cb634e04ac23379474113cebe954af6": {
+    "sport_key": "soccer_spain_copa_del_rey",
+    "home": "Granada CF",
+    "away": "Athletic Bilbao",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 8.09,
+      "draw": 5.2,
+      "away": 1.37,
+      "median_h2h": {
+        "home": 7.95,
+        "draw": 4.95,
+        "away": 1.36
+      },
+      "pinnacle_h2h": {
+        "away": 1.37,
+        "home": 8.09,
+        "draw": 5.2
+      },
+      "fair_probs": {
+        "home": 0.1182,
+        "draw": 0.1839,
+        "away": 0.6979
+      },
+      "overround": 0.0458,
+      "bookmaker_count": 12,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "3ba8852921e88d012be05d48575a109d": {
+    "sport_key": "soccer_spain_copa_del_rey",
+    "home": "Real Ávila",
+    "away": "Real Madrid",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 33.23,
+      "draw": 23.88,
+      "away": 1.04,
+      "median_h2h": {
+        "home": 33.23,
+        "draw": 17.0,
+        "away": 1.02
+      },
+      "pinnacle_h2h": {
+        "away": 1.04,
+        "home": 33.23,
+        "draw": 23.88
+      },
+      "fair_probs": {
+        "home": 0.0291,
+        "draw": 0.0405,
+        "away": 0.9304
+      },
+      "overround": 0.0335,
+      "bookmaker_count": 11,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "6e815b53c359fa20b673dc13f62a6ef5": {
+    "sport_key": "soccer_england_league2",
+    "home": "Crewe Alexandra",
+    "away": "Salford City",
+    "commence_time": "2026-12-17T20:00:00Z",
+    "odds": {
+      "home": 3.26,
+      "draw": 3.75,
+      "away": 2.11,
+      "median_h2h": {
+        "home": 3.15,
+        "draw": 3.5,
+        "away": 2.12
+      },
+      "pinnacle_h2h": {
+        "home": 3.26,
+        "away": 2.11,
+        "draw": 3.75
+      },
+      "fair_probs": {
+        "home": 0.2929,
+        "draw": 0.2546,
+        "away": 0.4525
+      },
+      "overround": 0.0473,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "37e3874f7b3ccd942fd61504dbc7c6aa": {
+    "sport_key": "soccer_england_league2",
+    "home": "Northampton Town",
+    "away": "Exeter City",
+    "commence_time": "2026-12-19T12:30:00Z",
+    "odds": {
+      "home": 2.25,
+      "draw": 2.97,
+      "away": 3.59,
+      "median_h2h": {
+        "home": 2.15,
+        "draw": 3.0,
+        "away": 3.45
+      },
+      "pinnacle_h2h": {
+        "away": 3.59,
+        "home": 2.25,
+        "draw": 2.97
+      },
+      "fair_probs": {
+        "home": 0.4194,
+        "draw": 0.3177,
+        "away": 0.2629
+      },
+      "overround": 0.0597,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "ed0590fdbf26bab1770afd39ff6d7d12": {
+    "sport_key": "soccer_england_league2",
+    "home": "Accrington Stanley",
+    "away": "Chesterfield FC",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 3.96,
+      "draw": 3.56,
+      "away": 1.88,
+      "median_h2h": {
+        "home": 3.7,
+        "draw": 3.45,
+        "away": 1.91
+      },
+      "pinnacle_h2h": {
+        "home": 3.96,
+        "away": 1.88,
+        "draw": 3.56
+      },
+      "fair_probs": {
+        "home": 0.237,
+        "draw": 0.2637,
+        "away": 0.4993
+      },
+      "overround": 0.0653,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "7f9c50bf1efaefb33052ddb9bec2d2ba": {
+    "sport_key": "soccer_england_league2",
+    "home": "Grimsby Town",
+    "away": "Barnet",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 2.09,
+      "draw": 3.99,
+      "away": 3.03,
+      "median_h2h": {
+        "home": 2.09,
+        "draw": 3.7,
+        "away": 2.99
+      },
+      "pinnacle_h2h": {
+        "away": 3.03,
+        "home": 2.09,
+        "draw": 3.99
+      },
+      "fair_probs": {
+        "home": 0.4518,
+        "draw": 0.2366,
+        "away": 0.3116
+      },
+      "overround": 0.0591,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "46d8c3249d5e25332d951381c7f6cc3c": {
+    "sport_key": "soccer_england_league2",
+    "home": "Rochdale",
+    "away": "Bristol Rovers",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 3.33,
+      "draw": 3.64,
+      "away": 2.06,
+      "median_h2h": {
+        "home": 3.33,
+        "draw": 3.45,
+        "away": 2.05
+      },
+      "pinnacle_h2h": {
+        "away": 2.06,
+        "home": 3.33,
+        "draw": 3.64
+      },
+      "fair_probs": {
+        "home": 0.2832,
+        "draw": 0.2591,
+        "away": 0.4578
+      },
+      "overround": 0.0605,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "9d85666ba78a341c8ed0ff83172c327b": {
+    "sport_key": "soccer_england_league2",
+    "home": "Gillingham",
+    "away": "Cheltenham Town",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 1.83,
+      "draw": 3.53,
+      "away": 4.31,
+      "median_h2h": {
+        "home": 1.85,
+        "draw": 3.42,
+        "away": 4.0
+      },
+      "pinnacle_h2h": {
+        "away": 4.31,
+        "home": 1.83,
+        "draw": 3.53
+      },
+      "fair_probs": {
+        "home": 0.5147,
+        "draw": 0.2668,
+        "away": 0.2185
+      },
+      "overround": 0.0618,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "9fdbfdbfc4a79ce2b9adf5bcd893a9fb": {
+    "sport_key": "soccer_england_league2",
+    "home": "York City",
+    "away": "Crawley Town",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 1.39,
+      "draw": 5.09,
+      "away": 6.64,
+      "median_h2h": {
+        "home": 1.39,
+        "draw": 4.8,
+        "away": 6.64
+      },
+      "pinnacle_h2h": {
+        "away": 6.64,
+        "home": 1.39,
+        "draw": 5.09
+      },
+      "fair_probs": {
+        "home": 0.6746,
+        "draw": 0.1842,
+        "away": 0.1412
+      },
+      "overround": 0.0665,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "834c865f2541c138dfdfd6bb5f515b7d": {
+    "sport_key": "soccer_england_league2",
+    "home": "Newport County",
+    "away": "Oldham Athletic",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 2.23,
+      "draw": 3.17,
+      "away": 3.39,
+      "median_h2h": {
+        "home": 2.16,
+        "draw": 3.2,
+        "away": 3.25
+      },
+      "pinnacle_h2h": {
+        "home": 2.23,
+        "away": 3.39,
+        "draw": 3.17
+      },
+      "fair_probs": {
+        "home": 0.4235,
+        "draw": 0.2979,
+        "away": 0.2786
+      },
+      "overround": 0.0589,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "5b1924a8cf7efc6a70ed1e9f4955920d": {
+    "sport_key": "soccer_england_league2",
+    "home": "Port Vale",
+    "away": "Rotherham United",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 1.64,
+      "draw": 3.9,
+      "away": 5.06,
+      "median_h2h": {
+        "home": 1.65,
+        "draw": 3.78,
+        "away": 4.8
+      },
+      "pinnacle_h2h": {
+        "home": 1.64,
+        "away": 5.06,
+        "draw": 3.9
+      },
+      "fair_probs": {
+        "home": 0.5732,
+        "draw": 0.241,
+        "away": 0.1858
+      },
+      "overround": 0.0638,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "123eb3245cb35119f7e92cb22c1232be": {
+    "sport_key": "soccer_england_league2",
+    "home": "Walsall",
+    "away": "Shrewsbury Town",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 1.91,
+      "draw": 3.67,
+      "away": 3.76,
+      "median_h2h": {
+        "home": 1.91,
+        "draw": 3.6,
+        "away": 3.7
+      },
+      "pinnacle_h2h": {
+        "away": 3.76,
+        "home": 1.91,
+        "draw": 3.67
+      },
+      "fair_probs": {
+        "home": 0.493,
+        "draw": 0.2566,
+        "away": 0.2504
+      },
+      "overround": 0.062,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "ac8eef8a626d467638186dc3d5adf33c": {
+    "sport_key": "soccer_england_league2",
+    "home": "Swindon Town",
+    "away": "Tranmere Rovers",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "odds": {
+      "home": 2.69,
+      "draw": 3.79,
+      "away": 2.36,
+      "median_h2h": {
+        "home": 2.7,
+        "draw": 3.46,
+        "away": 2.33
+      },
+      "pinnacle_h2h": {
+        "home": 2.69,
+        "away": 2.36,
+        "draw": 3.79
+      },
+      "fair_probs": {
+        "home": 0.3509,
+        "draw": 0.2491,
+        "away": 0.4
+      },
+      "overround": 0.0593,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  },
+  "f0291baf7a252152eb80e50fda5d8729": {
+    "sport_key": "soccer_england_league2",
+    "home": "Colchester United",
+    "away": "Fleetwood Town",
+    "commence_time": "2026-12-20T13:00:00Z",
+    "odds": {
+      "home": 2.88,
+      "draw": 3.3,
+      "away": 2.44,
+      "median_h2h": {
+        "home": 2.8,
+        "draw": 3.26,
+        "away": 2.45
+      },
+      "pinnacle_h2h": {
+        "home": 2.88,
+        "away": 2.44,
+        "draw": 3.3
+      },
+      "fair_probs": {
+        "home": 0.3275,
+        "draw": 0.2859,
+        "away": 0.3866
+      },
+      "overround": 0.0601,
+      "bookmaker_count": 17,
+      "totals": null,
+      "source": "pinnacle",
+      "updated_at": "2026-12-17T19:46:33.260766Z"
+    }
+  }
+}

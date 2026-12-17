@@ -1,0 +1,8 @@
+==============================================================================
+TAHMIN KARNESI  (17.12.2026 22:07 TRT)
+==============================================================================
+Defterdeki mac: 22 | Sonucu olan: 0 | Puanlanan: 0 | Haric (ulusal kupa, uzatma riski): 0
+Olcu: log-loss ve Brier -> DUSUK = IYI. 'Fark' = model - piyasa (negatifse model daha iyi).
+Karar icin en az 150 mac ve %95 guven araligi sifiri dislamali.
+
+Henuz puanlanacak mac yok. Birkac gun sonra tekrar calistir.

@@ -1,0 +1,14 @@
+{
+  "last_fetched": {
+    "soccer_spain_copa_del_rey": "2026-12-17T19:46:33.260766Z",
+    "soccer_england_efl_cup": "2026-12-17T19:46:33.260766Z",
+    "soccer_england_league2": "2026-12-17T19:46:33.260766Z",
+    "soccer_uefa_europa_conference_league": "2026-12-17T19:46:33.260766Z"
+  },
+  "last_remaining": "484",
+  "last_run_utc": "2026-12-17T19:58:40.412435Z",
+  "spent_by_day": {
+    "2026-12-17": 4
+  },
+  "batch_done": "2026-12-17"
+}

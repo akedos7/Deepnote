@@ -1,0 +1,15 @@
+# ASLA depoya girmez
+.env
+*.env
+# yeniden uretilen / gecici
+cache/
+__pycache__/
+*.tmp
+run_cycle.lock
+pipeline.log
+dashboard.html
+manifest.webmanifest
+sw.js
+icon.svg
+data/
+*.xlsx

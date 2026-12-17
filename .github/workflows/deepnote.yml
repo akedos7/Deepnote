@@ -1,0 +1,57 @@
+# Deepnote: bulutta otomatik dongu (bilgisayar kapaliyken de calisir)
+# Her calisma: fikstur/oran/ilk 11/iki motor/defter/karne/panel -> panel deposuna yayin -> durum dosyalari bu depoya kaydedilir.
+name: deepnote-dongu
+
+on:
+  schedule:
+    # Saatler UTC (TRT = UTC+3). Gece calismaz: 08:07 - 01:52 TRT arasi her 15 dk.
+    # 08:07 TRT ilk calisma = toplu oran saati; 01:52 son calisma = 23:00 maclarinin karnesi.
+    # Dakika 7/22/37/52: GitHub'in :00 yogunlugundan kacmak icin.
+    - cron: "7,22,37,52 5-22 * * *"
+  workflow_dispatch: {}                    # Actions sekmesinden elle calistirma dugmesi
+
+concurrency:
+  group: deepnote
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  dongu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    env:
+      TZ: Europe/Istanbul
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+      GITHUB_TOKEN: ${{ secrets.PANEL_TOKEN }}        # yalniz panel deposuna yazma izni olan token
+      GITHUB_REPO: ${{ vars.PANEL_REPO }}             # ornek: akedos7/deepnote-panel
+      PUBLISH_EVERY_MIN: "0"
+      ODDS_RESET_DAY: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Paketler
+        run: pip install -q -r requirements.txt
+      - name: Dongu
+        run: python run_cycle.py
+      - name: Guvenlik taramasi ve durum kaydi
+        if: always()
+        run: |
+          python cloud_state.py
+          git config user.name "deepnote-bot"
+          git config user.email "deepnote-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "degisiklik yok"; exit 0; fi
+          git commit -q -m "durum $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 7
+          done
+          echo "push basarisiz"; exit 1

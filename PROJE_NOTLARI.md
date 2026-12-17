@@ -1,0 +1,142 @@
+# Deepnote Match Intelligence — Proje notları
+
+Bu dosya, projeye sonradan katılan biri (insan ya da yapay zekâ, örneğin Gemini) için yazıldı. Projenin Gemini'den devralındığı andaki hâlini, o günden beri yapılanları ve her değişikliğin gerekçesini anlatır. Kurulum ve günlük kullanım `NASIL.txt` dosyasında.
+
+---
+
+## 1. Devralındığında proje neredeydi?
+
+Gemini ile kurulan ilk sürümde şu dosyalar vardı:
+
+| Dosya | Görevi |
+|---|---|
+| `fetch_fixtures.py` | Günün maçlarını The Odds API `/events` ile çekiyordu (kredisiz). |
+| `fetch_odds.py` | 1X2 oranlarını çekiyordu (lig başına 1 kredi). |
+| `sim_engine.py` | Tek tahmin motoru: football-data.co.uk bu sezon verisi + ClubElo + Monte Carlo. Bugün **Motor 1** olarak anılıyor. |
+| `run_cycle.py` | Adımları sırayla çalıştıran döngü (Windows Görev Zamanlayıcı ile). |
+| `check_apis.py` | API anahtarlarını test ediyordu. |
+| Gemini paneli | `predictions_today.json` dosyasını elle yükleyerek gösteren HTML. |
+
+**İncelemede bulunan sorunlar:**
+
+- **Gol beklentisi şişkin.** xG yerine kullanılan "vekil xG" ölçeği hatalı. 5945 maçlık önbellekte ölçüldü: her takımda ×1,12, toplamda gol beklentisi ×~1,26. Bu hata **hâlâ düzeltilmedi**; düzeltmenin değerini karne ölçecek.
+- **Model zayıflıkları:**
+  - Küçük örneklem büzülmesi zayıf (k=4).
+  - Dixon-Coles rho sabit, rakip gücüne göre düzeltme yok, tek sezon kullanılıyor.
+  - Korner ve kart için Poisson kullanılıyor; Negatif Binom daha uygun.
+  - Motivasyon/stil çarpanları ve Elo sabitleri test edilmemiş.
+- **"Değer" hesabı döngüsel.** Model ile piyasa karşılaştırılıyordu ama modelin piyasadan iyi olduğu hiç ölçülmemişti.
+- **Canlı oran sızıntısı.** Maç başladıktan sonra çekilen canlı oranlar maç öncesi oranın üzerine yazılıyor, sahte değer sinyali üretiyordu (bir örnekte EV +%88). Düzeltildi.
+- **Ölçüm yoktu.** Tahminler hiçbir yere kalıcı yazılmıyordu; modelin isabeti bilinemiyordu.
+- **Kredi sorunu.** Oran çekimi her döngüde yapıldığında 500 kredilik aylık hak ~10 günde bitiyordu.
+
+---
+
+## 2. Sonradan yapılanlar ve nedenleri
+
+### 2.1 Ölçüm altyapısı (önce ölç, sonra düzelt)
+
+**`log_predictions.py` — tahmin defteri.** Maçtan yaklaşık 45 dakika önce tahmini, o anki piyasa olasılığını ve oranları `history/predictions_log.jsonl` dosyasına **bir kez** yazar; kayıt sonradan değiştirilmez.
+- Taze oran, ilk 11 ve simülasyon hazır olana kadar bekler; KO−20 dakikada zorla yazar.
+- Maç başladıktan sonra üretilmiş tahmini reddeder.
+- Neden: geriye dönük "ben demiştim" yanılgısını önlemek. Karne yalnız maç öncesi kilitlenmiş tahmini puanlar.
+
+**`grade_results.py` — karne.** Sonuçları football-data CSV'lerinden, kupalarda Odds API `/scores` ile alır. Çıkardıkları:
+- Pazar bazında log-loss ve Brier skoru, kalibrasyon tablosu.
+- Model–piyasa karşılaştırması (eşleştirilmiş fark ve %95 güven aralığı).
+- Değer sinyallerinin getirisi.
+- Bütün iddaa pazarlarında favori isabeti.
+- İlk 11 etkisi için Poisson regresyonu.
+
+Karar eşiği: en az ~150 maç birikmeden "model iyi/kötü" denmez.
+
+### 2.2 Kredi bütçesi
+
+**`odds_budget.py` ve yeniden yazılan `fetch_odds.py`.**
+- Toplu çekim takvimi:
+  - Cuma 08:00 → Cuma, Cumartesi, Pazar.
+  - Pazartesi → Pazartesi.
+  - Salı → Salı ve Çarşamba (UEFA).
+  - Perşembe → Perşembe.
+- Öncelik-1 ligler: UEFA kupaları, Süper Lig ve 5 büyük lig. Bunlar maçtan 55–5 dakika önce, ilk 11 açıklandıktan sonra bir kez daha çekilir.
+- P2/P3 ligler yalnız bütçe izin verirse yenilenir.
+- Günlük harcama hakkı = (kalan − 40 yedek) / sıfırlanmaya kalan gün. Yedek bölgede yalnız P1 çekilir.
+- Oranlar `odds_store.json` dosyasında saklanır; gün değişince kaybolmaz, başlamış maçın oranı güncellenmez.
+- Simülasyon sonucu: ayda ~390 kredi. Bütün P1 maçlar taze oranla kaydedilir; genelde ~%83 taze.
+
+### 2.3 Daha çok veri: ilk 11 ve hakem
+
+**`fetch_lineups.py`.** API-Football ücretsiz planı kullanılıyor (günde 100 istek, dakika sınırı var, 429 alınca bekler).
+- Maç eşleme ve hakem bilgisi `/fixtures?date` ile alınır.
+- Kadro maçtan ≤55 dakika önce çekilir.
+- Maç sonrası oyuncu istatistikleri `history/player_db.json` dosyasına yazılır.
+- Bunlardan özellikler türetilir: ilk 11'in "hücum gücü oranı" (sahadaki XI'in 90 dakikadaki gol+asist katkısı / düzenli XI'inki), eksik düzenli oyuncular, kaleci değişimi, kapsama.
+
+Bu özellikler `sim_engine` içinde `model_config.json` katsayılarıyla gol beklentisini değiştirebilir. Katsayılar **varsayılan 0**: karne anlamlı etki bulursa `grade_results.py --apply-lineup` ile açılır. Neden: kanıtsız ayar modeli bozabilir.
+
+### 2.4 İkinci motor: PRO
+
+**`match_simulator_pro.py` ve `pro_bridge.py`.**
+- Gol modeli Dixon-Coles: 3 sezon, zaman ağırlıklı, rakip gücüne göre düzeltilmiş, rho tahmin ediliyor. Sonuç %20 ClubElo ile karıştırılır.
+- Korner ve kart: takım katsayıları + Negatif Binom.
+- Hakem kart çarpanı ve kırmızı kart olasılığı hesaplanır.
+- **Piyasa oranı kullanmaz.** Bu yüzden piyasayla karşılaştırması döngüsel değildir.
+- Kapsam: Süper Lig, 5 büyük lig, Eredivisie, Portekiz, ikinci ligler, 3. Liga, UEFA ve ulusal kupalar.
+
+**Kupa maçları.** Gol modeli Elo farkı ile takımın kendi ligindeki gol ortamını birleştirir. Korner ve kart katsayısı yalnız **aynı ülkenin** liginden alınır; bu, "Inter Club d'Escaldes"in Serie A'daki Inter'e bağlanmasını engeller.
+
+**Veri dayanıklılığı.** football-data indirmeleri `local_data/<KOD>_<SEZON>.csv` olarak kalıcı saklanır.
+- Geçmiş sezonlar bir kez iner; bu sezon 12 saatte bir tazelenir.
+- Site 3 kez hata verirse o çalışmada denemekten vazgeçilir; yedekler kullanılır (eski önbellek, Motor 1'in `fd_<LİG>.csv` kopyası).
+- Veri yüklenemeden üretilen PRO tahmini `degraded` işaretlenir, deftere girmez ve saatte bir yeniden denenir.
+
+Neden iki motor: hangisinin daha iyi olduğunu karne ölçsün; tek motora körü körüne güvenilmesin.
+
+### 2.5 İddaa pazarları
+
+**`iddaa_markets.py`.** iddaa.com bültenindeki ~270 pazar (51 grup) skor matrisinden ve korner/kart dağılımlarından hesaplanır: handikaplar, gol aralıkları, İY/MS, kombinasyonlar, korner/kart pazarları. `settle()` fonksiyonu sonuçla her pazarı puanlar. Motor 1 için aynı pazarlar onun gol/korner/kart ortalamalarından türetilir.
+
+### 2.6 Panel
+
+**`build_dashboard.py` ve `publish_dashboard.py`.**
+- Kart düzeni ve logo Gemini panelinden alındı. Proje adı Aralık 2026'da "Dindot"tan **Deepnote**'a değişti (panel: "Deepnote Match Intelligence").
+- Her maçın iki anı saklanır: **İlk 11 öncesi** ve **İlk 11 sonrası** (`history/snapshots/<gün>.json`). Maç başlayınca ikisi de dondurulur; yenilemede ya da gün değişiminde kaybolmaz.
+- Geçmiş gün gün `data/<gün>.json` dosyalarında; panel ihtiyaç oldukça yükler.
+- Rehber sekmesi bütün etiketleri açıklar.
+- Panel GitHub Pages'te PWA olarak yayınlanır (`akedos7/deepnote-panel`, herkese açık). Gönderilen tek şey panel dosyalarıdır; gönderimden önce her dosyada API anahtarı aranır.
+
+### 2.7 Bulutta çalışma
+
+**`.github/workflows/deepnote.yml` ve `cloud_state.py`.** GitHub Actions (herkese açık depo) döngüyü 08:00–02:00 TRT arasında 15 dakikada bir çalıştırır (gece çalışmaz), böylece bilgisayarın açık olması gerekmez. Durum dosyaları depoya geri yazılır. Anahtarlar GitHub Secrets'ta durur. `cloud_state.py` her kayıttan önce bütün dosyalarda anahtarları arar ve ClubElo günlük dosyalarını budar.
+
+---
+
+## 3. Bir döngüde veri akışı
+
+```
+run_cycle.py (15 dk)
+ ├─ fetch_fixtures.py   gün değişince: maçlar → matches_today.json
+ ├─ fetch_odds.py       bütçe planına göre oran → odds_store.json, matches_today.json
+ ├─ fetch_lineups.py    hakem, ilk 11, oyuncu verisi → matches_today.json, history/
+ ├─ sim_engine.py       Motor 1 → predictions_today.json
+ ├─ pro_bridge.py       PRO + iddaa pazarları → predictions_pro.json
+ ├─ log_predictions.py  maç öncesi kilitli kayıt → history/predictions_log.jsonl
+ ├─ grade_results.py    sonuç + karne → history/results.json, grade_report.txt
+ ├─ build_dashboard.py  anlık görüntüler + panel → history/snapshots/, dashboard.html, data/
+ └─ publish_dashboard.py → GitHub Pages
+```
+
+## 4. Değişmeyecek kurallar
+
+1. **API anahtarları** hiçbir dosyada, panelde ya da depoda görünmez. `.env` hiçbir yere gönderilmez. SSL doğrulaması kapatılmaz.
+2. **Defter kaydı değiştirilmez.** Maç başladıktan sonra üretilen tahmin deftere girmez.
+3. **Model değişikliği kanıtla yapılır.** Karne ~150+ maçla anlamlı fark göstermeden "model iyileşti" denmez.
+4. **Kredi bütçeleri aşılmaz.** Odds API ayda 500 kredi, ayın 1'inde sıfırlanır. API-Football günde 100 istek, 03:00 TRT'de sıfırlanır.
+5. Tek maç sonucuyla model yargılanmaz.
+
+## 5. Açık işler
+
+- `sim_engine` xG ölçek hatası ve diğer model zayıflıkları (bölüm 1). Düzeltme yapıldıysa karne öncesi/sonrası karşılaştırmasıyla değerlendirilmeli.
+- Geriye dönük test modu ("şu tarihe kadar olan veriyle dünün maçları") henüz yok. football-data CSV'lerindeki kapanış oranlarıyla liglerde piyasa karşılaştırması da yapılabilir.
+- İlk 11 katsayıları karnenin anlamlılık kararını bekliyor.
+- Odds API `/scores` biçimi ve takım adı eşleşmeleri gerçek veriyle izlenmeli. Eşleşmeyen adlar için `local_data/clubelo_aliases.json` kullanılır.

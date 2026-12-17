@@ -1,0 +1,179 @@
+DEEPNOTE - NASIL KULLANILIR (Aralik 2026 surumu)
+==============================================
+
+Klasor: C:\Users\aliuf\OneDrive\Belgeler\Gemini\Project\Deepnote
+Her sey tek komutla calisir:   python run_cycle.py
+Windows Gorev Zamanlayici bunu 15 DAKIKADA BIR calistirir. Elle bir sey yapman gerekmez.
+
+
+1) HER DONGUDE NE OLUYOR? (run_cycle.py, sirayla)
+--------------------------------------------------
+ 1. fetch_fixtures.py   Gun degistiyse fiksturu yeniler (0 kredi).
+ 2. fetch_odds.py       Gerekiyorsa oran ceker (asagidaki takvime gore), yoksa 0 kredi.
+ 3. fetch_lineups.py    Hakem, ilk 11 ve oyuncu verisi (API-Football, gunde 100 istek).
+ 4. sim_engine.py       MOTOR 1: Elo + lig CSV + piyasa karisimi -> predictions_today.json
+ 5. pro_bridge.py       MOTOR 2 (PRO): match_simulator_pro.py ile -> predictions_pro.json
+                        (Dixon-Coles, hakem, korner/kart Negatif Binom, kirmizi kart; piyasa
+                        orani kullanmaz) + her mac icin ~270 iddaa pazari (iddaa_markets.py).
+                        Yalniz yeni/degisen mac varsa hesaplar.
+ 6. log_predictions.py  Mac oncesi son tahmini (iki motor + piyasa) deftere BIR KEZ yazar.
+ 7. grade_results.py    12 saatte bir sonuclari toplar, karneyi gunceller.
+ 8. build_dashboard.py  dashboard.html'i yeniler.
+ 9. publish_dashboard.py  dashboard'u GitHub Pages'e gonderir (ayarliysa; kod ve anahtar GITMEZ).
+Her seyin kaydi: pipeline.log
+
+
+2) ORAN TAKVIMI (The Odds API, ayda 500 kredi, her ayin 1'inde sifirlanir)
+--------------------------------------------------------------------------
+ TOPLU CEKIM (sabah 08:00 sonrasi ilk dongu, lig basina 1 kredi):
+   Cuma       -> Cuma, Cumartesi, Pazar maclari
+   Pazartesi  -> Pazartesi maclari
+   Sali       -> Sali, Carsamba maclari (Sampiyonlar Ligi vb.)
+   Persembe   -> Persembe maclari (Avrupa / Konferans Ligi vb.)
+ MAC ONCESI YENILEME (maca 5-55 dk kala, ilk 11 aciklandiktan sonra):
+   1. oncelik (UEFA, Super Lig, 5 buyuk lig): her zaman
+   2./3. oncelik (alt ligler, ulusal kupalar): gunluk butce elverirse
+ Cekilen oranlar odds_store.json'da saklanir; gun degisince kaybolmaz.
+ Tahmini tuketim: ayda ~390 kredi, ~100 kredi yedek kalir.
+ Kredi 40'in altina duserse "TASARRUF MODU": yalniz 1. oncelik cekilir.
+
+
+3) ILK KURULUM (bir kez)
+------------------------
+ a) .env dosyasinda iki satir olmali:
+        ODDS_API_KEY=...
+        APIFOOTBALL_KEY=...
+    (APIFOOTBALL anahtari: dashboard.api-football.com -> ucretsiz kayit -> Account -> My Access)
+ b) Anahtar ve sezon erisimini test et (2 istek):
+        python fetch_lineups.py --check
+    "Bugunun mac listesi: N mac" gormelisin. "ERISIM YOK" veya "plan/season" hatasi
+    gorursen ilk 11/hakem adimi calismaz; sistem geri kalaniyla devam eder.
+ c) Gorev Zamanlayici: mevcut gorevi ac -> Tetikleyiciler -> Duzenle ->
+    "Gorevi yinelenme araligi: 15 dakika", "suresince: Suresiz" -> Tamam.
+    Eylem: program = python.exe (veya pythonw.exe), bagimsiz degisken = run_cycle.py,
+    "Baslangic yeri" = yukaridaki Deepnote klasoru.
+
+
+4) GUNLUK KULLANIM
+------------------
+ EN KOLAYI: telefonda/PC'de panel adresi (bolum 7) ya da Deepnote klasorundeki dashboard.html.
+   Sayfa 5 dakikada bir ve uygulamaya geri donunce kendini yeniler. Sekmeler:
+     Bugun  : gunun maclari. Her kartta iki asama: "Ilk 11 oncesi" ve "Ilk 11 sonrasi"
+              (kadro aciklanip Motor 1 onunla yeniden hesaplayinca). Mac BASLAYINCA ikisi de
+              DONDURULUR: yenilesen de, tarih degisse de degismez, kaybolmaz.
+              Gece yarisini gecen maclar 4 saat daha Bugun'de kalir.
+     Gecmis : gun gun (son 60 gun) tum maclar: iki asama, gercek skor, tuttu/tutmadi,
+              karta tiklayinca tum iddaa pazarlari (PRO / Motor 1). Gunler tiklayinca yuklenir.
+     Karne  : history\grade_report.txt
+     Rehber : paneldeki her etiketin ve iki motor farkinin aciklamasi.
+ Kayitlar: history\snapshots\<gun>.json (iki asama), history\predictions_log.jsonl (defter).
+
+ Bakilacak dosyalar:
+   predictions_today.json        Bugunun tahminleri (tum pazarlar)
+   pipeline.log                  Ne zaman ne cekildi, hata var mi
+   history\predictions_log.jsonl Tahmin defteri (mac oncesi kilitli tahminler)
+   history\grade_report.txt      KARNE: model ne kadar isabetli, piyasadan iyi mi
+   history\graded_matches.csv    Mac mac sonuclar (Excel'de ac, ayirac ;)
+
+ Elle kullanilabilecek komutlar:
+   python fetch_odds.py --dry-run        Oran planini ve butceyi goster (0 kredi)
+   python grade_results.py               Karneyi simdi guncelle
+   python fetch_lineups.py --check       API-Football kontrol
+   python run_cycle.py --force-sim       Tum maclari yeniden hesapla
+
+
+5) KARNE NASIL OKUNUR? (history\grade_report.txt)
+-------------------------------------------------
+ - log-loss / Brier: DUSUK = IYI.
+ - Iki motor: "Motor 1 vs piyasa", "PRO vs piyasa", "PRO vs Motor 1 saf" satirlari hangi motora
+   guvenilecegini soyler. Korner/kart/kirmizi pazarlarini yalniz PRO hesaplar.
+ - "Model vs piyasa": MODEL DAHA IYI / PIYASA DAHA IYI / anlamli fark yok.
+   En az 150 mac birikmeden karar verilmez ("yetersiz veri").
+ - Kalibrasyon: model %60 dediginde gercekte ~%60 oluyorsa iyi.
+ - DEGER sinyalleri: 200-300 sinyalden once getiriye guvenme.
+ - ILK 11 ETKISI: yeterli veri birikince "ANLAMLI" yazarsa:
+        python grade_results.py --apply-lineup
+   ilk 11 katsayisini model_config.json'a yazar; sim_engine bundan sonra kullanir.
+   "anlamli degil" yazarsa hicbir sey yapma.
+
+
+6) SORUN COZME
+--------------
+ - Takim ClubElo ile eslesmedi ([UYARI] ... adaylar): local_data\clubelo_aliases.json
+   dosyasina "odds api adi": "clubelo adi" ekle, sonra: python sim_engine.py --force --no-net
+ - Ozel mac notu (motivasyon/eksik): context_overrides.json -> python sim_engine.py --no-net
+ - PRO motor calismiyorsa: match_simulator_pro.py ve iddaa_markets.py Deepnote klasorunde olmali.
+ - PRO kapsami: Super Lig, 5 buyuk lig, Eredivisie, Portekiz, ikinci ligler, 3. Liga, UEFA ve
+   ulusal kupalar. Segunda / 2. Bundesliga / Serie B / Ligue 2 icin football-data'da korner/kart
+   istatistigi olmadigindan bu liglerde korner/kart pazarlari bos kalir.
+ - Haftalik bakim: guncel ClubElo CSV'sini local_data\elo.csv uzerine yaz.
+ - pipeline.log'da "PermissionError" / "WinError 5": OneDrive dosyayi kilitliyor.
+   Deepnote klasorunu OneDrive disina tasi (ornek C:\Deepnote) ya da bu klasor icin
+   senkronizasyonu durdur.
+ - Kupa maci sonucu 3 gunden eskiyse otomatik gelmez: history\manual_results.csv
+   dosyasina "match_id,hg,ag" satiri ekle.
+ - Ulusal kupa maclari (Copa del Rey, EFL Cup, DFB-Pokal, Coupe de France) uzatma
+   riski nedeniyle karnede varsayilan olarak puanlanmaz.
+
+
+7) TELEFONDAN ACMAK (GitHub Pages, bir kez kurulur)
+---------------------------------------------------
+ Gonderilen tek sey dashboard'dur (tahminler gorunur). Kod, .env ve API anahtarlari ASLA
+ gonderilmez; publish_dashboard.py gondermeden once .env'deki her degeri dosyada arar,
+ bulursa hicbir sey gondermez.
+ a) github.com -> New repository -> ad: deepnote-panel -> Public -> Create (bos birak).
+ b) Depo -> Settings -> Pages -> Source: "Deploy from a branch" -> Branch: main, / (root) -> Save.
+    (Depo bossa branch listesi gorunmez: once c-d adimlarini yap, ilk gonderimden sonra buraya don.)
+ c) Token: github.com -> sag ust profil -> Settings -> Developer settings -> Personal access tokens
+    -> Fine-grained tokens -> Generate new token:
+       Repository access: Only select repositories -> deepnote-panel
+       Permissions -> Repository permissions -> Contents: Read and write
+       Expiration: 90 gun (bitince yenisini .env'ye yaz)
+ d) .env dosyasina ekle:
+        GITHUB_TOKEN=github_pat_...
+        GITHUB_REPO=kullaniciadin/deepnote-panel
+ e) Test: python publish_dashboard.py --force
+    Adres: https://kullaniciadin.github.io/deepnote-panel/  (ilk acilis 1-2 dk surebilir)
+ f) Telefonda Chrome ile adresi ac -> menu -> "Ana ekrana ekle" -> uygulama gibi acilir.
+    Ust soldaki ↻ dugmesi yeniler; uygulamaya geri donunce de kendini yeniler.
+    GitHub'in onbellegi yuzunden yeni veri en gec ~10 dk gecikmeyle gorunebilir.
+ Gonderim en fazla 15 dk'da bir yapilir (.env: PUBLISH_EVERY_MIN=15).
+
+
+8) BULUTTA OTOMATIK CALISMA (bilgisayar kapaliyken de) - GitHub Actions
+-----------------------------------------------------------------------
+ Ne olur: GitHub'in sunucusu her 15 dk'da run_cycle.py'yi calistirir (fikstur, oran, ilk 11,
+ iki motor, defter, karne, panel). Durum dosyalari (history, local_data, oran deposu) ayni
+ depoya geri kaydedilir; panel deepnote-panel deposuna gider. PC'ye gerek kalmaz.
+ Anahtarlar GitHub "Secrets" icinde sifreli durur: kodda, dosyalarda, loglarda gorunmez.
+ cloud_state.py her kayittan once butun dosyalarda anahtarlari arar; bulursa kaydetmez.
+
+ a) Yeni depo: github.com -> New repository -> ad: deepnote
+      Public sec (dakika sinirsiz). Kod ve tahminler herkese acik; anahtarlar ASLA gorunmez.
+      Calisma saatleri: 08:00 - 02:00 TRT arasi her 15 dk, gece calismaz
+      (.github/workflows/deepnote.yml icindeki cron satiri).
+ b) ONCE PC'de:  python cloud_state.py --local
+    .env'deki anahtarlarin hicbir dosyada (eski test kodlari dahil) olmadigini kontrol eder.
+    "GUVENLIK" yazarsa o dosyadan anahtari sil ya da dosyayi klasorden cikar.
+    Sonra Deepnote klasorunu bu depoya yukle (GitHub Desktop en kolayi: File -> Add local repository
+    -> Deepnote -> Publish). .gitignore sayesinde .env, cache, pipeline.log GITMEZ.
+    Yuklemeden once kontrol: listede .env GORUNMEMELI.
+ c) Depo -> Settings -> Secrets and variables -> Actions:
+      Secrets (New repository secret):
+        ODDS_API_KEY     = .env'deki deger
+        APIFOOTBALL_KEY  = .env'deki deger
+        PANEL_TOKEN      = .env'deki GITHUB_TOKEN degeri (yalniz deepnote-panel'e yazabilen token)
+      Variables sekmesi (New repository variable):
+        PANEL_REPO       = akedos7/deepnote-panel
+ d) Depo -> Settings -> Actions -> General -> Workflow permissions: "Read and write" -> Save.
+ e) Actions sekmesi -> deepnote-dongu -> "Run workflow" ile ilk calistirmayi elle yap,
+    yesil tik gorunce panel adresini ac.
+ f) PC'deki Gorev Zamanlayici gorevini DEVRE DISI BIRAK. Iki sistem birden calisirsa oran
+    kredisi iki kez harcanir ve kayitlar ayrisir.
+ Notlar:
+  - GitHub zamanlanmis isleri yogunlukta 5-15 dk geciktirebilir; ilk 11 penceresi 55 dk
+    oldugu icin sorun olmaz.
+  - Kodda degisiklik yapinca depoya gonder (GitHub Desktop -> Commit -> Push); bot kendi
+    kayitlarini ayri commit'ler, cakisma olmaz.
+  - PC'den bakmak icin: GitHub Desktop -> Fetch/Pull ile son durumu indir.
+

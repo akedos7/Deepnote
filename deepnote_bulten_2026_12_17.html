@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dindot — 17.12.2026 Maç Simülasyon Bülteni</title>
+<style>
+  :root{
+    --bg:#080c13;--panel:#0f1521;--panel2:#151d2d;--panel3:#1a2438;--border:#232f46;
+    --text:#e6ecf5;--muted:#8896ad;--accent:#38bdf8;--accent-dim:#0c3b59;
+    --ok:#22c55e;--warn:#f59e0b;--bad:#ef4444;--violet:#a78bfa;--gold:#eab308;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);font-size:13px;line-height:1.45}
+  header{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:11px 16px;background:rgba(8,12,19,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--warn);box-shadow:0 0 10px var(--warn)}
+  .dot.live{background:var(--ok);box-shadow:0 0 10px var(--ok)}
+  .brand h1{margin:0;font-size:15px;font-weight:800;letter-spacing:.4px}
+  .tag{font-size:11px;color:var(--muted);padding:2px 8px;border:1px solid var(--border);border-radius:99px;background:var(--panel)}
+  .controls{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+  button,.file-lbl{background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:6px 10px;font-size:12px;font-weight:500;cursor:pointer;transition:.14s}
+  button:hover,.file-lbl:hover{border-color:var(--accent);color:#fff}
+  button.active{background:var(--accent-dim);border-color:var(--accent);color:#e0f2fe}
+  input[type=file]{display:none}
+
+  .kpi-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;padding:10px 16px;border-bottom:1px solid var(--border);background:#0b1019}
+  .kpi{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:8px 11px}
+  .kpi .lbl{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+  .kpi .val{font-size:16px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+  .kpi .sub{font-size:10px;color:var(--muted);margin-top:1px}
+  .val.ok{color:var(--ok)}.val.warn{color:var(--warn)}.val.bad{color:var(--bad)}.val.acc{color:var(--accent)}
+
+  .banner{margin:10px 16px 0;padding:9px 12px;border-radius:8px;border:1px solid #854d0e;background:rgba(120,53,15,.22);color:#fde68a;font-size:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .banner.ok{border-color:#166534;background:rgba(20,83,45,.22);color:#bbf7d0}
+  .banner code{background:rgba(0,0,0,.35);padding:1px 5px;border-radius:4px;font-size:11px}
+
+  .layout{display:grid;grid-template-columns:370px 1fr;min-height:calc(100vh - 135px)}
+  @media (max-width:980px){.layout{grid-template-columns:1fr}}
+  .sidebar{border-right:1px solid var(--border);background:#0b1019;display:flex;flex-direction:column;max-height:calc(100vh - 57px);position:sticky;top:57px}
+  @media (max-width:980px){.sidebar{max-height:46vh;position:static;border-right:0;border-bottom:1px solid var(--border)}}
+  .filters{padding:10px;border-bottom:1px solid var(--border);display:flex;flex-direction:column;gap:8px}
+  .filters input,.filters select{width:100%;background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:6px 8px;font-size:12px;outline:none}
+  .filters input:focus,.filters select:focus{border-color:var(--accent)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .pills{display:flex;flex-wrap:wrap;gap:5px}
+  .pill{padding:3px 8px;font-size:11px;border-radius:99px;border:1px solid var(--border);background:var(--panel);color:var(--muted);cursor:pointer}
+  .pill.active{background:var(--accent-dim);border-color:var(--accent);color:#fff}
+
+  .list{overflow-y:auto;flex:1;padding:6px}
+  .mcard{padding:9px 10px;margin-bottom:6px;border-radius:8px;border:1px solid var(--border);background:var(--panel);cursor:pointer;transition:.12s}
+  .mcard:hover{border-color:#3a4b6b;background:#121928}
+  .mcard.sel{border-color:var(--accent);background:var(--panel2);box-shadow:0 0 0 1px rgba(56,189,248,.28)}
+  .mtop{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);margin-bottom:3px;gap:6px}
+  .mteams{font-weight:700;font-size:13px;color:#fff;margin-bottom:4px;display:flex;justify-content:space-between;gap:8px}
+  .mteams .xg{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .mstats{display:flex;justify-content:space-between;font-size:11px;color:#cbd5e1;gap:6px;font-variant-numeric:tabular-nums}
+  .bar1x2{display:flex;height:4px;border-radius:4px;overflow:hidden;margin-top:6px;background:#1f2937}
+  .b1{background:#38bdf8}.bx{background:#64748b}.b2{background:#a78bfa}
+
+  .badge{display:inline-block;padding:1px 6px;border-radius:4px;font-size:10px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+  .b-high{background:rgba(34,197,94,.14);color:#4ade80;border-color:rgba(34,197,94,.35)}
+  .b-med{background:rgba(245,158,11,.14);color:#fbbf24;border-color:rgba(245,158,11,.35)}
+  .b-low{background:rgba(239,68,68,.12);color:#f87171;border-color:rgba(239,68,68,.3)}
+  .b-ev{background:rgba(234,179,8,.18);color:#fde047;border-color:rgba(234,179,8,.4)}
+  .b-lg{background:rgba(56,189,248,.12);color:#7dd3fc;border-color:rgba(56,189,248,.28)}
+  .b-warn{background:rgba(245,158,11,.14);color:#fdba74;border-color:rgba(245,158,11,.32)}
+
+  .main{padding:14px 16px 44px;overflow-x:hidden}
+  .empty{padding:36px;text-align:center;color:var(--muted)}
+  .dhead{background:linear-gradient(135deg,#101725 0%,#141d2f 100%);border:1px solid var(--border);border-radius:11px;padding:14px 16px;margin-bottom:12px}
+  .dmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11px;color:var(--muted);margin-bottom:6px}
+  .dtit{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+  .dtit h2{margin:0;font-size:20px;font-weight:800;letter-spacing:-.2px}
+  .xgbox{text-align:right;font-variant-numeric:tabular-nums}
+  .xgbox .num{font-size:22px;font-weight:800;color:var(--accent)}
+  .xgbox .sub{font-size:11px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chip{font-size:11px;padding:3px 9px;border-radius:6px;background:var(--panel2);border:1px solid var(--border);color:#dbeafe}
+
+  .strip1x2{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:12px}
+  @media (max-width:1180px){.strip1x2{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:640px){.strip1x2{grid-template-columns:repeat(2,1fr)}}
+  .scell{background:var(--panel);border:1px solid var(--border);border-radius:9px;padding:9px;text-align:center;font-variant-numeric:tabular-nums}
+  .scell .k{font-size:10px;text-transform:uppercase;color:var(--muted);letter-spacing:.4px}
+  .scell .p{font-size:18px;font-weight:800;margin:2px 0;color:#fff}
+  .scell .o{font-size:11px;color:#7dd3fc}
+  .scell .c{font-size:10px;color:var(--muted);margin-top:1px}
+
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+  .tab{padding:7px 12px;border-radius:7px;background:var(--panel);border:1px solid var(--border);color:var(--muted);cursor:pointer;font-size:12px;font-weight:600}
+  .tab:hover{color:#fff;border-color:#3a4b6b}
+  .tab.active{background:var(--accent-dim);border-color:var(--accent);color:#fff}
+
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:9px;padding:12px}
+  .card h3{margin:0 0 9px;font-size:11.5px;text-transform:uppercase;letter-spacing:.5px;color:#9fb0c8;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+  th,td{padding:5.5px 6px;border-bottom:1px solid #1b2436;text-align:left}
+  th{color:var(--muted);font-weight:600;font-size:11px;white-space:nowrap}
+  td.r,th.r{text-align:right}
+  td.c,th.c{text-align:center}
+  tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:rgba(56,189,248,.05)}
+  .pos{color:#4ade80;font-weight:700}.neg{color:#f87171}.dim{color:var(--muted)}
+
+  .hm{border-collapse:separate;border-spacing:3px;width:100%}
+  .hm th{border:0;text-align:center;font-size:11px;color:var(--muted);padding:3px}
+  .hm td{border:1px solid rgba(255,255,255,.06);border-radius:5px;text-align:center;padding:7px 4px;font-weight:600;font-size:11px}
+
+  .slider-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-bottom:12px}
+  .sbox{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:10px}
+  .sbox label{display:flex;justify-content:space-between;font-size:11px;color:#cbd5e1;margin-bottom:6px;font-weight:600}
+  .sbox input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
+  .sim-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap}
+
+  .fulltable-wrap{padding:14px 16px 40px;overflow-x:auto}
+  .fulltable-wrap tr.clickable{cursor:pointer}
+  .fulltable-wrap tr.clickable:hover{background:rgba(56,189,248,.10)}
+  pre{background:#070a10;border:1px solid var(--border);border-radius:8px;padding:10px;overflow-x:auto;font-size:11.5px;color:#cbd5e1;margin:8px 0}
+  .note{font-size:11px;color:var(--muted);line-height:1.5;margin-top:6px}
+  .hide{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="dot" id="statusDot"></span>
+    <h1>DİNDOT · Maç Simülasyon Bülteni</h1>
+    <span class="tag" id="metaDate">17.12.2026 · 24 Maç</span>
+  </div>
+  <div class="controls">
+    <button id="btnViewBoard" class="active">Detay Paneli</button>
+    <button id="btnViewTable">Tüm Bülten Tablosu (24)</button>
+    <button id="btnRefresh">Canlı JSON Dene</button>
+    <label class="file-lbl" for="fileInput">predictions_today.json Seç</label>
+    <input id="fileInput" type="file" accept=".json">
+  </div>
+</header>
+
+<div class="kpi-bar">
+  <div class="kpi"><div class="lbl">Toplam Maç</div><div class="val acc" id="kMatches">-</div><div class="sub" id="kLeagues">-</div></div>
+  <div class="kpi"><div class="lbl">Pazar / Maç</div><div class="val" id="kMarkets">-</div><div class="sub" id="kMarketsSub">-</div></div>
+  <div class="kpi"><div class="lbl">Ort. Toplam xG</div><div class="val" id="kAvgXg">-</div><div class="sub" id="kXgRange">-</div></div>
+  <div class="kpi"><div class="lbl">ClubElo Kayıt</div><div class="val bad" id="kElo">-</div><div class="sub" id="kEloSub">Fallback kontrolü</div></div>
+  <div class="kpi"><div class="lbl">Pozitif EV (1X2)</div><div class="val warn" id="kValue">-</div><div class="sub" id="kValueSub">Oran verisi gerekir</div></div>
+  <div class="kpi"><div class="lbl">Veri Kaynağı</div><div class="val" id="kSource" style="font-size:13px">-</div><div class="sub" id="kUpdated">-</div></div>
+</div>
+
+<div class="banner" id="banner"></div>
+
+<div id="viewBoard" class="layout">
+  <aside class="sidebar">
+    <div class="filters">
+      <input id="qSearch" placeholder="Takım veya lig ara (ör: Ajax, Trabzonspor, Real Madrid, UECL)...">
+      <div class="row2">
+        <select id="qConf">
+          <option value="ALL">Tüm Güven / Durum</option>
+          <option value="HIGH">HIGH (CSV + Elo)</option>
+          <option value="MEDIUM">MEDIUM (Kısmi)</option>
+          <option value="LOW_MARKET_ONLY">LOW_MARKET_ONLY</option>
+          <option value="VALUE">Sadece Pozitif EV</option>
+          <option value="FAV75">Net Favori (≥ %75)</option>
+          <option value="BALANCED">Dengeli (|xG farkı| ≤ 0.30)</option>
+        </select>
+        <select id="qSort">
+          <option value="time">Sıra: Başlama Saati</option>
+          <option value="xg">Sıra: Toplam xG</option>
+          <option value="fav">Sıra: En Net Favori</option>
+          <option value="o25">Sıra: 2.5 Üst %</option>
+          <option value="btts">Sıra: KG Var %</option>
+          <option value="ev">Sıra: En Yüksek EV</option>
+        </select>
+      </div>
+      <div class="pills" id="leaguePills"></div>
+    </div>
+    <div class="list" id="matchList"></div>
+  </aside>
+  <main class="main" id="detailPane"></main>
+</div>
+
+<div id="viewTable" class="fulltable-wrap hide">
+  <div class="card">
+    <h3>Tüm Bülten Karşılaştırma Tablosu <span style="color:var(--muted);font-weight:400;text-transform:none">Satıra tıklayarak maçın 106+ pazarlık detay paneline geçebilirsin</span></h3>
+    <table id="allMatchesTable">
+      <thead>
+        <tr>
+          <th>Saat</th><th>Lig</th><th>Karşılaşma</th>
+          <th class="r">Ev xG</th><th class="r">Dep xG</th><th class="r">Toplam</th>
+          <th class="r">MS 1</th><th class="r">MS X</th><th class="r">MS 2</th>
+          <th class="r">Adil 1/X/2</th>
+          <th class="r">2.5 Üst</th><th class="r">KG Var</th>
+          <th class="c">Güven / Not</th>
+        </tr>
+      </thead>
+      <tbody id="allMatchesBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<script id="embedded-data" type="application/json">{"generated_at_utc": "2026-12-17T13:23:00Z", "date_trt": "2026-12-17", "run_label": "17.12.2026 16:23 TRT (Konsol Özeti + Dixon-Coles ρ=-0.08)", "is_embedded_snapshot": true, "match_count": 24, "simulated_this_run": 24, "skipped_cached": 0, "clubelo_teams_loaded": 0, "csv_warnings": ["ENG2: yok/erişim yok (ClubElo+piyasa)"], "predictions": [{"match_id": "CDR_01_AND_TEN", "competition": "CDR", "competition_name": "Copa del Rey", "kickoff_trt": "2026-12-17 21:00", "kickoff_time_trt": "21:00", "home_team": "Andorra CF", "away_team": "Tenerife", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.73, "market_away": 1.05, "final_home": 1.73, "final_away": 1.05, "total_goals": 2.78, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 52, "X": 26, "2": 22, "over_2.5": 53, "btts_yes": 55, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["2.5Ü Sıkışık Bant (%53)", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.52404, "X": 0.25553, "2": 0.22043}, "double_chance": {"1X": 0.77957, "12": 0.74447, "X2": 0.47596}, "dnb": {"1": 0.70391, "2": 0.29609}, "btts": {"yes": 0.54383, "no": 0.45617}, "totals": {"over_0.5": 0.92895, "under_0.5": 0.07105, "over_1.5": 0.77451, "under_1.5": 0.22549, "over_2.5": 0.52576, "under_2.5": 0.47424, "over_3.5": 0.30361, "under_3.5": 0.69639, "over_4.5": 0.14922, "under_4.5": 0.85078, "over_5.5": 0.06338, "under_5.5": 0.93662}, "home_totals": {"over_0.5": 0.82272, "under_0.5": 0.17728, "over_1.5": 0.51601, "under_1.5": 0.48399, "over_2.5": 0.25071, "under_2.5": 0.74929, "over_3.5": 0.09773, "under_3.5": 0.90227}, "away_totals": {"over_0.5": 0.65006, "under_0.5": 0.34994, "over_1.5": 0.28263, "under_1.5": 0.71737, "over_2.5": 0.08972, "under_2.5": 0.91028, "over_3.5": 0.02221, "under_3.5": 0.97779}, "goal_range": {"0_1": 0.22549, "2_3": 0.47089, "4_5": 0.24024, "6_plus": 0.06338}, "win_to_nil": {"1": 0.27888, "2": 0.10623}, "odd_even": {"odd": 0.48004, "even": 0.51996}, "eu_handicap": {"home_m1": 0.29384, "draw_m1": 0.2302, "away_p1": 0.47596, "home_m2": 0.13035, "home_p1": 0.77957, "away_m1": 0.08426}, "asian_handicap_home": {"-2.5": 0.13035, "-2.0": 0.15583, "-1.5": 0.29384, "-1.0": 0.38171, "-0.5": 0.52404, "0.0": 0.70391, "0.5": 0.77957, "1.0": 0.90246, "1.5": 0.91574, "2.0": 0.97443, "2.5": 0.97597}, "combos": {"1_and_over25": 0.33289, "1_and_under25": 0.19115, "1_and_btts": 0.24516, "1_and_under35": 0.34217, "1_and_over15": 0.42573, "x_and_over25": 0.06277, "x_and_under25": 0.19276, "x_and_btts": 0.18448, "2_and_over25": 0.13011, "2_and_under25": 0.09032, "2_and_btts": 0.1142, "2_and_under35": 0.16146, "2_and_over15": 0.1643, "1x_and_under35": 0.53493, "1x_and_over15": 0.6102, "x2_and_under35": 0.35422, "x2_and_over15": 0.34878}, "ht_1x2": {"1": 0.38604, "X": 0.41843, "2": 0.19553}, "ht_btts": {"yes": 0.2121, "no": 0.7879}, "ht_totals": {"over_0.5": 0.70536, "under_0.5": 0.29464, "over_1.5": 0.36414, "under_1.5": 0.63586, "over_2.5": 0.13175, "under_2.5": 0.86825}, "htft": {"1/1": 0.32512, "1/X": 0.04645, "1/2": 0.01447, "X/1": 0.18052, "X/X": 0.14781, "X/2": 0.0901, "2/1": 0.0267, "2/X": 0.04556, "2/2": 0.12327}, "top_scores": [{"score": "1-1", "prob": 0.12171}, {"score": "1-0", "prob": 0.09831}, {"score": "2-1", "prob": 0.09748}, {"score": "2-0", "prob": 0.09284}, {"score": "0-0", "prob": 0.07105}, {"score": "1-2", "prob": 0.05916}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.07105, 0.05613, 0.0342, 0.01197, 0.00314, 0.00066], [0.09831, 0.12171, 0.05916, 0.02071, 0.00544, 0.00114], [0.09284, 0.09748, 0.05118, 0.01791, 0.0047, 0.00099], [0.05354, 0.05621, 0.02951, 0.01033, 0.00271, 0.00057], [0.02315, 0.02431, 0.01276, 0.00447, 0.00117, 0.00025], [0.00801, 0.00841, 0.00442, 0.00155, 0.00041, 9e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.50266, "X": 0.27809, "2": 0.21926, "over_2.5": 0.44237, "btts_yes": 0.48124}, "base": {"1": 0.52404, "X": 0.25553, "2": 0.22043, "over_2.5": 0.52576, "btts_yes": 0.54383}, "high_pace": {"1": 0.54289, "X": 0.23648, "2": 0.22063, "over_2.5": 0.60177, "btts_yes": 0.59998}}, "mc_check": null, "mc_runs": null}}, {"match_id": "CDR_02_CÁD_SPO", "competition": "CDR", "competition_name": "Copa del Rey", "kickoff_trt": "2026-12-17 21:00", "kickoff_time_trt": "21:00", "home_team": "Cádiz CF", "away_team": "Sporting Gijón", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.38, "market_away": 1.37, "final_home": 1.38, "final_away": 1.37, "total_goals": 2.75, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 37, "X": 27, "2": 36, "over_2.5": 52, "btts_yes": 57, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Dengeli Eşleşme (Yüksek Varyans)", "2.5Ü Sıkışık Bant (%52)", "KG Eğilimi: %57", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.36489, "X": 0.27478, "2": 0.36032}, "double_chance": {"1X": 0.63968, "12": 0.72522, "X2": 0.63511}, "dnb": {"1": 0.50315, "2": 0.49685}, "btts": {"yes": 0.56791, "no": 0.43209}, "totals": {"over_0.5": 0.9264, "under_0.5": 0.0736, "over_1.5": 0.76994, "under_1.5": 0.23006, "over_2.5": 0.51854, "under_2.5": 0.48146, "over_3.5": 0.29696, "under_3.5": 0.70304, "over_4.5": 0.14462, "under_4.5": 0.85538, "over_5.5": 0.06083, "under_5.5": 0.93917}, "home_totals": {"over_0.5": 0.74842, "under_0.5": 0.25158, "over_1.5": 0.40124, "under_1.5": 0.59876, "over_2.5": 0.16169, "under_2.5": 0.83831, "over_3.5": 0.0515, "under_3.5": 0.9485}, "away_totals": {"over_0.5": 0.74589, "under_0.5": 0.25411, "over_1.5": 0.39777, "under_1.5": 0.60223, "over_2.5": 0.1593, "under_2.5": 0.8407, "over_3.5": 0.0504, "under_3.5": 0.9496}, "goal_range": {"0_1": 0.23006, "2_3": 0.47298, "4_5": 0.23612, "6_plus": 0.06083}, "win_to_nil": {"1": 0.18051, "2": 0.17798}, "odd_even": {"odd": 0.47862, "even": 0.52138}, "eu_handicap": {"home_m1": 0.17211, "draw_m1": 0.19278, "away_p1": 0.63511, "home_m2": 0.06257, "home_p1": 0.63968, "away_m1": 0.16901}, "asian_handicap_home": {"-2.5": 0.06257, "-2.0": 0.07027, "-1.5": 0.17211, "-1.0": 0.21322, "-0.5": 0.36489, "0.0": 0.50315, "0.5": 0.63968, "1.0": 0.79101, "1.5": 0.83099, "2.0": 0.93156, "2.5": 0.93895}, "combos": {"1_and_over25": 0.22547, "1_and_under25": 0.13942, "1_and_btts": 0.18438, "1_and_under35": 0.25082, "1_and_over15": 0.28634, "x_and_over25": 0.07066, "x_and_under25": 0.20413, "x_and_btts": 0.20119, "2_and_over25": 0.22242, "2_and_under25": 0.13791, "2_and_btts": 0.18234, "2_and_under35": 0.24809, "2_and_over15": 0.28241, "1x_and_under35": 0.45495, "1x_and_over15": 0.48753, "x2_and_under35": 0.45222, "x2_and_over15": 0.4836}, "ht_1x2": {"1": 0.28639, "X": 0.43004, "2": 0.28357}, "ht_btts": {"yes": 0.22176, "no": 0.77824}, "ht_totals": {"over_0.5": 0.70101, "under_0.5": 0.29899, "over_1.5": 0.35977, "under_1.5": 0.64023, "over_2.5": 0.12874, "under_2.5": 0.87126}, "htft": {"1/1": 0.21428, "1/X": 0.05042, "1/2": 0.02169, "X/1": 0.1371, "X/X": 0.15722, "X/2": 0.13572, "2/1": 0.02189, "2/X": 0.05041, "2/2": 0.21127}, "top_scores": [{"score": "1-1", "prob": 0.13053}, {"score": "2-1", "prob": 0.08339}, {"score": "1-2", "prob": 0.08279}, {"score": "1-0", "prob": 0.07855}, {"score": "0-1", "prob": 0.07791}, {"score": "0-0", "prob": 0.0736}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.0736, 0.07791, 0.05999, 0.0274, 0.00938, 0.00257], [0.07855, 0.13053, 0.08279, 0.03781, 0.01295, 0.00355], [0.06087, 0.08339, 0.05713, 0.02609, 0.00893, 0.00245], [0.028, 0.03836, 0.02628, 0.012, 0.00411, 0.00113], [0.00966, 0.01323, 0.00907, 0.00414, 0.00142, 0.00039], [0.00267, 0.00365, 0.0025, 0.00114, 0.00039, 0.00011]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.35408, "X": 0.2961, "2": 0.34983, "over_2.5": 0.43551, "btts_yes": 0.50294}, "base": {"1": 0.36489, "X": 0.27478, "2": 0.36032, "over_2.5": 0.51854, "btts_yes": 0.56791}, "high_pace": {"1": 0.37402, "X": 0.25683, "2": 0.36915, "over_2.5": 0.59449, "btts_yes": 0.62591}}, "mc_check": null, "mc_runs": null}}, {"match_id": "CDR_03_GRA_ATH", "competition": "CDR", "competition_name": "Copa del Rey", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Granada CF", "away_team": "Athletic Bilbao", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 0.96, "market_away": 1.86, "final_home": 0.96, "final_away": 1.86, "total_goals": 2.82, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 18, "X": 24, "2": 58, "over_2.5": 54, "btts_yes": 53, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.18252, "X": 0.24114, "2": 0.57634}, "double_chance": {"1X": 0.42366, "12": 0.75886, "X2": 0.81748}, "dnb": {"1": 0.24052, "2": 0.75948}, "btts": {"yes": 0.52955, "no": 0.47045}, "totals": {"over_0.5": 0.93188, "under_0.5": 0.06812, "over_1.5": 0.78082, "under_1.5": 0.21918, "over_2.5": 0.5353, "under_2.5": 0.4647, "over_3.5": 0.31251, "under_3.5": 0.68749, "over_4.5": 0.15545, "under_4.5": 0.84455, "over_5.5": 0.06686, "under_5.5": 0.93314}, "home_totals": {"over_0.5": 0.61711, "under_0.5": 0.38289, "over_1.5": 0.24953, "under_1.5": 0.75047, "over_2.5": 0.07309, "under_2.5": 0.92691, "over_3.5": 0.01663, "under_3.5": 0.98337}, "away_totals": {"over_0.5": 0.84433, "under_0.5": 0.15567, "over_1.5": 0.55477, "under_1.5": 0.44523, "over_2.5": 0.28549, "under_2.5": 0.71451, "over_3.5": 0.11853, "under_3.5": 0.88147}, "goal_range": {"0_1": 0.21918, "2_3": 0.46831, "4_5": 0.24565, "6_plus": 0.06686}, "win_to_nil": {"1": 0.08755, "2": 0.31477}, "odd_even": {"odd": 0.48119, "even": 0.51881}, "eu_handicap": {"home_m1": 0.06504, "draw_m1": 0.11748, "away_p1": 0.81748, "home_m2": 0.01711, "home_p1": 0.42366, "away_m1": 0.34075}, "asian_handicap_home": {"-2.5": 0.01711, "-2.0": 0.01797, "-1.5": 0.06504, "-1.0": 0.0737, "-0.5": 0.18252, "0.0": 0.24052, "0.5": 0.42366, "1.0": 0.55423, "1.5": 0.65925, "2.0": 0.80389, "2.5": 0.83918}, "combos": {"1_and_over25": 0.10634, "1_and_under25": 0.07617, "1_and_btts": 0.09497, "1_and_under35": 0.13605, "1_and_over15": 0.13381, "x_and_over25": 0.05807, "x_and_under25": 0.18307, "x_and_btts": 0.17302, "2_and_over25": 0.37089, "2_and_under25": 0.20546, "2_and_btts": 0.26157, "2_and_under35": 0.36837, "2_and_over15": 0.47399, "1x_and_under35": 0.31912, "1x_and_over15": 0.30683, "x2_and_under35": 0.55144, "x2_and_over15": 0.64701}, "ht_1x2": {"1": 0.17078, "X": 0.40859, "2": 0.42063}, "ht_btts": {"yes": 0.20703, "no": 0.79297}, "ht_totals": {"over_0.5": 0.71075, "under_0.5": 0.28925, "over_1.5": 0.37029, "under_1.5": 0.62971, "over_2.5": 0.13581, "under_2.5": 0.86419}, "htft": {"1/1": 0.10075, "1/X": 0.04249, "1/2": 0.02754, "X/1": 0.07644, "X/X": 0.14014, "X/2": 0.192, "2/1": 0.01223, "2/X": 0.04359, "2/2": 0.36481}, "top_scores": [{"score": "1-1", "prob": 0.11495}, {"score": "0-2", "prob": 0.10311}, {"score": "0-1", "prob": 0.10235}, {"score": "1-2", "prob": 0.09898}, {"score": "0-0", "prob": 0.06812}, {"score": "0-3", "prob": 0.06393}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.06812, 0.10235, 0.10311, 0.06393, 0.02973, 0.01106], [0.04871, 0.11495, 0.09898, 0.06137, 0.02854, 0.01062], [0.02747, 0.05109, 0.04751, 0.02946, 0.0137, 0.0051], [0.00879, 0.01635, 0.0152, 0.00943, 0.00438, 0.00163], [0.00211, 0.00392, 0.00365, 0.00226, 0.00105, 0.00039], [0.00041, 0.00075, 0.0007, 0.00043, 0.0002, 8e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.18356, "X": 0.26439, "2": 0.55205, "over_2.5": 0.45146, "btts_yes": 0.46861}, "base": {"1": 0.18252, "X": 0.24114, "2": 0.57634, "over_2.5": 0.5353, "btts_yes": 0.52955}, "high_pace": {"1": 0.18073, "X": 0.2215, "2": 0.59777, "over_2.5": 0.61134, "btts_yes": 0.58435}}, "mc_check": null, "mc_runs": null}}, {"match_id": "CDR_04_REA_REA", "competition": "CDR", "competition_name": "Copa del Rey", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Real Ávila", "away_team": "Real Madrid", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 0.38, "market_away": 3.98, "final_home": 0.38, "final_away": 3.98, "total_goals": 4.36, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 1, "X": 4, "2": 95, "over_2.5": 81, "btts_yes": 31, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: Real Madrid (%95)", "Yüksek Gol Beklentisi: 2.5Ü %81", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.00973, "X": 0.04398, "2": 0.9463}, "double_chance": {"1X": 0.0537, "12": 0.95602, "X2": 0.99027}, "dnb": {"1": 0.01018, "2": 0.98982}, "btts": {"yes": 0.31177, "no": 0.68823}, "totals": {"over_0.5": 0.98564, "under_0.5": 0.01436, "over_1.5": 0.93287, "under_1.5": 0.06713, "over_2.5": 0.80953, "under_2.5": 0.19047, "over_3.5": 0.63253, "under_3.5": 0.36747, "over_4.5": 0.4396, "under_4.5": 0.5604, "over_5.5": 0.27137, "under_5.5": 0.72863}, "home_totals": {"over_0.5": 0.31614, "under_0.5": 0.68386, "over_1.5": 0.05627, "under_1.5": 0.94373, "over_2.5": 0.0069, "under_2.5": 0.9931, "over_3.5": 0.00064, "under_3.5": 0.99936}, "away_totals": {"over_0.5": 0.98126, "under_0.5": 0.01874, "over_1.5": 0.90669, "under_1.5": 0.09331, "over_2.5": 0.75829, "under_2.5": 0.24171, "over_3.5": 0.56141, "under_3.5": 0.43859}, "goal_range": {"0_1": 0.06713, "2_3": 0.30034, "4_5": 0.36117, "6_plus": 0.27137}, "win_to_nil": {"1": 0.00437, "2": 0.6695}, "odd_even": {"odd": 0.49649, "even": 0.50351}, "eu_handicap": {"home_m1": 0.00167, "draw_m1": 0.00806, "away_p1": 0.99027, "home_m2": 0.00018, "home_p1": 0.0537, "away_m1": 0.84724}, "asian_handicap_home": {"-2.5": 0.00018, "-2.0": 0.00019, "-1.5": 0.00167, "-1.0": 0.00169, "-0.5": 0.00973, "0.0": 0.01018, "0.5": 0.0537, "1.0": 0.05961, "1.5": 0.15276, "2.0": 0.18259, "2.5": 0.31612}, "combos": {"1_and_over25": 0.00549, "1_and_under25": 0.00424, "1_and_btts": 0.00536, "1_and_under35": 0.00804, "1_and_over15": 0.00641, "x_and_over25": 0.00868, "x_and_under25": 0.03529, "x_and_btts": 0.02961, "2_and_over25": 0.79536, "2_and_under25": 0.15093, "2_and_btts": 0.2768, "2_and_under35": 0.32413, "2_and_over15": 0.89685, "1x_and_under35": 0.04334, "1x_and_over15": 0.03602, "x2_and_under35": 0.35943, "x2_and_over15": 0.92646}, "ht_1x2": {"1": 0.02689, "X": 0.19403, "2": 0.77908}, "ht_btts": {"yes": 0.13439, "no": 0.86561}, "ht_totals": {"over_0.5": 0.8559, "under_0.5": 0.1441, "over_1.5": 0.58683, "under_1.5": 0.41317, "over_2.5": 0.31267, "under_2.5": 0.68733}, "htft": {"1/1": 0.00504, "1/X": 0.00669, "1/2": 0.01516, "X/1": 0.00509, "X/X": 0.02673, "X/2": 0.16222, "2/1": 0.00076, "2/X": 0.00746, "2/2": 0.77086}, "top_scores": [{"score": "0-3", "prob": 0.13464}, {"score": "0-4", "prob": 0.13396}, {"score": "0-5", "prob": 0.10664}, {"score": "0-2", "prob": 0.10148}, {"score": "0-6", "prob": 0.07073}, {"score": "1-3", "prob": 0.05116}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.01436, 0.04945, 0.10148, 0.13464, 0.13396, 0.10664], [0.00332, 0.02093, 0.03856, 0.05116, 0.05091, 0.04052], [0.00093, 0.00368, 0.00733, 0.00972, 0.00967, 0.0077], [0.00012, 0.00047, 0.00093, 0.00123, 0.00123, 0.00098], [1e-05, 4e-05, 9e-05, 0.00012, 0.00012, 9e-05], [0.0, 0.0, 1e-05, 1e-05, 1e-05, 1e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.01228, "X": 0.05935, "2": 0.92837, "over_2.5": 0.73673, "btts_yes": 0.27768}, "base": {"1": 0.00973, "X": 0.04398, "2": 0.9463, "over_2.5": 0.80953, "btts_yes": 0.31177}, "high_pace": {"1": 0.00772, "X": 0.03288, "2": 0.9594, "over_2.5": 0.86431, "btts_yes": 0.34374}}, "mc_check": null, "mc_runs": null}}, {"match_id": "EFLC_05_FLE_EVE", "competition": "EFLC", "competition_name": "EFL Cup", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Fleetwood Town", "away_team": "Everton", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 0.76, "market_away": 2.6, "final_home": 0.76, "final_away": 2.6, "total_goals": 3.36, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 8, "X": 16, "2": 76, "over_2.5": 65, "btts_yes": 50, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: Everton (%76)", "Yüksek Gol Beklentisi: 2.5Ü %65", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.08055, "X": 0.15671, "2": 0.76273}, "double_chance": {"1X": 0.23727, "12": 0.84329, "X2": 0.91945}, "dnb": {"1": 0.09552, "2": 0.90448}, "btts": {"yes": 0.49828, "no": 0.50172}, "totals": {"over_0.5": 0.95977, "under_0.5": 0.04023, "over_1.5": 0.85403, "under_1.5": 0.14597, "over_2.5": 0.65245, "under_2.5": 0.34755, "over_3.5": 0.43283, "under_3.5": 0.56717, "over_4.5": 0.24835, "under_4.5": 0.75165, "over_5.5": 0.12438, "under_5.5": 0.87562}, "home_totals": {"over_0.5": 0.53233, "under_0.5": 0.46767, "over_1.5": 0.17691, "under_1.5": 0.82309, "over_2.5": 0.04185, "under_2.5": 0.95815, "over_3.5": 0.00763, "under_3.5": 0.99237}, "away_totals": {"over_0.5": 0.92572, "under_0.5": 0.07428, "over_1.5": 0.73259, "under_1.5": 0.26741, "over_2.5": 0.48153, "under_2.5": 0.51847, "over_3.5": 0.26393, "under_3.5": 0.73607}, "goal_range": {"0_1": 0.14597, "2_3": 0.4212, "4_5": 0.30845, "6_plus": 0.12438}, "win_to_nil": {"1": 0.03405, "2": 0.42744}, "odd_even": {"odd": 0.48841, "even": 0.51159}, "eu_handicap": {"home_m1": 0.0234, "draw_m1": 0.05715, "away_p1": 0.91945, "home_m2": 0.0049, "home_p1": 0.23727, "away_m1": 0.55393}, "asian_handicap_home": {"-2.5": 0.0049, "-2.0": 0.00499, "-1.5": 0.0234, "-1.0": 0.02482, "-0.5": 0.08055, "0.0": 0.09552, "0.5": 0.23727, "1.0": 0.29988, "1.5": 0.44607, "2.0": 0.5694, "2.5": 0.66266}, "combos": {"1_and_over25": 0.04961, "1_and_under25": 0.03094, "1_and_btts": 0.0465, "1_and_under35": 0.05957, "1_and_over15": 0.05964, "x_and_over25": 0.04235, "x_and_under25": 0.11436, "x_and_btts": 0.11649, "2_and_over25": 0.56049, "2_and_under25": 0.20224, "2_and_btts": 0.3353, "2_and_under35": 0.39324, "2_and_over15": 0.6779, "1x_and_under35": 0.17393, "1x_and_over15": 0.17613, "x2_and_under35": 0.5076, "x2_and_over15": 0.79439}, "ht_1x2": {"1": 0.10094, "X": 0.33204, "2": 0.56702}, "ht_btts": {"yes": 0.20681, "no": 0.79319}, "ht_totals": {"over_0.5": 0.77247, "under_0.5": 0.22753, "over_1.5": 0.45322, "under_1.5": 0.54678, "over_2.5": 0.19415, "under_2.5": 0.80585}, "htft": {"1/1": 0.04301, "1/X": 0.02834, "1/2": 0.02959, "X/1": 0.03546, "X/X": 0.08859, "X/2": 0.20799, "2/1": 0.00631, "2/X": 0.02984, "2/2": 0.53086}, "top_scores": [{"score": "0-2", "prob": 0.11742}, {"score": "0-3", "prob": 0.10176}, {"score": "1-2", "prob": 0.08924}, {"score": "0-1", "prob": 0.08483}, {"score": "1-3", "prob": 0.07734}, {"score": "1-1", "prob": 0.07413}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.04023, 0.08483, 0.11742, 0.10176, 0.06614, 0.03439], [0.02091, 0.07413, 0.08924, 0.07734, 0.05027, 0.02614], [0.01003, 0.02608, 0.03391, 0.02939, 0.0191, 0.00993], [0.00254, 0.00661, 0.00859, 0.00745, 0.00484, 0.00252], [0.00048, 0.00126, 0.00163, 0.00141, 0.00092, 0.00048], [7e-05, 0.00019, 0.00025, 0.00022, 0.00014, 7e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.08596, "X": 0.1804, "2": 0.73365, "over_2.5": 0.56705, "btts_yes": 0.44456}, "base": {"1": 0.08055, "X": 0.15671, "2": 0.76273, "over_2.5": 0.65245, "btts_yes": 0.49828}, "high_pace": {"1": 0.0753, "X": 0.13712, "2": 0.78758, "over_2.5": 0.72504, "btts_yes": 0.54654}}, "mc_check": null, "mc_runs": null}}, {"match_id": "ENG2_06_CRE_SAL", "competition": "ENG2", "competition_name": "EFL League Two", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Crewe Alexandra", "away_team": "Salford City", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.19, "market_away": 1.52, "final_home": 1.19, "final_away": 1.52, "total_goals": 2.71, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 29, "X": 27, "2": 44, "over_2.5": 51, "btts_yes": 55, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["2.5Ü Sıkışık Bant (%51)", "CSV + ClubElo Eksik"], "markets": {"1x2": {"1": 0.288, "X": 0.27284, "2": 0.43916}, "double_chance": {"1X": 0.56084, "12": 0.72716, "X2": 0.712}, "dnb": {"1": 0.39606, "2": 0.60394}, "btts": {"yes": 0.55323, "no": 0.44677}, "totals": {"over_0.5": 0.92383, "under_0.5": 0.07617, "over_1.5": 0.76278, "under_1.5": 0.23722, "over_2.5": 0.50882, "under_2.5": 0.49118, "over_3.5": 0.28811, "under_3.5": 0.71189, "over_4.5": 0.13858, "under_4.5": 0.86142, "over_5.5": 0.05754, "under_5.5": 0.94246}, "home_totals": {"over_0.5": 0.69578, "under_0.5": 0.30422, "over_1.5": 0.33376, "under_1.5": 0.66624, "over_2.5": 0.11835, "under_2.5": 0.88165, "over_3.5": 0.03291, "under_3.5": 0.96709}, "away_totals": {"over_0.5": 0.78129, "under_0.5": 0.21871, "over_1.5": 0.44885, "under_1.5": 0.55115, "over_2.5": 0.19619, "under_2.5": 0.80381, "over_3.5": 0.06818, "under_3.5": 0.93182}, "goal_range": {"0_1": 0.23722, "2_3": 0.47466, "4_5": 0.23058, "6_plus": 0.05754}, "win_to_nil": {"1": 0.14255, "2": 0.22806}, "odd_even": {"odd": 0.47853, "even": 0.52147}, "eu_handicap": {"home_m1": 0.12169, "draw_m1": 0.16631, "away_p1": 0.712, "home_m2": 0.03891, "home_p1": 0.56084, "away_m1": 0.22406}, "asian_handicap_home": {"-2.5": 0.03891, "-2.0": 0.04242, "-1.5": 0.12169, "-1.0": 0.14596, "-0.5": 0.288, "0.0": 0.39606, "0.5": 0.56084, "1.0": 0.71454, "1.5": 0.77594, "2.0": 0.8971, "2.5": 0.91099}, "combos": {"1_and_over25": 0.17134, "1_and_under25": 0.11666, "1_and_btts": 0.14546, "1_and_under35": 0.20696, "1_and_over15": 0.21845, "x_and_over25": 0.06669, "x_and_under25": 0.20615, "x_and_btts": 0.19667, "2_and_over25": 0.27079, "2_and_under25": 0.16837, "2_and_btts": 0.2111, "2_and_under35": 0.29878, "2_and_over15": 0.34765, "1x_and_under35": 0.4131, "1x_and_over15": 0.41512, "x2_and_under35": 0.50493, "x2_and_over15": 0.54432}, "ht_1x2": {"1": 0.23757, "X": 0.4312, "2": 0.33123}, "ht_btts": {"yes": 0.21406, "no": 0.78594}, "ht_totals": {"over_0.5": 0.69597, "under_0.5": 0.30403, "over_1.5": 0.35306, "under_1.5": 0.64694, "over_2.5": 0.12477, "under_2.5": 0.87523}, "htft": {"1/1": 0.1646, "1/X": 0.04884, "1/2": 0.02413, "X/1": 0.11364, "X/X": 0.15801, "X/2": 0.15956, "2/1": 0.01788, "2/X": 0.0493, "2/2": 0.26405}, "top_scores": [{"score": "1-1", "prob": 0.12998}, {"score": "0-1", "prob": 0.09151}, {"score": "1-2", "prob": 0.09147}, {"score": "0-2", "prob": 0.07686}, {"score": "0-0", "prob": 0.07617}, {"score": "2-1", "prob": 0.07161}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.07617, 0.09151, 0.07686, 0.03894, 0.0148, 0.0045], [0.06955, 0.12998, 0.09147, 0.04634, 0.01761, 0.00535], [0.04711, 0.07161, 0.05442, 0.02757, 0.01048, 0.00319], [0.01869, 0.02841, 0.02159, 0.01094, 0.00416, 0.00126], [0.00556, 0.00845, 0.00642, 0.00325, 0.00124, 0.00038], [0.00132, 0.00201, 0.00153, 0.00077, 0.00029, 9e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.28232, "X": 0.29463, "2": 0.42305, "over_2.5": 0.42631, "btts_yes": 0.48904}, "base": {"1": 0.288, "X": 0.27284, "2": 0.43916, "over_2.5": 0.50882, "btts_yes": 0.55323}, "high_pace": {"1": 0.29234, "X": 0.25446, "2": 0.4532, "over_2.5": 0.58465, "btts_yes": 0.61081}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_07_AS _LIN", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "AS Monaco", "away_team": "Lincoln Red Imps FC", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 3.79, "market_away": 0.42, "final_home": 3.79, "final_away": 0.42, "total_goals": 4.21, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 93, "X": 5, "2": 1, "over_2.5": 79, "btts_yes": 34, "sum_1x2": 99}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: AS Monaco (%93)", "Yüksek Gol Beklentisi: 2.5Ü %79", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.9331, "X": 0.05361, "2": 0.01329}, "double_chance": {"1X": 0.98671, "12": 0.94639, "X2": 0.0669}, "dnb": {"1": 0.98595, "2": 0.01405}, "btts": {"yes": 0.33708, "no": 0.66292}, "totals": {"over_0.5": 0.98323, "under_0.5": 0.01677, "over_1.5": 0.9244, "under_1.5": 0.0756, "over_2.5": 0.79069, "under_2.5": 0.20931, "over_3.5": 0.6057, "under_3.5": 0.3943, "over_4.5": 0.411, "under_4.5": 0.589, "over_5.5": 0.24707, "under_5.5": 0.75293}, "home_totals": {"over_0.5": 0.97736, "under_0.5": 0.02264, "over_1.5": 0.89156, "under_1.5": 0.10844, "over_2.5": 0.72897, "under_2.5": 0.27103, "over_3.5": 0.52357, "under_3.5": 0.47643}, "away_totals": {"over_0.5": 0.34295, "under_0.5": 0.65705, "over_1.5": 0.06699, "under_1.5": 0.93301, "over_2.5": 0.00904, "under_2.5": 0.99096, "over_3.5": 0.00093, "under_3.5": 0.99907}, "goal_range": {"0_1": 0.0756, "2_3": 0.3187, "4_5": 0.35863, "6_plus": 0.24707}, "win_to_nil": {"1": 0.64028, "2": 0.00587}, "odd_even": {"odd": 0.49589, "even": 0.50411}, "eu_handicap": {"home_m1": 0.82014, "draw_m1": 0.11296, "away_p1": 0.0669, "home_m2": 0.64406, "home_p1": 0.98671, "away_m1": 0.00246}, "asian_handicap_home": {"-2.5": 0.64406, "-2.0": 0.7817, "-1.5": 0.82014, "-1.0": 0.92458, "-0.5": 0.9331, "0.0": 0.98595, "0.5": 0.98671, "1.0": 0.99751, "1.5": 0.99754, "2.0": 0.9997, "2.5": 0.9997}, "combos": {"1_and_over25": 0.77179, "1_and_under25": 0.16131, "1_and_btts": 0.29282, "1_and_under35": 0.34114, "1_and_over15": 0.87862, "x_and_over25": 0.01127, "x_and_under25": 0.04234, "x_and_btts": 0.03684, "2_and_over25": 0.00763, "2_and_under25": 0.00567, "2_and_btts": 0.00742, "2_and_under35": 0.01082, "2_and_over15": 0.00894, "1x_and_under35": 0.38348, "1x_and_over15": 0.91546, "x2_and_under35": 0.05316, "x2_and_over15": 0.04578}, "ht_1x2": {"1": 0.75667, "X": 0.21076, "2": 0.03257}, "ht_btts": {"yes": 0.14479, "no": 0.85521}, "ht_totals": {"over_0.5": 0.84567, "under_0.5": 0.15433, "over_1.5": 0.56839, "under_1.5": 0.43161, "over_2.5": 0.29452, "under_2.5": 0.70548}, "htft": {"1/1": 0.7463, "1/X": 0.00932, "1/2": 0.00105, "X/1": 0.17185, "X/X": 0.03214, "X/2": 0.00677, "2/1": 0.01726, "2/X": 0.00842, "2/2": 0.00689}, "top_scores": [{"score": "3-0", "prob": 0.13496}, {"score": "4-0", "prob": 0.12788}, {"score": "2-0", "prob": 0.10683}, {"score": "5-0", "prob": 0.09693}, {"score": "6-0", "prob": 0.06123}, {"score": "3-1", "prob": 0.05668}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.01677, 0.00435, 0.00131, 0.00018, 2e-05, 0.0], [0.05448, 0.02557, 0.00497, 0.0007, 7e-05, 1e-05], [0.10683, 0.04487, 0.00942, 0.00132, 0.00014, 1e-05], [0.13496, 0.05668, 0.0119, 0.00167, 0.00017, 1e-05], [0.12788, 0.05371, 0.01128, 0.00158, 0.00017, 1e-05], [0.09693, 0.04071, 0.00855, 0.0012, 0.00013, 1e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.91308, "X": 0.07057, "2": 0.01635, "over_2.5": 0.71518, "btts_yes": 0.30041}, "base": {"1": 0.9331, "X": 0.05361, "2": 0.01329, "over_2.5": 0.79069, "btts_yes": 0.33708}, "high_pace": {"1": 0.94812, "X": 0.04107, "2": 0.01081, "over_2.5": 0.84855, "btts_yes": 0.37128}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_08_AJA_GET", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Ajax", "away_team": "Getafe", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 2.15, "market_away": 0.81, "final_home": 2.15, "final_away": 0.81, "total_goals": 2.96, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 67, "X": 20, "2": 12, "over_2.5": 57, "btts_yes": 50, "sum_1x2": 99}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.67433, "X": 0.20428, "2": 0.12138}, "double_chance": {"1X": 0.87862, "12": 0.79572, "X2": 0.32567}, "dnb": {"1": 0.84745, "2": 0.15255}, "btts": {"yes": 0.4977, "no": 0.5023}, "totals": {"over_0.5": 0.94096, "under_0.5": 0.05904, "over_1.5": 0.80201, "under_1.5": 0.19799, "over_2.5": 0.56778, "under_2.5": 0.43222, "over_3.5": 0.3438, "under_3.5": 0.6562, "over_4.5": 0.17805, "under_4.5": 0.82195, "over_5.5": 0.07992, "under_5.5": 0.92008}, "home_totals": {"over_0.5": 0.88351, "under_0.5": 0.11649, "over_1.5": 0.63307, "under_1.5": 0.36693, "over_2.5": 0.36384, "under_2.5": 0.63616, "over_3.5": 0.17089, "under_3.5": 0.82911}, "away_totals": {"over_0.5": 0.55514, "under_0.5": 0.44486, "over_1.5": 0.19481, "under_1.5": 0.80519, "over_2.5": 0.04887, "under_2.5": 0.95113, "over_3.5": 0.00947, "under_3.5": 0.99053}, "goal_range": {"0_1": 0.19799, "2_3": 0.45822, "4_5": 0.26387, "6_plus": 0.07992}, "win_to_nil": {"1": 0.38582, "2": 0.05745}, "odd_even": {"odd": 0.48422, "even": 0.51578}, "eu_handicap": {"home_m1": 0.44051, "draw_m1": 0.23383, "away_p1": 0.32567, "home_m2": 0.23419, "home_p1": 0.87862, "away_m1": 0.03779}, "asian_handicap_home": {"-2.5": 0.23419, "-2.0": 0.29506, "-1.5": 0.44051, "-1.0": 0.57494, "-0.5": 0.67433, "0.0": 0.84745, "0.5": 0.87862, "1.0": 0.95876, "1.5": 0.96221, "2.0": 0.99124, "2.5": 0.99149}, "combos": {"1_and_over25": 0.45037, "1_and_under25": 0.22396, "1_and_btts": 0.28851, "1_and_under35": 0.40681, "1_and_over15": 0.57014, "x_and_over25": 0.04778, "x_and_under25": 0.1565, "x_and_btts": 0.14524, "2_and_over25": 0.06963, "2_and_under25": 0.05175, "2_and_btts": 0.06394, "2_and_under35": 0.09289, "2_and_over15": 0.08663, "1x_and_under35": 0.56331, "1x_and_over15": 0.71538, "x2_and_under35": 0.2494, "x2_and_over15": 0.23187}, "ht_1x2": {"1": 0.49054, "X": 0.38046, "2": 0.12899}, "ht_btts": {"yes": 0.19682, "no": 0.80318}, "ht_totals": {"over_0.5": 0.7286, "under_0.5": 0.2714, "over_1.5": 0.39191, "under_1.5": 0.60809, "over_2.5": 0.15031, "under_2.5": 0.84969}, "htft": {"1/1": 0.44543, "1/X": 0.03666, "1/2": 0.00846, "X/1": 0.20787, "X/X": 0.11954, "X/2": 0.05305, "2/1": 0.02813, "2/X": 0.03527, "2/2": 0.06559}, "top_scores": [{"score": "2-0", "prob": 0.11977}, {"score": "1-0", "prob": 0.10419}, {"score": "1-1", "prob": 0.09746}, {"score": "2-1", "prob": 0.09701}, {"score": "3-0", "prob": 0.08583}, {"score": "3-1", "prob": 0.06953}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.05904, 0.03475, 0.017, 0.00459, 0.00093, 0.00015], [0.10419, 0.09746, 0.03655, 0.00987, 0.002, 0.00032], [0.11977, 0.09701, 0.03929, 0.01061, 0.00215, 0.00035], [0.08583, 0.06953, 0.02816, 0.0076, 0.00154, 0.00025], [0.04614, 0.03737, 0.01513, 0.00409, 0.00083, 0.00013], [0.01984, 0.01607, 0.00651, 0.00176, 0.00036, 6e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.646, "X": 0.22865, "2": 0.12535, "over_2.5": 0.48277, "btts_yes": 0.44085}, "base": {"1": 0.67433, "X": 0.20428, "2": 0.12138, "over_2.5": 0.56778, "btts_yes": 0.4977}, "high_pace": {"1": 0.69905, "X": 0.18382, "2": 0.11713, "over_2.5": 0.6436, "btts_yes": 0.54903}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_09_ATA_MJÄ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Atalanta BC", "away_team": "Mjällby AIF", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 3.06, "market_away": 0.69, "final_home": 3.06, "final_away": 0.69, "total_goals": 3.75, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 84, "X": 11, "2": 5, "over_2.5": 72, "btts_yes": 48, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: Atalanta BC (%84)", "Yüksek Gol Beklentisi: 2.5Ü %72", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.83574, "X": 0.1144, "2": 0.04986}, "double_chance": {"1X": 0.95014, "12": 0.8856, "X2": 0.16426}, "dnb": {"1": 0.9437, "2": 0.0563}, "btts": {"yes": 0.47902, "no": 0.52098}, "totals": {"over_0.5": 0.9725, "under_0.5": 0.0275, "over_1.5": 0.89223, "under_1.5": 0.10777, "over_2.5": 0.72284, "under_2.5": 0.27716, "over_3.5": 0.51607, "under_3.5": 0.48393, "over_4.5": 0.32222, "under_4.5": 0.67778, "over_5.5": 0.17683, "under_5.5": 0.82317}, "home_totals": {"over_0.5": 0.9531, "under_0.5": 0.0469, "over_1.5": 0.80957, "under_1.5": 0.19043, "over_2.5": 0.58998, "under_2.5": 0.41002, "over_3.5": 0.36599, "under_3.5": 0.63401}, "away_totals": {"over_0.5": 0.49842, "under_0.5": 0.50158, "over_1.5": 0.15234, "under_1.5": 0.84766, "over_2.5": 0.03294, "under_2.5": 0.96706, "over_3.5": 0.00547, "under_3.5": 0.99453}, "goal_range": {"0_1": 0.10777, "2_3": 0.37616, "4_5": 0.33923, "6_plus": 0.17683}, "win_to_nil": {"1": 0.47408, "2": 0.0194}, "odd_even": {"odd": 0.49175, "even": 0.50825}, "eu_handicap": {"home_m1": 0.65974, "draw_m1": 0.176, "away_p1": 0.16426, "home_m2": 0.44847, "home_p1": 0.95014, "away_m1": 0.01325}, "asian_handicap_home": {"-2.5": 0.44847, "-2.0": 0.5686, "-1.5": 0.65974, "-1.0": 0.80065, "-0.5": 0.83574, "0.0": 0.9437, "0.5": 0.95014, "1.0": 0.98624, "1.5": 0.98675, "2.0": 0.99746, "2.5": 0.99749}, "combos": {"1_and_over25": 0.65758, "1_and_under25": 0.17816, "1_and_btts": 0.36166, "1_and_under35": 0.3665, "1_and_over15": 0.76772, "x_and_over25": 0.03326, "x_and_under25": 0.08115, "x_and_btts": 0.0869, "2_and_over25": 0.032, "2_and_under25": 0.01786, "2_and_btts": 0.03046, "2_and_under35": 0.03628, "2_and_over15": 0.0376, "1x_and_under35": 0.44765, "1x_and_over15": 0.85462, "x2_and_under35": 0.11743, "x2_and_over15": 0.12451}, "ht_1x2": {"1": 0.63871, "X": 0.28562, "2": 0.07567}, "ht_btts": {"yes": 0.20589, "no": 0.79411}, "ht_totals": {"over_0.5": 0.80867, "under_0.5": 0.19133, "over_1.5": 0.50914, "under_1.5": 0.49086, "over_2.5": 0.23941, "under_2.5": 0.76059}, "htft": {"1/1": 0.61201, "1/X": 0.02247, "1/2": 0.00423, "X/1": 0.19979, "X/X": 0.06351, "X/2": 0.02233, "2/1": 0.02832, "2/X": 0.02105, "2/2": 0.02629}, "top_scores": [{"score": "3-0", "prob": 0.11235}, {"score": "2-0", "prob": 0.11014}, {"score": "4-0", "prob": 0.08594}, {"score": "3-1", "prob": 0.07752}, {"score": "2-1", "prob": 0.076}, {"score": "1-0", "prob": 0.06802}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.0275, 0.01226, 0.0056, 0.00129, 0.00022, 3e-05], [0.06802, 0.05365, 0.01714, 0.00394, 0.00068, 9e-05], [0.11014, 0.076, 0.02622, 0.00603, 0.00104, 0.00014], [0.11235, 0.07752, 0.02674, 0.00615, 0.00106, 0.00015], [0.08594, 0.0593, 0.02046, 0.00471, 0.00081, 0.00011], [0.0526, 0.03629, 0.01252, 0.00288, 0.0005, 7e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.8082, "X": 0.13647, "2": 0.05533, "over_2.5": 0.64053, "btts_yes": 0.42914}, "base": {"1": 0.83574, "X": 0.1144, "2": 0.04986, "over_2.5": 0.72284, "btts_yes": 0.47902}, "high_pace": {"1": 0.85852, "X": 0.09661, "2": 0.04486, "over_2.5": 0.78958, "btts_yes": 0.52396}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_10_FC _SIN", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "FC Lugano", "away_team": "Sint Truiden", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.5, "market_away": 1.29, "final_home": 1.5, "final_away": 1.29, "total_goals": 2.79, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 41, "X": 27, "2": 32, "over_2.5": 53, "btts_yes": 57, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Dengeli Eşleşme (Yüksek Varyans)", "2.5Ü Sıkışık Bant (%53)", "KG Eğilimi: %57", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.41223, "X": 0.27076, "2": 0.31701}, "double_chance": {"1X": 0.68299, "12": 0.72924, "X2": 0.58777}, "dnb": {"1": 0.56529, "2": 0.43471}, "btts": {"yes": 0.57253, "no": 0.42747}, "totals": {"over_0.5": 0.92907, "under_0.5": 0.07093, "over_1.5": 0.77672, "under_1.5": 0.22328, "over_2.5": 0.52816, "under_2.5": 0.47184, "over_3.5": 0.30584, "under_3.5": 0.69416, "over_4.5": 0.15077, "under_4.5": 0.84923, "over_5.5": 0.06424, "under_5.5": 0.93576}, "home_totals": {"over_0.5": 0.77687, "under_0.5": 0.22313, "over_1.5": 0.44217, "under_1.5": 0.55783, "over_2.5": 0.19115, "under_2.5": 0.80885, "over_3.5": 0.06564, "under_3.5": 0.93436}, "away_totals": {"over_0.5": 0.72473, "under_0.5": 0.27527, "over_1.5": 0.36963, "under_1.5": 0.63037, "over_2.5": 0.14059, "under_2.5": 0.85941, "over_3.5": 0.0421, "under_3.5": 0.9579}, "goal_range": {"0_1": 0.22328, "2_3": 0.47088, "4_5": 0.2416, "6_plus": 0.06424}, "win_to_nil": {"1": 0.20434, "2": 0.1522}, "odd_even": {"odd": 0.4791, "even": 0.5209}, "eu_handicap": {"home_m1": 0.20661, "draw_m1": 0.20562, "away_p1": 0.58777, "home_m2": 0.08065, "home_p1": 0.68299, "away_m1": 0.1415}, "asian_handicap_home": {"-2.5": 0.08065, "-2.0": 0.09227, "-1.5": 0.20661, "-1.0": 0.26009, "-0.5": 0.41223, "0.0": 0.56529, "0.5": 0.68299, "1.0": 0.82837, "1.5": 0.8585, "2.0": 0.94669, "2.5": 0.95165}, "combos": {"1_and_over25": 0.26051, "1_and_under25": 0.15172, "1_and_btts": 0.20789, "1_and_under35": 0.27541, "1_and_over15": 0.32961, "x_and_over25": 0.07147, "x_and_under25": 0.19929, "x_and_btts": 0.19983, "2_and_over25": 0.19618, "2_and_under25": 0.12083, "2_and_btts": 0.16481, "2_and_under35": 0.21946, "2_and_over15": 0.24728, "1x_and_under35": 0.4747, "1x_and_over15": 0.52944, "x2_and_under35": 0.41875, "x2_and_over15": 0.44711}, "ht_1x2": {"1": 0.31659, "X": 0.42587, "2": 0.25754}, "ht_btts": {"yes": 0.22509, "no": 0.77491}, "ht_totals": {"over_0.5": 0.70613, "under_0.5": 0.29387, "over_1.5": 0.36626, "under_1.5": 0.63374, "over_2.5": 0.13276, "under_2.5": 0.86724}, "htft": {"1/1": 0.24625, "1/X": 0.05033, "1/2": 0.02002, "X/1": 0.15026, "X/X": 0.15393, "X/2": 0.12168, "2/1": 0.0241, "2/X": 0.05003, "2/2": 0.1834}, "top_scores": [{"score": "1-1", "prob": 0.12836}, {"score": "2-1", "prob": 0.08914}, {"score": "1-0", "prob": 0.08262}, {"score": "1-2", "prob": 0.07666}, {"score": "0-0", "prob": 0.07093}, {"score": "0-1", "prob": 0.06973}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.07093, 0.06973, 0.05111, 0.02198, 0.00709, 0.00183], [0.08262, 0.12836, 0.07666, 0.03296, 0.01063, 0.00274], [0.0691, 0.08914, 0.05749, 0.02472, 0.00797, 0.00206], [0.03455, 0.04457, 0.02875, 0.01236, 0.00399, 0.00103], [0.01296, 0.01671, 0.01078, 0.00464, 0.00149, 0.00039], [0.00389, 0.00501, 0.00323, 0.00139, 0.00045, 0.00012]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.39828, "X": 0.29208, "2": 0.30964, "over_2.5": 0.44464, "btts_yes": 0.50764}, "base": {"1": 0.41223, "X": 0.27076, "2": 0.31701, "over_2.5": 0.52816, "btts_yes": 0.57253}, "high_pace": {"1": 0.42428, "X": 0.25279, "2": 0.32293, "over_2.5": 0.60418, "btts_yes": 0.63031}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_11_FC _HAJ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "FC Midtjylland", "away_team": "Hajduk Split", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 2.05, "market_away": 0.81, "final_home": 2.05, "final_away": 0.81, "total_goals": 2.86, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 65, "X": 22, "2": 13, "over_2.5": 54, "btts_yes": 49, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.65446, "X": 0.21515, "2": 0.13039}, "double_chance": {"1X": 0.86961, "12": 0.78485, "X2": 0.34554}, "dnb": {"1": 0.83387, "2": 0.16613}, "btts": {"yes": 0.49128, "no": 0.50872}, "totals": {"over_0.5": 0.93512, "under_0.5": 0.06488, "over_1.5": 0.78655, "under_1.5": 0.21345, "over_2.5": 0.54472, "under_2.5": 0.45528, "over_3.5": 0.32143, "under_3.5": 0.67857, "over_4.5": 0.16178, "under_4.5": 0.83822, "over_5.5": 0.07046, "under_5.5": 0.92954}, "home_totals": {"over_0.5": 0.87126, "under_0.5": 0.12874, "over_1.5": 0.60735, "under_1.5": 0.39265, "over_2.5": 0.33685, "under_2.5": 0.66315, "over_3.5": 0.152, "under_3.5": 0.848}, "away_totals": {"over_0.5": 0.55514, "under_0.5": 0.44486, "over_1.5": 0.19481, "under_1.5": 0.80519, "over_2.5": 0.04887, "under_2.5": 0.95113, "over_3.5": 0.00947, "under_3.5": 0.99053}, "goal_range": {"0_1": 0.21345, "2_3": 0.46512, "4_5": 0.25097, "6_plus": 0.07046}, "win_to_nil": {"1": 0.37998, "2": 0.06386}, "odd_even": {"odd": 0.48314, "even": 0.51686}, "eu_handicap": {"home_m1": 0.41616, "draw_m1": 0.2383, "away_p1": 0.34554, "home_m2": 0.21375, "home_p1": 0.86961, "away_m1": 0.04083}, "asian_handicap_home": {"-2.5": 0.21375, "-2.0": 0.26799, "-1.5": 0.41616, "-1.0": 0.54636, "-0.5": 0.65446, "0.0": 0.83387, "0.5": 0.86961, "1.0": 0.95515, "1.5": 0.95917, "2.0": 0.99047, "2.5": 0.99077}, "combos": {"1_and_over25": 0.42433, "1_and_under25": 0.23013, "1_and_btts": 0.27448, "1_and_under35": 0.40984, "1_and_over15": 0.54467, "x_and_over25": 0.04757, "x_and_under25": 0.16758, "x_and_btts": 0.15027, "2_and_over25": 0.07282, "2_and_under25": 0.05757, "2_and_btts": 0.06653, "2_and_under35": 0.10115, "2_and_over15": 0.09161, "1x_and_under35": 0.57742, "1x_and_over15": 0.69494, "x2_and_under35": 0.26873, "x2_and_over15": 0.24188}, "ht_1x2": {"1": 0.47386, "X": 0.39189, "2": 0.13425}, "ht_btts": {"yes": 0.19146, "no": 0.80854}, "ht_totals": {"over_0.5": 0.71647, "under_0.5": 0.28353, "over_1.5": 0.37599, "under_1.5": 0.62401, "over_2.5": 0.1399, "under_2.5": 0.8601}, "htft": {"1/1": 0.42736, "1/X": 0.03774, "1/2": 0.00875, "X/1": 0.20722, "X/X": 0.12754, "X/2": 0.05713, "2/1": 0.02727, "2/X": 0.0364, "2/2": 0.07058}, "top_scores": [{"score": "2-0", "prob": 0.12034}, {"score": "1-0", "prob": 0.10979}, {"score": "1-1", "prob": 0.1027}, {"score": "2-1", "prob": 0.09747}, {"score": "3-0", "prob": 0.08223}, {"score": "3-1", "prob": 0.06661}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.06488, 0.03878, 0.01879, 0.00507, 0.00103, 0.00017], [0.10979, 0.1027, 0.03851, 0.0104, 0.00211, 0.00034], [0.12034, 0.09747, 0.03948, 0.01066, 0.00216, 0.00035], [0.08223, 0.06661, 0.02698, 0.00728, 0.00147, 0.00024], [0.04214, 0.03414, 0.01383, 0.00373, 0.00076, 0.00012], [0.01728, 0.014, 0.00567, 0.00153, 0.00031, 5e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.6265, "X": 0.23966, "2": 0.13384, "over_2.5": 0.46049, "btts_yes": 0.43411}, "base": {"1": 0.65446, "X": 0.21515, "2": 0.13039, "over_2.5": 0.54472, "btts_yes": 0.49128}, "high_pace": {"1": 0.67892, "X": 0.19453, "2": 0.12656, "over_2.5": 0.62075, "btts_yes": 0.54309}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_12_FC _KUP", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "FC Nordsjaelland", "away_team": "KuPS Kuopio", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 3.32, "market_away": 0.62, "final_home": 3.32, "final_away": 0.62, "total_goals": 3.94, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 87, "X": 9, "2": 4, "over_2.5": 75, "btts_yes": 45, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: FC Nordsjaelland (%87)", "Yüksek Gol Beklentisi: 2.5Ü %75", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.8732, "X": 0.09192, "2": 0.03488}, "double_chance": {"1X": 0.96512, "12": 0.90808, "X2": 0.1268}, "dnb": {"1": 0.96159, "2": 0.03841}, "btts": {"yes": 0.44854, "no": 0.55146}, "totals": {"over_0.5": 0.97733, "under_0.5": 0.02267, "over_1.5": 0.90707, "under_1.5": 0.09293, "over_2.5": 0.75281, "under_2.5": 0.24719, "over_3.5": 0.55442, "under_3.5": 0.44558, "over_4.5": 0.35901, "under_4.5": 0.64099, "over_5.5": 0.20503, "under_5.5": 0.79497}, "home_totals": {"over_0.5": 0.96382, "under_0.5": 0.03618, "over_1.5": 0.84372, "under_1.5": 0.15628, "over_2.5": 0.64434, "under_2.5": 0.35566, "over_3.5": 0.42369, "under_3.5": 0.57631}, "away_totals": {"over_0.5": 0.46206, "under_0.5": 0.53794, "over_1.5": 0.12853, "under_1.5": 0.87147, "over_2.5": 0.02514, "under_2.5": 0.97486, "over_3.5": 0.00377, "under_3.5": 0.99623}, "goal_range": {"0_1": 0.09293, "2_3": 0.35264, "4_5": 0.34939, "6_plus": 0.20503}, "win_to_nil": {"1": 0.51528, "2": 0.01351}, "odd_even": {"odd": 0.49335, "even": 0.50665}, "eu_handicap": {"home_m1": 0.71814, "draw_m1": 0.15506, "away_p1": 0.1268, "home_m2": 0.51552, "home_p1": 0.96512, "away_m1": 0.00853}, "asian_handicap_home": {"-2.5": 0.51552, "-2.0": 0.64652, "-1.5": 0.71814, "-1.0": 0.84993, "-0.5": 0.8732, "0.0": 0.96159, "0.5": 0.96512, "1.0": 0.99124, "1.5": 0.99147, "2.0": 0.99853, "2.5": 0.99854}, "combos": {"1_and_over25": 0.70454, "1_and_under25": 0.16866, "1_and_btts": 0.35792, "1_and_under35": 0.35385, "1_and_over15": 0.81179, "x_and_over25": 0.02599, "x_and_under25": 0.06593, "x_and_btts": 0.06925, "2_and_over25": 0.02228, "2_and_under25": 0.0126, "2_and_btts": 0.02137, "2_and_under35": 0.02579, "2_and_over15": 0.02602, "1x_and_under35": 0.41978, "1x_and_over15": 0.88105, "x2_and_under35": 0.09172, "x2_and_over15": 0.09527}, "ht_1x2": {"1": 0.67967, "X": 0.25971, "2": 0.06062}, "ht_btts": {"yes": 0.19446, "no": 0.80554}, "ht_totals": {"over_0.5": 0.82449, "under_0.5": 0.17551, "over_1.5": 0.53467, "under_1.5": 0.46533, "over_2.5": 0.26204, "under_2.5": 0.73796}, "htft": {"1/1": 0.65879, "1/X": 0.01789, "1/2": 0.003, "X/1": 0.1923, "X/X": 0.05138, "X/2": 0.01602, "2/1": 0.02578, "2/X": 0.01659, "2/2": 0.01825}, "top_scores": [{"score": "3-0", "prob": 0.1187}, {"score": "2-0", "prob": 0.10725}, {"score": "4-0", "prob": 0.09852}, {"score": "3-1", "prob": 0.07359}, {"score": "2-1", "prob": 0.0665}, {"score": "5-0", "prob": 0.06542}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.02267, 0.00886, 0.00374, 0.00077, 0.00012, 1e-05], [0.06141, 0.04326, 0.01242, 0.00257, 0.0004, 5e-05], [0.10725, 0.0665, 0.02061, 0.00426, 0.00066, 8e-05], [0.1187, 0.07359, 0.02281, 0.00471, 0.00073, 9e-05], [0.09852, 0.06108, 0.01893, 0.00391, 0.00061, 8e-05], [0.06542, 0.04056, 0.01257, 0.0026, 0.0004, 5e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.84754, "X": 0.11264, "2": 0.03982, "over_2.5": 0.67297, "btts_yes": 0.40184}, "base": {"1": 0.8732, "X": 0.09192, "2": 0.03488, "over_2.5": 0.75281, "btts_yes": 0.44854}, "high_pace": {"1": 0.89389, "X": 0.07559, "2": 0.03052, "over_2.5": 0.81607, "btts_yes": 0.49096}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_13_FC _FC ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "FC Twente Enschede", "away_team": "FC Kairat", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 3.07, "market_away": 0.69, "final_home": 3.07, "final_away": 0.69, "total_goals": 3.76, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 84, "X": 11, "2": 5, "over_2.5": 72, "btts_yes": 48, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: FC Twente Enschede (%84)", "Yüksek Gol Beklentisi: 2.5Ü %72", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.83682, "X": 0.11369, "2": 0.04949}, "double_chance": {"1X": 0.95051, "12": 0.88631, "X2": 0.16318}, "dnb": {"1": 0.94417, "2": 0.05583}, "btts": {"yes": 0.47923, "no": 0.52077}, "totals": {"over_0.5": 0.97276, "under_0.5": 0.02724, "over_1.5": 0.89308, "under_1.5": 0.10692, "over_2.5": 0.72448, "under_2.5": 0.27552, "over_3.5": 0.51813, "under_3.5": 0.48187, "over_4.5": 0.32415, "under_4.5": 0.67585, "over_5.5": 0.17828, "under_5.5": 0.82172}, "home_totals": {"over_0.5": 0.95356, "under_0.5": 0.04644, "over_1.5": 0.811, "under_1.5": 0.189, "over_2.5": 0.59216, "under_2.5": 0.40784, "over_3.5": 0.36822, "under_3.5": 0.63178}, "away_totals": {"over_0.5": 0.49842, "under_0.5": 0.50158, "over_1.5": 0.15234, "under_1.5": 0.84766, "over_2.5": 0.03294, "under_2.5": 0.96706, "over_3.5": 0.00547, "under_3.5": 0.99453}, "goal_range": {"0_1": 0.10692, "2_3": 0.37495, "4_5": 0.33984, "6_plus": 0.17828}, "win_to_nil": {"1": 0.47434, "2": 0.0192}, "odd_even": {"odd": 0.49181, "even": 0.50819}, "eu_handicap": {"home_m1": 0.66153, "draw_m1": 0.17529, "away_p1": 0.16318, "home_m2": 0.45057, "home_p1": 0.95051, "away_m1": 0.01315}, "asian_handicap_home": {"-2.5": 0.45057, "-2.0": 0.57104, "-1.5": 0.66153, "-1.0": 0.80214, "-0.5": 0.83682, "0.0": 0.94417, "0.5": 0.95051, "1.0": 0.98636, "1.5": 0.98685, "2.0": 0.99748, "2.5": 0.99751}, "combos": {"1_and_over25": 0.6595, "1_and_under25": 0.17732, "1_and_btts": 0.36249, "1_and_under35": 0.36538, "1_and_over15": 0.76926, "x_and_over25": 0.03317, "x_and_under25": 0.08053, "x_and_btts": 0.08645, "2_and_over25": 0.03182, "2_and_under25": 0.01767, "2_and_btts": 0.03029, "2_and_under35": 0.03597, "2_and_over15": 0.03736, "1x_and_under35": 0.44591, "1x_and_over15": 0.85572, "x2_and_under35": 0.11649, "x2_and_over15": 0.12381}, "ht_1x2": {"1": 0.63994, "X": 0.2847, "2": 0.07536}, "ht_btts": {"yes": 0.20618, "no": 0.79382}, "ht_totals": {"over_0.5": 0.80951, "under_0.5": 0.19049, "over_1.5": 0.51054, "under_1.5": 0.48946, "over_2.5": 0.24059, "under_2.5": 0.75941}, "htft": {"1/1": 0.61337, "1/X": 0.02237, "1/2": 0.00421, "X/1": 0.19949, "X/X": 0.06305, "X/2": 0.02215, "2/1": 0.02832, "2/X": 0.02095, "2/2": 0.02609}, "top_scores": [{"score": "3-0", "prob": 0.11232}, {"score": "2-0", "prob": 0.10976}, {"score": "4-0", "prob": 0.08621}, {"score": "3-1", "prob": 0.0775}, {"score": "2-1", "prob": 0.07574}, {"score": "1-0", "prob": 0.06756}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.02724, 0.01212, 0.00554, 0.00128, 0.00022, 3e-05], [0.06756, 0.05329, 0.01702, 0.00392, 0.00068, 9e-05], [0.10976, 0.07574, 0.02613, 0.00601, 0.00104, 0.00014], [0.11232, 0.0775, 0.02674, 0.00615, 0.00106, 0.00015], [0.08621, 0.05948, 0.02052, 0.00472, 0.00081, 0.00011], [0.05293, 0.03652, 0.0126, 0.0029, 0.0005, 7e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.80934, "X": 0.13572, "2": 0.05495, "over_2.5": 0.64229, "btts_yes": 0.42938}, "base": {"1": 0.83682, "X": 0.11369, "2": 0.04949, "over_2.5": 0.72448, "btts_yes": 0.47923}, "high_pace": {"1": 0.85955, "X": 0.09595, "2": 0.04449, "over_2.5": 0.79105, "btts_yes": 0.52413}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_14_FK _RIG", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "FK Borac Banja Luka", "away_team": "Riga FC", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.68, "market_away": 1.13, "final_home": 1.68, "final_away": 1.13, "total_goals": 2.81, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 49, "X": 26, "2": 25, "over_2.5": 53, "btts_yes": 56, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["2.5Ü Sıkışık Bant (%53)", "KG Eğilimi: %56", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.49304, "X": 0.25994, "2": 0.24702}, "double_chance": {"1X": 0.75298, "12": 0.74006, "X2": 0.50696}, "dnb": {"1": 0.66621, "2": 0.33379}, "btts": {"yes": 0.55994, "no": 0.44006}, "totals": {"over_0.5": 0.93065, "under_0.5": 0.06935, "over_1.5": 0.77976, "under_1.5": 0.22024, "over_2.5": 0.53293, "under_2.5": 0.46707, "over_3.5": 0.31029, "under_3.5": 0.68971, "over_4.5": 0.15388, "under_4.5": 0.84612, "over_5.5": 0.06598, "under_5.5": 0.93402}, "home_totals": {"over_0.5": 0.81363, "under_0.5": 0.18637, "over_1.5": 0.50052, "under_1.5": 0.49948, "over_2.5": 0.23751, "under_2.5": 0.76249, "over_3.5": 0.09022, "under_3.5": 0.90978}, "away_totals": {"over_0.5": 0.67697, "under_0.5": 0.32303, "over_1.5": 0.31194, "under_1.5": 0.68806, "over_2.5": 0.1057, "under_2.5": 0.8943, "over_3.5": 0.02801, "under_3.5": 0.97199}, "goal_range": {"0_1": 0.22024, "2_3": 0.46948, "4_5": 0.2443, "6_plus": 0.06598}, "win_to_nil": {"1": 0.25368, "2": 0.11703}, "odd_even": {"odd": 0.4799, "even": 0.5201}, "eu_handicap": {"home_m1": 0.26936, "draw_m1": 0.22368, "away_p1": 0.50696, "home_m2": 0.11613, "home_p1": 0.75298, "away_m1": 0.09957}, "asian_handicap_home": {"-2.5": 0.11613, "-2.0": 0.13715, "-1.5": 0.26936, "-1.0": 0.34697, "-0.5": 0.49304, "0.0": 0.66621, "0.5": 0.75298, "1.0": 0.88321, "1.5": 0.90043, "2.0": 0.96751, "2.5": 0.96976}, "combos": {"1_and_over25": 0.31608, "1_and_under25": 0.17696, "1_and_btts": 0.23936, "1_and_under35": 0.32055, "1_and_over15": 0.40104, "x_and_over25": 0.06715, "x_and_under25": 0.19279, "x_and_btts": 0.19059, "2_and_over25": 0.1497, "2_and_under25": 0.09733, "2_and_btts": 0.13, "2_and_under35": 0.17638, "2_and_over15": 0.18813, "1x_and_under35": 0.51333, "1x_and_over15": 0.59163, "x2_and_under35": 0.36917, "x2_and_over15": 0.37872}, "ht_1x2": {"1": 0.36731, "X": 0.41919, "2": 0.2135}, "ht_btts": {"yes": 0.22013, "no": 0.77987}, "ht_totals": {"over_0.5": 0.70893, "under_0.5": 0.29107, "over_1.5": 0.36923, "under_1.5": 0.63077, "over_2.5": 0.13479, "under_2.5": 0.86521}, "htft": {"1/1": 0.3029, "1/X": 0.04811, "1/2": 0.01629, "X/1": 0.1719, "X/X": 0.14856, "X/2": 0.09874, "2/1": 0.02655, "2/X": 0.04737, "2/2": 0.13957}, "top_scores": [{"score": "1-1", "prob": 0.12344}, {"score": "2-1", "prob": 0.09601}, {"score": "1-0", "prob": 0.092}, {"score": "2-0", "prob": 0.08496}, {"score": "0-0", "prob": 0.06935}, {"score": "1-2", "prob": 0.06458}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.06935, 0.05889, 0.03844, 0.01448, 0.00409, 0.00092], [0.092, 0.12344, 0.06458, 0.02432, 0.00687, 0.00155], [0.08496, 0.09601, 0.05424, 0.02043, 0.00577, 0.0013], [0.04758, 0.05376, 0.03038, 0.01144, 0.00323, 0.00073], [0.01998, 0.02258, 0.01276, 0.00481, 0.00136, 0.00031], [0.00671, 0.00759, 0.00429, 0.00161, 0.00046, 0.0001]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.47374, "X": 0.28194, "2": 0.24432, "over_2.5": 0.44919, "btts_yes": 0.49632}, "base": {"1": 0.49304, "X": 0.25994, "2": 0.24702, "over_2.5": 0.53293, "btts_yes": 0.55994}, "high_pace": {"1": 0.51002, "X": 0.24136, "2": 0.24862, "over_2.5": 0.60897, "btts_yes": 0.61674}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_15_FK _FC ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "FK Jablonec", "away_team": "FC Iberia 1999", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 2.09, "market_away": 0.79, "final_home": 2.09, "final_away": 0.79, "total_goals": 2.88, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 67, "X": 21, "2": 12, "over_2.5": 55, "btts_yes": 49, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.66746, "X": 0.2097, "2": 0.12284}, "double_chance": {"1X": 0.87716, "12": 0.7903, "X2": 0.33254}, "dnb": {"1": 0.84456, "2": 0.15544}, "btts": {"yes": 0.48602, "no": 0.51398}, "totals": {"over_0.5": 0.93645, "under_0.5": 0.06355, "over_1.5": 0.78961, "under_1.5": 0.21039, "over_2.5": 0.54939, "under_2.5": 0.45061, "over_3.5": 0.3259, "under_3.5": 0.6741, "over_4.5": 0.16498, "under_4.5": 0.83502, "over_5.5": 0.07229, "under_5.5": 0.92771}, "home_totals": {"over_0.5": 0.87631, "under_0.5": 0.12369, "over_1.5": 0.6178, "under_1.5": 0.3822, "over_2.5": 0.34766, "under_2.5": 0.65234, "over_3.5": 0.15946, "under_3.5": 0.84054}, "away_totals": {"over_0.5": 0.54616, "under_0.5": 0.45384, "over_1.5": 0.18762, "under_1.5": 0.81238, "over_2.5": 0.046, "under_2.5": 0.954, "over_3.5": 0.0087, "under_3.5": 0.9913}, "goal_range": {"0_1": 0.21039, "2_3": 0.46371, "4_5": 0.2536, "6_plus": 0.07229}, "win_to_nil": {"1": 0.39029, "2": 0.06014}, "odd_even": {"odd": 0.48359, "even": 0.51641}, "eu_handicap": {"home_m1": 0.43005, "draw_m1": 0.2374, "away_p1": 0.33254, "home_m2": 0.2244, "home_p1": 0.87716, "away_m1": 0.03772}, "asian_handicap_home": {"-2.5": 0.2244, "-2.0": 0.2825, "-1.5": 0.43005, "-1.0": 0.56393, "-0.5": 0.66746, "0.0": 0.84456, "0.5": 0.87716, "1.0": 0.95877, "1.5": 0.96228, "2.0": 0.99141, "2.5": 0.99167}, "combos": {"1_and_over25": 0.43495, "1_and_under25": 0.23251, "1_and_btts": 0.27716, "1_and_under35": 0.41478, "1_and_over15": 0.55755, "x_and_over25": 0.04605, "x_and_under25": 0.16365, "x_and_btts": 0.14615, "2_and_over25": 0.06839, "2_and_under25": 0.05445, "2_and_btts": 0.0627, "2_and_under35": 0.09567, "2_and_over15": 0.08591, "1x_and_under35": 0.57843, "1x_and_over15": 0.7037, "x2_and_under35": 0.25932, "x2_and_over15": 0.23206}, "ht_1x2": {"1": 0.48343, "X": 0.38769, "2": 0.12888}, "ht_btts": {"yes": 0.18969, "no": 0.81031}, "ht_totals": {"over_0.5": 0.71906, "under_0.5": 0.28094, "over_1.5": 0.37907, "under_1.5": 0.62093, "over_2.5": 0.14196, "under_2.5": 0.85804}, "htft": {"1/1": 0.43845, "1/X": 0.03671, "1/2": 0.00828, "X/1": 0.20903, "X/X": 0.12451, "X/2": 0.05415, "2/1": 0.02723, "2/X": 0.03534, "2/2": 0.06631}, "top_scores": [{"score": "2-0", "prob": 0.1226}, {"score": "1-0", "prob": 0.10991}, {"score": "1-1", "prob": 0.1001}, {"score": "2-1", "prob": 0.09686}, {"score": "3-0", "prob": 0.08541}, {"score": "3-1", "prob": 0.06748}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.06355, 0.03693, 0.01752, 0.00461, 0.00091, 0.00014], [0.10991, 0.1001, 0.03661, 0.00964, 0.0019, 0.0003], [0.1226, 0.09686, 0.03826, 0.01007, 0.00199, 0.00031], [0.08541, 0.06748, 0.02665, 0.00702, 0.00139, 0.00022], [0.04463, 0.03526, 0.01393, 0.00367, 0.00072, 0.00011], [0.01865, 0.01474, 0.00582, 0.00153, 0.0003, 5e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.63906, "X": 0.23435, "2": 0.12659, "over_2.5": 0.46498, "btts_yes": 0.4295}, "base": {"1": 0.66746, "X": 0.2097, "2": 0.12284, "over_2.5": 0.54939, "btts_yes": 0.48602}, "high_pace": {"1": 0.69224, "X": 0.18899, "2": 0.11877, "over_2.5": 0.6254, "btts_yes": 0.53727}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_16_FK _SC ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "FK Kauno Žalgiris", "away_team": "SC Freiburg", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 0.71, "market_away": 2.82, "final_home": 0.71, "final_away": 2.82, "total_goals": 3.53, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 6, "X": 13, "2": 80, "over_2.5": 69, "btts_yes": 48, "sum_1x2": 99}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: SC Freiburg (%80)", "Yüksek Gol Beklentisi: 2.5Ü %69", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.06226, "X": 0.13418, "2": 0.80356}, "double_chance": {"1X": 0.19644, "12": 0.86582, "X2": 0.93774}, "dnb": {"1": 0.07191, "2": 0.92809}, "btts": {"yes": 0.48274, "no": 0.51726}, "totals": {"over_0.5": 0.966, "under_0.5": 0.034, "over_1.5": 0.87192, "under_1.5": 0.12808, "over_2.5": 0.68461, "under_2.5": 0.31539, "over_3.5": 0.46973, "under_3.5": 0.53027, "over_4.5": 0.28011, "under_4.5": 0.71989, "over_5.5": 0.14623, "under_5.5": 0.85377}, "home_totals": {"over_0.5": 0.50836, "under_0.5": 0.49164, "over_1.5": 0.15929, "under_1.5": 0.84071, "over_2.5": 0.03537, "under_2.5": 0.96463, "over_3.5": 0.00604, "under_3.5": 0.99396}, "away_totals": {"over_0.5": 0.94038, "under_0.5": 0.05962, "over_1.5": 0.77227, "under_1.5": 0.22773, "over_2.5": 0.53522, "under_2.5": 0.46478, "over_3.5": 0.3124, "under_3.5": 0.6876}, "goal_range": {"0_1": 0.12808, "2_3": 0.40219, "4_5": 0.32351, "6_plus": 0.14623}, "win_to_nil": {"1": 0.02561, "2": 0.45764}, "odd_even": {"odd": 0.49017, "even": 0.50983}, "eu_handicap": {"home_m1": 0.01708, "draw_m1": 0.04518, "away_p1": 0.93774, "home_m2": 0.00335, "home_p1": 0.19644, "away_m1": 0.61014}, "asian_handicap_home": {"-2.5": 0.00335, "-2.0": 0.00339, "-1.5": 0.01708, "-1.0": 0.01789, "-0.5": 0.06226, "0.0": 0.07191, "0.5": 0.19644, "1.0": 0.24355, "1.5": 0.38986, "2.0": 0.49766, "2.5": 0.60648}, "combos": {"1_and_over25": 0.03876, "1_and_under25": 0.0235, "1_and_btts": 0.03665, "1_and_under35": 0.04608, "1_and_over15": 0.04615, "x_and_over25": 0.0368, "x_and_under25": 0.09738, "x_and_btts": 0.10018, "2_and_over25": 0.60906, "2_and_under25": 0.1945, "2_and_btts": 0.34592, "2_and_under35": 0.3868, "2_and_over15": 0.7256, "1x_and_under35": 0.14347, "1x_and_over15": 0.14632, "x2_and_under35": 0.48418, "x2_and_over15": 0.82577}, "ht_1x2": {"1": 0.08602, "X": 0.30908, "2": 0.6049}, "ht_btts": {"yes": 0.20323, "no": 0.79677}, "ht_totals": {"over_0.5": 0.78913, "under_0.5": 0.21087, "over_1.5": 0.47794, "under_1.5": 0.52206, "over_2.5": 0.21363, "under_2.5": 0.78637}, "htft": {"1/1": 0.033, "1/X": 0.02426, "1/2": 0.02876, "X/1": 0.02781, "X/X": 0.07558, "X/2": 0.2057, "2/1": 0.00503, "2/X": 0.02574, "2/2": 0.57413}, "top_scores": [{"score": "0-2", "prob": 0.11654}, {"score": "0-3", "prob": 0.10955}, {"score": "1-2", "prob": 0.08275}, {"score": "0-1", "prob": 0.07796}, {"score": "1-3", "prob": 0.07778}, {"score": "0-4", "prob": 0.07723}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.034, 0.07796, 0.11654, 0.10955, 0.07723, 0.04356], [0.01612, 0.06338, 0.08275, 0.07778, 0.05484, 0.03093], [0.00739, 0.02083, 0.02937, 0.02761, 0.01947, 0.01098], [0.00175, 0.00493, 0.00695, 0.00653, 0.00461, 0.0026], [0.00031, 0.00088, 0.00123, 0.00116, 0.00082, 0.00046], [4e-05, 0.00012, 0.00018, 0.00016, 0.00012, 7e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.06779, "X": 0.15729, "2": 0.77492, "over_2.5": 0.6002, "btts_yes": 0.43133}, "base": {"1": 0.06226, "X": 0.13418, "2": 0.80356, "over_2.5": 0.68461, "btts_yes": 0.48274}, "high_pace": {"1": 0.05706, "X": 0.1153, "2": 0.82764, "over_2.5": 0.75491, "btts_yes": 0.52905}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_17_GEN_SK ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Gent", "away_team": "SK Brann", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.7, "market_away": 1.09, "final_home": 1.7, "final_away": 1.09, "total_goals": 2.79, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 51, "X": 26, "2": 23, "over_2.5": 53, "btts_yes": 55, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["2.5Ü Sıkışık Bant (%53)", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.50728, "X": 0.25838, "2": 0.23434}, "double_chance": {"1X": 0.76566, "12": 0.74162, "X2": 0.49272}, "dnb": {"1": 0.68401, "2": 0.31599}, "btts": {"yes": 0.55163, "no": 0.44837}, "totals": {"over_0.5": 0.92947, "under_0.5": 0.07053, "over_1.5": 0.77632, "under_1.5": 0.22368, "over_2.5": 0.52816, "under_2.5": 0.47184, "over_3.5": 0.30584, "under_3.5": 0.69416, "over_4.5": 0.15077, "under_4.5": 0.84923, "over_5.5": 0.06424, "under_5.5": 0.93576}, "home_totals": {"over_0.5": 0.81732, "under_0.5": 0.18268, "over_1.5": 0.50675, "under_1.5": 0.49325, "over_2.5": 0.24278, "under_2.5": 0.75722, "over_3.5": 0.09319, "under_3.5": 0.90681}, "away_totals": {"over_0.5": 0.66378, "under_0.5": 0.33622, "over_1.5": 0.29731, "under_1.5": 0.70269, "over_2.5": 0.09758, "under_2.5": 0.90242, "over_3.5": 0.02501, "under_3.5": 0.97499}, "goal_range": {"0_1": 0.22368, "2_3": 0.47048, "4_5": 0.2416, "6_plus": 0.06424}, "win_to_nil": {"1": 0.26569, "2": 0.11216}, "odd_even": {"odd": 0.4799, "even": 0.5201}, "eu_handicap": {"home_m1": 0.28028, "draw_m1": 0.227, "away_p1": 0.49272, "home_m2": 0.12231, "home_p1": 0.76566, "away_m1": 0.09206}, "asian_handicap_home": {"-2.5": 0.12231, "-2.0": 0.14526, "-1.5": 0.28028, "-1.0": 0.36258, "-0.5": 0.50728, "0.0": 0.68401, "0.5": 0.76566, "1.0": 0.89266, "1.5": 0.90794, "2.0": 0.97099, "2.5": 0.97288}, "combos": {"1_and_over25": 0.32321, "1_and_under25": 0.18406, "1_and_btts": 0.24159, "1_and_under35": 0.3311, "1_and_over15": 0.41197, "x_and_over25": 0.06493, "x_and_under25": 0.19345, "x_and_btts": 0.18785, "2_and_over25": 0.14001, "2_and_under25": 0.09433, "2_and_btts": 0.12219, "2_and_under35": 0.16962, "2_and_over15": 0.1765, "1x_and_under35": 0.52455, "1x_and_over15": 0.59982, "x2_and_under35": 0.36306, "x2_and_over15": 0.36435}, "ht_1x2": {"1": 0.37573, "X": 0.41941, "2": 0.20486}, "ht_btts": {"yes": 0.21583, "no": 0.78417}, "ht_totals": {"over_0.5": 0.70651, "under_0.5": 0.29349, "over_1.5": 0.36589, "under_1.5": 0.63411, "over_2.5": 0.13276, "under_2.5": 0.86724}, "htft": {"1/1": 0.31299, "1/X": 0.04735, "1/2": 0.01539, "X/1": 0.17604, "X/X": 0.14865, "X/2": 0.09473, "2/1": 0.02657, "2/X": 0.04654, "2/2": 0.13175}, "top_scores": [{"score": "1-1", "prob": 0.12292}, {"score": "2-1", "prob": 0.09674}, {"score": "1-0", "prob": 0.09531}, {"score": "2-0", "prob": 0.08875}, {"score": "0-0", "prob": 0.07053}, {"score": "1-2", "prob": 0.06203}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.07053, 0.05784, 0.03649, 0.01326, 0.00361, 0.00079], [0.09531, 0.12292, 0.06203, 0.02254, 0.00614, 0.00134], [0.08875, 0.09674, 0.05272, 0.01916, 0.00522, 0.00114], [0.05029, 0.05482, 0.02988, 0.01086, 0.00296, 0.00064], [0.02137, 0.0233, 0.0127, 0.00461, 0.00126, 0.00027], [0.00727, 0.00792, 0.00432, 0.00157, 0.00043, 9e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.48699, "X": 0.28065, "2": 0.23236, "over_2.5": 0.44464, "btts_yes": 0.48848}, "base": {"1": 0.50728, "X": 0.25838, "2": 0.23434, "over_2.5": 0.52816, "btts_yes": 0.55163}, "high_pace": {"1": 0.52515, "X": 0.23957, "2": 0.23528, "over_2.5": 0.60418, "btts_yes": 0.60815}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_18_INT_AGF", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Inter Club d'Escaldes", "away_team": "AGF Aarhus", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 0.79, "market_away": 2.29, "final_home": 0.79, "final_away": 2.29, "total_goals": 3.08, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 11, "X": 19, "2": 71, "over_2.5": 60, "btts_yes": 50, "sum_1x2": 101}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.10631, "X": 0.1885, "2": 0.7052}, "double_chance": {"1X": 0.2948, "12": 0.8115, "X2": 0.89369}, "dnb": {"1": 0.131, "2": 0.869}, "btts": {"yes": 0.4975, "no": 0.5025}, "totals": {"over_0.5": 0.94739, "under_0.5": 0.05261, "over_1.5": 0.81913, "under_1.5": 0.18087, "over_2.5": 0.59448, "under_2.5": 0.40552, "over_3.5": 0.37067, "under_3.5": 0.62933, "over_4.5": 0.19833, "under_4.5": 0.80167, "over_5.5": 0.09217, "under_5.5": 0.90783}, "home_totals": {"over_0.5": 0.54616, "under_0.5": 0.45384, "over_1.5": 0.18762, "under_1.5": 0.81238, "over_2.5": 0.046, "under_2.5": 0.954, "over_3.5": 0.0087, "under_3.5": 0.9913}, "away_totals": {"over_0.5": 0.89873, "under_0.5": 0.10127, "over_1.5": 0.66682, "under_1.5": 0.33318, "over_2.5": 0.40129, "under_2.5": 0.59871, "over_3.5": 0.1986, "under_3.5": 0.8014}, "goal_range": {"0_1": 0.18087, "2_3": 0.44847, "4_5": 0.2785, "6_plus": 0.09217}, "win_to_nil": {"1": 0.04866, "2": 0.40123}, "odd_even": {"odd": 0.48564, "even": 0.51436}, "eu_handicap": {"home_m1": 0.03227, "draw_m1": 0.07404, "away_p1": 0.89369, "home_m2": 0.00707, "home_p1": 0.2948, "away_m1": 0.47795}, "asian_handicap_home": {"-2.5": 0.00707, "-2.0": 0.00725, "-1.5": 0.03227, "-1.0": 0.03485, "-0.5": 0.10631, "0.0": 0.131, "0.5": 0.2948, "1.0": 0.3815, "1.5": 0.52205, "2.0": 0.6623, "2.5": 0.73381}, "combos": {"1_and_over25": 0.06231, "1_and_under25": 0.044, "1_and_btts": 0.05765, "1_and_under35": 0.08062, "1_and_over15": 0.07665, "x_and_over25": 0.04608, "x_and_under25": 0.14241, "x_and_btts": 0.13588, "2_and_over25": 0.48609, "2_and_under25": 0.21911, "2_and_btts": 0.30396, "2_and_under35": 0.4063, "2_and_over15": 0.6066, "1x_and_under35": 0.22303, "1x_and_over15": 0.21253, "x2_and_under35": 0.54871, "x2_and_over15": 0.74248}, "ht_1x2": {"1": 0.11895, "X": 0.36509, "2": 0.51596}, "ht_btts": {"yes": 0.19975, "no": 0.80025}, "ht_totals": {"over_0.5": 0.74259, "under_0.5": 0.25741, "over_1.5": 0.41065, "under_1.5": 0.58935, "over_2.5": 0.16312, "under_2.5": 0.83688}, "htft": {"1/1": 0.0572, "1/X": 0.033, "1/2": 0.02874, "X/1": 0.04664, "X/X": 0.10916, "X/2": 0.20929, "2/1": 0.00769, "2/X": 0.03445, "2/2": 0.47382}, "top_scores": [{"score": "0-2", "prob": 0.12051}, {"score": "0-1", "prob": 0.0986}, {"score": "1-2", "prob": 0.0952}, {"score": "0-3", "prob": 0.09199}, {"score": "1-1", "prob": 0.0898}, {"score": "1-3", "prob": 0.07267}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.05261, 0.0986, 0.12051, 0.09199, 0.05266, 0.02412], [0.02966, 0.0898, 0.0952, 0.07267, 0.0416, 0.01905], [0.01434, 0.03284, 0.03761, 0.02871, 0.01643, 0.00753], [0.00378, 0.00865, 0.0099, 0.00756, 0.00433, 0.00198], [0.00075, 0.00171, 0.00196, 0.00149, 0.00085, 0.00039], [0.00012, 0.00027, 0.00031, 0.00024, 0.00014, 6e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.11091, "X": 0.21279, "2": 0.6763, "over_2.5": 0.50892, "btts_yes": 0.4417}, "base": {"1": 0.10631, "X": 0.1885, "2": 0.7052, "over_2.5": 0.59448, "btts_yes": 0.4975}, "high_pace": {"1": 0.10157, "X": 0.16817, "2": 0.73025, "over_2.5": 0.6697, "btts_yes": 0.54779}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_19_PFC_FC ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "PFC CSKA Sofia", "away_team": "FC Thun", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.87, "market_away": 0.95, "final_home": 1.87, "final_away": 0.95, "total_goals": 2.82, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 58, "X": 24, "2": 18, "over_2.5": 54, "btts_yes": 53, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.58107, "X": 0.23986, "2": 0.17908}, "double_chance": {"1X": 0.82092, "12": 0.76014, "X2": 0.41893}, "dnb": {"1": 0.76442, "2": 0.23558}, "btts": {"yes": 0.52721, "no": 0.47279}, "totals": {"over_0.5": 0.93192, "under_0.5": 0.06808, "over_1.5": 0.78078, "under_1.5": 0.21922, "over_2.5": 0.5353, "under_2.5": 0.4647, "over_3.5": 0.31251, "under_3.5": 0.68749, "over_4.5": 0.15545, "under_4.5": 0.84455, "over_5.5": 0.06686, "under_5.5": 0.93314}, "home_totals": {"over_0.5": 0.84588, "under_0.5": 0.15412, "over_1.5": 0.55766, "under_1.5": 0.44234, "over_2.5": 0.28818, "under_2.5": 0.71182, "over_3.5": 0.12021, "under_3.5": 0.87979}, "away_totals": {"over_0.5": 0.61326, "under_0.5": 0.38674, "over_1.5": 0.24585, "under_1.5": 0.75415, "over_2.5": 0.07134, "under_2.5": 0.92866, "over_3.5": 0.01607, "under_3.5": 0.98393}, "goal_range": {"0_1": 0.21922, "2_3": 0.46826, "4_5": 0.24565, "6_plus": 0.06686}, "win_to_nil": {"1": 0.31866, "2": 0.08605}, "odd_even": {"odd": 0.48128, "even": 0.51872}, "eu_handicap": {"home_m1": 0.345, "draw_m1": 0.23606, "away_p1": 0.41893, "home_m2": 0.16362, "home_p1": 0.82092, "away_m1": 0.06332}, "asian_handicap_home": {"-2.5": 0.16362, "-2.0": 0.19987, "-1.5": 0.345, "-1.0": 0.45161, "-0.5": 0.58107, "0.0": 0.76442, "0.5": 0.82092, "1.0": 0.92839, "1.5": 0.93668, "2.0": 0.98269, "2.5": 0.9835}, "combos": {"1_and_over25": 0.37386, "1_and_under25": 0.20721, "1_and_btts": 0.2624, "1_and_under35": 0.37118, "1_and_over15": 0.47807, "x_and_over25": 0.05742, "x_and_under25": 0.18244, "x_and_btts": 0.17178, "2_and_over25": 0.10402, "2_and_under25": 0.07505, "2_and_btts": 0.09303, "2_and_under35": 0.13387, "2_and_over15": 0.13092, "1x_and_under35": 0.55362, "1x_and_over15": 0.64986, "x2_and_under35": 0.31631, "x2_and_over15": 0.3027}, "ht_1x2": {"1": 0.4237, "X": 0.40789, "2": 0.16841}, "ht_btts": {"yes": 0.206, "no": 0.794}, "ht_totals": {"over_0.5": 0.7108, "under_0.5": 0.2892, "over_1.5": 0.37024, "under_1.5": 0.62976, "over_2.5": 0.13581, "under_2.5": 0.86419}, "htft": {"1/1": 0.36844, "1/X": 0.04327, "1/2": 0.012, "X/1": 0.19307, "X/X": 0.1396, "X/2": 0.07522, "2/1": 0.02754, "2/X": 0.04215, "2/2": 0.09872}, "top_scores": [{"score": "1-1", "prob": 0.11436}, {"score": "2-0", "prob": 0.10422}, {"score": "1-0", "prob": 0.10299}, {"score": "2-1", "prob": 0.09901}, {"score": "0-0", "prob": 0.06808}, {"score": "3-0", "prob": 0.06496}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.06808, 0.04815, 0.0269, 0.00852, 0.00202, 0.00038], [0.10299, 0.11436, 0.0503, 0.01593, 0.00378, 0.00072], [0.10422, 0.09901, 0.04703, 0.01489, 0.00354, 0.00067], [0.06496, 0.06171, 0.02931, 0.00928, 0.0022, 0.00042], [0.03037, 0.02885, 0.0137, 0.00434, 0.00103, 0.0002], [0.01136, 0.01079, 0.00513, 0.00162, 0.00039, 7e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.55651, "X": 0.26319, "2": 0.18029, "over_2.5": 0.45146, "btts_yes": 0.46647}, "base": {"1": 0.58107, "X": 0.23986, "2": 0.17908, "over_2.5": 0.5353, "btts_yes": 0.52721}, "high_pace": {"1": 0.60271, "X": 0.22015, "2": 0.17714, "over_2.5": 0.61134, "btts_yes": 0.58185}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_20_PAF_HEA", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Pafos FC", "away_team": "Hearts", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.32, "market_away": 1.52, "final_home": 1.32, "final_away": 1.52, "total_goals": 2.84, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 32, "X": 27, "2": 41, "over_2.5": 54, "btts_yes": 58, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Dengeli Eşleşme (Yüksek Varyans)", "KG Eğilimi: %58", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.32095, "X": 0.2681, "2": 0.41095}, "double_chance": {"1X": 0.58905, "12": 0.7319, "X2": 0.67905}, "dnb": {"1": 0.43852, "2": 0.56148}, "btts": {"yes": 0.58196, "no": 0.41804}, "totals": {"over_0.5": 0.9322, "under_0.5": 0.0678, "over_1.5": 0.78502, "under_1.5": 0.21498, "over_2.5": 0.54003, "under_2.5": 0.45997, "over_3.5": 0.31697, "under_3.5": 0.68303, "over_4.5": 0.15861, "under_4.5": 0.84139, "over_5.5": 0.06865, "under_5.5": 0.93135}, "home_totals": {"over_0.5": 0.73286, "under_0.5": 0.26714, "over_1.5": 0.38025, "under_1.5": 0.61975, "over_2.5": 0.14752, "under_2.5": 0.85248, "over_3.5": 0.04512, "under_3.5": 0.95488}, "away_totals": {"over_0.5": 0.78129, "under_0.5": 0.21871, "over_1.5": 0.44885, "under_1.5": 0.55115, "over_2.5": 0.19619, "under_2.5": 0.80381, "over_3.5": 0.06818, "under_3.5": 0.93182}, "goal_range": {"0_1": 0.21498, "2_3": 0.46805, "4_5": 0.24832, "6_plus": 0.06865}, "win_to_nil": {"1": 0.15091, "2": 0.19933}, "odd_even": {"odd": 0.47954, "even": 0.52046}, "eu_handicap": {"home_m1": 0.14518, "draw_m1": 0.17577, "away_p1": 0.67905, "home_m2": 0.05045, "home_p1": 0.58905, "away_m1": 0.20712}, "asian_handicap_home": {"-2.5": 0.05045, "-2.0": 0.05573, "-1.5": 0.14518, "-1.0": 0.17614, "-0.5": 0.32095, "0.0": 0.43852, "0.5": 0.58905, "1.0": 0.73986, "1.5": 0.79288, "2.0": 0.90677, "2.5": 0.91848}, "combos": {"1_and_over25": 0.20231, "1_and_under25": 0.11864, "1_and_btts": 0.17004, "1_and_under35": 0.21841, "1_and_over15": 0.25321, "x_and_over25": 0.07369, "x_and_under25": 0.19441, "x_and_btts": 0.2003, "2_and_over25": 0.26403, "2_and_under25": 0.14692, "2_and_btts": 0.21162, "2_and_under35": 0.27021, "2_and_over15": 0.33152, "1x_and_under35": 0.41282, "1x_and_over15": 0.4535, "x2_and_under35": 0.46462, "x2_and_over15": 0.53181}, "ht_1x2": {"1": 0.26109, "X": 0.42193, "2": 0.31699}, "ht_btts": {"yes": 0.23094, "no": 0.76906}, "ht_totals": {"over_0.5": 0.71235, "under_0.5": 0.28765, "over_1.5": 0.37442, "under_1.5": 0.62558, "over_2.5": 0.13785, "under_2.5": 0.86215}, "htft": {"1/1": 0.18619, "1/X": 0.05034, "1/2": 0.02456, "X/1": 0.12211, "X/X": 0.15091, "X/2": 0.1489, "2/1": 0.02063, "2/X": 0.05061, "2/2": 0.24575}, "top_scores": [{"score": "1-1", "prob": 0.1266}, {"score": "1-2", "prob": 0.08909}, {"score": "0-1", "prob": 0.07943}, {"score": "2-1", "prob": 0.07737}, {"score": "0-0", "prob": 0.0678}, {"score": "1-0", "prob": 0.06774}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.0678, 0.07943, 0.06749, 0.0342, 0.01299, 0.00395], [0.06774, 0.1266, 0.08909, 0.04514, 0.01715, 0.00521], [0.0509, 0.07737, 0.0588, 0.02979, 0.01132, 0.00344], [0.0224, 0.03404, 0.02587, 0.01311, 0.00498, 0.00151], [0.00739, 0.01123, 0.00854, 0.00433, 0.00164, 0.0005], [0.00195, 0.00297, 0.00225, 0.00114, 0.00043, 0.00013]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.31349, "X": 0.28924, "2": 0.39727, "over_2.5": 0.45598, "btts_yes": 0.5169}, "base": {"1": 0.32095, "X": 0.2681, "2": 0.41095, "over_2.5": 0.54003, "btts_yes": 0.58196}, "high_pace": {"1": 0.32697, "X": 0.25028, "2": 0.42275, "over_2.5": 0.61607, "btts_yes": 0.63967}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_21_PAN_BRI", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Panathinaikos FC", "away_team": "Brighton and Hove Albion", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.06, "market_away": 1.73, "final_home": 1.06, "final_away": 1.73, "total_goals": 2.79, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 22, "X": 26, "2": 52, "over_2.5": 53, "btts_yes": 55, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["2.5Ü Sıkışık Bant (%53)", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.22281, "X": 0.25553, "2": 0.52166}, "double_chance": {"1X": 0.47834, "12": 0.74447, "X2": 0.77719}, "dnb": {"1": 0.29929, "2": 0.70071}, "btts": {"yes": 0.54669, "no": 0.45331}, "totals": {"over_0.5": 0.92957, "under_0.5": 0.07043, "over_1.5": 0.77622, "under_1.5": 0.22378, "over_2.5": 0.52816, "under_2.5": 0.47184, "over_3.5": 0.30584, "under_3.5": 0.69416, "over_4.5": 0.15077, "under_4.5": 0.84923, "over_5.5": 0.06424, "under_5.5": 0.93576}, "home_totals": {"over_0.5": 0.65354, "under_0.5": 0.34646, "over_1.5": 0.2863, "under_1.5": 0.7137, "over_2.5": 0.09166, "under_2.5": 0.90834, "over_3.5": 0.02289, "under_3.5": 0.97711}, "away_totals": {"over_0.5": 0.82272, "under_0.5": 0.17728, "over_1.5": 0.51601, "under_1.5": 0.48399, "over_2.5": 0.25071, "under_2.5": 0.74929, "over_3.5": 0.09773, "under_3.5": 0.90227}, "goal_range": {"0_1": 0.22378, "2_3": 0.47039, "4_5": 0.2416, "6_plus": 0.06424}, "win_to_nil": {"1": 0.10685, "2": 0.27602}, "odd_even": {"odd": 0.48009, "even": 0.51991}, "eu_handicap": {"home_m1": 0.08571, "draw_m1": 0.1371, "away_p1": 0.77719, "home_m2": 0.02464, "home_p1": 0.47834, "away_m1": 0.29221}, "asian_handicap_home": {"-2.5": 0.02464, "-2.0": 0.02624, "-1.5": 0.08571, "-1.0": 0.09933, "-0.5": 0.22281, "0.0": 0.29929, "0.5": 0.47834, "1.0": 0.62078, "1.5": 0.70779, "2.0": 0.84531, "2.5": 0.87047}, "combos": {"1_and_over25": 0.13221, "1_and_under25": 0.0906, "1_and_btts": 0.11596, "1_and_under35": 0.16249, "1_and_over15": 0.16671, "x_and_over25": 0.06346, "x_and_under25": 0.19208, "x_and_btts": 0.1851, "2_and_over25": 0.33249, "2_and_under25": 0.18916, "2_and_btts": 0.24563, "2_and_under35": 0.33959, "2_and_over15": 0.42441, "1x_and_under35": 0.35457, "1x_and_over15": 0.35182, "x2_and_under35": 0.53167, "x2_and_over15": 0.60951}, "ht_1x2": {"1": 0.19729, "X": 0.41791, "2": 0.3848}, "ht_btts": {"yes": 0.21366, "no": 0.78634}, "ht_totals": {"over_0.5": 0.7066, "under_0.5": 0.2934, "over_1.5": 0.3658, "under_1.5": 0.6342, "over_2.5": 0.13276, "under_2.5": 0.86724}, "htft": {"1/1": 0.12474, "1/X": 0.04576, "1/2": 0.02679, "X/1": 0.0908, "X/X": 0.14743, "X/2": 0.17968, "2/1": 0.01468, "2/X": 0.04664, "2/2": 0.32348}, "top_scores": [{"score": "1-1", "prob": 0.12165}, {"score": "1-2", "prob": 0.09743}, {"score": "0-1", "prob": 0.09725}, {"score": "0-2", "prob": 0.09191}, {"score": "0-0", "prob": 0.07043}, {"score": "2-1", "prob": 0.0597}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.07043, 0.09725, 0.09191, 0.053, 0.02292, 0.00793], [0.0561, 0.12165, 0.09743, 0.05618, 0.0243, 0.00841], [0.03451, 0.0597, 0.05164, 0.02978, 0.01288, 0.00446], [0.01219, 0.02109, 0.01825, 0.01052, 0.00455, 0.00157], [0.00323, 0.00559, 0.00483, 0.00279, 0.00121, 0.00042], [0.00068, 0.00118, 0.00103, 0.00059, 0.00026, 9e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.22152, "X": 0.27801, "2": 0.50046, "over_2.5": 0.44464, "btts_yes": 0.48396}, "base": {"1": 0.22281, "X": 0.25553, "2": 0.52166, "over_2.5": 0.52816, "btts_yes": 0.54669}, "high_pace": {"1": 0.22311, "X": 0.23655, "2": 0.54034, "over_2.5": 0.60418, "btts_yes": 0.60291}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_22_RED_TRA", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Red Star Belgrade", "away_team": "Trabzonspor", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.65, "market_away": 1.16, "final_home": 1.65, "final_away": 1.16, "total_goals": 2.81, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 48, "X": 26, "2": 26, "over_2.5": 53, "btts_yes": 56, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["2.5Ü Sıkışık Bant (%53)", "KG Eğilimi: %56", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.47874, "X": 0.26226, "2": 0.259}, "double_chance": {"1X": 0.741, "12": 0.73774, "X2": 0.52126}, "dnb": {"1": 0.64892, "2": 0.35108}, "btts": {"yes": 0.56389, "no": 0.43611}, "totals": {"over_0.5": 0.93058, "under_0.5": 0.06942, "over_1.5": 0.77984, "under_1.5": 0.22016, "over_2.5": 0.53293, "under_2.5": 0.46707, "over_3.5": 0.31029, "under_3.5": 0.68971, "over_4.5": 0.15388, "under_4.5": 0.84612, "over_5.5": 0.06598, "under_5.5": 0.93402}, "home_totals": {"over_0.5": 0.80795, "under_0.5": 0.19205, "over_1.5": 0.49107, "under_1.5": 0.50893, "over_2.5": 0.22964, "under_2.5": 0.77036, "over_3.5": 0.08585, "under_3.5": 0.91415}, "away_totals": {"over_0.5": 0.68651, "under_0.5": 0.31349, "over_1.5": 0.32287, "under_1.5": 0.67713, "over_2.5": 0.11196, "under_2.5": 0.88804, "over_3.5": 0.0304, "under_3.5": 0.9696}, "goal_range": {"0_1": 0.22016, "2_3": 0.46955, "4_5": 0.2443, "6_plus": 0.06598}, "win_to_nil": {"1": 0.24406, "2": 0.12263}, "odd_even": {"odd": 0.47975, "even": 0.52025}, "eu_handicap": {"home_m1": 0.2579, "draw_m1": 0.22084, "away_p1": 0.52126, "home_m2": 0.10941, "home_p1": 0.741, "away_m1": 0.10648}, "asian_handicap_home": {"-2.5": 0.10941, "-2.0": 0.12849, "-1.5": 0.2579, "-1.0": 0.33099, "-0.5": 0.47874, "0.0": 0.64892, "0.5": 0.741, "1.0": 0.87435, "1.5": 0.89352, "2.0": 0.96428, "2.5": 0.9669}, "combos": {"1_and_over25": 0.30667, "1_and_under25": 0.17207, "1_and_btts": 0.23468, "1_and_under35": 0.31222, "1_and_over15": 0.38862, "x_and_over25": 0.06838, "x_and_under25": 0.19387, "x_and_btts": 0.19283, "2_and_over25": 0.15788, "2_and_under25": 0.10113, "2_and_btts": 0.13638, "2_and_under35": 0.18362, "2_and_over15": 0.19839, "1x_and_under35": 0.50609, "1x_and_over15": 0.58145, "x2_and_under35": 0.3775, "x2_and_over15": 0.39122}, "ht_1x2": {"1": 0.35836, "X": 0.42041, "2": 0.22123}, "ht_btts": {"yes": 0.22188, "no": 0.77812}, "ht_totals": {"over_0.5": 0.70886, "under_0.5": 0.29114, "over_1.5": 0.3693, "under_1.5": 0.6307, "over_2.5": 0.13479, "under_2.5": 0.86521}, "htft": {"1/1": 0.29267, "1/X": 0.04868, "1/2": 0.01701, "X/1": 0.16815, "X/X": 0.14954, "X/2": 0.10271, "2/1": 0.02625, "2/X": 0.04802, "2/2": 0.14696}, "top_scores": [{"score": "1-1", "prob": 0.12445}, {"score": "2-1", "prob": 0.09507}, {"score": "1-0", "prob": 0.09012}, {"score": "2-0", "prob": 0.08195}, {"score": "0-0", "prob": 0.06942}, {"score": "1-2", "prob": 0.06683}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.06942, 0.06062, 0.04051, 0.01566, 0.00454, 0.00105], [0.09012, 0.12445, 0.06683, 0.02584, 0.00749, 0.00174], [0.08195, 0.09507, 0.05514, 0.02132, 0.00618, 0.00143], [0.04507, 0.05229, 0.03033, 0.01173, 0.0034, 0.00079], [0.01859, 0.02157, 0.01251, 0.00484, 0.0014, 0.00033], [0.00614, 0.00712, 0.00413, 0.0016, 0.00046, 0.00011]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.46037, "X": 0.28408, "2": 0.25555, "over_2.5": 0.44919, "btts_yes": 0.49994}, "base": {"1": 0.47874, "X": 0.26226, "2": 0.259, "over_2.5": 0.53293, "btts_yes": 0.56389}, "high_pace": {"1": 0.49487, "X": 0.24384, "2": 0.2613, "over_2.5": 0.60897, "btts_yes": 0.62092}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_23_SC _KF ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "SC Braga", "away_team": "KF Egnatia", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 2.72, "market_away": 0.75, "final_home": 2.72, "final_away": 0.75, "total_goals": 3.47, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 78, "X": 15, "2": 7, "over_2.5": 67, "btts_yes": 50, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Net Favori: SC Braga (%78)", "Yüksek Gol Beklentisi: 2.5Ü %67", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.7821, "X": 0.1455, "2": 0.0724}, "double_chance": {"1X": 0.9276, "12": 0.8545, "X2": 0.2179}, "dnb": {"1": 0.91527, "2": 0.08473}, "btts": {"yes": 0.49795, "no": 0.50205}, "totals": {"over_0.5": 0.9638, "under_0.5": 0.0362, "over_1.5": 0.86597, "under_1.5": 0.13403, "over_2.5": 0.67353, "under_2.5": 0.32647, "over_3.5": 0.45681, "under_3.5": 0.54319, "over_4.5": 0.26881, "under_4.5": 0.73119, "over_5.5": 0.13834, "under_5.5": 0.86166}, "home_totals": {"over_0.5": 0.93412, "under_0.5": 0.06588, "over_1.5": 0.75491, "under_1.5": 0.24509, "over_2.5": 0.5112, "under_2.5": 0.4888, "over_3.5": 0.29023, "under_3.5": 0.70977}, "away_totals": {"over_0.5": 0.52763, "under_0.5": 0.47237, "over_1.5": 0.17336, "under_1.5": 0.82664, "over_2.5": 0.04051, "under_2.5": 0.95949, "over_3.5": 0.00729, "under_3.5": 0.99271}, "goal_range": {"0_1": 0.13403, "2_3": 0.40916, "4_5": 0.31847, "6_plus": 0.13834}, "win_to_nil": {"1": 0.43617, "2": 0.02968}, "odd_even": {"odd": 0.48935, "even": 0.51065}, "eu_handicap": {"home_m1": 0.58129, "draw_m1": 0.2008, "away_p1": 0.2179, "home_m2": 0.36496, "home_p1": 0.9276, "away_m1": 0.02071}, "asian_handicap_home": {"-2.5": 0.36496, "-2.0": 0.46571, "-1.5": 0.58129, "-1.0": 0.72735, "-0.5": 0.7821, "0.0": 0.91527, "0.5": 0.9276, "1.0": 0.97816, "1.5": 0.97929, "2.0": 0.99566, "2.5": 0.99573}, "combos": {"1_and_over25": 0.5874, "1_and_under25": 0.19469, "1_and_btts": 0.34593, "1_and_under35": 0.38541, "1_and_over15": 0.70253, "x_and_over25": 0.04073, "x_and_under25": 0.10477, "x_and_btts": 0.1093, "2_and_over25": 0.04539, "2_and_under25": 0.02701, "2_and_btts": 0.04272, "2_and_under35": 0.05301, "2_and_over15": 0.05414, "1x_and_under35": 0.49018, "1x_and_over15": 0.81183, "x2_and_under35": 0.15778, "x2_and_over15": 0.16344}, "ht_1x2": {"1": 0.58539, "X": 0.31975, "2": 0.09486}, "ht_btts": {"yes": 0.20915, "no": 0.79085}, "ht_totals": {"over_0.5": 0.78324, "under_0.5": 0.21676, "over_1.5": 0.46945, "under_1.5": 0.53055, "over_2.5": 0.20671, "under_2.5": 0.79329}, "htft": {"1/1": 0.55144, "1/X": 0.02811, "1/2": 0.00584, "X/1": 0.20632, "X/X": 0.08153, "X/2": 0.0319, "2/1": 0.02969, "2/X": 0.02661, "2/2": 0.03855}, "top_scores": [{"score": "2-0", "prob": 0.11512}, {"score": "3-0", "prob": 0.10438}, {"score": "2-1", "prob": 0.08634}, {"score": "1-0", "prob": 0.07957}, {"score": "3-1", "prob": 0.07828}, {"score": "4-0", "prob": 0.07098}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.0362, 0.01826, 0.00875, 0.00219, 0.00041, 6e-05], [0.07957, 0.06857, 0.02381, 0.00595, 0.00112, 0.00017], [0.11512, 0.08634, 0.03238, 0.00809, 0.00152, 0.00023], [0.10438, 0.07828, 0.02936, 0.00734, 0.00138, 0.00021], [0.07098, 0.05323, 0.01996, 0.00499, 0.00094, 0.00014], [0.03861, 0.02896, 0.01086, 0.00271, 0.00051, 8e-05]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.75322, "X": 0.16883, "2": 0.07795, "over_2.5": 0.58869, "btts_yes": 0.445}, "base": {"1": 0.7821, "X": 0.1455, "2": 0.0724, "over_2.5": 0.67353, "btts_yes": 0.49795}, "high_pace": {"1": 0.8066, "X": 0.12631, "2": 0.06709, "over_2.5": 0.74469, "btts_yes": 0.54547}}, "mc_check": null, "mc_runs": null}}, {"match_id": "UECL_24_UNI_FC ", "competition": "UECL", "competition_name": "UEFA Conference League", "kickoff_trt": "2026-12-17 23:00", "kickoff_time_trt": "23:00", "home_team": "Universitatea Craiova", "away_team": "FC Copenhagen", "status": "OK_FALLBACK", "confidence": "LOW_MARKET_ONLY", "sources_used": ["console_summary_2026-12-17", "derived_dixon_coles_rho_-0.08"], "clubelo": {"home": null, "away": null}, "context": {"home_motivation": "NEUTRAL", "away_motivation": "NEUTRAL", "home_style": "BALANCED", "away_style": "BALANCED", "home_missing_impact": 0.0, "away_missing_impact": 0.0, "notes": "", "source": "console_snapshot"}, "lambdas": {"pure_home": null, "pure_away": null, "market_home": 1.48, "market_away": 1.27, "final_home": 1.48, "final_away": 1.27, "total_goals": 2.75, "corners_exp": null, "cards_exp": null}, "console_exact": {"1": 41, "X": 27, "2": 32, "over_2.5": 52, "btts_yes": 56, "sum_1x2": 100}, "market_odds": null, "edges_1x2": null, "best_value_1x2": null, "highlights": ["Dengeli Eşleşme (Yüksek Varyans)", "2.5Ü Sıkışık Bant (%52)", "KG Eğilimi: %56", "ClubElo Eksik (Market Only)"], "markets": {"1x2": {"1": 0.41138, "X": 0.27306, "2": 0.31555}, "double_chance": {"1X": 0.68445, "12": 0.72694, "X2": 0.58862}, "dnb": {"1": 0.56591, "2": 0.43409}, "btts": {"yes": 0.56507, "no": 0.43493}, "totals": {"over_0.5": 0.92646, "under_0.5": 0.07354, "over_1.5": 0.76988, "under_1.5": 0.23012, "over_2.5": 0.51854, "under_2.5": 0.48146, "over_3.5": 0.29696, "under_3.5": 0.70304, "over_4.5": 0.14462, "under_4.5": 0.85538, "over_5.5": 0.06083, "under_5.5": 0.93917}, "home_totals": {"over_0.5": 0.77236, "under_0.5": 0.22764, "over_1.5": 0.43546, "under_1.5": 0.56454, "over_2.5": 0.18615, "under_2.5": 0.81385, "over_3.5": 0.06316, "under_3.5": 0.93684}, "away_totals": {"over_0.5": 0.71917, "under_0.5": 0.28083, "over_1.5": 0.36251, "under_1.5": 0.63749, "over_2.5": 0.13604, "under_2.5": 0.86396, "over_3.5": 0.04016, "under_3.5": 0.95984}, "goal_range": {"0_1": 0.23012, "2_3": 0.47292, "4_5": 0.23612, "6_plus": 0.06083}, "win_to_nil": {"1": 0.20729, "2": 0.1541}, "odd_even": {"odd": 0.47873, "even": 0.52127}, "eu_handicap": {"home_m1": 0.20481, "draw_m1": 0.20657, "away_p1": 0.58862, "home_m2": 0.07923, "home_p1": 0.68445, "away_m1": 0.13966}, "asian_handicap_home": {"-2.5": 0.07923, "-2.0": 0.09061, "-1.5": 0.20481, "-1.0": 0.25814, "-0.5": 0.41138, "0.0": 0.56591, "0.5": 0.68445, "1.0": 0.83054, "1.5": 0.86034, "2.0": 0.94801, "2.5": 0.95282}, "combos": {"1_and_over25": 0.25637, "1_and_under25": 0.15501, "1_and_btts": 0.20409, "1_and_under35": 0.27847, "1_and_over15": 0.32638, "x_and_over25": 0.06975, "x_and_under25": 0.20331, "x_and_btts": 0.19952, "2_and_over25": 0.19242, "2_and_under25": 0.12313, "2_and_btts": 0.16146, "2_and_under35": 0.22126, "2_and_over15": 0.24398, "1x_and_under35": 0.48178, "1x_and_over15": 0.52591, "x2_and_under35": 0.42457, "x2_and_over15": 0.4435}, "ht_1x2": {"1": 0.3151, "X": 0.42916, "2": 0.25574}, "ht_btts": {"yes": 0.2205, "no": 0.7795}, "ht_totals": {"over_0.5": 0.70106, "under_0.5": 0.29894, "over_1.5": 0.35972, "under_1.5": 0.64028, "over_2.5": 0.12874, "under_2.5": 0.87126}, "htft": {"1/1": 0.24537, "1/X": 0.05011, "1/2": 0.01961, "X/1": 0.15082, "X/X": 0.15648, "X/2": 0.12186, "2/1": 0.02367, "2/X": 0.04982, "2/2": 0.18226}, "top_scores": [{"score": "1-1", "prob": 0.12977}, {"score": "2-1", "prob": 0.08892}, {"score": "1-0", "prob": 0.085}, {"score": "1-2", "prob": 0.0763}, {"score": "0-0", "prob": 0.07354}, {"score": "0-1", "prob": 0.07158}], "corners": {}, "cards": {}}, "score_matrix_6x6": [[0.07354, 0.07158, 0.05155, 0.02182, 0.00693, 0.00176], [0.085, 0.12977, 0.0763, 0.0323, 0.01026, 0.0026], [0.07001, 0.08892, 0.05646, 0.0239, 0.00759, 0.00193], [0.03454, 0.04387, 0.02785, 0.01179, 0.00374, 0.00095], [0.01278, 0.01623, 0.01031, 0.00436, 0.00139, 0.00035], [0.00378, 0.0048, 0.00305, 0.00129, 0.00041, 0.0001]], "market_count": 106, "sensitivity": {"pace_sensitivity": {"low_pace": {"1": 0.39734, "X": 0.29451, "2": 0.30815, "over_2.5": 0.43551, "btts_yes": 0.50033}, "base": {"1": 0.41138, "X": 0.27306, "2": 0.31555, "over_2.5": 0.51854, "btts_yes": 0.56507}, "high_pace": {"1": 0.42352, "X": 0.25498, "2": 0.3215, "over_2.5": 0.59449, "btts_yes": 0.6229}}, "mc_check": null, "mc_runs": null}}]}</script>
+<script>
+const STATE = {
+  data: null,
+  league: 'ALL',
+  selectedId: null,
+  tab: 'main',
+  view: 'board',
+  sim: { hAtk: 0, aAtk: 0, rho: -0.08 },
+};
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = p => (typeof p === 'number' && !Number.isNaN(p)) ? '%' + (p * 100).toFixed(1) : '-';
+const pct0 = p => (typeof p === 'number' && !Number.isNaN(p)) ? '%' + Math.round(p * 100) : '-';
+const fair = p => (typeof p === 'number' && p > 0.001) ? (1 / p).toFixed(2) : '-';
+const num = (n, d=2) => (typeof n === 'number' && !Number.isNaN(n)) ? n.toFixed(d) : '-';
+
+const COMBO_LABELS = {
+  '1_and_over25':'MS 1 & 2.5 Üst', '1_and_under25':'MS 1 & 2.5 Alt', '1_and_btts':'MS 1 & KG Var',
+  '1_and_under35':'MS 1 & 3.5 Alt', '1_and_over15':'MS 1 & 1.5 Üst',
+  'x_and_over25':'MS X & 2.5 Üst', 'x_and_under25':'MS X & 2.5 Alt', 'x_and_btts':'MS X & KG Var',
+  '2_and_over25':'MS 2 & 2.5 Üst', '2_and_under25':'MS 2 & 2.5 Alt', '2_and_btts':'MS 2 & KG Var',
+  '2_and_under35':'MS 2 & 3.5 Alt', '2_and_over15':'MS 2 & 1.5 Üst',
+  '1x_and_under35':'1X & 3.5 Alt', '1x_and_over15':'1X & 1.5 Üst',
+  'x2_and_under35':'X2 & 3.5 Alt', 'x2_and_over15':'X2 & 1.5 Üst',
+};
+const EU_LABELS = {
+  home_m1:'Ev -1 (≥2 fark)', draw_m1:'Beraberlik (-1 / tek fark)', away_p1:'Dep +1 (X2)',
+  home_m2:'Ev -2 (≥3 fark)', home_p1:'Ev +1 (1X)', away_m1:'Dep -1 (≥2 fark dep)'
+};
+
+function poissonPMF(k, lam) {
+  lam = Math.max(lam, 1e-6);
+  let res = Math.exp(-lam);
+  for (let i = 1; i <= k; i++) res *= lam / i;
+  return res;
+}
+function dcMatrixJS(lh, la, rho, maxG = 11) {
+  const ph = Array.from({length: maxG}, (_, i) => poissonPMF(i, lh));
+  const pa = Array.from({length: maxG}, (_, j) => poissonPMF(j, la));
+  const m = Array.from({length: maxG}, (_, i) => pa.map(pj => ph[i] * pj));
+  m[0][0] *= Math.max(0, 1 - lh * la * rho);
+  m[0][1] *= Math.max(0, 1 + lh * rho);
+  m[1][0] *= Math.max(0, 1 + la * rho);
+  m[1][1] *= Math.max(0, 1 - rho);
+  let sum = 0;
+  for (let i = 0; i < maxG; i++) for (let j = 0; j < maxG; j++) { if (m[i][j] < 0) m[i][j] = 0; sum += m[i][j]; }
+  for (let i = 0; i < maxG; i++) for (let j = 0; j < maxG; j++) m[i][j] /= sum;
+  return m;
+}
+function summarizeMatrix(m) {
+  let p1 = 0, px = 0, p2 = 0, o25 = 0, o15 = 0, o35 = 0, btts = 0;
+  const maxG = m.length;
+  const scores = [];
+  for (let i = 0; i < maxG; i++) {
+    for (let j = 0; j < maxG; j++) {
+      const p = m[i][j];
+      if (i > j) p1 += p; else if (i === j) px += p; else p2 += p;
+      if (i + j > 1.5) o15 += p;
+      if (i + j > 2.5) o25 += p;
+      if (i + j > 3.5) o35 += p;
+      if (i >= 1 && j >= 1) btts += p;
+      if (i <= 6 && j <= 6) scores.push({score: `${i}-${j}`, prob: p});
+    }
+  }
+  scores.sort((a, b) => b.prob - a.prob);
+  return {p1, px, p2, o15, o25, o35, btts, top: scores.slice(0, 5)};
+}
+
+function confBadge(c) {
+  if (c === 'HIGH') return '<span class="badge b-high">HIGH</span>';
+  if (c === 'MEDIUM') return '<span class="badge b-med">MEDIUM</span>';
+  return `<span class="badge b-low">${esc(c || 'LOW')}</span>`;
+}
+function matchXg(p) {
+  return [p.lambdas?.final_home ?? 0, p.lambdas?.final_away ?? 0];
+}
+function formatTrt(iso) {
+  if (!iso) return '-';
+  try {
+    return new Date(iso).toLocaleString('tr-TR', {timeZone:'Europe/Istanbul', day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit'}) + ' TRT';
+  } catch { return iso; }
+}
+
+function ingestData(json, label, isLive) {
+  if (!json || !Array.isArray(json.predictions)) {
+    setBanner('Geçersiz JSON formatı: <code>predictions</code> dizisi bulunamadı.', false);
+    return;
+  }
+  STATE.data = json;
+  const preds = json.predictions;
+  const leaguesCount = {};
+  let sumXg = 0, minXg = 99, maxXg = 0;
+  preds.forEach(p => {
+    leaguesCount[p.competition] = (leaguesCount[p.competition] || 0) + 1;
+    const [h, a] = matchXg(p);
+    const t = h + a;
+    sumXg += t; if (t < minXg) minXg = t; if (t > maxXg) maxXg = t;
+  });
+
+  document.getElementById('statusDot').className = 'dot' + (isLive ? ' live' : '');
+  document.getElementById('metaDate').textContent = `${json.date_trt || '-'} · ${preds.length} Maç · ${label}`;
+  document.getElementById('kMatches').textContent = json.match_count ?? preds.length;
+  document.getElementById('kLeagues').textContent = Object.entries(leaguesCount).sort().map(([k,v])=>`${k}:${v}`).join(' · ');
+  const mkCount = preds[0]?.market_count ?? 0;
+  document.getElementById('kMarkets').textContent = mkCount;
+  document.getElementById('kMarketsSub').textContent = mkCount < 128 ? 'Korner/Kart için JSON yükle' : 'Tam set (Korner+Kart dahil)';
+  document.getElementById('kAvgXg').textContent = preds.length ? (sumXg / preds.length).toFixed(2) : '-';
+  document.getElementById('kXgRange').textContent = preds.length ? `Min ${minXg.toFixed(2)} — Maks ${maxXg.toFixed(2)}` : '-';
+
+  const eloCnt = json.clubelo_teams_loaded ?? 0;
+  const kElo = document.getElementById('kElo');
+  kElo.textContent = eloCnt;
+  kElo.className = 'val ' + (eloCnt > 0 ? 'ok' : 'bad');
+  document.getElementById('kEloSub').textContent = eloCnt > 0 ? 'Elo devrede' : '24/24 maç Elo eksik';
+
+  const hasOdds = preds.some(p => p.edges_1x2);
+  const valCnt = preds.filter(p => p.best_value_1x2 && p.best_value_1x2.ev_pct > 0).length;
+  const kVal = document.getElementById('kValue');
+  kVal.textContent = hasOdds ? valCnt : '—';
+  kVal.className = 'val ' + (hasOdds ? (valCnt > 0 ? 'ok' : 'warn') : 'warn');
+  document.getElementById('kValueSub').textContent = hasOdds ? '1X2 pozitif EV sayısı' : 'JSON yüklenince açılır';
+
+  document.getElementById('kSource').textContent = isLive ? 'Canlı JSON' : 'Gömülü Konsol Özeti';
+  document.getElementById('kUpdated').textContent = formatTrt(json.generated_at_utc);
+
+  if (!isLive) {
+    setBanner('<span><b>Aktif Mod: Gömülü 17.12.2026 Konsol Özeti</b> — Tüm 24 maç hazır ve tıklanabilir. Alt pazarlar konsol <code>xG</code> değerlerinden Dixon-Coles (<code>ρ=-0.08</code>, konsol tam sayılarına maks. ±0.6 pp sapma) ile türetildi; <b>ClubElo: 0</b> ve <b>ENG2 CSV yok</b> olduğu için tamamı <code>LOW_MARKET_ONLY</code>. Korner/Kart/Piyasa Oranı/EV için sağ üstten <code>predictions_today.json</code> seçebilirsin.</span>', false);
+  } else if (eloCnt === 0) {
+    setBanner('<span><b>Canlı JSON yüklendi</b>, ancak <code>clubelo_teams_loaded: 0</code> — tahminler ağırlıklı piyasa oranından türetilen <code>LOW_MARKET_ONLY</code> modunda.</span>', false);
+  } else {
+    setBanner(`<span><b>Canlı JSON aktif:</b> ${preds.length} maç, ${eloCnt} ClubElo takımı yüklü.</span>`, true);
+  }
+
+  renderLeaguePills();
+  const visible = filteredMatches();
+  if (!STATE.selectedId || !preds.some(p => p.match_id === STATE.selectedId)) {
+    const ajax = visible.find(p => /ajax/i.test(p.home_team));
+    STATE.selectedId = (ajax || visible[0] || preds[0])?.match_id ?? null;
+  }
+  renderList();
+  renderDetail();
+  renderFullTable();
+}
+
+function setBanner(html, ok) {
+  const el = document.getElementById('banner');
+  el.innerHTML = html;
+  el.className = 'banner' + (ok ? ' ok' : '');
+}
+
+function renderLeaguePills() {
+  const preds = STATE.data?.predictions || [];
+  const counts = {};
+  preds.forEach(p => { counts[p.competition] = (counts[p.competition] || 0) + 1; });
+  const leagues = ['ALL', ...Object.keys(counts).sort()];
+  const box = document.getElementById('leaguePills');
+  box.innerHTML = leagues.map(lg => {
+    const cnt = lg === 'ALL' ? preds.length : counts[lg];
+    const lbl = lg === 'ALL' ? `Tümü (${cnt})` : `${lg} (${cnt})`;
+    return `<button class="pill ${STATE.league === lg ? 'active' : ''}" data-lg="${esc(lg)}">${esc(lbl)}</button>`;
+  }).join('');
+  box.querySelectorAll('.pill').forEach(btn => {
+    btn.onclick = () => {
+      STATE.league = btn.dataset.lg;
+      renderLeaguePills();
+      renderList();
+      renderFullTable();
+    };
+  });
+}
+
+function filteredMatches() {
+  const preds = [...(STATE.data?.predictions || [])];
+  const q = document.getElementById('qSearch').value.trim().toLowerCase();
+  const conf = document.getElementById('qConf').value;
+  const sortBy = document.getElementById('qSort').value;
+
+  const list = preds.filter(p => {
+    if (STATE.league !== 'ALL' && p.competition !== STATE.league) return false;
+    const [xh, xa] = matchXg(p);
+    const fav = Math.max(p.markets['1x2']['1'], p.markets['1x2']['2']);
+    if (conf === 'VALUE' && !(p.best_value_1x2 && p.best_value_1x2.ev_pct > 0)) return false;
+    if (conf === 'FAV75' && fav < 0.745) return false;
+    if (conf === 'BALANCED' && Math.abs(xh - xa) > 0.305) return false;
+    if (['HIGH','MEDIUM','LOW_MARKET_ONLY'].includes(conf) && p.confidence !== conf) return false;
+    if (q) {
+      const hay = `${p.home_team} ${p.away_team} ${p.competition} ${p.competition_name}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  list.sort((a, b) => {
+    if (sortBy === 'xg') return (b.lambdas.total_goals ?? 0) - (a.lambdas.total_goals ?? 0);
+    if (sortBy === 'fav') {
+      const fa = Math.max(a.markets['1x2']['1'], a.markets['1x2']['2']);
+      const fb = Math.max(b.markets['1x2']['1'], b.markets['1x2']['2']);
+      return fb - fa;
+    }
+    if (sortBy === 'o25') return (b.markets.totals['over_2.5'] ?? 0) - (a.markets.totals['over_2.5'] ?? 0);
+    if (sortBy === 'btts') return (b.markets.btts.yes ?? 0) - (a.markets.btts.yes ?? 0);
+    if (sortBy === 'ev') return (b.best_value_1x2?.ev_pct ?? -999) - (a.best_value_1x2?.ev_pct ?? -999);
+    return (a.kickoff_trt || '').localeCompare(b.kickoff_trt || '') || a.competition.localeCompare(b.competition) || a.home_team.localeCompare(b.home_team);
+  });
+  return list;
+}
+
+function renderList() {
+  const list = filteredMatches();
+  const box = document.getElementById('matchList');
+  if (!list.length) {
+    box.innerHTML = '<div class="empty" style="padding:20px">Filtreye uyan maç yok.</div>';
+    return;
+  }
+  box.innerHTML = list.map(p => {
+    const m1 = p.markets['1x2'];
+    const c1 = p.console_exact;
+    const d1 = c1 ? `${c1['1']}/${c1.X}/${c1['2']}%` : `${Math.round(m1['1']*100)}/${Math.round(m1.X*100)}/${Math.round(m1['2']*100)}%`;
+    const o25 = c1 ? `%${c1['over_2.5']}` : pct0(p.markets.totals['over_2.5']);
+    const kg = c1 ? `%${c1.btts_yes}` : pct0(p.markets.btts.yes);
+    const ev = (p.best_value_1x2 && p.best_value_1x2.ev_pct > 0) ? `<span class="badge b-ev">EV +${p.best_value_1x2.ev_pct.toFixed(1)}%</span>` : '';
+    return `<div class="mcard ${p.match_id === STATE.selectedId ? 'sel' : ''}" data-id="${esc(p.match_id)}">
+      <div class="mtop">
+        <span><b>${esc(p.kickoff_time_trt)}</b> · <span class="badge b-lg">${esc(p.competition)}</span></span>
+        <span>${ev} ${confBadge(p.confidence)}</span>
+      </div>
+      <div class="mteams"><span>${esc(p.home_team)} — ${esc(p.away_team)}</span><span class="xg">${num(p.lambdas.final_home)}-${num(p.lambdas.final_away)}</span></div>
+      <div class="mstats">
+        <span>1X2 ${d1}</span>
+        <span>2.5Ü ${o25}</span>
+        <span>KG ${kg}</span>
+      </div>
+      <div class="bar1x2">
+        <div class="b1" style="width:${(m1['1']*100).toFixed(1)}%"></div>
+        <div class="bx" style="width:${(m1.X*100).toFixed(1)}%"></div>
+        <div class="b2" style="width:${(m1['2']*100).toFixed(1)}%"></div>
+      </div>
+    </div>`;
+  }).join('');
+  box.querySelectorAll('.mcard').forEach(el => {
+    el.onclick = () => {
+      STATE.selectedId = el.dataset.id;
+      STATE.sim = { hAtk: 0, aAtk: 0, rho: -0.08 };
+      renderList();
+      renderDetail();
+    };
+  });
+}
+
+function renderFullTable() {
+  const list = filteredMatches();
+  const body = document.getElementById('allMatchesBody');
+  body.innerHTML = list.map(p => {
+    const m1 = p.markets['1x2'];
+    const c1 = p.console_exact;
+    const tot = (p.lambdas.final_home ?? 0) + (p.lambdas.final_away ?? 0);
+    const p1s = c1 ? `%${c1['1']}` : pct(m1['1']);
+    const pxs = c1 ? `%${c1.X}` : pct(m1.X);
+    const p2s = c1 ? `%${c1['2']}` : pct(m1['2']);
+    const o25s = c1 ? `%${c1['over_2.5']}` : pct(p.markets.totals['over_2.5']);
+    const kgs = c1 ? `%${c1.btts_yes}` : pct(p.markets.btts.yes);
+    const sumNote = (c1 && c1.sum_1x2 !== 100) ? ` <span class="badge b-warn">Σ${c1.sum_1x2}%</span>` : '';
+    const csvNote = p.competition === 'ENG2' ? ' <span class="badge b-low">CSV YOK</span>' : '';
+    return `<tr class="clickable" data-id="${esc(p.match_id)}">
+      <td>${esc(p.kickoff_time_trt)}</td>
+      <td><span class="badge b-lg">${esc(p.competition)}</span></td>
+      <td><b>${esc(p.home_team)}</b> — ${esc(p.away_team)}</td>
+      <td class="r">${num(p.lambdas.final_home)}</td>
+      <td class="r">${num(p.lambdas.final_away)}</td>
+      <td class="r"><b>${num(tot)}</b></td>
+      <td class="r">${p1s}</td><td class="r">${pxs}</td><td class="r">${p2s}</td>
+      <td class="r dim">${fair(m1['1'])} / ${fair(m1.X)} / ${fair(m1['2'])}</td>
+      <td class="r">${o25s}</td>
+      <td class="r">${kgs}</td>
+      <td class="c">${confBadge(p.confidence)}${sumNote}${csvNote}</td>
+    </tr>`;
+  }).join('');
+  body.querySelectorAll('tr.clickable').forEach(tr => {
+    tr.onclick = () => {
+      STATE.selectedId = tr.dataset.id;
+      STATE.sim = { hAtk: 0, aAtk: 0, rho: -0.08 };
+      switchView('board');
+      renderList();
+      renderDetail();
+    };
+  });
+}
+
+function kvRows(obj, labelMap) {
+  return Object.entries(obj || {}).map(([k, v]) =>
+    `<tr><td>${esc(labelMap ? (labelMap[k] || k) : k)}</td><td class="r">${pct(v)}</td><td class="r dim">${fair(v)}</td></tr>`
+  ).join('');
+}
+function ouRows(obj, lines, prefix='') {
+  return lines.map(ln => {
+    const ov = obj?.[`over_${ln}`], un = obj?.[`under_${ln}`];
+    return `<tr><td>${prefix}${ln}</td><td class="r">${pct(ov)} <span class="dim">(${fair(ov)})</span></td><td class="r">${pct(un)} <span class="dim">(${fair(un)})</span></td></tr>`;
+  }).join('');
+}
+
+function renderScoreMatrix(p) {
+  const mat = p.score_matrix_6x6 || dcMatrixJS(p.lambdas.final_home, p.lambdas.final_away, -0.08, 6);
+  let maxP = 0;
+  for (let i = 0; i < 6; i++) for (let j = 0; j < 6; j++) maxP = Math.max(maxP, mat[i][j]);
+  let rows = `<tr><th>Ev \\ Dep</th>${[0,1,2,3,4,5].map(j=>`<th>${j}</th>`).join('')}</tr>`;
+  for (let i = 0; i < 6; i++) {
+    rows += `<tr><th>${i}</th>` + [0,1,2,3,4,5].map(j => {
+      const v = mat[i][j];
+      const alpha = maxP > 0 ? Math.min(0.88, 0.06 + (v / maxP) * 0.72) : 0.06;
+      const bg = i > j ? `rgba(56,189,248,${alpha.toFixed(2)})` : (i === j ? `rgba(148,163,184,${alpha.toFixed(2)})` : `rgba(167,139,250,${alpha.toFixed(2)})`);
+      return `<td style="background:${bg};color:${alpha>0.42?'#fff':'#cbd5e1'}">%${(v*100).toFixed(1)}</td>`;
+    }).join('') + `</tr>`;
+  }
+  return `<table class="hm">${rows}</table><div class="note">Mavi: Ev galibiyeti · Gri: Beraberlik · Mor: Deplasman galibiyeti (0–5 gol kesiti)</div>`;
+}
+
+function renderTabBody(p) {
+  const mk = p.markets;
+  if (STATE.tab === 'main') {
+    return `<div class="grid2">
+      <div class="card"><h3>Çifte Şans / DNB / KG / Özel</h3>
+        <table>
+          <tr><th>Pazar</th><th class="r">Olasılık</th><th class="r">Adil Oran</th></tr>
+          ${kvRows(mk.double_chance, {'1X':'ÇŞ 1X (Ev Yenilmez)','12':'ÇŞ 12 (Beraberlik Yok)','X2':'ÇŞ X2 (Dep Yenilmez)'})}
+          ${kvRows(mk.dnb, {'1':'DNB Ev (İadeli)','2':'DNB Dep (İadeli)'})}
+          ${kvRows(mk.btts, {yes:'KG Var',no:'KG Yok'})}
+          ${kvRows(mk.win_to_nil, {'1':'Ev Gol Yemeden Kazanır','2':'Dep Gol Yemeden Kazanır'})}
+          ${kvRows(mk.odd_even, {odd:'Tek Gol','even':'Çift Gol'})}
+        </table>
+      </div>
+      <div class="card"><h3>Toplam Gol (Alt / Üst)</h3>
+        <table><tr><th>Çizgi</th><th class="r">Üst (Adil)</th><th class="r">Alt (Adil)</th></tr>
+        ${ouRows(mk.totals, ['0.5','1.5','2.5','3.5','4.5','5.5'])}</table>
+        <h3 style="margin-top:12px">Gol Aralığı</h3>
+        <table><tr><th>Aralık</th><th class="r">Olasılık</th><th class="r">Adil Oran</th></tr>
+        ${kvRows(mk.goal_range, {'0_1':'0–1 Gol','2_3':'2–3 Gol','4_5':'4–5 Gol','6_plus':'6+ Gol'})}</table>
+      </div>
+      <div class="card"><h3>${esc(p.home_team)} Gol Alt / Üst</h3>
+        <table><tr><th>Çizgi</th><th class="r">Üst (Adil)</th><th class="r">Alt (Adil)</th></tr>
+        ${ouRows(mk.home_totals, ['0.5','1.5','2.5','3.5'])}</table>
+      </div>
+      <div class="card"><h3>${esc(p.away_team)} Gol Alt / Üst</h3>
+        <table><tr><th>Çizgi</th><th class="r">Üst (Adil)</th><th class="r">Alt (Adil)</th></tr>
+        ${ouRows(mk.away_totals, ['0.5','1.5','2.5','3.5'])}</table>
+      </div>
+    </div>`;
+  }
+  if (STATE.tab === 'hcap') {
+    const ahLines = ['-2.5','-2.0','-1.5','-1.0','-0.5','0.0','0.5','1.0','1.5','2.0','2.5'];
+    return `<div class="grid2">
+      <div class="card"><h3>Asya Handikap (${esc(p.home_team)} — İade Hariç)</h3>
+        <table><tr><th>Çizgi</th><th class="r">Kazanma Olasılığı</th><th class="r">Adil Oran</th></tr>
+        ${ahLines.map(ln => `<tr><td>Ev ${ln.startsWith('-') ? ln : '+'+ln}</td><td class="r">${pct(mk.asian_handicap_home[ln])}</td><td class="r dim">${fair(mk.asian_handicap_home[ln])}</td></tr>`).join('')}</table>
+      </div>
+      <div class="card"><h3>Avrupa Handikap (3 İhtimalli)</h3>
+        <table><tr><th>Seçim</th><th class="r">Olasılık</th><th class="r">Adil Oran</th></tr>
+        ${kvRows(mk.eu_handicap, EU_LABELS)}</table>
+      </div>
+      <div class="card" style="grid-column:1/-1"><h3>Kombo Pazarlar (17)</h3>
+        <div class="grid2" style="gap:14px">
+          <table><tr><th>Pazar</th><th class="r">Olasılık</th><th class="r">Adil</th></tr>${kvRows(Object.fromEntries(Object.entries(mk.combos).slice(0,9)), COMBO_LABELS)}</table>
+          <table><tr><th>Pazar</th><th class="r">Olasılık</th><th class="r">Adil</th></tr>${kvRows(Object.fromEntries(Object.entries(mk.combos).slice(9)), COMBO_LABELS)}</table>
+        </div>
+      </div>
+    </div>`;
+  }
+  if (STATE.tab === 'ht') {
+    return `<div class="grid2">
+      <div class="card"><h3>İlk Yarı Pazarları <span class="badge b-warn">İY xG %45 varsayımı</span></h3>
+        <table><tr><th>Seçim</th><th class="r">Olasılık</th><th class="r">Adil Oran</th></tr>
+        ${kvRows(mk.ht_1x2, {'1':'İY 1','X':'İY X','2':'İY 2'})}
+        ${kvRows(mk.ht_btts, {yes:'İY KG Var',no:'İY KG Yok'})}</table>
+        <table style="margin-top:8px"><tr><th>İY Gol</th><th class="r">Üst (Adil)</th><th class="r">Alt (Adil)</th></tr>
+        ${ouRows(mk.ht_totals, ['0.5','1.5','2.5'],'İY ')}</table>
+      </div>
+      <div class="card"><h3>İY / MS (9 Kombinasyon)</h3>
+        <table><tr><th>Sonuç</th><th class="r">Olasılık</th><th class="r">Adil Oran</th></tr>
+        ${kvRows(mk.htft)}</table>
+      </div>
+      <div class="card"><h3>En Olası 6 Skor</h3>
+        <table><tr><th>Skor</th><th class="r">Olasılık</th><th class="r">Adil Oran</th></tr>
+        ${(mk.top_scores || []).map(s => `<tr><td><b>${esc(s.score)}</b></td><td class="r">${pct(s.prob)}</td><td class="r dim">${fair(s.prob)}</td></tr>`).join('')}</table>
+      </div>
+      <div class="card"><h3>Skor Dağılım Isı Haritası</h3>
+        ${renderScoreMatrix(p)}
+      </div>
+    </div>`;
+  }
+  if (STATE.tab === 'sim') {
+    const [bh, ba] = matchXg(p);
+    const sh = Math.max(0.05, bh * (1 + STATE.sim.hAtk / 100));
+    const sa = Math.max(0.05, ba * (1 + STATE.sim.aAtk / 100));
+    const baseS = summarizeMatrix(dcMatrixJS(bh, ba, -0.08));
+    const liveS = summarizeMatrix(dcMatrixJS(sh, sa, STATE.sim.rho));
+    const dpp = (a, b) => {
+      const d = (a - b) * 100;
+      const cls = d > 0.2 ? 'pos' : (d < -0.2 ? 'neg' : 'dim');
+      return `<span class="${cls}">${d >= 0 ? '+' : ''}${d.toFixed(1)} pp</span>`;
+    };
+    const sens = p.sensitivity?.pace_sensitivity || {};
+    return `<div class="card">
+      <div class="sim-bar">
+        <h3 style="margin:0">Canlı Taktik / Senaryo Hassasiyet Testi (Baz vs Senaryo)</h3>
+        <button id="btnResetSim">Sıfırla</button>
+      </div>
+      <div class="slider-grid">
+        <div class="sbox">
+          <label><span>${esc(p.home_team)} Hücum / xG</span><span id="lblSlH">${STATE.sim.hAtk>=0?'+':''}${STATE.sim.hAtk}% (${sh.toFixed(2)})</span></label>
+          <input id="slH" type="range" min="-35" max="35" step="1" value="${STATE.sim.hAtk}">
+        </div>
+        <div class="sbox">
+          <label><span>${esc(p.away_team)} Hücum / xG</span><span id="lblSlA">${STATE.sim.aAtk>=0?'+':''}${STATE.sim.aAtk}% (${sa.toFixed(2)})</span></label>
+          <input id="slA" type="range" min="-35" max="35" step="1" value="${STATE.sim.aAtk}">
+        </div>
+        <div class="sbox">
+          <label><span>Dixon-Coles ρ (Düşük skor korelasyonu)</span><span id="lblSlR">${STATE.sim.rho.toFixed(2)}</span></label>
+          <input id="slR" type="range" min="-0.16" max="0.02" step="0.01" value="${STATE.sim.rho}">
+        </div>
+      </div>
+      <div class="grid2">
+        <table>
+          <thead><tr><th>Pazar</th><th class="r">Baz (% / Adil)</th><th class="r">Senaryo (% / Adil)</th><th class="r">Fark</th></tr></thead>
+          <tbody id="simTableBody">
+            <tr><td>MS 1</td><td class="r">${pct(baseS.p1)} (${fair(baseS.p1)})</td><td class="r"><b>${pct(liveS.p1)}</b> (${fair(liveS.p1)})</td><td class="r">${dpp(liveS.p1, baseS.p1)}</td></tr>
+            <tr><td>MS X</td><td class="r">${pct(baseS.px)} (${fair(baseS.px)})</td><td class="r"><b>${pct(liveS.px)}</b> (${fair(liveS.px)})</td><td class="r">${dpp(liveS.px, baseS.px)}</td></tr>
+            <tr><td>MS 2</td><td class="r">${pct(baseS.p2)} (${fair(baseS.p2)})</td><td class="r"><b>${pct(liveS.p2)}</b> (${fair(liveS.p2)})</td><td class="r">${dpp(liveS.p2, baseS.p2)}</td></tr>
+            <tr><td>1.5 Üst</td><td class="r">${pct(baseS.o15)} (${fair(baseS.o15)})</td><td class="r"><b>${pct(liveS.o15)}</b> (${fair(liveS.o15)})</td><td class="r">${dpp(liveS.o15, baseS.o15)}</td></tr>
+            <tr><td>2.5 Üst</td><td class="r">${pct(baseS.o25)} (${fair(baseS.o25)})</td><td class="r"><b>${pct(liveS.o25)}</b> (${fair(liveS.o25)})</td><td class="r">${dpp(liveS.o25, baseS.o25)}</td></tr>
+            <tr><td>3.5 Üst</td><td class="r">${pct(baseS.o35)} (${fair(baseS.o35)})</td><td class="r"><b>${pct(liveS.o35)}</b> (${fair(liveS.o35)})</td><td class="r">${dpp(liveS.o35, baseS.o35)}</td></tr>
+            <tr><td>KG Var</td><td class="r">${pct(baseS.btts)} (${fair(baseS.btts)})</td><td class="r"><b>${pct(liveS.btts)}</b> (${fair(liveS.btts)})</td><td class="r">${dpp(liveS.btts, baseS.btts)}</td></tr>
+          </tbody>
+        </table>
+        <div>
+          <h3 style="margin-top:0">Otomatik Tempo Bandı (±%12 Lambda)</h3>
+          <table>
+            <tr><th>Senaryo</th><th class="r">MS 1</th><th class="r">MS X</th><th class="r">MS 2</th><th class="r">2.5 Üst</th><th class="r">KG</th></tr>
+            ${[['low_pace','Düşük (-12%)'],['base','Baz (0%)'],['high_pace','Yüksek (+12%)']].map(([k,lbl]) => {
+              const b = sens[k] || {};
+              return `<tr><td>${lbl}</td><td class="r">${pct(b['1'])}</td><td class="r">${pct(b.X)}</td><td class="r">${pct(b['2'])}</td><td class="r">${pct(b['over_2.5'])}</td><td class="r">${pct(b.btts_yes)}</td></tr>`;
+            }).join('')}
+          </table>
+          <div class="note">Örnek kullanım: Ajax'ın eksikleri veya Getafe'nin düşük blok temposu için sürgülerle % sapma uygulayıp adil oranın nereye kaydığını anlık görebilirsin.</div>
+        </div>
+      </div>
+    </div>`;
+  }
+  if (STATE.tab === 'props') {
+    const hasC = p.markets.corners && Object.keys(p.markets.corners).length > 0;
+    const hasK = p.markets.cards && Object.keys(p.markets.cards).length > 0;
+    if (!hasC && !hasK) {
+      return `<div class="card"><h3>Korner, Kart ve Piyasa EV Verisi</h3>
+        <p style="margin:0;color:var(--muted)">17.12.2026 16:23 TRT konsol çıktısı yalnızca <code>xG</code>, <code>1X2</code>, <code>2.5Ü</code> ve <code>KG</code> özet satırlarını içeriyor; bu yüzden sahte rakam üretilmedi. <code>C:\\Users\\aliuf\\OneDrive\\Belgeler\\Gemini\\Project\\Dindot\\predictions_today.json</code> dosyasını sağ üstten seçtiğinde (veya HTTP sunucusuyla açtığında) gerçek <b>korner, kart, piyasa oranları, marj, EV ve Monte Carlo</b> tabloları otomatik dolar.</p>
+      </div>`;
+    }
+    return `<div class="grid2">
+      <div class="card"><h3>Korner (Beklenen: ${num(p.lambdas.corners_exp)})</h3>
+        <table><tr><th>Çizgi</th><th class="r">Üst (Adil)</th><th class="r">Alt (Adil)</th></tr>
+        ${ouRows(mk.corners, ['7.5','8.5','9.5','10.5','11.5','12.5'])}</table>
+      </div>
+      <div class="card"><h3>Kart (Beklenen: ${num(p.lambdas.cards_exp)})</h3>
+        <table><tr><th>Çizgi</th><th class="r">Üst (Adil)</th><th class="r">Alt (Adil)</th></tr>
+        ${ouRows(mk.cards, ['2.5','3.5','4.5','5.5','6.5'])}</table>
+      </div>
+    </div>`;
+  }
+  const snippet = JSON.stringify({
+    [`${p.home_team} - ${p.away_team}`]: {
+      home_motivation: p.context?.home_motivation || 'NEUTRAL',
+      away_motivation: p.context?.away_motivation || 'NEUTRAL',
+      home_style: p.context?.home_style || 'BALANCED',
+      away_style: p.context?.away_style || 'BALANCED',
+      home_missing_impact: p.context?.home_missing_impact || 0.0,
+      away_missing_impact: p.context?.away_missing_impact || 0.0,
+      notes: p.context?.notes || ''
+    }
+  }, null, 2);
+  return `<div class="card"><h3>context_overrides.json Şablonu <button id="btnCopyCtx">Kopyala</button></h3>
+    <p class="note" style="margin-top:0">Aşağıdaki bloğu <code>context_overrides.json</code> içindeki <code>"matches"</code> altına yapıştırıp kaydedersen sonraki simülasyon turu bu bağlamı uygular.</p>
+    <pre id="ctxPre">${esc(snippet)}</pre>
+  </div>`;
+}
+
+function renderDetail() {
+  const pane = document.getElementById('detailPane');
+  const p = (STATE.data?.predictions || []).find(x => x.match_id === STATE.selectedId);
+  if (!p) { pane.innerHTML = '<div class="empty">Soldan bir maç seç.</div>'; return; }
+
+  const mk = p.markets;
+  const c1 = p.console_exact;
+  const eloTxt = (p.clubelo?.home && p.clubelo?.away) ? `Elo ${Math.round(p.clubelo.home)} / ${Math.round(p.clubelo.away)}` : 'Elo: -/-';
+
+  const tabs = [
+    ['main','Ana & Gol'],
+    ['hcap','Handikap & Kombo (17)'],
+    ['ht','İY / Skor & Isı Haritası'],
+    ['sim','Canlı Taktik & Hassasiyet'],
+    ['props','Korner, Kart & Piyasa'],
+    ['ctx','Bağlam Override'],
+  ];
+
+  let edgeBlock = '';
+  if (p.edges_1x2) {
+    const rows = ['1','X','2'].map(code => {
+      const e = p.edges_1x2[code]; if (!e) return '';
+      return `<tr><td><b>MS ${code}</b></td><td class="r">${num(e.odds)}</td><td class="r">${pct(e.market_fair_prob)}</td><td class="r">${pct(e.model_prob)}</td><td class="r">${num(e.fair_odds_model)}</td><td class="r">${e.edge_pp>0?'+':''}${num(e.edge_pp)} pp</td><td class="r ${e.ev_pct>0?'pos':'neg'}">${e.ev_pct>0?'+':''}${num(e.ev_pct)}%</td></tr>`;
+    }).join('');
+    edgeBlock = `<div class="card" style="margin-bottom:12px"><h3>Piyasa vs Model (1X2 Edge &amp; EV) — Kaynak: ${esc(p.market_odds?.source || '-')}</h3>
+      <table><thead><tr><th>Seçim</th><th class="r">Oran</th><th class="r">Piyasa Adil</th><th class="r">Model</th><th class="r">Model Adil</th><th class="r">Fark</th><th class="r">EV %</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+
+  pane.innerHTML = `
+    <div class="dhead">
+      <div class="dmeta">
+        <span class="badge b-lg">${esc(p.competition)}</span>
+        <span>${esc(p.competition_name)}</span>
+        <span>·</span><span>${esc(p.kickoff_trt)} TRT</span>
+        <span>·</span>${confBadge(p.confidence)}
+        <span>·</span><span>${esc(eloTxt)}</span>
+        ${c1 && c1.sum_1x2 !== 100 ? `<span class="badge b-warn">Konsol Σ1X2=%${c1.sum_1x2} (yuvarlama)</span>` : ''}
+      </div>
+      <div class="dtit">
+        <h2>${esc(p.home_team)} — ${esc(p.away_team)}</h2>
+        <div class="xgbox">
+          <div class="num">${num(p.lambdas.final_home)} — ${num(p.lambdas.final_away)}</div>
+          <div class="sub">Toplam xG ${num((p.lambdas.final_home ?? 0) + (p.lambdas.final_away ?? 0))} · Dixon-Coles ρ = -0.08</div>
+        </div>
+      </div>
+      <div class="chips">${(p.highlights || []).map(h => `<span class="chip">${esc(h)}</span>`).join('')}</div>
+    </div>
+
+    <div class="strip1x2">
+      <div class="scell"><div class="k">MS 1</div><div class="p">${pct(mk['1x2']['1'])}</div><div class="o">Adil @${fair(mk['1x2']['1'])}</div>${c1?`<div class="c">Konsol: %${c1['1']}</div>`:''}</div>
+      <div class="scell"><div class="k">MS X</div><div class="p">${pct(mk['1x2'].X)}</div><div class="o">Adil @${fair(mk['1x2'].X)}</div>${c1?`<div class="c">Konsol: %${c1.X}</div>`:''}</div>
+      <div class="scell"><div class="k">MS 2</div><div class="p">${pct(mk['1x2']['2'])}</div><div class="o">Adil @${fair(mk['1x2']['2'])}</div>${c1?`<div class="c">Konsol: %${c1['2']}</div>`:''}</div>
+      <div class="scell"><div class="k">2.5 Üst</div><div class="p">${pct(mk.totals['over_2.5'])}</div><div class="o">Adil @${fair(mk.totals['over_2.5'])}</div>${c1?`<div class="c">Konsol: %${c1['over_2.5']}</div>`:''}</div>
+      <div class="scell"><div class="k">KG Var</div><div class="p">${pct(mk.btts.yes)}</div><div class="o">Adil @${fair(mk.btts.yes)}</div>${c1?`<div class="c">Konsol: %${c1.btts_yes}</div>`:''}</div>
+      <div class="scell"><div class="k">En Olası Skor</div><div class="p">${esc(mk.top_scores?.[0]?.score || '-')}</div><div class="o">${pct(mk.top_scores?.[0]?.prob)}</div><div class="c">Adil @${fair(mk.top_scores?.[0]?.prob)}</div></div>
+    </div>
+
+    ${edgeBlock}
+
+    <div class="tabs">${tabs.map(([k,lbl]) => `<button class="tab ${STATE.tab===k?'active':''}" data-tab="${k}">${lbl}</button>`).join('')}</div>
+    ${renderTabBody(p)}
+  `;
+
+  pane.querySelectorAll('.tab').forEach(b => b.onclick = () => { STATE.tab = b.dataset.tab; renderDetail(); });
+  const slH = document.getElementById('slH'), slA = document.getElementById('slA'), slR = document.getElementById('slR');
+  if (slH && slA && slR) {
+    const updateSimLive = () => {
+      const [bh, ba] = matchXg(p);
+      const sh = Math.max(0.05, bh * (1 + STATE.sim.hAtk / 100));
+      const sa = Math.max(0.05, ba * (1 + STATE.sim.aAtk / 100));
+      const baseS = summarizeMatrix(dcMatrixJS(bh, ba, -0.08));
+      const liveS = summarizeMatrix(dcMatrixJS(sh, sa, STATE.sim.rho));
+      const dpp = (a, b) => {
+        const d = (a - b) * 100;
+        const cls = d > 0.2 ? 'pos' : (d < -0.2 ? 'neg' : 'dim');
+        return `<span class="${cls}">${d >= 0 ? '+' : ''}${d.toFixed(1)} pp</span>`;
+      };
+      document.getElementById('lblSlH').textContent = `${STATE.sim.hAtk>=0?'+':''}${STATE.sim.hAtk}% (${sh.toFixed(2)})`;
+      document.getElementById('lblSlA').textContent = `${STATE.sim.aAtk>=0?'+':''}${STATE.sim.aAtk}% (${sa.toFixed(2)})`;
+      document.getElementById('lblSlR').textContent = STATE.sim.rho.toFixed(2);
+      document.getElementById('simTableBody').innerHTML = `
+        <tr><td>MS 1</td><td class="r">${pct(baseS.p1)} (${fair(baseS.p1)})</td><td class="r"><b>${pct(liveS.p1)}</b> (${fair(liveS.p1)})</td><td class="r">${dpp(liveS.p1, baseS.p1)}</td></tr>
+        <tr><td>MS X</td><td class="r">${pct(baseS.px)} (${fair(baseS.px)})</td><td class="r"><b>${pct(liveS.px)}</b> (${fair(liveS.px)})</td><td class="r">${dpp(liveS.px, baseS.px)}</td></tr>
+        <tr><td>MS 2</td><td class="r">${pct(baseS.p2)} (${fair(baseS.p2)})</td><td class="r"><b>${pct(liveS.p2)}</b> (${fair(liveS.p2)})</td><td class="r">${dpp(liveS.p2, baseS.p2)}</td></tr>
+        <tr><td>1.5 Üst</td><td class="r">${pct(baseS.o15)} (${fair(baseS.o15)})</td><td class="r"><b>${pct(liveS.o15)}</b> (${fair(liveS.o15)})</td><td class="r">${dpp(liveS.o15, baseS.o15)}</td></tr>
+        <tr><td>2.5 Üst</td><td class="r">${pct(baseS.o25)} (${fair(baseS.o25)})</td><td class="r"><b>${pct(liveS.o25)}</b> (${fair(liveS.o25)})</td><td class="r">${dpp(liveS.o25, baseS.o25)}</td></tr>
+        <tr><td>3.5 Üst</td><td class="r">${pct(baseS.o35)} (${fair(baseS.o35)})</td><td class="r"><b>${pct(liveS.o35)}</b> (${fair(liveS.o35)})</td><td class="r">${dpp(liveS.o35, baseS.o35)}</td></tr>
+        <tr><td>KG Var</td><td class="r">${pct(baseS.btts)} (${fair(baseS.btts)})</td><td class="r"><b>${pct(liveS.btts)}</b> (${fair(liveS.btts)})</td><td class="r">${dpp(liveS.btts, baseS.btts)}</td></tr>`;
+    };
+    slH.oninput = e => { STATE.sim.hAtk = parseInt(e.target.value, 10); updateSimLive(); };
+    slA.oninput = e => { STATE.sim.aAtk = parseInt(e.target.value, 10); updateSimLive(); };
+    slR.oninput = e => { STATE.sim.rho = parseFloat(e.target.value); updateSimLive(); };
+    document.getElementById('btnResetSim').onclick = () => {
+      STATE.sim = {hAtk:0, aAtk:0, rho:-0.08};
+      slH.value = 0; slA.value = 0; slR.value = -0.08;
+      updateSimLive();
+    };
+  }
+  const copyBtn = document.getElementById('btnCopyCtx');
+  if (copyBtn) {
+    copyBtn.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(document.getElementById('ctxPre').textContent);
+        copyBtn.textContent = 'Kopyalandı!';
+        setTimeout(() => copyBtn.textContent = 'Kopyala', 1200);
+      } catch {}
+    };
+  }
+}
+
+function switchView(v) {
+  STATE.view = v;
+  document.getElementById('viewBoard').classList.toggle('hide', v !== 'board');
+  document.getElementById('viewTable').classList.toggle('hide', v !== 'table');
+  document.getElementById('btnViewBoard').classList.toggle('active', v === 'board');
+  document.getElementById('btnViewTable').classList.toggle('active', v === 'table');
+}
+
+async function tryLiveJson() {
+  if (location.protocol === 'file:') {
+    setBanner('<span><code>file://</code> üzerinden açıldığı için tarayıcı otomatik JSON okuyamaz. Gömülü 24 maç hazır; gerçek <code>predictions_today.json</code> için sağ üstteki <b>predictions_today.json Seç</b> butonunu kullan veya <code>python -m http.server 8090 --bind 127.0.0.1</code> başlat.</span>', false);
+    return;
+  }
+  try {
+    const res = await fetch(`./predictions_today.json?ts=${Date.now()}`, {cache:'no-store'});
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const json = await res.json();
+    ingestData(json, 'Canlı JSON', true);
+  } catch (e) {
+    setBanner(`<span><code>predictions_today.json</code> bulunamadı (${esc(e.message)}). Gömülü 24 maç gösteriliyor.</span>`, false);
+  }
+}
+
+document.getElementById('btnViewBoard').onclick = () => switchView('board');
+document.getElementById('btnViewTable').onclick = () => switchView('table');
+document.getElementById('btnRefresh').onclick = tryLiveJson;
+document.getElementById('fileInput').onchange = async (e) => {
+  const f = e.target.files?.[0];
+  if (!f) return;
+  try {
+    const txt = await f.text();
+    ingestData(JSON.parse(txt), f.name, true);
+  } catch (err) {
+    setBanner('JSON okunamadı: ' + esc(err.message), false);
+  }
+};
+['qSearch','qConf','qSort'].forEach(id => {
+  document.getElementById(id).addEventListener('input', () => { renderList(); renderFullTable(); });
+  document.getElementById(id).addEventListener('change', () => { renderList(); renderFullTable(); });
+});
+
+// Boot with embedded 17.12.2026 snapshot immediately
+const bootData = JSON.parse(document.getElementById('embedded-data').textContent);
+ingestData(bootData, 'Gömülü Konsol Özeti', false);
+</script>
+</body>
+</html>
