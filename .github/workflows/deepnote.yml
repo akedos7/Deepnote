@@ -7,7 +7,7 @@ on:
     # Saatler UTC (TRT = UTC+3). Gece calismaz: 08:07 - 01:52 TRT arasi her 15 dk.
     # 08:07 TRT ilk calisma = toplu oran saati; 01:52 son calisma = 23:00 maclarinin karnesi.
     # Dakika 7/22/37/52: GitHub'in :00 yogunlugundan kacmak icin.
-    - cron: "7,22,37,52 5-22 * * *"
+    - cron: "37 5-21/2 * * *"            # yedek: asil tetikleyici cron-job.org (15 dk); bu 08:37-00:37 TRT 2 saatte bir
   workflow_dispatch: {}                    # Actions sekmesinden elle calistirma dugmesi
 
 concurrency:
@@ -32,6 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main                        # sirada bekleyen calisma da en guncel durumla baslasin
           token: ${{ github.token }}
       - uses: actions/setup-python@v5
         with:
@@ -51,7 +52,7 @@ jobs:
           if git diff --cached --quiet; then echo "degisiklik yok"; exit 0; fi
           git commit -q -m "durum $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do
-            git pull -q --rebase && git push -q && exit 0
+            git pull -q --rebase -X theirs && git push -q && exit 0
             sleep 7
           done
           echo "push basarisiz"; exit 1
