@@ -1,0 +1,142 @@
+{
+  "2026-12-18_CDF_nice_toulouse": {
+    "fid": 1653662,
+    "ko": "2026-12-18T17:00:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "Nice - Toulouse"
+  },
+  "2026-12-18_CDF_nimes_olympique_cannes": {
+    "fid": 1653663,
+    "ko": "2026-12-18T17:00:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "Nîmes Olympique - Cannes"
+  },
+  "2026-12-18_CDF_stade_de_reims_fc_rouen": {
+    "fid": 1653668,
+    "ko": "2026-12-18T17:00:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "Stade de Reims - FC Rouen"
+  },
+  "2026-12-18_TSL_amed_sk_goztepe": {
+    "fid": 1584502,
+    "ko": "2026-12-18T17:00:00Z",
+    "comp": "TSL",
+    "sk": "soccer_turkey_super_league",
+    "name": "Amed SK - Goztepe"
+  },
+  "2026-12-18_TSL_kasimpasa_sk_fenerbahce": {
+    "fid": 1584507,
+    "ko": "2026-12-18T17:00:00Z",
+    "comp": "TSL",
+    "sk": "soccer_turkey_super_league",
+    "name": "Kasimpasa SK - Fenerbahce"
+  },
+  "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck": {
+    "fid": 1576275,
+    "ko": "2026-12-18T17:30:00Z",
+    "comp": "BL2",
+    "sk": "soccer_germany_bundesliga2",
+    "name": "1. FC Nürnberg - VfL Osnabrück"
+  },
+  "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel": {
+    "fid": 1576270,
+    "ko": "2026-12-18T17:30:00Z",
+    "comp": "BL2",
+    "sk": "soccer_germany_bundesliga2",
+    "name": "FC Energie Cottbus - Holstein Kiel"
+  },
+  "2026-12-18_SA_frosinone_lazio": {
+    "fid": 1550241,
+    "ko": "2026-12-18T17:30:00Z",
+    "comp": "SA",
+    "sk": "soccer_italy_serie_a",
+    "name": "Frosinone - Lazio"
+  },
+  "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim": {
+    "fid": 1584122,
+    "ko": "2026-12-18T18:00:00Z",
+    "comp": "BL3",
+    "sk": "soccer_germany_liga3",
+    "name": "FC Viktoria Köln 1904 - Waldhof Mannheim"
+  },
+  "2026-12-18_BL1_bayern_munich_werder_bremen": {
+    "fid": 1575257,
+    "ko": "2026-12-18T19:30:00Z",
+    "comp": "BL1",
+    "sk": "soccer_germany_bundesliga",
+    "name": "Bayern Munich - Werder Bremen"
+  },
+  "2026-12-18_SB_hellas_verona_cremonese": {
+    "fid": 1601672,
+    "ko": "2026-12-18T19:30:00Z",
+    "comp": "SB",
+    "sk": "soccer_italy_serie_b",
+    "name": "Hellas Verona - Cremonese"
+  },
+  "2026-12-18_CDF_aviron_bayonnais_fc_angers": {
+    "fid": 1653649,
+    "ko": "2026-12-18T19:45:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "Aviron Bayonnais FC - Angers"
+  },
+  "2026-12-18_CDF_clermont_red_star": {
+    "fid": 1653653,
+    "ko": "2026-12-18T19:45:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "Clermont - Red Star"
+  },
+  "2026-12-18_CDF_fc_versailles_nantes": {
+    "fid": 1653680,
+    "ko": "2026-12-18T19:45:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "FC Versailles - Nantes"
+  },
+  "2026-12-18_CDF_stade_bordelais_lorient": {
+    "fid": 1653675,
+    "ko": "2026-12-18T19:45:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "Stade Bordelais - Lorient"
+  },
+  "2026-12-18_CDF_us_oberlauterbach_strasbourg": {
+    "fid": 1653664,
+    "ko": "2026-12-18T19:45:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "US Oberlauterbach - Strasbourg"
+  },
+  "2026-12-18_ENG1_cambridge_united_stevenage": {
+    "fid": 1564467,
+    "ko": "2026-12-18T19:45:00Z",
+    "comp": "ENG1",
+    "sk": "soccer_england_league1",
+    "name": "Cambridge United - Stevenage"
+  },
+  "2026-12-18_SA_lecce_inter_milan": {
+    "fid": 1550243,
+    "ko": "2026-12-18T19:45:00Z",
+    "comp": "SA",
+    "sk": "soccer_italy_serie_a",
+    "name": "Lecce - Inter Milan"
+  },
+  "2026-12-18_CDF_ca_pontarlier_saint_etienne": {
+    "fid": 1653666,
+    "ko": "2026-12-18T20:00:00Z",
+    "comp": "CDF",
+    "sk": "soccer_france_coupe_de_france",
+    "name": "CA Pontarlier - Saint Etienne"
+  },
+  "2026-12-18_ELC_west_bromwich_albion_sheffield_united": {
+    "fid": 1563345,
+    "ko": "2026-12-18T20:00:00Z",
+    "comp": "ELC",
+    "sk": "soccer_efl_champ",
+    "name": "West Bromwich Albion - Sheffield United"
+  }
+}
