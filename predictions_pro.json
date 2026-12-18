@@ -1,22 +1,38 @@
 {
- "generated_at_utc": "2026-12-17T23:29:47.158059Z",
+ "generated_at_utc": "2026-12-18T01:13:00.563394Z",
  "date_trt": "2026-12-18",
  "engine": "match_simulator_pro",
  "predictions": [
   {
    "match_id": "2026-12-18_CDF_nice_toulouse",
    "engine": "pro",
-   "sig": "2c7ae6c2aa6c",
+   "sig": "1d238c86d9e7",
    "competition": "CDF",
    "kickoff_utc": "2026-12-18T17:00:00Z",
    "kickoff_time_trt": "20:00",
    "home_team": "Nice",
    "away_team": "Toulouse",
-   "simulated_at_utc": "2026-12-17T23:30:57.715838Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.147720Z",
    "model_source": "Elo (kupa) + lig gol ortami x0.96",
    "note": "Hakem 'J. Pignard' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "kupa: iki takim da lig verisinde",
+   "caution": [
+    "Hakem J. Pignard: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "Kupa maçı: kart/korner oranları takımların lig maçlarından; kupada farklı olabilir",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": null,
+   "ctx_applied": [],
+   "style": null,
+   "fatigue": null,
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.419,
     "away": 1.212,
@@ -1810,17 +1826,35 @@
   {
    "match_id": "2026-12-18_CDF_nimes_olympique_cannes",
    "engine": "pro",
-   "sig": "3eb4f8ce5091",
+   "sig": "7d5c20a7dc41",
    "competition": "CDF",
    "kickoff_utc": "2026-12-18T17:00:00Z",
    "kickoff_time_trt": "20:00",
    "home_team": "Nîmes Olympique",
    "away_team": "Cannes",
-   "simulated_at_utc": "2026-12-17T23:30:57.726659Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.158401Z",
    "model_source": "Elo (kupa/yedek)",
    "note": "Hakem 'R. Landry' geçmiş veride bulunamadı (çarpan 1.0) | Korner: bir takımın geçmiş verisi yok (lig ortalaması) | Kart: bir takımın geçmiş verisi yok (lig ortalaması)",
    "degraded": false,
    "data_level": "kupa: yalniz Elo",
+   "caution": [
+    "Hakem R. Landry: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "Bir takımın kart geçmişi yok (lig ortalaması kullanıldı)",
+    "Bir takımın korner geçmişi yok (lig ortalaması kullanıldı)",
+    "Kupa maçı: kart/korner oranları takımların lig maçlarından; kupada farklı olabilir",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": null,
+   "ctx_applied": [],
+   "style": null,
+   "fatigue": null,
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.244,
     "away": 1.506,
@@ -3614,17 +3648,35 @@
   {
    "match_id": "2026-12-18_CDF_stade_de_reims_fc_rouen",
    "engine": "pro",
-   "sig": "f897409eb561",
+   "sig": "a31170a05b06",
    "competition": "CDF",
    "kickoff_utc": "2026-12-18T17:00:00Z",
    "kickoff_time_trt": "20:00",
    "home_team": "Stade de Reims",
    "away_team": "FC Rouen",
-   "simulated_at_utc": "2026-12-17T23:30:57.738201Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.169402Z",
    "model_source": "Elo (kupa/yedek)",
    "note": "Hakem 'G. Kubler' geçmiş veride bulunamadı (çarpan 1.0) | Korner: bir takımın geçmiş verisi yok (lig ortalaması) | Kart: bir takımın geçmiş verisi yok (lig ortalaması)",
    "degraded": false,
    "data_level": "kupa: yalniz Elo",
+   "caution": [
+    "Hakem G. Kubler: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "Bir takımın kart geçmişi yok (lig ortalaması kullanıldı)",
+    "Bir takımın korner geçmişi yok (lig ortalaması kullanıldı)",
+    "Kupa maçı: kart/korner oranları takımların lig maçlarından; kupada farklı olabilir",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": null,
+   "ctx_applied": [],
+   "style": null,
+   "fatigue": null,
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.727,
     "away": 1.023,
@@ -5418,17 +5470,34 @@
   {
    "match_id": "2026-12-18_TSL_amed_sk_goztepe",
    "engine": "pro",
-   "sig": "dd105756356c",
+   "sig": "5a44d65319f8",
    "competition": "TSL",
    "kickoff_utc": "2026-12-18T17:00:00Z",
    "kickoff_time_trt": "20:00",
    "home_team": "Amed SK",
    "away_team": "Goztepe",
-   "simulated_at_utc": "2026-12-17T23:30:57.745151Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.175038Z",
    "model_source": "Dixon-Coles %80 + Elo %20 | YENİ TAKIM varsayımı: Amed SK",
    "note": "Hakem atanmadı/girilmedi (çarpan 1.0) | Korner: bir takımın geçmiş verisi yok (lig ortalaması) | Kart: bir takımın geçmiş verisi yok (lig ortalaması)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem henüz açıklanmadı",
+    "Hakem etkisi henüz test edilmedi",
+    "Bir takımın kart geçmişi yok (lig ortalaması kullanıldı)",
+    "Bir takımın korner geçmişi yok (lig ortalaması kullanıldı)",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": null,
+   "ctx_applied": [],
+   "style": null,
+   "fatigue": null,
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.253,
     "away": 1.591,
@@ -7239,17 +7308,42 @@
   {
    "match_id": "2026-12-18_TSL_kasimpasa_sk_fenerbahce",
    "engine": "pro",
-   "sig": "22b8cd47371c",
+   "sig": "5f0d8215bdd4",
    "competition": "TSL",
    "kickoff_utc": "2026-12-18T17:00:00Z",
    "kickoff_time_trt": "20:00",
    "home_team": "Kasimpasa SK",
    "away_team": "Fenerbahce",
-   "simulated_at_utc": "2026-12-17T23:30:57.751426Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.180232Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem atanmadı/girilmedi (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem henüz açıklanmadı",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "5. sıra",
+    "away": "6. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %46 · 11.2 şut · isabet %36 · 15.0 faul · 13.2 faul çekiyor · 3.7 korner (son 20 maç)",
+    "away": "şut payı %57 · 17.4 şut · isabet %40 · 12.1 faul · 11.9 faul çekiyor · 5.8 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "6 gün dinlendi",
+    "away": "5 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.249,
     "away": 1.904,
@@ -9060,17 +9154,42 @@
   {
    "match_id": "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck",
    "engine": "pro",
-   "sig": "23ea98aa61ca",
+   "sig": "86ca5cf498f1",
    "competition": "BL2",
    "kickoff_utc": "2026-12-18T17:30:00Z",
    "kickoff_time_trt": "20:30",
    "home_team": "1. FC Nürnberg",
    "away_team": "VfL Osnabrück",
-   "simulated_at_utc": "2026-12-17T23:30:57.757691Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.185527Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem 'Marc Philip Eckermann' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem Marc Philip Eckermann: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "5. sıra",
+    "away": "16. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %54 · 17.4 şut · isabet %34 · 10.2 faul · 12.0 faul çekiyor · 5.8 korner (son 20 maç)",
+    "away": "şut payı %44 · 14.1 şut · isabet %33 · 10.4 faul · 9.9 faul çekiyor · 4.7 korner (son 15 maç)"
+   },
+   "fatigue": {
+    "home": "7 gün dinlendi",
+    "away": "5 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.886,
     "away": 1.126,
@@ -10881,17 +11000,42 @@
   {
    "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
    "engine": "pro",
-   "sig": "13af3e41643a",
+   "sig": "78676573c5ed",
    "competition": "BL2",
    "kickoff_utc": "2026-12-18T17:30:00Z",
    "kickoff_time_trt": "20:30",
    "home_team": "FC Energie Cottbus",
    "away_team": "Holstein Kiel",
-   "simulated_at_utc": "2026-12-17T23:30:57.764356Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.191022Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem 'Cristian Ballweg' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem Cristian Ballweg: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "15. sıra",
+    "away": "13. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %45 · 14.5 şut · isabet %33 · 10.9 faul · 12.3 faul çekiyor · 5.5 korner (son 15 maç)",
+    "away": "şut payı %53 · 14.2 şut · isabet %29 · 13.7 faul · 11.8 faul çekiyor · 5.7 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "6 gün dinlendi",
+    "away": "6 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.456,
     "away": 1.454,
@@ -12702,17 +12846,42 @@
   {
    "match_id": "2026-12-18_SA_frosinone_lazio",
    "engine": "pro",
-   "sig": "d55a1458c0b1",
+   "sig": "cd31b4f42170",
    "competition": "SA",
    "kickoff_utc": "2026-12-18T17:30:00Z",
    "kickoff_time_trt": "20:30",
    "home_team": "Frosinone",
    "away_team": "Lazio",
-   "simulated_at_utc": "2026-12-17T23:30:57.770667Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.196063Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem 'Simone Sozza' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem Simone Sozza: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "6. sıra",
+    "away": "1. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %52 · 19.7 şut · isabet %36 · 15.7 faul · 11.4 faul çekiyor · 7.1 korner (son 15 maç)",
+    "away": "şut payı %50 · 12.8 şut · isabet %36 · 11.7 faul · 12.5 faul çekiyor · 5.0 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "7 gün dinlendi",
+    "away": "5 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 2.019,
     "away": 1.791,
@@ -14523,17 +14692,35 @@
   {
    "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
    "engine": "pro",
-   "sig": "cac50cd743b2",
+   "sig": "459342ed7931",
    "competition": "BL3",
    "kickoff_utc": "2026-12-18T18:00:00Z",
    "kickoff_time_trt": "21:00",
    "home_team": "FC Viktoria Köln 1904",
    "away_team": "Waldhof Mannheim",
-   "simulated_at_utc": "2026-12-17T23:30:57.779969Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.204871Z",
    "model_source": "Elo (kupa/yedek)",
    "note": "Hakem 'Leonidas Exuzidis' geçmiş veride bulunamadı (çarpan 1.0) | Korner: bir takımın geçmiş verisi yok (lig ortalaması) | Kart: bir takımın geçmiş verisi yok (lig ortalaması)",
    "degraded": false,
    "data_level": "kupa: yalniz Elo",
+   "caution": [
+    "Hakem Leonidas Exuzidis: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "Bir takımın kart geçmişi yok (lig ortalaması kullanıldı)",
+    "Bir takımın korner geçmişi yok (lig ortalaması kullanıldı)",
+    "Kupa maçı: kart/korner oranları takımların lig maçlarından; kupada farklı olabilir",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": null,
+   "ctx_applied": [],
+   "style": null,
+   "fatigue": null,
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.692,
     "away": 1.058,
@@ -16327,17 +16514,42 @@
   {
    "match_id": "2026-12-18_BL1_bayern_munich_werder_bremen",
    "engine": "pro",
-   "sig": "421b8e93e5c6",
+   "sig": "2e25021ac943",
    "competition": "BL1",
    "kickoff_utc": "2026-12-18T19:30:00Z",
    "kickoff_time_trt": "22:30",
    "home_team": "Bayern Munich",
    "away_team": "Werder Bremen",
-   "simulated_at_utc": "2026-12-17T23:30:57.786339Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.209844Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem 'Timo Gerach' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem Timo Gerach: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "4. sıra",
+    "away": "8. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %64 · 20.4 şut · isabet %37 · 8.7 faul · 8.3 faul çekiyor · 7.2 korner (son 20 maç)",
+    "away": "şut payı %46 · 14.2 şut · isabet %39 · 10.2 faul · 9.8 faul çekiyor · 4.1 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "5 gün dinlendi",
+    "away": "5 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 3.153,
     "away": 0.99,
@@ -18148,17 +18360,42 @@
   {
    "match_id": "2026-12-18_SB_hellas_verona_cremonese",
    "engine": "pro",
-   "sig": "0e99aaca5061",
+   "sig": "56878f5a347f",
    "competition": "SB",
    "kickoff_utc": "2026-12-18T19:30:00Z",
    "kickoff_time_trt": "22:30",
    "home_team": "Hellas Verona",
    "away_team": "Cremonese",
-   "simulated_at_utc": "2026-12-17T23:30:57.793041Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.215395Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem 'Simone Galipo' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem Simone Galipo: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "15. sıra",
+    "away": "14. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %58 · 16.5 şut · isabet %32 · 15.5 faul · 10.6 faul çekiyor · 6.3 korner (son 17 maç)",
+    "away": "şut payı %48 · 12.8 şut · isabet %32 · 11.5 faul · 11.2 faul çekiyor · 4.0 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "5 gün dinlendi",
+    "away": "5 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.573,
     "away": 1.173,
@@ -18174,7 +18411,7 @@
    "referee_card_mult": null,
    "top_scores": "1-1 (%12.5), 1-0 (%9.3), 2-1 (%9.3), 2-0 (%7.9), 0-0 (%7.2)",
    "p": {
-    "1": 0.4583,
+    "1": 0.4582,
     "X": 0.2639,
     "2": 0.2779,
     "o15": 0.7667,
@@ -18191,15 +18428,15 @@
     "y45": 0.4108,
     "red": 0.1975,
     "dc1X": 0.7221,
-    "dcX2": 0.5417
+    "dcX2": 0.5418
    },
    "markets": {
-    "Maç Sonucu|MS 1": 0.4583,
+    "Maç Sonucu|MS 1": 0.4582,
     "Maç Sonucu|MS X": 0.2639,
     "Maç Sonucu|MS 2": 0.2779,
     "Çifte Şans|1X": 0.7221,
     "Çifte Şans|12": 0.7361,
-    "Çifte Şans|X2": 0.5417,
+    "Çifte Şans|X2": 0.5418,
     "Beraberlikte İade|İade 1": 0.6225,
     "Beraberlikte İade|İade 2": 0.3775,
     "Gol Alt/Üst|0.5 Üst": 0.9282,
@@ -18234,7 +18471,7 @@
     "Tek/Çift|Çift": 0.5169,
     "Handikaplı MS|(-1) 1": 0.2392,
     "Handikaplı MS|(-1) X": 0.219,
-    "Handikaplı MS|(-1) 2": 0.5417,
+    "Handikaplı MS|(-1) 2": 0.5418,
     "Handikaplı MS|(+1) 1": 0.7221,
     "Handikaplı MS|(+1) X": 0.1624,
     "Handikaplı MS|(+1) 2": 0.1155,
@@ -18271,7 +18508,7 @@
     "İY/MS|X/2": 0.1038,
     "İY/MS|2/1": 0.026,
     "İY/MS|2/X": 0.0507,
-    "İY/MS|2/2": 0.1624,
+    "İY/MS|2/2": 0.1625,
     "Korner|Toplam 7.5 Üst": 0.6731,
     "Korner|Toplam 7.5 Alt": 0.3269,
     "Korner|Toplam 8.5 Üst": 0.562,
@@ -18353,7 +18590,7 @@
     {
      "g": "Maç Sonucu",
      "n": "1",
-     "p": 0.4583,
+     "p": 0.4582,
      "id": "MS_1"
     },
     {
@@ -18383,7 +18620,7 @@
     {
      "g": "Çifte Şans",
      "n": "0 ve 2",
-     "p": 0.5417,
+     "p": 0.5418,
      "id": "CS_X2"
     },
     {
@@ -18401,7 +18638,7 @@
     {
      "g": "Handikaplı Maç Sonucu (0:1)",
      "n": "2",
-     "p": 0.5417,
+     "p": 0.5418,
      "id": "HCP_A1_2"
     },
     {
@@ -19151,13 +19388,13 @@
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.1602,
+     "p": 0.1601,
      "id": "H1TH_1.5_O"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.8398,
+     "p": 0.8399,
      "id": "H1TH_1.5_U"
     },
     {
@@ -19253,7 +19490,7 @@
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "1 ve Yok",
-     "p": 0.2996,
+     "p": 0.2995,
      "id": "H1MSKG_1_N"
     },
     {
@@ -19409,7 +19646,7 @@
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "2/2",
-     "p": 0.1624,
+     "p": 0.1625,
      "id": "HTFT_2_2"
     },
     {
@@ -19969,17 +20206,35 @@
   {
    "match_id": "2026-12-18_CDF_clermont_red_star",
    "engine": "pro",
-   "sig": "4d8f742d20fb",
+   "sig": "22ae329caf56",
    "competition": "CDF",
    "kickoff_utc": "2026-12-18T19:45:00Z",
    "kickoff_time_trt": "22:45",
    "home_team": "Clermont",
    "away_team": "Red Star",
-   "simulated_at_utc": "2026-12-17T23:30:57.802531Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.224384Z",
    "model_source": "Elo (kupa/yedek)",
    "note": "Hakem 'H. Ben El Hadj Salem' geçmiş veride bulunamadı (çarpan 1.0) | Korner: bir takımın geçmiş verisi yok (lig ortalaması) | Kart: bir takımın geçmiş verisi yok (lig ortalaması)",
    "degraded": false,
    "data_level": "kupa: yalniz Elo",
+   "caution": [
+    "Hakem H. Ben El Hadj Salem: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "Bir takımın kart geçmişi yok (lig ortalaması kullanıldı)",
+    "Bir takımın korner geçmişi yok (lig ortalaması kullanıldı)",
+    "Kupa maçı: kart/korner oranları takımların lig maçlarından; kupada farklı olabilir",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": null,
+   "ctx_applied": [],
+   "style": null,
+   "fatigue": null,
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.353,
     "away": 1.397,
@@ -21773,17 +22028,35 @@
   {
    "match_id": "2026-12-18_CDF_fc_versailles_nantes",
    "engine": "pro",
-   "sig": "1b59c4b5f2c1",
+   "sig": "4893581bb754",
    "competition": "CDF",
    "kickoff_utc": "2026-12-18T19:45:00Z",
    "kickoff_time_trt": "22:45",
    "home_team": "FC Versailles",
    "away_team": "Nantes",
-   "simulated_at_utc": "2026-12-17T23:30:57.814292Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.235083Z",
    "model_source": "Elo (kupa) + lig gol ortami x0.91",
    "note": "Hakem 'M. Vernice' geçmiş veride bulunamadı (çarpan 1.0) | Korner: bir takımın geçmiş verisi yok (lig ortalaması) | Kart: bir takımın geçmiş verisi yok (lig ortalaması)",
    "degraded": false,
    "data_level": "kupa: bir takim lig verisinde",
+   "caution": [
+    "Hakem M. Vernice: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "Bir takımın kart geçmişi yok (lig ortalaması kullanıldı)",
+    "Bir takımın korner geçmişi yok (lig ortalaması kullanıldı)",
+    "Kupa maçı: kart/korner oranları takımların lig maçlarından; kupada farklı olabilir",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": null,
+   "ctx_applied": [],
+   "style": null,
+   "fatigue": null,
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.264,
     "away": 1.249,
@@ -23577,17 +23850,42 @@
   {
    "match_id": "2026-12-18_ENG1_cambridge_united_stevenage",
    "engine": "pro",
-   "sig": "565d024ee6aa",
+   "sig": "4668090a2695",
    "competition": "ENG1",
    "kickoff_utc": "2026-12-18T19:45:00Z",
    "kickoff_time_trt": "22:45",
    "home_team": "Cambridge United",
    "away_team": "Stevenage",
-   "simulated_at_utc": "2026-12-17T23:30:57.825446Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.244309Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem atanmadı/girilmedi (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem henüz açıklanmadı",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "9. sıra",
+    "away": "14. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %52 · 13.2 şut · isabet %33 · 9.8 faul · 11.6 faul çekiyor · 6.8 korner (son 20 maç)",
+    "away": "şut payı %48 · 11.3 şut · isabet %33 · 12.1 faul · 13.2 faul çekiyor · 4.0 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "6 gün dinlendi",
+    "away": "6 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.182,
     "away": 1.156,
@@ -25398,17 +25696,42 @@
   {
    "match_id": "2026-12-18_SA_lecce_inter_milan",
    "engine": "pro",
-   "sig": "da164929b0b5",
+   "sig": "f18c8b8c35b8",
    "competition": "SA",
    "kickoff_utc": "2026-12-18T19:45:00Z",
    "kickoff_time_trt": "22:45",
    "home_team": "Lecce",
    "away_team": "Inter Milan",
-   "simulated_at_utc": "2026-12-17T23:30:57.831765Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.249789Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem 'Juan Luca Sacchi' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem Juan Luca Sacchi: geçmiş veride yok, kart eğilimi bilinmiyor",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "15. sıra",
+    "away": "2. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %45 · 11.5 şut · isabet %37 · 13.3 faul · 10.6 faul çekiyor · 4.3 korner (son 20 maç)",
+    "away": "şut payı %64 · 19.4 şut · isabet %34 · 9.6 faul · 9.9 faul çekiyor · 6.0 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "6 gün dinlendi",
+    "away": "5 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 0.888,
     "away": 2.121,
@@ -25487,7 +25810,7 @@
     "Handikaplı MS|(-1) 2": 0.8519,
     "Handikaplı MS|(+1) 1": 0.3428,
     "Handikaplı MS|(+1) X": 0.2404,
-    "Handikaplı MS|(+1) 2": 0.4168,
+    "Handikaplı MS|(+1) 2": 0.4169,
     "MS + 2.5|1 & Üst": 0.0829,
     "MS + 2.5|1 & Alt": 0.0653,
     "MS + KG|1 & Var": 0.0756,
@@ -25669,7 +25992,7 @@
     {
      "g": "Handikaplı Maç Sonucu (1:0)",
      "n": "2",
-     "p": 0.4168,
+     "p": 0.4169,
      "id": "HCP_H1_2"
     },
     {
@@ -25693,7 +26016,7 @@
     {
      "g": "Handikaplı Maç Sonucu (2:0)",
      "n": "1",
-     "p": 0.5832,
+     "p": 0.5831,
      "id": "HCP_H2_1"
     },
     {
@@ -26179,7 +26502,7 @@
     {
      "g": "Maç Skoru",
      "n": "1:3",
-     "p": 0.0691,
+     "p": 0.0692,
      "id": "SC_1_3"
     },
     {
@@ -27219,17 +27542,42 @@
   {
    "match_id": "2026-12-18_ELC_west_bromwich_albion_sheffield_united",
    "engine": "pro",
-   "sig": "4bcbb12f8f21",
+   "sig": "1400911fc9d9",
    "competition": "ELC",
    "kickoff_utc": "2026-12-18T20:00:00Z",
    "kickoff_time_trt": "23:00",
    "home_team": "West Bromwich Albion",
    "away_team": "Sheffield United",
-   "simulated_at_utc": "2026-12-17T23:30:57.844610Z",
+   "simulated_at_utc": "2026-12-18T01:13:51.260668Z",
    "model_source": "Dixon-Coles %80 + Elo %20",
    "note": "Hakem atanmadı/girilmedi (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
+   "caution": [
+    "Hakem henüz açıklanmadı",
+    "Hakem etkisi henüz test edilmedi",
+    "İlk 11 açıklanmadı / çekilemedi",
+    "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
+   ],
+   "card_conf": "düşük",
+   "standing": {
+    "home": "4. sıra",
+    "away": "8. sıra",
+    "late": false
+   },
+   "ctx_applied": [],
+   "style": {
+    "home": "şut payı %56 · 14.1 şut · isabet %31 · 10.5 faul · 13.7 faul çekiyor · 6.4 korner (son 20 maç)",
+    "away": "şut payı %48 · 12.1 şut · isabet %39 · 10.6 faul · 13.3 faul çekiyor · 4.2 korner (son 20 maç)"
+   },
+   "fatigue": {
+    "home": "6 gün dinlendi",
+    "away": "6 gün dinlendi"
+   },
+   "understat": null,
+   "understat_applied": [],
+   "fatigue_applied": [],
+   "style_applied": [],
    "lambdas": {
     "home": 1.37,
     "away": 1.096,
@@ -27337,7 +27685,7 @@
     "İY/MS|1/1": 0.2578,
     "İY/MS|1/X": 0.0496,
     "İY/MS|1/2": 0.0164,
-    "İY/MS|X/1": 0.1515,
+    "İY/MS|X/1": 0.1514,
     "İY/MS|X/X": 0.1699,
     "İY/MS|X/2": 0.1122,
     "İY/MS|2/1": 0.0216,
@@ -29045,10 +29393,14 @@
   "CA Pontarlier - Saint Etienne: model kurulamadi"
  ],
  "skipped_sigs": [
+  "1aa9a225633e",
   "3e242fe15c62",
   "3f0cd94346a4",
+  "8b0e056803c8",
   "9dea386b0c32",
-  "e3d8216b8dbe"
+  "afc8813e1b76",
+  "e3d8216b8dbe",
+  "f29b1eef752e"
  ],
  "warnings": [
   "Geçmişi olmayan takım (alt-3'lük ortalaması varsayıldı, düşük güven): Amed SK [Süper Lig]",

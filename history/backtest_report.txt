@@ -1,0 +1,188 @@
+==============================================================================
+GERİYE DÖNÜK TEST  (18.12.2026 04:13 TRT)
+==============================================================================
+Her ay, o aydan ÖNCEKİ verilerle kurulan PRO modeliyle tahmin edildi (geleceği görmeden).
+Piyasa = kapanış oranları, marj çıkarılmış. log-loss / Brier: DÜŞÜK = İYİ.
+Beceri % = herkese aynı ortalama oranı söylemeye göre iyileşme (0 = bilgi yok).
+Not: ClubElo ve Motor 1 geçmişe dönük çalıştırılamaz; kupa maçları bu testte yok.
+
+Kapsam: 16687 maç, 12 lig, 2023-01-01 - 2026-12-15
+
+1) PRO vs PİYASA
+ 1X2       16607 maç | PRO 1.0062 | piyasa 0.9838 | fark +0.0224 [+0.0198, +0.0250] -> PİYASA DAHA İYİ
+ 2.5 Üst   16607 maç | PRO 0.6811 | piyasa 0.6697 | fark +0.0114 [+0.0094, +0.0135] -> PİYASA DAHA İYİ
+ (fark negatifse PRO daha iyi; köşeli parantez %95 güven aralığı)
+
+2) PAZAR BAZINDA PRO İSABETİ
+ 2.5 Üst                 16687 maç | log-loss 0.6812 (taban 0.6910, beceri %+1.4) | Brier 0.2440
+ KG Var                  16687 maç | log-loss 0.6867 (taban 0.6889, beceri %+0.3) | Brier 0.2467
+ Korner 9.5 Üst          16672 maç | log-loss 0.6855 (taban 0.6924, beceri %+1.0) | Brier 0.2462
+ Sarı 3.5 Üst            16672 maç | log-loss 0.6582 (taban 0.6807, beceri %+3.3) | Brier 0.2330
+ Sarı 4.5 Üst            16672 maç | log-loss 0.6452 (taban 0.6691, beceri %+3.6) | Brier 0.2268
+ Kırmızı kart var        16672 maç | log-loss 0.4345 (taban 0.4385, beceri %+0.9) | Brier 0.1330
+ Faul çizgi üstü         16672 maç | log-loss 0.6585 (taban 0.6899, beceri %+4.6) | Brier 0.2331
+
+3) GÜVENİLİRLİK: PRO %X dediğinde gerçekte ne oldu?  (✓ tutarlı, ! sapma var)
+ Maç sonucu favorisi:
+   % 30-%40  |  2956 maç | model %38.0 -> gerçek %36.6  ✓
+   % 40-%45  |  3840 maç | model %42.5 -> gerçek %41.5  ✓
+   % 45-%50  |  3171 maç | model %47.4 -> gerçek %48.4  ✓
+   % 50-%55  |  2356 maç | model %52.4 -> gerçek %52.7  ✓
+   % 55-%60  |  1609 maç | model %57.4 -> gerçek %59.4  ✓
+   % 60-%65  |  1087 maç | model %62.3 -> gerçek %66.1  !
+   % 65-%70  |   688 maç | model %67.3 -> gerçek %69.9  ✓
+   % 70-%75  |   495 maç | model %72.3 -> gerçek %76.0  ✓
+   % 75-%80  |   258 maç | model %77.2 -> gerçek %82.6  !
+   % 80-%101 |   227 maç | model %84.2 -> gerçek %84.1  ✓
+ (karşılaştırma) Piyasanın favorisi:
+   % 30-%40  |  3276 maç | model %37.6 -> gerçek %39.4  ✓
+   % 40-%45  |  3430 maç | model %42.4 -> gerçek %43.8  ✓
+   % 45-%50  |  2728 maç | model %47.4 -> gerçek %48.1  ✓
+   % 50-%55  |  2030 maç | model %52.4 -> gerçek %54.0  ✓
+   % 55-%60  |  1674 maç | model %57.3 -> gerçek %59.5  ✓
+   % 60-%65  |  1167 maç | model %62.4 -> gerçek %64.5  ✓
+   % 65-%70  |   851 maç | model %67.4 -> gerçek %69.1  ✓
+   % 70-%75  |   603 maç | model %72.3 -> gerçek %75.8  !
+   % 75-%80  |   481 maç | model %77.4 -> gerçek %83.2  !
+   % 80-%101 |   367 maç | model %83.7 -> gerçek %87.5  !
+ 2.5 Üst:
+   %  0-%30  |    98 maç | model %27.9 -> gerçek %39.8  !
+   % 30-%40  |  1652 maç | model %36.6 -> gerçek %43.1  !
+   % 40-%45  |  2381 maç | model %42.7 -> gerçek %45.7  ✓
+   % 45-%50  |  2922 maç | model %47.5 -> gerçek %48.9  ✓
+   % 50-%55  |  2839 maç | model %52.4 -> gerçek %51.9  ✓
+   % 55-%60  |  2567 maç | model %57.4 -> gerçek %56.3  ✓
+   % 60-%65  |  2021 maç | model %62.3 -> gerçek %61.2  ✓
+   % 65-%70  |  1331 maç | model %67.2 -> gerçek %63.5  !
+   % 70-%80  |   783 maç | model %73.4 -> gerçek %71.6  ✓
+   % 80-%101 |    93 maç | model %83.5 -> gerçek %69.9  !
+ KG Var:
+   % 30-%40  |   512 maç | model %37.5 -> gerçek %43.2  !
+   % 40-%45  |  1600 maç | model %42.8 -> gerçek %47.8  !
+   % 45-%50  |  3324 maç | model %47.7 -> gerçek %51.1  !
+   % 50-%55  |  4031 maç | model %52.5 -> gerçek %53.6  ✓
+   % 55-%60  |  3519 maç | model %57.4 -> gerçek %57.2  ✓
+   % 60-%65  |  2308 maç | model %62.3 -> gerçek %60.1  ✓
+   % 65-%70  |  1110 maç | model %67.1 -> gerçek %61.5  !
+   % 70-%80  |   269 maç | model %72.1 -> gerçek %65.8  !
+ Korner 9.5 Üst:
+   % 30-%40  |  1013 maç | model %37.7 -> gerçek %40.7  ✓
+   % 40-%45  |  2759 maç | model %42.8 -> gerçek %44.0  ✓
+   % 45-%50  |  4189 maç | model %47.6 -> gerçek %49.0  ✓
+   % 50-%55  |  4544 maç | model %52.5 -> gerçek %54.9  ✓
+   % 55-%60  |  3096 maç | model %57.1 -> gerçek %58.9  ✓
+   % 60-%65  |   934 maç | model %61.9 -> gerçek %61.5  ✓
+   % 65-%70  |   122 maç | model %66.8 -> gerçek %63.9  ✓
+ Sarı 4.5 Üst:
+   %  0-%30  |  3946 maç | model %23.2 -> gerçek %24.8  ✓
+   % 30-%40  |  4389 maç | model %35.1 -> gerçek %35.1  ✓
+   % 40-%45  |  2342 maç | model %42.5 -> gerçek %41.4  ✓
+   % 45-%50  |  2226 maç | model %47.4 -> gerçek %44.7  ✓
+   % 50-%55  |  1763 maç | model %52.4 -> gerçek %49.2  !
+   % 55-%60  |  1155 maç | model %57.3 -> gerçek %56.0  ✓
+   % 60-%65  |   575 maç | model %62.2 -> gerçek %59.0  ✓
+   % 65-%70  |   229 maç | model %66.9 -> gerçek %64.2  ✓
+   % 70-%80  |    47 maç | model %72.0 -> gerçek %68.1  ✓
+
+4) HAKEM ETKİSİ (aynı maçlar, hakem çarpanlı vs çarpansız tahmin)
+ Hakemi bilinen ve geçmişi olan maç: 5207 | bilinmeyen/yeni hakem: 11465
+ a) Şu anki PRO yöntemi (hakemin ham kart ortalaması / lig ortalaması):
+ Sarı 3.5 Üst    5207 maç | hakemli 0.6829 | hakemsiz 0.6854 | fark -0.0025 [-0.0066, +0.0015] -> anlamlı fark yok
+ Sarı 4.5 Üst    5207 maç | hakemli 0.6384 | hakemsiz 0.6399 | fark -0.0014 [-0.0055, +0.0026] -> anlamlı fark yok
+ Kırmızı kart    5207 maç | hakemli 0.3546 | hakemsiz 0.3551 | fark -0.0006 [-0.0010, -0.0001] -> HAKEMLİ DAHA İYİ
+ Faul çizgisi    5207 maç | hakemli 0.6704 | hakemsiz 0.6720 | fark -0.0016 [-0.0062, +0.0031] -> anlamlı fark yok
+ b) Yeni yöntem (hakemin maçlarında gerçek kart / takımlara göre beklenen kart):
+ Sarı 3.5 Üst    5184 maç | hakemli 0.6819 | hakemsiz 0.6854 | fark -0.0035 [-0.0073, +0.0003] -> anlamlı fark yok
+ Sarı 4.5 Üst    5184 maç | hakemli 0.6375 | hakemsiz 0.6399 | fark -0.0024 [-0.0062, +0.0015] -> anlamlı fark yok
+ Beklenen sarı kart hatası (yeni yöntem): hakemli 1.59 | hakemsiz 1.60 kart
+ Beklenen sarı kart hatası (ort. mutlak): hakemli 1.59 | hakemsiz 1.60 kart
+ Sarı 4.5 Üst isabeti: hakemi bilinen maçlarda 0.6384, bilinmeyenlerde 0.6482 (düşük = iyi)
+ Hakem verisi kapsamı (lig: hakemli maç / toplam):
+   Bundesliga 0/1341, 2. Bundesliga 0/1359, Premier League 1670/1670, Championship 2460/2460, League One 2427/2427, Ligue 1 0/1424, Serie A 0/1670, Serie B 0/1690, Eredivisie 0/1366, Portekiz 0/1349, La Liga 0/1682, Süper Lig 0/1505
+
+5) LİG BAZINDA
+   Lig             maç | 1X2 PRO  piyasa   fark   | piyasa favorisi: söylediği -> gerçek
+   Bundesliga     1071 | 0.9933  0.9645  +0.0287 | %53.4 -> %55.3
+   2. Bundesliga  1021 | 1.0479  1.0353  +0.0125 | %47.3 -> %48.6
+   Premier League 1400 | 0.9847  0.9664  +0.0183 | %53.7 -> %54.6
+   Championship   2162 | 1.0475  1.0295  +0.0180 | %48.1 -> %48.1
+   League One     2150 | 1.0363  1.0162  +0.0201 | %47.9 -> %50.2  <- favori DÜŞÜK fiyatlı
+   Ligue 1        1174 | 1.0037  0.9836  +0.0201 | %52.4 -> %53.4
+   Serie A        1400 | 0.9881  0.9650  +0.0232 | %51.7 -> %54.6  <- favori DÜŞÜK fiyatlı
+   Serie B        1427 | 1.0626  1.0387  +0.0238 | %45.2 -> %45.7
+   Eredivisie     1096 | 0.9630  0.9429  +0.0201 | %56.2 -> %55.6
+   Portekiz       1079 | 0.9335  0.9079  +0.0257 | %54.5 -> %57.2
+   La Liga        1421 | 0.9768  0.9537  +0.0231 | %51.6 -> %54.9  <- favori DÜŞÜK fiyatlı
+   Süper Lig      1206 | 0.9754  0.9354  +0.0400 | %51.8 -> %57.5  <- favori DÜŞÜK fiyatlı
+
+6) SİSTEMİN KENDİ KENDİNE ÖĞRENDİKLERİ (her ay yalnız önceki aylardan öğrenip o ayda test)
+ 2.5 Üst          15861 maç | ham 0.6805 -> düzeltilmiş 0.6794 | fark -0.0012 [-0.0023, -0.0001] -> DÜZELTME DAHA İYİ
+ KG Var           15861 maç | ham 0.6862 -> düzeltilmiş 0.6844 | fark -0.0018 [-0.0029, -0.0006] -> DÜZELTME DAHA İYİ
+ Korner 9.5 Üst   15846 maç | ham 0.6852 -> düzeltilmiş 0.6848 | fark -0.0003 [-0.0009, +0.0003] -> anlamlı fark yok
+ Sarı 3.5 Üst     15846 maç | ham 0.6580 -> düzeltilmiş 0.6584 | fark +0.0004 [-0.0002, +0.0011] -> anlamlı fark yok
+ Sarı 4.5 Üst     15846 maç | ham 0.6468 -> düzeltilmiş 0.6472 | fark +0.0004 [-0.0003, +0.0011] -> anlamlı fark yok
+ 1X2 PRO+piyasa karışımı 15781 maç | PRO 1.0056 | karışım 0.9827 | piyasa 0.9827
+   karışım vs piyasa fark +0.0000 [+0.0000, +0.0000] -> anlamlı fark yok | öğrenilen ağırlık: PRO %0, piyasa %100
+ Yorum: 'DÜZELTME DAHA İYİ' çıkan pazarlarda PRO'nun ham yüzdesi sistematik olarak fazla/az emin;
+ düzeltilmiş yüzde daha güvenilir. Piyasa ağırlığı yüksekse PRO'nun piyasaya ekledigi bilgi azdır.
+
+7) PUAN DURUMU / MOTİVASYON (sezonun son 10 haftası)
+ Sezon sonu durumu işaretlenmiş maç: 4528 (toplam 16687)
+ Gol: gerçek / beklenen (1.00 = model zaten doğru; parantez %95 aralık)
+   sezonun son 10 haftası (genel)  8988 takım-maç | 1.00 [0.98, 1.02]
+   kendisi: oynayacak şeyi yok     1476 takım-maç | 1.01 [0.97, 1.06]
+   kendisi: üst sıra yarışında     1502 takım-maç | 1.03 [0.99, 1.07]
+   kendisi: düşme hattında         2392 takım-maç | 1.02 [0.98, 1.06]
+   rakibi: oynayacak şeyi yok      1476 takım-maç | 1.09 [1.04, 1.13]
+ Sarı kart: gerçek / beklenen (1.00 = model zaten doğru; parantez %95 aralık)
+   sezonun son 10 haftası (genel)  8964 takım-maç | 0.93 [0.92, 0.94]
+   kendisi: oynayacak şeyi yok     1469 takım-maç | 0.87 [0.84, 0.91]
+   kendisi: üst sıra yarışında     1502 takım-maç | 0.93 [0.89, 0.96]
+   kendisi: düşme hattında         2384 takım-maç | 0.97 [0.94, 1.00]
+   rakibi: oynayacak şeyi yok      1469 takım-maç | 0.87 [0.84, 0.91]
+ İleri yürüyen test, Gol (maç sonucu): 4069 maç | bağlamsız 0.9973 | bağlamlı 0.9981 | fark +0.0008 [-0.0025, +0.0041] -> anlamlı fark yok
+   öğrenilen etki (tüm veri): sezonun son 10 haftası (genel) ×0.96, kendisi: oynayacak şeyi yok ×1.01, kendisi: üst sıra yarışında ×1.06, kendisi: düşme hattında ×1.05, rakibi: oynayacak şeyi yok ×1.12
+ İleri yürüyen test, Sarı kart 4.5 Üst: 4057 maç | bağlamsız 0.6280 | bağlamlı 0.6202 | fark -0.0078 [-0.0118, -0.0038] -> BAĞLAMLI DAHA İYİ
+   öğrenilen etki (tüm veri): sezonun son 10 haftası (genel) ×0.93, kendisi: oynayacak şeyi yok ×0.96, kendisi: üst sıra yarışında ×1.00, kendisi: düşme hattında ×1.05, rakibi: oynayacak şeyi yok ×0.95
+ Kural: 'BAĞLAMLI DAHA İYİ' çıkmadıkça puan durumu canlı tahmine KATILMAZ, panelde yalnız not olarak görünür.
+
+8) OYUN STİLİ EŞLEŞMESİ (son 20 maçtan şut, isabet, faul, korner profili)
+ Gol (maç sonucu)   14536 maç | yok 1.0042 | var 1.0009 | fark -0.0033 [-0.0043, -0.0023] -> STİLLİ DAHA İYİ
+   1 standart sapma artınca: üstünlük farkı ×1.05*, kendi şut hacmi ×1.00, rakibin yediği şut ×0.99*, kendi faul eğilimi ×0.98*, rakibin faul çekmesi ×1.01, kendi isabet oranı ×0.98*
+ Korner 9.5 Üst     14533 maç | yok 0.6855 | var 0.6851 | fark -0.0004 [-0.0012, +0.0004] -> anlamlı fark yok
+   1 standart sapma artınca: üstünlük farkı ×1.07*, kendi şut hacmi ×1.01, rakibin yediği şut ×1.01*, kendi faul eğilimi ×1.00, rakibin faul çekmesi ×1.00, kendi isabet oranı ×1.01*
+ Sarı kart 4.5 Üst  14533 maç | yok 0.6462 | var 0.6473 | fark +0.0011 [+0.0007, +0.0016] -> STİLSİZ DAHA İYİ
+   1 standart sapma artınca: üstünlük farkı ×0.97*, kendi şut hacmi ×1.01, rakibin yediği şut ×1.01, kendi faul eğilimi ×1.01, rakibin faul çekmesi ×1.00, kendi isabet oranı ×1.00
+ Faul çizgisi       14533 maç | yok 0.6583 | var 0.6573 | fark -0.0010 [-0.0024, +0.0004] -> anlamlı fark yok
+   1 standart sapma artınca: üstünlük farkı ×1.00, kendi şut hacmi ×0.99*, rakibin yediği şut ×1.00, kendi faul eğilimi ×1.01*, rakibin faul çekmesi ×1.01*, kendi isabet oranı ×0.99*
+ (* = tek başına anlamlı etki) Kural: 'STİLLİ DAHA İYİ' çıkmayan pazarda stil canlı tahmine katılmaz.
+
+9) YORGUNLUK / ROTASYON (dinlenme günü, Avrupa maçı öncesi/sonrası)
+ Takvim: Kupa/Avrupa maç listesi henüz yok (fetch_history.py indirecek); yalnız lig takvimi kullanıldı
+   kısa dinlenme (≤3 gün)             3606 takım-maç
+   Avrupa maçından dönüş                 0 takım-maç
+   önünde Avrupa maçı (rotasyon)         0 takım-maç
+   dinlenme üstünlüğü                15498 takım-maç
+ Gol (maç sonucu)   15005 maç | yok 1.0059 | var 1.0058 | fark -0.0000 [-0.0002, +0.0002] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×1.00, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×0.98
+ Korner 9.5 Üst     15002 maç | yok 0.6853 | var 0.6853 | fark +0.0001 [-0.0000, +0.0002] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×0.99, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×1.00
+ Sarı kart 4.5 Üst  15002 maç | yok 0.6468 | var 0.6466 | fark -0.0002 [-0.0007, +0.0003] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×0.94*, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×0.98
+ Faul çizgisi       15002 maç | yok 0.6590 | var 0.6591 | fark +0.0001 [-0.0001, +0.0003] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×0.99, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×0.99*
+ (* = tek başına anlamlı) 'dinlenme üstünlüğü' etkisi rakipten 4 gün fazla dinlenme içindir.
+ Kural: 'YORGUNLUKLU DAHA İYİ' çıkmayan pazarda yorgunluk canlı tahmine katılmaz.
+
+10) UNDERSTAT: GERÇEK xG, PRES (PPDA), DEEP (5 büyük lig)
+ Understat verisi henüz yok ya da az (0 maç). fetch_understat.py 5 büyük ligi indirince test edilir.
+
+11) İLK 11 ETKİSİ
+ Geçmiş kadro verisi: 7 maçın oyuncu verisi var, doldurulacak 0 maç (günlük artan API-Football kotasıyla)
+ Kadro etkisi ileriye dönük ölçülür (Karne -> İLK 11 ETKİSİ). Gerekli veri dolana kadar
+ kadro bilgisi tahmini DEĞİŞTİRMEZ; kart/faul pazarlarında kadro etkisi hiç kullanılmaz.
+
+NASIL KULLANILIR
+ - Bir pazarda 'beceri %' 0'a yakınsa o pazarın yüzdeleri ortalamadan farklı bilgi taşımıyor.
+ - Güvenilirlik tablosunda '!' olan aralıklarda modelin yüzdesine temkinli yaklaş.
+ - Hakem etkisi 'anlamlı fark yok' ise hakem çarpanı kart tahminini iyileştirmiyor demektir.
