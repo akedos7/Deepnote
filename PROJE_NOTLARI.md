@@ -133,6 +133,14 @@ Neden iki motor: hangisinin daha iyi olduğunu karne ölçsün; tek motora kör�
 - PRO yalnız kanıtlanan kısmı (şu an sarı kart) uygular (`pro_bridge.context_policy`). Panel puan durumunu her maçta not olarak gösterir.
 - Motor 1'deki elle girilen motivasyon/stil çarpanları (MUST_WIN, LOW_BLOCK…) hâlâ test edilmemiş.
 
+**Oyun stili eşleşmesi (`style_features.py`).** Her takımın son 20 lig maçından şut payı, şut, isabet oranı, faul, çektiği faul ve korner profili çıkarılır. Eşleşme özellikleri PRO'nun takım katsayılarının üstüne eklenip ileri yürüyen testle ölçüldü (5.709 maç):
+- **Gol:** anlamlı iyileşme. Baskınlık ×1.03, şut hacmi ×1.02, isabet oranı ×0.97 (yüksek isabet sürmüyor, ortalamaya döner).
+- **Korner:** sınırda; tek başına üstünlük farkı ×1.07.
+- **Sarı kart:** kötüleştiriyor.
+- **Faul:** etkisiz.
+
+PRO yalnız kanıtlanan pazara (şu an gol) uygular (`pro_bridge.style_policy`).
+
 **Temkin notları.** `pro_bridge` her maç için kart/faul/korner güveni üretir (iyi/orta/düşük) ve nedenlerini listeler: hakem yok, hakem geçmişi yok, hakem etkisi kanıtlanmadı, takımın kart geçmişi yok, kupa maçı, ilk 11 yok.
 
 ## 3. Bir döngüde veri akışı

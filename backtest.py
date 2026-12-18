@@ -42,6 +42,7 @@ os.chdir(BASE_DIR)
 sys.path.insert(0, str(BASE_DIR))
 import match_simulator_pro as msp  # noqa: E402
 import context_features as cf  # noqa: E402
+import style_features as sf  # noqa: E402
 
 HIST = BASE_DIR / "history"
 LOCAL = BASE_DIR / "local_data"
@@ -147,6 +148,7 @@ def run_league(code, df, now):
     done = df[df.Date < pd.Timestamp(now.date())]
     first_test = done.Date.min() + pd.Timedelta(days=120)              # model kurulacak kadar veri birikince
     ctxmap = cf.league_context(done)
+    stmap = sf.rolling_styles(done)
     for ms in month_starts(first_test, done.Date.max()):
         me = (ms + pd.offsets.MonthBegin(1)).normalize()
         train = done[(done.Date < ms) & (done.Date >= ms - pd.Timedelta(days=3 * 365))]
@@ -177,6 +179,8 @@ def run_league(code, df, now):
             rec = {"lg": code, "d": r.Date.strftime("%Y-%m-%d"), "h": r.HomeTeam, "a": r.AwayTeam,
                    "lh0": float((M.sum(axis=1) * g).sum()), "la0": float((M.sum(axis=0) * g).sum()),
                    "xh": cf.side_x(fh_, fa_), "xa": cf.side_x(fa_, fh_),
+                   "sh": sf.side_vec(*stmap.get((r.Date.normalize(), r.HomeTeam, r.AwayTeam), (None, None))),
+                   "sa": sf.side_vec(*reversed(stmap.get((r.Date.normalize(), r.HomeTeam, r.AwayTeam), (None, None)))),
                    "p": [p1, px, p2], "o25": float(M[tot > 2.5].sum()), "btts": float(M[1:, 1:].sum()),
                    "y": int(0 if r.FTHG > r.FTAG else 1 if r.FTHG == r.FTAG else 2), "hg": int(r.FTHG), "ag": int(r.FTAG)}
             oh, od_, oa = getattr(r, "oh", np.nan), getattr(r, "od", np.nan), getattr(r, "oa", np.nan)
@@ -201,6 +205,7 @@ def run_league(code, df, now):
                 lh, la, _, _ = cm.lams(r.HomeTeam, r.AwayTeam)
                 rec["c95"] = nb_total_over(lh, la, cm.r, 9.5)
                 rec["cn"] = int(r.HC + r.AC)
+                rec["clh"], rec["cla"], rec["cr"], rec["hc"], rec["ac"] = lh, la, cm.r, int(r.HC), int(r.AC)
             # sari kart: hakemli ve hakemsiz
             ym = rates.get("yellow")
             if ym and not np.isnan(getattr(r, "HY", np.nan)):
@@ -223,6 +228,7 @@ def run_league(code, df, now):
                 rec["f"] = nb_total_over(lh, la, fm.r, foul_line, 70)
                 rec["fr"] = nb_total_over(lh * rm["fouls"], la * rm["fouls"], fm.r, foul_line, 70)
                 rec["fn"] = int(r.HF + r.AF)
+                rec["flh"], rec["fla"], rec["frr"], rec["hf"], rec["af"] = lh, la, fm.r, int(r.HF), int(r.AF)
             recs.append(rec)
     return recs
 
@@ -392,6 +398,65 @@ def context_section(R, P):
         res[kind] = {"verdict": v, **(full or {})}
     P(" Kural: 'BAĞLAMLI DAHA İYİ' çıkmadıkça puan durumu canlı tahmine KATILMAZ, panelde yalnız not olarak görünür.")
     return res
+
+
+STYLE_KINDS = {
+    "goals": ("Gol (maç sonucu)", "lh0", "la0", "hg", "ag", None),
+    "corners": ("Korner 9.5 Üst", "clh", "cla", "hc", "ac", "cr"),
+    "yellow": ("Sarı kart 4.5 Üst", "ylh", "yla", "hy", "ay", "yr"),
+    "fouls": ("Faul çizgisi", "flh", "fla", "hf", "af", "frr"),
+}
+
+
+def _style_eval(r, kind, fh, fa):
+    _, kh, ka, _, _, kr = STYLE_KINDS[kind]
+    if kind == "goals":
+        M = _pois_matrix(r[kh] * fh, r[ka] * fa)
+        return ll_cat([float(np.tril(M, -1).sum()), float(np.trace(M)), float(np.triu(M, 1).sum())], r["y"])
+    line = {"corners": 9.5, "yellow": 4.5}.get(kind) or r["fl"]
+    tot = r["cn"] if kind == "corners" else r["yn"] if kind == "yellow" else r["fn"]
+    n = 70 if kind == "fouls" else 40
+    return ll_bin(nb_total_over(r[kh] * fh, r[ka] * fa, r[kr], line, n), int(tot > line))
+
+
+def style_section(R, P, min_train=1500):
+    out = {}
+    for kind, (nm, kh, ka, yh, ya, _) in STYLE_KINDS.items():
+        recs = sorted([r for r in R if kh in r and r.get("sh") and r.get("sa")], key=lambda r: r["d"])
+        months = sorted({r["d"][:7] for r in recs})
+        base, adj = [], []
+        for m in months:
+            tr = [r for r in recs if r["d"][:7] < m]
+            te = [r for r in recs if r["d"][:7] == m]
+            if len(tr) < min_train:
+                continue
+            mu, sd = sf.standardize_fit([r["sh"] for r in tr] + [r["sa"] for r in tr])
+            X = [sf.standardize(r["sh"], mu, sd) for r in tr] + [sf.standardize(r["sa"], mu, sd) for r in tr]
+            Y = [r[yh] for r in tr] + [r[ya] for r in tr]
+            O = [math.log(max(r[kh], 1e-3)) for r in tr] + [math.log(max(r[ka], 1e-3)) for r in tr]
+            b, _ = cf.fit_offset_poisson(X, Y, O, ridge=20.0)
+            for r in te:
+                fh = math.exp(float(np.dot(b, sf.standardize(r["sh"], mu, sd))))
+                fa = math.exp(float(np.dot(b, sf.standardize(r["sa"], mu, sd))))
+                base.append(_style_eval(r, kind, 1.0, 1.0))
+                adj.append(_style_eval(r, kind, fh, fa))
+        if len(base) < 150:
+            P(f" {nm:<18} yetersiz veri ({len(base)})")
+            out[kind] = {"verdict": f"yetersiz veri ({len(base)})"}
+            continue
+        m_, lo, hi = paired(adj, base)
+        v = verdict(m_, lo, hi, "STİLLİ", "STİLSİZ", len(base))
+        mu, sd = sf.standardize_fit([r["sh"] for r in recs] + [r["sa"] for r in recs])
+        X = [sf.standardize(r["sh"], mu, sd) for r in recs] + [sf.standardize(r["sa"], mu, sd) for r in recs]
+        Y = [r[yh] for r in recs] + [r[ya] for r in recs]
+        O = [math.log(max(r[kh], 1e-3)) for r in recs] + [math.log(max(r[ka], 1e-3)) for r in recs]
+        b, se = cf.fit_offset_poisson(X, Y, O, ridge=20.0)
+        P(f" {nm:<18} {len(base):>5} maç | stilsiz {np.mean(base):.4f} | stilli {np.mean(adj):.4f} | fark {m_:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
+        P("   1 standart sapma artınca: " + ", ".join(f"{n} ×{math.exp(bb):.2f}" + ("*" if abs(bb) > 2 * ss else "")
+                                                     for n, bb, ss in zip(sf.NAMES, b, se)))
+        out[kind] = {"verdict": v, "beta": [float(x) for x in b], "mu": [float(x) for x in mu], "sd": [float(x) for x in sd]}
+    P(" (* = tek başına anlamlı etki) Kural: 'STİLLİ DAHA İYİ' çıkmayan pazarda stil canlı tahmine katılmaz.")
+    return out
 
 
 def calib(pairs, bins):
@@ -584,7 +649,10 @@ def report(R, now, coverage, lineup_info):
     ctx_s = context_section(R, P)
     summ["context"] = ctx_s
     P("")
-    P("8) İLK 11 ETKİSİ")
+    P("8) OYUN STİLİ EŞLEŞMESİ (son 20 maçtan şut, isabet, faul, korner profili)")
+    summ["style"] = style_section(R, P)
+    P("")
+    P("9) İLK 11 ETKİSİ")
     P(f" Geçmiş kadro verisi: {lineup_info}")
     P(" Kadro etkisi ileriye dönük ölçülür (Karne -> İLK 11 ETKİSİ). Gerekli veri dolana kadar")
     P(" kadro bilgisi tahmini DEĞİŞTİRMEZ; kart/faul pazarlarında kadro etkisi hiç kullanılmaz.")
