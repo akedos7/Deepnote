@@ -1,5 +1,5 @@
 ==============================================================================
-GERİYE DÖNÜK TEST  (19.12.2026 00:24 TRT)
+GERİYE DÖNÜK TEST  (19.12.2026 01:08 TRT)
 ==============================================================================
 Her ay, o aydan ÖNCEKİ verilerle kurulan PRO modeliyle tahmin edildi (geleceği görmeden).
 Piyasa = kapanış oranları, marj çıkarılmış. log-loss / Brier: DÜŞÜK = İYİ.
