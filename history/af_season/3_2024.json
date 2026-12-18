@@ -1,0 +1,2698 @@
+{
+  "league": 3,
+  "season": 2024,
+  "code": "UEL",
+  "fetched_utc": "2026-12-18T08:33:20.632736+00:00",
+  "fixtures": [
+    {
+      "id": 1208484,
+      "date": "2024-07-11T20:00:00+03:00",
+      "ref": "D. Panchyshyn",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "Pafos",
+      "hid": 372,
+      "aid": 3403
+    },
+    {
+      "id": 1208488,
+      "date": "2024-07-11T20:00:00+03:00",
+      "ref": "A. Dudic",
+      "st": "FT",
+      "h": "Sheriff Tiraspol",
+      "a": "Zira",
+      "hid": 568,
+      "aid": 648
+    },
+    {
+      "id": 1208486,
+      "date": "2024-07-11T20:00:00+03:00",
+      "ref": "M. Aslam",
+      "st": "FT",
+      "h": "Paks",
+      "a": "Corvinul Hunedoara",
+      "hid": 2390,
+      "aid": 20034
+    },
+    {
+      "id": 1208492,
+      "date": "2024-07-11T20:00:00+03:00",
+      "ref": "K. Athanasiou",
+      "st": "FT",
+      "h": "Ružomberok",
+      "a": "FK Tobol Kostanay",
+      "hid": 3549,
+      "aid": 2259
+    },
+    {
+      "id": 1208482,
+      "date": "2024-07-11T21:00:00+03:00",
+      "ref": "D. Dickinson",
+      "st": "FT",
+      "h": "Botev Plovdiv",
+      "a": "Maribor",
+      "hid": 634,
+      "aid": 552
+    },
+    {
+      "id": 1208490,
+      "date": "2024-07-11T21:30:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Wisla Krakow",
+      "a": "Llapi",
+      "hid": 338,
+      "aid": 14395
+    },
+    {
+      "id": 1208491,
+      "date": "2024-07-18T17:30:00+03:00",
+      "ref": "T. Farrugia Cann",
+      "st": "FT",
+      "h": "Llapi",
+      "a": "Wisla Krakow",
+      "hid": 14395,
+      "aid": 338
+    },
+    {
+      "id": 1208493,
+      "date": "2024-07-18T18:00:00+03:00",
+      "ref": "M. Redder",
+      "st": "FT",
+      "h": "FK Tobol Kostanay",
+      "a": "Ružomberok",
+      "hid": 2259,
+      "aid": 3549
+    },
+    {
+      "id": 1208489,
+      "date": "2024-07-18T19:00:00+03:00",
+      "ref": "B. Saryev",
+      "st": "PEN",
+      "h": "Zira",
+      "a": "Sheriff Tiraspol",
+      "hid": 648,
+      "aid": 568
+    },
+    {
+      "id": 1208485,
+      "date": "2024-07-18T19:00:00+03:00",
+      "ref": "G. Laibuvitz",
+      "st": "FT",
+      "h": "Pafos",
+      "a": "IF Elfsborg",
+      "hid": 3403,
+      "aid": 372
+    },
+    {
+      "id": 1208487,
+      "date": "2024-07-18T21:00:00+03:00",
+      "ref": "P. Kralovic",
+      "st": "FT",
+      "h": "Corvinul Hunedoara",
+      "a": "Paks",
+      "hid": 20034,
+      "aid": 2390
+    },
+    {
+      "id": 1208483,
+      "date": "2024-07-18T21:15:00+03:00",
+      "ref": "V. Romanov",
+      "st": "FT",
+      "h": "Maribor",
+      "a": "Botev Plovdiv",
+      "hid": 552,
+      "aid": 634
+    },
+    {
+      "id": 1251000,
+      "date": "2024-07-25T19:00:00+03:00",
+      "ref": "M. Al Emara",
+      "st": "FT",
+      "h": "Wisla Krakow",
+      "a": "Rapid Vienna",
+      "hid": 338,
+      "aid": 781
+    },
+    {
+      "id": 1250996,
+      "date": "2024-07-25T19:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Ružomberok",
+      "a": "Trabzonspor",
+      "hid": 3549,
+      "aid": 998
+    },
+    {
+      "id": 1209243,
+      "date": "2024-07-25T20:00:00+03:00",
+      "ref": "A. Ladebäck",
+      "st": "FT",
+      "h": "Molde",
+      "a": "Silkeborg",
+      "hid": 329,
+      "aid": 2073
+    },
+    {
+      "id": 1250994,
+      "date": "2024-07-25T20:00:00+03:00",
+      "ref": "M. Radina",
+      "st": "FT",
+      "h": "Sheriff Tiraspol",
+      "a": "IF Elfsborg",
+      "hid": 568,
+      "aid": 372
+    },
+    {
+      "id": 1250998,
+      "date": "2024-07-25T20:00:00+03:00",
+      "ref": "P. Farrugia",
+      "st": "FT",
+      "h": "Corvinul Hunedoara",
+      "a": "HNK Rijeka",
+      "hid": 20034,
+      "aid": 561
+    },
+    {
+      "id": 1251002,
+      "date": "2024-07-25T21:00:00+03:00",
+      "ref": "D. Fuxman",
+      "st": "FT",
+      "h": "Panathinaikos",
+      "a": "Botev Plovdiv",
+      "hid": 617,
+      "aid": 634
+    },
+    {
+      "id": 1209239,
+      "date": "2024-07-25T21:30:00+03:00",
+      "ref": "César Soto",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Vojvodina",
+      "hid": 194,
+      "aid": 702
+    },
+    {
+      "id": 1209241,
+      "date": "2024-07-25T21:30:00+03:00",
+      "ref": "M. Dohál",
+      "st": "FT",
+      "h": "Kilmarnock",
+      "a": "Cercle Brugge",
+      "hid": 250,
+      "aid": 741
+    },
+    {
+      "id": 1209245,
+      "date": "2024-07-25T22:30:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Maccabi Petah Tikva",
+      "hid": 217,
+      "aid": 4495
+    },
+    {
+      "id": 1250995,
+      "date": "2024-08-01T20:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "Sheriff Tiraspol",
+      "hid": 372,
+      "aid": 568
+    },
+    {
+      "id": 1209244,
+      "date": "2024-08-01T20:15:00+03:00",
+      "ref": "L. Bilbija",
+      "st": "FT",
+      "h": "Silkeborg",
+      "a": "Molde",
+      "hid": 2073,
+      "aid": 329
+    },
+    {
+      "id": 1250997,
+      "date": "2024-08-01T20:30:00+03:00",
+      "ref": "N. Minaković",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Ružomberok",
+      "hid": 998,
+      "aid": 3549
+    },
+    {
+      "id": 1209246,
+      "date": "2024-08-01T20:30:00+03:00",
+      "ref": "E. Manouchos",
+      "st": "FT",
+      "h": "Maccabi Petah Tikva",
+      "a": "SC Braga",
+      "hid": 4495,
+      "aid": 217
+    },
+    {
+      "id": 1250999,
+      "date": "2024-08-01T21:00:00+03:00",
+      "ref": "S. Amland",
+      "st": "FT",
+      "h": "HNK Rijeka",
+      "a": "Corvinul Hunedoara",
+      "hid": 561,
+      "aid": 20034
+    },
+    {
+      "id": 1251003,
+      "date": "2024-08-01T21:00:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Botev Plovdiv",
+      "a": "Panathinaikos",
+      "hid": 634,
+      "aid": 617
+    },
+    {
+      "id": 1209240,
+      "date": "2024-08-01T21:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Vojvodina",
+      "a": "Ajax",
+      "hid": 702,
+      "aid": 194
+    },
+    {
+      "id": 1209242,
+      "date": "2024-08-01T21:00:00+03:00",
+      "ref": "A. Čulina",
+      "st": "FT",
+      "h": "Cercle Brugge",
+      "a": "Kilmarnock",
+      "hid": 741,
+      "aid": 250
+    },
+    {
+      "id": 1251001,
+      "date": "2024-08-01T21:30:00+03:00",
+      "ref": "M. Oliver",
+      "st": "FT",
+      "h": "Rapid Vienna",
+      "a": "Wisla Krakow",
+      "hid": 781,
+      "aid": 338
+    },
+    {
+      "id": 1274773,
+      "date": "2024-08-06T19:30:00+03:00",
+      "ref": "Ə. Ağayev",
+      "st": "FT",
+      "h": "Panevėžys",
+      "a": "Maccabi Tel Aviv",
+      "hid": 3874,
+      "aid": 604
+    },
+    {
+      "id": 1273694,
+      "date": "2024-08-06T20:00:00+03:00",
+      "ref": "M. Al Hakim",
+      "st": "FT",
+      "h": "Petrocub",
+      "a": "The New Saints",
+      "hid": 2271,
+      "aid": 354
+    },
+    {
+      "id": 1274779,
+      "date": "2024-08-08T20:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Molde",
+      "a": "Cercle Brugge",
+      "hid": 329,
+      "aid": 741
+    },
+    {
+      "id": 1274785,
+      "date": "2024-08-08T20:00:00+03:00",
+      "ref": "M. Radina",
+      "st": "FT",
+      "h": "KI Klaksvik",
+      "a": "Borac Banja Luka",
+      "hid": 701,
+      "aid": 3364
+    },
+    {
+      "id": 1274777,
+      "date": "2024-08-08T20:00:00+03:00",
+      "ref": "K. Tohver",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Rapid Vienna",
+      "hid": 998,
+      "aid": 781
+    },
+    {
+      "id": 1274775,
+      "date": "2024-08-08T21:00:00+03:00",
+      "ref": "A. Sidiropoulos",
+      "st": "FT",
+      "h": "HNK Rijeka",
+      "a": "IF Elfsborg",
+      "hid": 561,
+      "aid": 372
+    },
+    {
+      "id": 1274789,
+      "date": "2024-08-08T21:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "FK Partizan",
+      "a": "FC Lugano",
+      "hid": 573,
+      "aid": 606
+    },
+    {
+      "id": 1274781,
+      "date": "2024-08-08T21:00:00+03:00",
+      "ref": "F. Glova",
+      "st": "FT",
+      "h": "Panathinaikos",
+      "a": "Ajax",
+      "hid": 617,
+      "aid": 194
+    },
+    {
+      "id": 1274787,
+      "date": "2024-08-08T21:00:00+03:00",
+      "ref": "I. Frid",
+      "st": "FT",
+      "h": "UE Santa Coloma",
+      "a": "Rīgas FS",
+      "hid": 703,
+      "aid": 4160
+    },
+    {
+      "id": 1253321,
+      "date": "2024-08-08T21:00:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "Kryvbas KR",
+      "a": "Plzen",
+      "hid": 6489,
+      "aid": 567
+    },
+    {
+      "id": 1273692,
+      "date": "2024-08-08T21:15:00+03:00",
+      "ref": "D. Sylwestrzak",
+      "st": "FT",
+      "h": "Celje",
+      "a": "Shamrock Rovers",
+      "hid": 4360,
+      "aid": 652
+    },
+    {
+      "id": 1274791,
+      "date": "2024-08-08T21:45:00+03:00",
+      "ref": "N. Minaković",
+      "st": "FT",
+      "h": "Dinamo Minsk",
+      "a": "Lincoln Red Imps FC",
+      "hid": 394,
+      "aid": 667
+    },
+    {
+      "id": 1274783,
+      "date": "2024-08-08T22:30:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Servette FC",
+      "hid": 217,
+      "aid": 2184
+    },
+    {
+      "id": 1273695,
+      "date": "2024-08-13T20:30:00+03:00",
+      "ref": "R. Jones",
+      "st": "FT",
+      "h": "The New Saints",
+      "a": "Petrocub",
+      "hid": 354,
+      "aid": 2271
+    },
+    {
+      "id": 1274788,
+      "date": "2024-08-14T19:00:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "UE Santa Coloma",
+      "hid": 4160,
+      "aid": 703
+    },
+    {
+      "id": 1274792,
+      "date": "2024-08-15T19:00:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "Lincoln Red Imps FC",
+      "a": "Dinamo Minsk",
+      "hid": 667,
+      "aid": 394
+    },
+    {
+      "id": 1274778,
+      "date": "2024-08-15T19:00:00+03:00",
+      "ref": "M. Lukjančukas",
+      "st": "FT",
+      "h": "Rapid Vienna",
+      "a": "Trabzonspor",
+      "hid": 781,
+      "aid": 998
+    },
+    {
+      "id": 1274776,
+      "date": "2024-08-15T20:00:00+03:00",
+      "ref": "A. Treimanis",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "HNK Rijeka",
+      "hid": 372,
+      "aid": 561
+    },
+    {
+      "id": 1253322,
+      "date": "2024-08-15T20:00:00+03:00",
+      "ref": "H. Feșnic",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Kryvbas KR",
+      "hid": 567,
+      "aid": 6489
+    },
+    {
+      "id": 1274780,
+      "date": "2024-08-15T21:00:00+03:00",
+      "ref": "B. Berke",
+      "st": "FT",
+      "h": "Cercle Brugge",
+      "a": "Molde",
+      "hid": 741,
+      "aid": 329
+    },
+    {
+      "id": 1274782,
+      "date": "2024-08-15T21:15:00+03:00",
+      "ref": "C. Kavanagh",
+      "st": "PEN",
+      "h": "Ajax",
+      "a": "Panathinaikos",
+      "hid": 194,
+      "aid": 617
+    },
+    {
+      "id": 1274774,
+      "date": "2024-08-15T21:30:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "Panevėžys",
+      "hid": 604,
+      "aid": 3874
+    },
+    {
+      "id": 1274790,
+      "date": "2024-08-15T21:30:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "AET",
+      "h": "FC Lugano",
+      "a": "FK Partizan",
+      "hid": 606,
+      "aid": 573
+    },
+    {
+      "id": 1274784,
+      "date": "2024-08-15T21:30:00+03:00",
+      "ref": "I. Pajač",
+      "st": "FT",
+      "h": "Servette FC",
+      "a": "SC Braga",
+      "hid": 2184,
+      "aid": 217
+    },
+    {
+      "id": 1273693,
+      "date": "2024-08-15T22:00:00+03:00",
+      "ref": "O. Hațegan",
+      "st": "AET",
+      "h": "Shamrock Rovers",
+      "a": "Celje",
+      "hid": 652,
+      "aid": 4360
+    },
+    {
+      "id": 1274786,
+      "date": "2024-08-15T22:00:00+03:00",
+      "ref": "G. Kabakov",
+      "st": "AET",
+      "h": "Borac Banja Luka",
+      "a": "KI Klaksvik",
+      "hid": 3364,
+      "aid": 701
+    },
+    {
+      "id": 1287610,
+      "date": "2024-08-22T20:00:00+03:00",
+      "ref": "I. Kovács",
+      "st": "FT",
+      "h": "Molde",
+      "a": "IF Elfsborg",
+      "hid": 329,
+      "aid": 372
+    },
+    {
+      "id": 1287614,
+      "date": "2024-08-22T20:00:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Heart Of Midlothian",
+      "hid": 567,
+      "aid": 254
+    },
+    {
+      "id": 1286917,
+      "date": "2024-08-22T20:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Lask Linz",
+      "a": "FCSB",
+      "hid": 1026,
+      "aid": 559
+    },
+    {
+      "id": 1286919,
+      "date": "2024-08-22T20:00:00+03:00",
+      "ref": "Ə. Ağayev",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Apoel Nicosia",
+      "hid": 4160,
+      "aid": 2247
+    },
+    {
+      "id": 1287618,
+      "date": "2024-08-22T20:30:00+03:00",
+      "ref": "E. Jorgji",
+      "st": "FT",
+      "h": "PAOK",
+      "a": "Shamrock Rovers",
+      "hid": 619,
+      "aid": 652
+    },
+    {
+      "id": 1286915,
+      "date": "2024-08-22T21:00:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "Ludogorets",
+      "a": "Petrocub",
+      "hid": 566,
+      "aid": 2271
+    },
+    {
+      "id": 1287608,
+      "date": "2024-08-22T21:00:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "TSC Backa Topola",
+      "hid": 604,
+      "aid": 2646
+    },
+    {
+      "id": 1287606,
+      "date": "2024-08-22T21:30:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "FC Lugano",
+      "a": "Beşiktaş",
+      "hid": 606,
+      "aid": 549
+    },
+    {
+      "id": 1287616,
+      "date": "2024-08-22T21:45:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "Jagiellonia",
+      "a": "Ajax",
+      "hid": 336,
+      "aid": 194
+    },
+    {
+      "id": 1287604,
+      "date": "2024-08-22T21:45:00+03:00",
+      "ref": "R. Saggi",
+      "st": "FT",
+      "h": "Dinamo Minsk",
+      "a": "Anderlecht",
+      "hid": 394,
+      "aid": 554
+    },
+    {
+      "id": 1287620,
+      "date": "2024-08-22T22:00:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "Ferencvarosi TC",
+      "a": "Borac Banja Luka",
+      "hid": 651,
+      "aid": 3364
+    },
+    {
+      "id": 1287612,
+      "date": "2024-08-22T22:30:00+03:00",
+      "ref": "M. Balakin",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Rapid Vienna",
+      "hid": 217,
+      "aid": 781
+    },
+    {
+      "id": 1287611,
+      "date": "2024-08-29T20:00:00+03:00",
+      "ref": "H. Osmers",
+      "st": "PEN",
+      "h": "IF Elfsborg",
+      "a": "Molde",
+      "hid": 372,
+      "aid": 329
+    },
+    {
+      "id": 1286920,
+      "date": "2024-08-29T20:00:00+03:00",
+      "ref": "M. Jug",
+      "st": "PEN",
+      "h": "Apoel Nicosia",
+      "a": "Rīgas FS",
+      "hid": 2247,
+      "aid": 4160
+    },
+    {
+      "id": 1286916,
+      "date": "2024-08-29T20:00:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Petrocub",
+      "a": "Ludogorets",
+      "hid": 2271,
+      "aid": 566
+    },
+    {
+      "id": 1287617,
+      "date": "2024-08-29T21:00:00+03:00",
+      "ref": "M. Mariani",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Jagiellonia",
+      "hid": 194,
+      "aid": 336
+    },
+    {
+      "id": 1287607,
+      "date": "2024-08-29T21:00:00+03:00",
+      "ref": "R. Petrescu",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "FC Lugano",
+      "hid": 549,
+      "aid": 606
+    },
+    {
+      "id": 1287605,
+      "date": "2024-08-29T21:00:00+03:00",
+      "ref": "N. Dabanović",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "Dinamo Minsk",
+      "hid": 554,
+      "aid": 394
+    },
+    {
+      "id": 1286918,
+      "date": "2024-08-29T21:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Lask Linz",
+      "hid": 559,
+      "aid": 1026
+    },
+    {
+      "id": 1287615,
+      "date": "2024-08-29T21:45:00+03:00",
+      "ref": "G. Kabakov",
+      "st": "FT",
+      "h": "Heart Of Midlothian",
+      "a": "Plzen",
+      "hid": 254,
+      "aid": 567
+    },
+    {
+      "id": 1287619,
+      "date": "2024-08-29T22:00:00+03:00",
+      "ref": "D. Rumšas",
+      "st": "FT",
+      "h": "Shamrock Rovers",
+      "a": "PAOK",
+      "hid": 652,
+      "aid": 619
+    },
+    {
+      "id": 1287613,
+      "date": "2024-08-29T22:00:00+03:00",
+      "ref": "A. Taylor",
+      "st": "FT",
+      "h": "Rapid Vienna",
+      "a": "SC Braga",
+      "hid": 781,
+      "aid": 217
+    },
+    {
+      "id": 1287609,
+      "date": "2024-08-29T22:00:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "TSC Backa Topola",
+      "a": "Maccabi Tel Aviv",
+      "hid": 2646,
+      "aid": 604
+    },
+    {
+      "id": 1287621,
+      "date": "2024-08-29T22:00:00+03:00",
+      "ref": "E. Lambrechts",
+      "st": "PEN",
+      "h": "Borac Banja Luka",
+      "a": "Ferencvarosi TC",
+      "hid": 3364,
+      "aid": 651
+    },
+    {
+      "id": 1299128,
+      "date": "2024-09-25T19:45:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "IF Elfsborg",
+      "hid": 201,
+      "aid": 372
+    },
+    {
+      "id": 1299129,
+      "date": "2024-09-25T19:45:00+03:00",
+      "ref": "O. Grinfeeld",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "FC Porto",
+      "hid": 327,
+      "aid": 212
+    },
+    {
+      "id": 1299134,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Twente",
+      "hid": 33,
+      "aid": 415
+    },
+    {
+      "id": 1299135,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Real Sociedad",
+      "hid": 84,
+      "aid": 548
+    },
+    {
+      "id": 1299131,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "N. Minaković",
+      "st": "FT",
+      "h": "FC Midtjylland",
+      "a": "1899 Hoffenheim",
+      "hid": 397,
+      "aid": 167
+    },
+    {
+      "id": 1299136,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "J. Weinberger",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "Ferencvarosi TC",
+      "hid": 554,
+      "aid": 651
+    },
+    {
+      "id": 1299133,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Ludogorets",
+      "a": "Slavia Praha",
+      "hid": 566,
+      "aid": 560
+    },
+    {
+      "id": 1299130,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "A. Sidiropoulos",
+      "st": "FT",
+      "h": "Dynamo Kyiv",
+      "a": "Lazio",
+      "hid": 572,
+      "aid": 487
+    },
+    {
+      "id": 1299132,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "Alejandro Hernández",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "PAOK",
+      "hid": 645,
+      "aid": 619
+    },
+    {
+      "id": 1299138,
+      "date": "2024-09-26T19:45:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Malmo FF",
+      "a": "Rangers",
+      "hid": 375,
+      "aid": 257
+    },
+    {
+      "id": 1299137,
+      "date": "2024-09-26T19:45:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Union St. Gilloise",
+      "hid": 611,
+      "aid": 1393
+    },
+    {
+      "id": 1299145,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "Qarabag",
+      "hid": 47,
+      "aid": 556
+    },
+    {
+      "id": 1299142,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "L. Visser",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Olympiakos Piraeus",
+      "hid": 80,
+      "aid": 553
+    },
+    {
+      "id": 1299140,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "M. Balakin",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Plzen",
+      "hid": 169,
+      "aid": 567
+    },
+    {
+      "id": 1299139,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "J. Brooks",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Beşiktaş",
+      "hid": 194,
+      "aid": 549
+    },
+    {
+      "id": 1299144,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Maccabi Tel Aviv",
+      "hid": 217,
+      "aid": 604
+    },
+    {
+      "id": 1299143,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "G. Kabakov",
+      "st": "FT",
+      "h": "AS Roma",
+      "a": "Athletic Club",
+      "hid": 497,
+      "aid": 531
+    },
+    {
+      "id": 1299141,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Rīgas FS",
+      "hid": 559,
+      "aid": 4160
+    },
+    {
+      "id": 1299154,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "A. Stavrev",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Dynamo Kyiv",
+      "hid": 167,
+      "aid": 572
+    },
+    {
+      "id": 1299147,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "H. Feșnic",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "Nice",
+      "hid": 487,
+      "aid": 84
+    },
+    {
+      "id": 1299151,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "M. Barbu",
+      "st": "FT",
+      "h": "Real Sociedad",
+      "a": "Anderlecht",
+      "hid": 548,
+      "aid": 554
+    },
+    {
+      "id": 1299149,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "D. Sylwestrzak",
+      "st": "FT",
+      "h": "Olympiakos Piraeus",
+      "a": "SC Braga",
+      "hid": 553,
+      "aid": 217
+    },
+    {
+      "id": 1299150,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "Qarabag",
+      "a": "Malmo FF",
+      "hid": 556,
+      "aid": 375
+    },
+    {
+      "id": 1299153,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "A. Treimanis",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "Ajax",
+      "hid": 560,
+      "aid": 194
+    },
+    {
+      "id": 1299148,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "FC Midtjylland",
+      "hid": 604,
+      "aid": 397
+    },
+    {
+      "id": 1299146,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "I. Pajač",
+      "st": "FT",
+      "h": "Ferencvarosi TC",
+      "a": "Tottenham",
+      "hid": 651,
+      "aid": 47
+    },
+    {
+      "id": 1299152,
+      "date": "2024-10-03T19:45:00+03:00",
+      "ref": "F. Glova",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Galatasaray",
+      "hid": 4160,
+      "aid": 645
+    },
+    {
+      "id": 1299158,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Manchester United",
+      "hid": 212,
+      "aid": 33
+    },
+    {
+      "id": 1299161,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Rangers",
+      "a": "Lyon",
+      "hid": 257,
+      "aid": 80
+    },
+    {
+      "id": 1299157,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "K. Tohver",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "AS Roma",
+      "hid": 372,
+      "aid": 497
+    },
+    {
+      "id": 1299159,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "C. Kavanagh",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Fenerbahçe",
+      "hid": 415,
+      "aid": 611
+    },
+    {
+      "id": 1299155,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "B. Berke",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "AZ Alkmaar",
+      "hid": 531,
+      "aid": 201
+    },
+    {
+      "id": 1299156,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "J. Beaton",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Eintracht Frankfurt",
+      "hid": 549,
+      "aid": 169
+    },
+    {
+      "id": 1299163,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "T. Bognár",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Ludogorets",
+      "hid": 567,
+      "aid": 566
+    },
+    {
+      "id": 1299160,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "PAOK",
+      "a": "FCSB",
+      "hid": 619,
+      "aid": 559
+    },
+    {
+      "id": 1299162,
+      "date": "2024-10-03T22:00:00+03:00",
+      "ref": "O. Berka",
+      "st": "FT",
+      "h": "Union St. Gilloise",
+      "a": "Bodo/Glimt",
+      "hid": 1393,
+      "aid": 327
+    },
+    {
+      "id": 1299165,
+      "date": "2024-10-23T17:30:00+03:00",
+      "ref": "N. Minaković",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Bodo/Glimt",
+      "hid": 217,
+      "aid": 327
+    },
+    {
+      "id": 1299164,
+      "date": "2024-10-23T17:30:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "IF Elfsborg",
+      "hid": 645,
+      "aid": 372
+    },
+    {
+      "id": 1299166,
+      "date": "2024-10-24T19:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Rīgas FS",
+      "hid": 169,
+      "aid": 4160
+    },
+    {
+      "id": 1299167,
+      "date": "2024-10-24T19:45:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "FC Midtjylland",
+      "a": "Union St. Gilloise",
+      "hid": 397,
+      "aid": 1393
+    },
+    {
+      "id": 1299172,
+      "date": "2024-10-24T19:45:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "AS Roma",
+      "a": "Dynamo Kyiv",
+      "hid": 497,
+      "aid": 572
+    },
+    {
+      "id": 1299171,
+      "date": "2024-10-24T19:45:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "Qarabag",
+      "a": "Ajax",
+      "hid": 556,
+      "aid": 194
+    },
+    {
+      "id": 1299169,
+      "date": "2024-10-24T19:45:00+03:00",
+      "ref": "R. Saggi",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "Real Sociedad",
+      "hid": 604,
+      "aid": 548
+    },
+    {
+      "id": 1299170,
+      "date": "2024-10-24T19:45:00+03:00",
+      "ref": "U. Schnyder",
+      "st": "FT",
+      "h": "PAOK",
+      "a": "Plzen",
+      "hid": 619,
+      "aid": 567
+    },
+    {
+      "id": 1299168,
+      "date": "2024-10-24T19:45:00+03:00",
+      "ref": "A. Sidiropoulos",
+      "st": "FT",
+      "h": "Ferencvarosi TC",
+      "a": "Nice",
+      "hid": 651,
+      "aid": 84
+    },
+    {
+      "id": 1299181,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "M. Lukjančukas",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "AZ Alkmaar",
+      "hid": 47,
+      "aid": 201
+    },
+    {
+      "id": 1299177,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Beşiktaş",
+      "hid": 80,
+      "aid": 549
+    },
+    {
+      "id": 1299174,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "D. Sylwestrzak",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "1899 Hoffenheim",
+      "hid": 212,
+      "aid": 167
+    },
+    {
+      "id": 1299179,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "M. Di Bello",
+      "st": "FT",
+      "h": "Rangers",
+      "a": "FCSB",
+      "hid": 257,
+      "aid": 559
+    },
+    {
+      "id": 1299178,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Malmo FF",
+      "a": "Olympiakos Piraeus",
+      "hid": 375,
+      "aid": 553
+    },
+    {
+      "id": 1299175,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "N. Dabanović",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Lazio",
+      "hid": 415,
+      "aid": 487
+    },
+    {
+      "id": 1299173,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "Slavia Praha",
+      "hid": 531,
+      "aid": 560
+    },
+    {
+      "id": 1299180,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "F. Glova",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "Ludogorets",
+      "hid": 554,
+      "aid": 566
+    },
+    {
+      "id": 1299176,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Manchester United",
+      "hid": 611,
+      "aid": 33
+    },
+    {
+      "id": 1299182,
+      "date": "2024-11-06T18:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Malmo FF",
+      "hid": 549,
+      "aid": 375
+    },
+    {
+      "id": 1299189,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "B. Berke",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Twente",
+      "hid": 84,
+      "aid": 415
+    },
+    {
+      "id": 1299184,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "C. Kavanagh",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Slavia Praha",
+      "hid": 169,
+      "aid": 560
+    },
+    {
+      "id": 1299183,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "Qarabag",
+      "hid": 327,
+      "aid": 556
+    },
+    {
+      "id": 1299185,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "SC Braga",
+      "hid": 372,
+      "aid": 217
+    },
+    {
+      "id": 1299190,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Olympiakos Piraeus",
+      "a": "Rangers",
+      "hid": 553,
+      "aid": 257
+    },
+    {
+      "id": 1299186,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "D. Strukan",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "FC Midtjylland",
+      "hid": 559,
+      "aid": 397
+    },
+    {
+      "id": 1299188,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "Ludogorets",
+      "a": "Athletic Club",
+      "hid": 566,
+      "aid": 531
+    },
+    {
+      "id": 1299187,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "L. Visser",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Tottenham",
+      "hid": 645,
+      "aid": 47
+    },
+    {
+      "id": 1299191,
+      "date": "2024-11-07T20:45:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Union St. Gilloise",
+      "a": "AS Roma",
+      "hid": 1393,
+      "aid": 497
+    },
+    {
+      "id": 1299196,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "R. Petrescu",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "PAOK",
+      "hid": 33,
+      "aid": 619
+    },
+    {
+      "id": 1299198,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "M. Barbu",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Lyon",
+      "hid": 167,
+      "aid": 80
+    },
+    {
+      "id": 1299192,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "O. Berka",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Maccabi Tel Aviv",
+      "hid": 194,
+      "aid": 604
+    },
+    {
+      "id": 1299193,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "J. Beaton",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Fenerbahçe",
+      "hid": 201,
+      "aid": 611
+    },
+    {
+      "id": 1299195,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "G. Kabakov",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "FC Porto",
+      "hid": 487,
+      "aid": 212
+    },
+    {
+      "id": 1299199,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "A. Treimanis",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Real Sociedad",
+      "hid": 567,
+      "aid": 548
+    },
+    {
+      "id": 1299194,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "M. Al Hakim",
+      "st": "FT",
+      "h": "Dynamo Kyiv",
+      "a": "Ferencvarosi TC",
+      "hid": 572,
+      "aid": 651
+    },
+    {
+      "id": 1299197,
+      "date": "2024-11-07T23:00:00+03:00",
+      "ref": "A. Stavrev",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Anderlecht",
+      "hid": 4160,
+      "aid": 554
+    },
+    {
+      "id": 1299201,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "H. Feșnic",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Galatasaray",
+      "hid": 201,
+      "aid": 645
+    },
+    {
+      "id": 1299204,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "D. Strukan",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "Ludogorets",
+      "hid": 487,
+      "aid": 566
+    },
+    {
+      "id": 1299200,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "IF Elfsborg",
+      "hid": 531,
+      "aid": 372
+    },
+    {
+      "id": 1299202,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Maccabi Tel Aviv",
+      "hid": 549,
+      "aid": 604
+    },
+    {
+      "id": 1299207,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "FC Porto",
+      "hid": 554,
+      "aid": 212
+    },
+    {
+      "id": 1299205,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "N. Minaković",
+      "st": "FT",
+      "h": "Qarabag",
+      "a": "Lyon",
+      "hid": 556,
+      "aid": 80
+    },
+    {
+      "id": 1299203,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Dynamo Kyiv",
+      "a": "Plzen",
+      "hid": 572,
+      "aid": 567
+    },
+    {
+      "id": 1299206,
+      "date": "2024-11-28T20:45:00+03:00",
+      "ref": "J. Weinberger",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "PAOK",
+      "hid": 4160,
+      "aid": 619
+    },
+    {
+      "id": 1299212,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "L. Visser",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Bodo/Glimt",
+      "hid": 33,
+      "aid": 327
+    },
+    {
+      "id": 1299217,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "G. Nyberg",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "AS Roma",
+      "hid": 47,
+      "aid": 497
+    },
+    {
+      "id": 1299213,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Rangers",
+      "hid": 84,
+      "aid": 257
+    },
+    {
+      "id": 1299216,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "I. Pajač",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "1899 Hoffenheim",
+      "hid": 217,
+      "aid": 167
+    },
+    {
+      "id": 1299208,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "C. Pawson",
+      "st": "FT",
+      "h": "FC Midtjylland",
+      "a": "Eintracht Frankfurt",
+      "hid": 397,
+      "aid": 169
+    },
+    {
+      "id": 1299209,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "J. Beaton",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Union St. Gilloise",
+      "hid": 415,
+      "aid": 1393
+    },
+    {
+      "id": 1299214,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "Real Sociedad",
+      "a": "Ajax",
+      "hid": 548,
+      "aid": 194
+    },
+    {
+      "id": 1299210,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Olympiakos Piraeus",
+      "hid": 559,
+      "aid": 553
+    },
+    {
+      "id": 1299215,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "Fenerbahçe",
+      "hid": 560,
+      "aid": 611
+    },
+    {
+      "id": 1299211,
+      "date": "2024-11-28T23:00:00+03:00",
+      "ref": "Ə. Ağayev",
+      "st": "FT",
+      "h": "Ferencvarosi TC",
+      "a": "Malmo FF",
+      "hid": 651,
+      "aid": 375
+    },
+    {
+      "id": 1299218,
+      "date": "2024-12-11T18:30:00+03:00",
+      "ref": "I. Peljto",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Athletic Club",
+      "hid": 611,
+      "aid": 531
+    },
+    {
+      "id": 1299224,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "FCSB",
+      "hid": 167,
+      "aid": 559
+    },
+    {
+      "id": 1299220,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "J. Brooks",
+      "st": "FT",
+      "h": "Malmo FF",
+      "a": "Galatasaray",
+      "hid": 375,
+      "aid": 645
+    },
+    {
+      "id": 1299223,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "AS Roma",
+      "a": "SC Braga",
+      "hid": 497,
+      "aid": 217
+    },
+    {
+      "id": 1299221,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Olympiakos Piraeus",
+      "a": "Twente",
+      "hid": 553,
+      "aid": 415
+    },
+    {
+      "id": 1299219,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "K. Tohver",
+      "st": "FT",
+      "h": "Ludogorets",
+      "a": "AZ Alkmaar",
+      "hid": 566,
+      "aid": 201
+    },
+    {
+      "id": 1299226,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "M. Barbu",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Manchester United",
+      "hid": 567,
+      "aid": 33
+    },
+    {
+      "id": 1299222,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "Guillermo Cuadra",
+      "st": "FT",
+      "h": "PAOK",
+      "a": "Ferencvarosi TC",
+      "hid": 619,
+      "aid": 651
+    },
+    {
+      "id": 1299225,
+      "date": "2024-12-12T20:45:00+03:00",
+      "ref": "C. Kavanagh",
+      "st": "FT",
+      "h": "Union St. Gilloise",
+      "a": "Nice",
+      "hid": 1393,
+      "aid": 84
+    },
+    {
+      "id": 1299231,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "A. Treimanis",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Eintracht Frankfurt",
+      "hid": 80,
+      "aid": 169
+    },
+    {
+      "id": 1299227,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "I. Kružliak",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Lazio",
+      "hid": 194,
+      "aid": 487
+    },
+    {
+      "id": 1299230,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "A. Stavrev",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "FC Midtjylland",
+      "hid": 212,
+      "aid": 397
+    },
+    {
+      "id": 1299233,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "S. Schärer",
+      "st": "FT",
+      "h": "Rangers",
+      "a": "Tottenham",
+      "hid": 257,
+      "aid": 47
+    },
+    {
+      "id": 1299228,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "F. Glova",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "Beşiktaş",
+      "hid": 327,
+      "aid": 549
+    },
+    {
+      "id": 1299229,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "Qarabag",
+      "hid": 372,
+      "aid": 556
+    },
+    {
+      "id": 1299234,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Real Sociedad",
+      "a": "Dynamo Kyiv",
+      "hid": 548,
+      "aid": 572
+    },
+    {
+      "id": 1299235,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "Anderlecht",
+      "hid": 560,
+      "aid": 554
+    },
+    {
+      "id": 1299232,
+      "date": "2024-12-12T23:00:00+03:00",
+      "ref": "T. Bognár",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "Rīgas FS",
+      "hid": 604,
+      "aid": 4160
+    },
+    {
+      "id": 1299236,
+      "date": "2025-01-21T18:30:00+03:00",
+      "ref": "K. Tohver",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Dynamo Kyiv",
+      "hid": 645,
+      "aid": 572
+    },
+    {
+      "id": 1299237,
+      "date": "2025-01-22T18:30:00+03:00",
+      "ref": "J. Weinberger",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Athletic Club",
+      "hid": 549,
+      "aid": 531
+    },
+    {
+      "id": 1299244,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Tottenham",
+      "hid": 167,
+      "aid": 47
+    },
+    {
+      "id": 1299238,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "I. Peljto",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "AS Roma",
+      "hid": 201,
+      "aid": 497
+    },
+    {
+      "id": 1299240,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Olympiakos Piraeus",
+      "hid": 212,
+      "aid": 553
+    },
+    {
+      "id": 1299239,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "Maccabi Tel Aviv",
+      "hid": 327,
+      "aid": 604
+    },
+    {
+      "id": 1299242,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Malmo FF",
+      "a": "Twente",
+      "hid": 375,
+      "aid": 415
+    },
+    {
+      "id": 1299243,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "F. Glova",
+      "st": "FT",
+      "h": "Qarabag",
+      "a": "FCSB",
+      "hid": 556,
+      "aid": 559
+    },
+    {
+      "id": 1299245,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Anderlecht",
+      "hid": 567,
+      "aid": 554
+    },
+    {
+      "id": 1299241,
+      "date": "2025-01-23T20:45:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Lyon",
+      "hid": 611,
+      "aid": 80
+    },
+    {
+      "id": 1299250,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "E. Lambrechts",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Rangers",
+      "hid": 33,
+      "aid": 257
+    },
+    {
+      "id": 1299246,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "E. Jorgji",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Ferencvarosi TC",
+      "hid": 169,
+      "aid": 651
+    },
+    {
+      "id": 1299247,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "I. Pajač",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "Nice",
+      "hid": 372,
+      "aid": 84
+    },
+    {
+      "id": 1299248,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "L. Visser",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "Real Sociedad",
+      "hid": 487,
+      "aid": 548
+    },
+    {
+      "id": 1299249,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "M. Al Hakim",
+      "st": "FT",
+      "h": "Ludogorets",
+      "a": "FC Midtjylland",
+      "hid": 566,
+      "aid": 397
+    },
+    {
+      "id": 1299251,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "PAOK",
+      "a": "Slavia Praha",
+      "hid": 619,
+      "aid": 560
+    },
+    {
+      "id": 1299253,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "Union St. Gilloise",
+      "a": "SC Braga",
+      "hid": 1393,
+      "aid": 217
+    },
+    {
+      "id": 1299252,
+      "date": "2025-01-23T23:00:00+03:00",
+      "ref": "M. Barbu",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Ajax",
+      "hid": 4160,
+      "aid": 194
+    },
+    {
+      "id": 1299271,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "IF Elfsborg",
+      "hid": 47,
+      "aid": 372
+    },
+    {
+      "id": 1299261,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "A. Sidiropoulos",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Ludogorets",
+      "hid": 80,
+      "aid": 566
+    },
+    {
+      "id": 1299263,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Bodo/Glimt",
+      "hid": 84,
+      "aid": 327
+    },
+    {
+      "id": 1299254,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "Gil Manzano",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Galatasaray",
+      "hid": 194,
+      "aid": 645
+    },
+    {
+      "id": 1299270,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "J. Brooks",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Lazio",
+      "hid": 217,
+      "aid": 487
+    },
+    {
+      "id": 1299265,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "D. Sylwestrzak",
+      "st": "FT",
+      "h": "Rangers",
+      "a": "Union St. Gilloise",
+      "hid": 257,
+      "aid": 1393
+    },
+    {
+      "id": 1299257,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "FC Midtjylland",
+      "a": "Fenerbahçe",
+      "hid": 397,
+      "aid": 611
+    },
+    {
+      "id": 1299258,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "S. Marciniak",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Beşiktaş",
+      "hid": 415,
+      "aid": 549
+    },
+    {
+      "id": 1299267,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "AS Roma",
+      "a": "Eintracht Frankfurt",
+      "hid": 497,
+      "aid": 169
+    },
+    {
+      "id": 1299255,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "Plzen",
+      "hid": 531,
+      "aid": 567
+    },
+    {
+      "id": 1299266,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "J. Beaton",
+      "st": "FT",
+      "h": "Real Sociedad",
+      "a": "PAOK",
+      "hid": 548,
+      "aid": 619
+    },
+    {
+      "id": 1299264,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "R. Petrescu",
+      "st": "FT",
+      "h": "Olympiakos Piraeus",
+      "a": "Qarabag",
+      "hid": 553,
+      "aid": 556
+    },
+    {
+      "id": 1299268,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "1899 Hoffenheim",
+      "hid": 554,
+      "aid": 167
+    },
+    {
+      "id": 1299259,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Manchester United",
+      "hid": 559,
+      "aid": 33
+    },
+    {
+      "id": 1299269,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "Malmo FF",
+      "hid": 560,
+      "aid": 375
+    },
+    {
+      "id": 1299256,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "O. Grinfeeld",
+      "st": "FT",
+      "h": "Dynamo Kyiv",
+      "a": "Rīgas FS",
+      "hid": 572,
+      "aid": 4160
+    },
+    {
+      "id": 1299262,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "N. Dabanović",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "FC Porto",
+      "hid": 604,
+      "aid": 212
+    },
+    {
+      "id": 1299260,
+      "date": "2025-01-30T23:00:00+03:00",
+      "ref": "N. Minaković",
+      "st": "FT",
+      "h": "Ferencvarosi TC",
+      "a": "AZ Alkmaar",
+      "hid": 651,
+      "aid": 201
+    },
+    {
+      "id": 1345755,
+      "date": "2025-02-13T20:45:00+03:00",
+      "ref": "O. Grinfeeld",
+      "st": "FT",
+      "h": "FC Midtjylland",
+      "a": "Real Sociedad",
+      "hid": 397,
+      "aid": 548
+    },
+    {
+      "id": 1345759,
+      "date": "2025-02-13T20:45:00+03:00",
+      "ref": "N. Dabanović",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Anderlecht",
+      "hid": 611,
+      "aid": 554
+    },
+    {
+      "id": 1345753,
+      "date": "2025-02-13T20:45:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "Ferencvarosi TC",
+      "a": "Plzen",
+      "hid": 651,
+      "aid": 567
+    },
+    {
+      "id": 1345757,
+      "date": "2025-02-13T20:45:00+03:00",
+      "ref": "D. Rumšas",
+      "st": "FT",
+      "h": "Union St. Gilloise",
+      "a": "Ajax",
+      "hid": 1393,
+      "aid": 194
+    },
+    {
+      "id": 1345763,
+      "date": "2025-02-13T23:00:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Galatasaray",
+      "hid": 201,
+      "aid": 645
+    },
+    {
+      "id": 1345761,
+      "date": "2025-02-13T23:00:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "AS Roma",
+      "hid": 212,
+      "aid": 497
+    },
+    {
+      "id": 1345767,
+      "date": "2025-02-13T23:00:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Bodo/Glimt",
+      "hid": 415,
+      "aid": 327
+    },
+    {
+      "id": 1345765,
+      "date": "2025-02-13T23:00:00+03:00",
+      "ref": "L. Visser",
+      "st": "FT",
+      "h": "PAOK",
+      "a": "FCSB",
+      "hid": 619,
+      "aid": 559
+    },
+    {
+      "id": 1345768,
+      "date": "2025-02-20T20:45:00+03:00",
+      "ref": "Alejandro Hernández",
+      "st": "AET",
+      "h": "Bodo/Glimt",
+      "a": "Twente",
+      "hid": 327,
+      "aid": 415
+    },
+    {
+      "id": 1345762,
+      "date": "2025-02-20T20:45:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "AS Roma",
+      "a": "FC Porto",
+      "hid": 497,
+      "aid": 212
+    },
+    {
+      "id": 1345766,
+      "date": "2025-02-20T20:45:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "PAOK",
+      "hid": 559,
+      "aid": 619
+    },
+    {
+      "id": 1345764,
+      "date": "2025-02-20T20:45:00+03:00",
+      "ref": "A. Taylor",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "AZ Alkmaar",
+      "hid": 645,
+      "aid": 201
+    },
+    {
+      "id": 1345758,
+      "date": "2025-02-20T23:00:00+03:00",
+      "ref": "C. Kavanagh",
+      "st": "AET",
+      "h": "Ajax",
+      "a": "Union St. Gilloise",
+      "hid": 194,
+      "aid": 1393
+    },
+    {
+      "id": 1345756,
+      "date": "2025-02-20T23:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Real Sociedad",
+      "a": "FC Midtjylland",
+      "hid": 548,
+      "aid": 397
+    },
+    {
+      "id": 1345760,
+      "date": "2025-02-20T23:00:00+03:00",
+      "ref": "S. Schärer",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "Fenerbahçe",
+      "hid": 554,
+      "aid": 611
+    },
+    {
+      "id": 1345754,
+      "date": "2025-02-20T23:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Ferencvarosi TC",
+      "hid": 567,
+      "aid": 651
+    },
+    {
+      "id": 1353186,
+      "date": "2025-03-06T20:45:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Tottenham",
+      "hid": 201,
+      "aid": 47
+    },
+    {
+      "id": 1353192,
+      "date": "2025-03-06T20:45:00+03:00",
+      "ref": "I. Kružliak",
+      "st": "FT",
+      "h": "Real Sociedad",
+      "a": "Manchester United",
+      "hid": 548,
+      "aid": 33
+    },
+    {
+      "id": 1353190,
+      "date": "2025-03-06T20:45:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Lyon",
+      "hid": 559,
+      "aid": 80
+    },
+    {
+      "id": 1353188,
+      "date": "2025-03-06T20:45:00+03:00",
+      "ref": "Alejandro Hernández",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Rangers",
+      "hid": 611,
+      "aid": 257
+    },
+    {
+      "id": 1353198,
+      "date": "2025-03-06T23:00:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Eintracht Frankfurt",
+      "hid": 194,
+      "aid": 169
+    },
+    {
+      "id": 1353196,
+      "date": "2025-03-06T23:00:00+03:00",
+      "ref": "M. Balakin",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "Olympiakos Piraeus",
+      "hid": 327,
+      "aid": 553
+    },
+    {
+      "id": 1353200,
+      "date": "2025-03-06T23:00:00+03:00",
+      "ref": "S. Schärer",
+      "st": "FT",
+      "h": "AS Roma",
+      "a": "Athletic Club",
+      "hid": 497,
+      "aid": 531
+    },
+    {
+      "id": 1353194,
+      "date": "2025-03-06T23:00:00+03:00",
+      "ref": "D. Rumšas",
+      "st": "FT",
+      "h": "Plzen",
+      "a": "Lazio",
+      "hid": 567,
+      "aid": 487
+    },
+    {
+      "id": 1353199,
+      "date": "2025-03-13T20:45:00+03:00",
+      "ref": "I. Peljto",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Ajax",
+      "hid": 169,
+      "aid": 194
+    },
+    {
+      "id": 1353195,
+      "date": "2025-03-13T20:45:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "Plzen",
+      "hid": 487,
+      "aid": 567
+    },
+    {
+      "id": 1353201,
+      "date": "2025-03-13T20:45:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "AS Roma",
+      "hid": 531,
+      "aid": 497
+    },
+    {
+      "id": 1353197,
+      "date": "2025-03-13T20:45:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "Olympiakos Piraeus",
+      "a": "Bodo/Glimt",
+      "hid": 553,
+      "aid": 327
+    },
+    {
+      "id": 1353193,
+      "date": "2025-03-13T23:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Real Sociedad",
+      "hid": 33,
+      "aid": 548
+    },
+    {
+      "id": 1353187,
+      "date": "2025-03-13T23:00:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "AZ Alkmaar",
+      "hid": 47,
+      "aid": 201
+    },
+    {
+      "id": 1353191,
+      "date": "2025-03-13T23:00:00+03:00",
+      "ref": "A. Taylor",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "FCSB",
+      "hid": 80,
+      "aid": 559
+    },
+    {
+      "id": 1353189,
+      "date": "2025-03-13T23:00:00+03:00",
+      "ref": "E. Eskås",
+      "st": "PEN",
+      "h": "Rangers",
+      "a": "Fenerbahçe",
+      "hid": 257,
+      "aid": 611
+    },
+    {
+      "id": 1361276,
+      "date": "2025-04-10T19:45:00+03:00",
+      "ref": "M. Oliver",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "Lazio",
+      "hid": 327,
+      "aid": 487
+    },
+    {
+      "id": 1361278,
+      "date": "2025-04-10T22:00:00+03:00",
+      "ref": "S. Marciniak",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "Eintracht Frankfurt",
+      "hid": 47,
+      "aid": 169
+    },
+    {
+      "id": 1361282,
+      "date": "2025-04-10T22:00:00+03:00",
+      "ref": "G. Nyberg",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Manchester United",
+      "hid": 80,
+      "aid": 33
+    },
+    {
+      "id": 1361280,
+      "date": "2025-04-10T22:00:00+03:00",
+      "ref": "I. Kovács",
+      "st": "FT",
+      "h": "Rangers",
+      "a": "Athletic Club",
+      "hid": 257,
+      "aid": 531
+    },
+    {
+      "id": 1361283,
+      "date": "2025-04-17T22:00:00+03:00",
+      "ref": "S. Schärer",
+      "st": "AET",
+      "h": "Manchester United",
+      "a": "Lyon",
+      "hid": 33,
+      "aid": 80
+    },
+    {
+      "id": 1361279,
+      "date": "2025-04-17T22:00:00+03:00",
+      "ref": "D. Massa",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Tottenham",
+      "hid": 169,
+      "aid": 47
+    },
+    {
+      "id": 1361277,
+      "date": "2025-04-17T22:00:00+03:00",
+      "ref": "D. Siebert",
+      "st": "PEN",
+      "h": "Lazio",
+      "a": "Bodo/Glimt",
+      "hid": 487,
+      "aid": 327
+    },
+    {
+      "id": 1361281,
+      "date": "2025-04-17T22:00:00+03:00",
+      "ref": "I. Peljto",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "Rangers",
+      "hid": 531,
+      "aid": 257
+    },
+    {
+      "id": 1371990,
+      "date": "2025-05-01T22:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "Bodo/Glimt",
+      "hid": 47,
+      "aid": 327
+    },
+    {
+      "id": 1371992,
+      "date": "2025-05-01T22:00:00+03:00",
+      "ref": "E. Eskås",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "Manchester United",
+      "hid": 531,
+      "aid": 33
+    },
+    {
+      "id": 1371993,
+      "date": "2025-05-08T22:00:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Athletic Club",
+      "hid": 33,
+      "aid": 531
+    },
+    {
+      "id": 1371991,
+      "date": "2025-05-08T22:00:00+03:00",
+      "ref": "M. Mariani",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "Tottenham",
+      "hid": 327,
+      "aid": 47
+    },
+    {
+      "id": 1374897,
+      "date": "2025-05-21T22:00:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "Tottenham",
+      "a": "Manchester United",
+      "hid": 47,
+      "aid": 33
+    }
+  ]
+}

@@ -1,0 +1,4158 @@
+{
+  "league": 848,
+  "season": 2022,
+  "code": "UECL",
+  "fetched_utc": "2026-12-18T08:33:20.632736+00:00",
+  "fixtures": [
+    {
+      "id": 867303,
+      "date": "2022-07-05T20:00:00+03:00",
+      "ref": "I. Papadopoulos",
+      "st": "FT",
+      "h": "St Joseph S Fc",
+      "a": "Larne",
+      "hid": 698,
+      "aid": 5354
+    },
+    {
+      "id": 867297,
+      "date": "2022-07-05T20:00:00+03:00",
+      "ref": "Z. Hovhannisyan",
+      "st": "FT",
+      "h": "Gzira United",
+      "a": "Atlètic Club d'Escaldes",
+      "hid": 2264,
+      "aid": 3345
+    },
+    {
+      "id": 867279,
+      "date": "2022-07-06T18:00:00+03:00",
+      "ref": "J. Petřík",
+      "st": "FT",
+      "h": "Inter Turku",
+      "a": "Drita",
+      "hid": 1164,
+      "aid": 14281
+    },
+    {
+      "id": 867309,
+      "date": "2022-07-06T21:00:00+03:00",
+      "ref": "K. Karlsson",
+      "st": "FT",
+      "h": "Vikingur Gota",
+      "a": "Europa",
+      "hid": 580,
+      "aid": 10125
+    },
+    {
+      "id": 867275,
+      "date": "2022-07-07T18:00:00+03:00",
+      "ref": "V. Fotias",
+      "st": "FT",
+      "h": "Alashkert",
+      "a": "Hamrun Spartans",
+      "hid": 582,
+      "aid": 4626
+    },
+    {
+      "id": 867305,
+      "date": "2022-07-07T18:00:00+03:00",
+      "ref": "V. Banari",
+      "st": "FT",
+      "h": "UE Santa Coloma",
+      "a": "Breidablik",
+      "hid": 703,
+      "aid": 276
+    },
+    {
+      "id": 867325,
+      "date": "2022-07-07T19:00:00+03:00",
+      "ref": "E. Hamiti",
+      "st": "FT",
+      "h": "Pogon Szczecin",
+      "a": "KR Reykjavik",
+      "hid": 348,
+      "aid": 271
+    },
+    {
+      "id": 867331,
+      "date": "2022-07-07T19:00:00+03:00",
+      "ref": "L. Lukić",
+      "st": "FT",
+      "h": "Flora Tallinn",
+      "a": "SJK",
+      "hid": 687,
+      "aid": 689
+    },
+    {
+      "id": 867291,
+      "date": "2022-07-07T19:00:00+03:00",
+      "ref": "L. Cibelli",
+      "st": "FT",
+      "h": "KuPS",
+      "a": "Dila",
+      "hid": 1165,
+      "aid": 3499
+    },
+    {
+      "id": 867299,
+      "date": "2022-07-07T19:00:00+03:00",
+      "ref": "R. Cabarov",
+      "st": "FT",
+      "h": "Borac Banja Luka",
+      "a": "B36 Torshavn",
+      "hid": 3364,
+      "aid": 678
+    },
+    {
+      "id": 867319,
+      "date": "2022-07-07T19:00:00+03:00",
+      "ref": "M. Al Emara",
+      "st": "FT",
+      "h": "FC Iberia 1999",
+      "a": "Partizani",
+      "hid": 3502,
+      "aid": 708
+    },
+    {
+      "id": 867283,
+      "date": "2022-07-07T19:00:00+03:00",
+      "ref": "M. Zebec",
+      "st": "FT",
+      "h": "Panevėžys",
+      "a": "Milsami Orhei",
+      "hid": 3874,
+      "aid": 691
+    },
+    {
+      "id": 867329,
+      "date": "2022-07-07T19:00:00+03:00",
+      "ref": "H. Jónasson",
+      "st": "FT",
+      "h": "Magpies",
+      "a": "Crusaders FC",
+      "hid": 16135,
+      "aid": 697
+    },
+    {
+      "id": 867293,
+      "date": "2022-07-07T19:30:00+03:00",
+      "ref": "I. Orlic",
+      "st": "FT",
+      "h": "Ružomberok",
+      "a": "Kauno Žalgiris",
+      "hid": 3549,
+      "aid": 3872
+    },
+    {
+      "id": 867301,
+      "date": "2022-07-07T20:00:00+03:00",
+      "ref": "M. Balakin",
+      "st": "FT",
+      "h": "Olimpija Ljubljana",
+      "a": "FC Differdange 03",
+      "hid": 677,
+      "aid": 684
+    },
+    {
+      "id": 867281,
+      "date": "2022-07-07T20:00:00+03:00",
+      "ref": "M. Bošković",
+      "st": "FT",
+      "h": "Dinamo Tbilisi",
+      "a": "Paide",
+      "hid": 2262,
+      "aid": 3528
+    },
+    {
+      "id": 867323,
+      "date": "2022-07-07T20:00:00+03:00",
+      "ref": "P. Orel",
+      "st": "FT",
+      "h": "Floriana",
+      "a": "Petrocub",
+      "hid": 4625,
+      "aid": 2271
+    },
+    {
+      "id": 867289,
+      "date": "2022-07-07T20:00:00+03:00",
+      "ref": "V. Spasjoņņikovs",
+      "st": "FT",
+      "h": "Sfîntul Gheorghe",
+      "a": "Mura",
+      "hid": 4632,
+      "aid": 4197
+    },
+    {
+      "id": 867311,
+      "date": "2022-07-07T21:00:00+03:00",
+      "ref": "J. Barcelo",
+      "st": "FT",
+      "h": "Bala Town",
+      "a": "Sligo Rovers",
+      "hid": 352,
+      "aid": 3842
+    },
+    {
+      "id": 867315,
+      "date": "2022-07-07T21:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Dinamo Minsk",
+      "a": "Dečić",
+      "hid": 394,
+      "aid": 3745
+    },
+    {
+      "id": 867321,
+      "date": "2022-07-07T21:00:00+03:00",
+      "ref": "L. Fähndrich",
+      "st": "FT",
+      "h": "Shkendija",
+      "a": "Ararat",
+      "hid": 609,
+      "aid": 3682
+    },
+    {
+      "id": 867313,
+      "date": "2022-07-07T21:00:00+03:00",
+      "ref": "V. Kastrati",
+      "st": "FT",
+      "h": "Fola Esch",
+      "a": "Tre Fiori",
+      "hid": 626,
+      "aid": 2260
+    },
+    {
+      "id": 867285,
+      "date": "2022-07-07T21:00:00+03:00",
+      "ref": "A. Durieux",
+      "st": "FT",
+      "h": "Laci",
+      "a": "Iskra",
+      "hid": 2256,
+      "aid": 3738
+    },
+    {
+      "id": 867327,
+      "date": "2022-07-07T21:00:00+03:00",
+      "ref": "R. Valikonis",
+      "st": "FT",
+      "h": "HB Torshavn",
+      "a": "Newtown AFC",
+      "hid": 4133,
+      "aid": 358
+    },
+    {
+      "id": 867287,
+      "date": "2022-07-07T21:00:00+03:00",
+      "ref": "R. Jenkins",
+      "st": "FT",
+      "h": "Gjilani",
+      "a": "FK Liepaja",
+      "hid": 12772,
+      "aid": 661
+    },
+    {
+      "id": 867277,
+      "date": "2022-07-07T21:15:00+03:00",
+      "ref": "N. Laforge",
+      "st": "FT",
+      "h": "Lechia Gdansk",
+      "a": "Akademija Pandev",
+      "hid": 343,
+      "aid": 4194
+    },
+    {
+      "id": 867295,
+      "date": "2022-07-07T21:30:00+03:00",
+      "ref": "F. San",
+      "st": "FT",
+      "h": "Buducnost Podgorica",
+      "a": "Llapi",
+      "hid": 579,
+      "aid": 14395
+    },
+    {
+      "id": 867307,
+      "date": "2022-07-07T21:30:00+03:00",
+      "ref": "Juan Martínez",
+      "st": "FT",
+      "h": "Dunajska Streda",
+      "a": "Cliftonville FC",
+      "hid": 2257,
+      "aid": 2266
+    },
+    {
+      "id": 867273,
+      "date": "2022-07-07T21:45:00+03:00",
+      "ref": "V. Thórarinsson",
+      "st": "FT",
+      "h": "Derry City",
+      "a": "Riga",
+      "hid": 670,
+      "aid": 10124
+    },
+    {
+      "id": 867317,
+      "date": "2022-07-07T21:45:00+03:00",
+      "ref": "D. Dmitriev",
+      "st": "FT",
+      "h": "Tre Penne",
+      "a": "Tuzla City",
+      "hid": 700,
+      "aid": 3361
+    },
+    {
+      "id": 867280,
+      "date": "2022-07-12T21:00:00+03:00",
+      "ref": "N. Doyle",
+      "st": "FT",
+      "h": "Drita",
+      "a": "Inter Turku",
+      "hid": 14281,
+      "aid": 1164
+    },
+    {
+      "id": 867288,
+      "date": "2022-07-14T17:00:00+03:00",
+      "ref": "Tore Hansen",
+      "st": "FT",
+      "h": "FK Liepaja",
+      "a": "Gjilani",
+      "hid": 661,
+      "aid": 12772
+    },
+    {
+      "id": 867322,
+      "date": "2022-07-14T18:00:00+03:00",
+      "ref": "O. Derevinskyi",
+      "st": "FT",
+      "h": "Ararat",
+      "a": "Shkendija",
+      "hid": 3682,
+      "aid": 609
+    },
+    {
+      "id": 867278,
+      "date": "2022-07-14T18:00:00+03:00",
+      "ref": "D. Chiffi",
+      "st": "FT",
+      "h": "Akademija Pandev",
+      "a": "Lechia Gdansk",
+      "hid": 4194,
+      "aid": 343
+    },
+    {
+      "id": 867310,
+      "date": "2022-07-14T18:00:00+03:00",
+      "ref": "A. Munukka",
+      "st": "FT",
+      "h": "Europa",
+      "a": "Vikingur Gota",
+      "hid": 10125,
+      "aid": 580
+    },
+    {
+      "id": 867332,
+      "date": "2022-07-14T19:00:00+03:00",
+      "ref": "J. Burchardt",
+      "st": "AET",
+      "h": "SJK",
+      "a": "Flora Tallinn",
+      "hid": 689,
+      "aid": 687
+    },
+    {
+      "id": 867284,
+      "date": "2022-07-14T19:00:00+03:00",
+      "ref": "V. Demetriou",
+      "st": "FT",
+      "h": "Milsami Orhei",
+      "a": "Panevėžys",
+      "hid": 691,
+      "aid": 3874
+    },
+    {
+      "id": 867318,
+      "date": "2022-07-14T19:00:00+03:00",
+      "ref": "I. Frid",
+      "st": "FT",
+      "h": "Tuzla City",
+      "a": "Tre Penne",
+      "hid": 3361,
+      "aid": 700
+    },
+    {
+      "id": 867282,
+      "date": "2022-07-14T19:00:00+03:00",
+      "ref": "S. Moen",
+      "st": "PEN",
+      "h": "Paide",
+      "a": "Dinamo Tbilisi",
+      "hid": 3528,
+      "aid": 2262
+    },
+    {
+      "id": 867294,
+      "date": "2022-07-14T19:00:00+03:00",
+      "ref": "E. Manouchos",
+      "st": "FT",
+      "h": "Kauno Žalgiris",
+      "a": "Ružomberok",
+      "hid": 3872,
+      "aid": 3549
+    },
+    {
+      "id": 867300,
+      "date": "2022-07-14T20:00:00+03:00",
+      "ref": "J. Jaanovits",
+      "st": "PEN",
+      "h": "B36 Torshavn",
+      "a": "Borac Banja Luka",
+      "hid": 678,
+      "aid": 3364
+    },
+    {
+      "id": 867324,
+      "date": "2022-07-14T20:00:00+03:00",
+      "ref": "A. Kuchin",
+      "st": "FT",
+      "h": "Petrocub",
+      "a": "Floriana",
+      "hid": 2271,
+      "aid": 4625
+    },
+    {
+      "id": 867298,
+      "date": "2022-07-14T20:00:00+03:00",
+      "ref": "V. Romanov",
+      "st": "FT",
+      "h": "Atlètic Club d'Escaldes",
+      "a": "Gzira United",
+      "hid": 3345,
+      "aid": 2264
+    },
+    {
+      "id": 867292,
+      "date": "2022-07-14T20:00:00+03:00",
+      "ref": "S. Karabayev",
+      "st": "FT",
+      "h": "Dila",
+      "a": "KuPS",
+      "hid": 3499,
+      "aid": 1165
+    },
+    {
+      "id": 867274,
+      "date": "2022-07-14T20:00:00+03:00",
+      "ref": "J. Machálek",
+      "st": "FT",
+      "h": "Riga",
+      "a": "Derry City",
+      "hid": 10124,
+      "aid": 670
+    },
+    {
+      "id": 867328,
+      "date": "2022-07-14T20:15:00+03:00",
+      "ref": "W. Altmann",
+      "st": "PEN",
+      "h": "Newtown AFC",
+      "a": "HB Torshavn",
+      "hid": 358,
+      "aid": 4133
+    },
+    {
+      "id": 867302,
+      "date": "2022-07-14T20:30:00+03:00",
+      "ref": "S. Attwell",
+      "st": "AET",
+      "h": "FC Differdange 03",
+      "a": "Olimpija Ljubljana",
+      "hid": 684,
+      "aid": 677
+    },
+    {
+      "id": 867320,
+      "date": "2022-07-14T21:00:00+03:00",
+      "ref": "D. England",
+      "st": "PEN",
+      "h": "Partizani",
+      "a": "FC Iberia 1999",
+      "hid": 708,
+      "aid": 3502
+    },
+    {
+      "id": 867312,
+      "date": "2022-07-14T21:00:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "PEN",
+      "h": "Sligo Rovers",
+      "a": "Bala Town",
+      "hid": 3842,
+      "aid": 352
+    },
+    {
+      "id": 867290,
+      "date": "2022-07-14T21:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Mura",
+      "a": "Sfîntul Gheorghe",
+      "hid": 4197,
+      "aid": 4632
+    },
+    {
+      "id": 867276,
+      "date": "2022-07-14T21:00:00+03:00",
+      "ref": "M. Savović",
+      "st": "FT",
+      "h": "Hamrun Spartans",
+      "a": "Alashkert",
+      "hid": 4626,
+      "aid": 582
+    },
+    {
+      "id": 867296,
+      "date": "2022-07-14T21:00:00+03:00",
+      "ref": "M. Kristoffersen",
+      "st": "FT",
+      "h": "Llapi",
+      "a": "Buducnost Podgorica",
+      "hid": 14395,
+      "aid": 579
+    },
+    {
+      "id": 867326,
+      "date": "2022-07-14T21:15:00+03:00",
+      "ref": "A. Davey",
+      "st": "FT",
+      "h": "KR Reykjavik",
+      "a": "Pogon Szczecin",
+      "hid": 271,
+      "aid": 348
+    },
+    {
+      "id": 867314,
+      "date": "2022-07-14T21:45:00+03:00",
+      "ref": "V. Kopievskiy",
+      "st": "FT",
+      "h": "Tre Fiori",
+      "a": "Fola Esch",
+      "hid": 2260,
+      "aid": 626
+    },
+    {
+      "id": 867316,
+      "date": "2022-07-14T21:45:00+03:00",
+      "ref": "D. Draganov",
+      "st": "FT",
+      "h": "Dečić",
+      "a": "Dinamo Minsk",
+      "hid": 3745,
+      "aid": 394
+    },
+    {
+      "id": 867304,
+      "date": "2022-07-14T21:45:00+03:00",
+      "ref": "M. Očenáš",
+      "st": "FT",
+      "h": "Larne",
+      "a": "St Joseph S Fc",
+      "hid": 5354,
+      "aid": 698
+    },
+    {
+      "id": 867330,
+      "date": "2022-07-14T22:00:00+03:00",
+      "ref": "K. Hämäläinen",
+      "st": "FT",
+      "h": "Crusaders FC",
+      "a": "Magpies",
+      "hid": 697,
+      "aid": 16135
+    },
+    {
+      "id": 867308,
+      "date": "2022-07-14T22:00:00+03:00",
+      "ref": "Þ. Arnason",
+      "st": "FT",
+      "h": "Cliftonville FC",
+      "a": "Dunajska Streda",
+      "hid": 2266,
+      "aid": 2257
+    },
+    {
+      "id": 867286,
+      "date": "2022-07-14T22:00:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Iskra",
+      "a": "Laci",
+      "hid": 3738,
+      "aid": 2256
+    },
+    {
+      "id": 867306,
+      "date": "2022-07-14T22:15:00+03:00",
+      "ref": "J. Hyytiä",
+      "st": "FT",
+      "h": "Breidablik",
+      "a": "UE Santa Coloma",
+      "hid": 276,
+      "aid": 703
+    },
+    {
+      "id": 896991,
+      "date": "2022-07-19T21:00:00+03:00",
+      "ref": "L. Soteriou",
+      "st": "FT",
+      "h": "Tirana",
+      "a": "Zrinjski",
+      "hid": 694,
+      "aid": 588
+    },
+    {
+      "id": 896989,
+      "date": "2022-07-19T21:00:00+03:00",
+      "ref": "V. Chinkov",
+      "st": "FT",
+      "h": "Hibernians",
+      "a": "FC Levadia Tallinn",
+      "hid": 3884,
+      "aid": 2273
+    },
+    {
+      "id": 896987,
+      "date": "2022-07-19T21:45:00+03:00",
+      "ref": "N. Popov",
+      "st": "FT",
+      "h": "La Fiorita",
+      "a": "Ballkani",
+      "hid": 2249,
+      "aid": 12733
+    },
+    {
+      "id": 898019,
+      "date": "2022-07-20T20:00:00+03:00",
+      "ref": "N. Kajtazović",
+      "st": "FT",
+      "h": "Vikingur Gota",
+      "a": "Dunajska Streda",
+      "hid": 580,
+      "aid": 2257
+    },
+    {
+      "id": 867233,
+      "date": "2022-07-20T20:00:00+03:00",
+      "ref": "B. Berke",
+      "st": "FT",
+      "h": "Botev Plovdiv",
+      "a": "Apoel Nicosia",
+      "hid": 634,
+      "aid": 2247
+    },
+    {
+      "id": 897632,
+      "date": "2022-07-20T22:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Sutjeska",
+      "a": "KI Klaksvik",
+      "hid": 673,
+      "aid": 701
+    },
+    {
+      "id": 867249,
+      "date": "2022-07-21T15:00:00+03:00",
+      "ref": "A. Anufrijevs",
+      "st": "FT",
+      "h": "Kyzyl-Zhar",
+      "a": "NK Osijek",
+      "hid": 4554,
+      "aid": 616
+    },
+    {
+      "id": 898007,
+      "date": "2022-07-21T17:00:00+03:00",
+      "ref": "D. Munro",
+      "st": "FT",
+      "h": "FK Liepaja",
+      "a": "BSC Young Boys",
+      "hid": 661,
+      "aid": 565
+    },
+    {
+      "id": 867245,
+      "date": "2022-07-21T17:00:00+03:00",
+      "ref": "P. Kjærsgaard-Andersen",
+      "st": "FT",
+      "h": "Kairat Almaty",
+      "a": "Kisvarda FC",
+      "hid": 664,
+      "aid": 2394
+    },
+    {
+      "id": 897630,
+      "date": "2022-07-21T17:00:00+03:00",
+      "ref": "M. De Gabriele",
+      "st": "FT",
+      "h": "FK Tobol Kostanay",
+      "a": "Lincoln Red Imps FC",
+      "hid": 2259,
+      "aid": 667
+    },
+    {
+      "id": 898003,
+      "date": "2022-07-21T18:00:00+03:00",
+      "ref": "S. Putros",
+      "st": "FT",
+      "h": "Ararat-Armenia",
+      "a": "Paide",
+      "hid": 3683,
+      "aid": 3528
+    },
+    {
+      "id": 898035,
+      "date": "2022-07-21T18:00:00+03:00",
+      "ref": "M. Očenáš",
+      "st": "FT",
+      "h": "Valmiera / BSS",
+      "a": "Shkendija",
+      "hid": 4153,
+      "aid": 609
+    },
+    {
+      "id": 867240,
+      "date": "2022-07-21T18:30:00+03:00",
+      "ref": "B. Van Driessche",
+      "st": "FT",
+      "h": "Makedonija GjP",
+      "a": "CSKA Sofia",
+      "hid": 4196,
+      "aid": 853
+    },
+    {
+      "id": 867253,
+      "date": "2022-07-21T19:00:00+03:00",
+      "ref": "M. Kristoffersen",
+      "st": "FT",
+      "h": "Molde",
+      "a": "IF Elfsborg",
+      "hid": 329,
+      "aid": 372
+    },
+    {
+      "id": 897628,
+      "date": "2022-07-21T19:00:00+03:00",
+      "ref": "I. McNabb",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "Dinamo Batumi",
+      "hid": 347,
+      "aid": 705
+    },
+    {
+      "id": 867241,
+      "date": "2022-07-21T19:00:00+03:00",
+      "ref": "R. Hennessy",
+      "st": "FT",
+      "h": "Zira",
+      "a": "Maccabi Tel Aviv",
+      "hid": 648,
+      "aid": 604
+    },
+    {
+      "id": 898011,
+      "date": "2022-07-21T19:00:00+03:00",
+      "ref": "M. Bîrsan",
+      "st": "FT",
+      "h": "SJK",
+      "a": "Lillestrom",
+      "hid": 689,
+      "aid": 321
+    },
+    {
+      "id": 898037,
+      "date": "2022-07-21T19:00:00+03:00",
+      "ref": "A. Diamantopoulos",
+      "st": "FT",
+      "h": "KuPS",
+      "a": "Milsami Orhei",
+      "hid": 1165,
+      "aid": 691
+    },
+    {
+      "id": 897999,
+      "date": "2022-07-21T19:00:00+03:00",
+      "ref": "K. Steen",
+      "st": "FT",
+      "h": "FC Iberia 1999",
+      "a": "FCSB",
+      "hid": 3502,
+      "aid": 559
+    },
+    {
+      "id": 867255,
+      "date": "2022-07-21T19:00:00+03:00",
+      "ref": "G. Bogár",
+      "st": "FT",
+      "h": "Koper",
+      "a": "FC Vaduz",
+      "hid": 4374,
+      "aid": 660
+    },
+    {
+      "id": 898021,
+      "date": "2022-07-21T19:30:00+03:00",
+      "ref": "N. Minaković",
+      "st": "FT",
+      "h": "Pogon Szczecin",
+      "a": "Brondby",
+      "hid": 348,
+      "aid": 407
+    },
+    {
+      "id": 867251,
+      "date": "2022-07-21T19:30:00+03:00",
+      "ref": "G. Davidov",
+      "st": "FT",
+      "h": "Suduva Marijampole",
+      "a": "Viborg",
+      "hid": 612,
+      "aid": 2070
+    },
+    {
+      "id": 898029,
+      "date": "2022-07-21T19:30:00+03:00",
+      "ref": "G. Nuza",
+      "st": "FT",
+      "h": "Ružomberok",
+      "a": "Riga",
+      "hid": 3549,
+      "aid": 10124
+    },
+    {
+      "id": 898031,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "A. Kurgkheli",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "Crusaders FC",
+      "hid": 551,
+      "aid": 697
+    },
+    {
+      "id": 867235,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "K. Sjöberg",
+      "st": "FT",
+      "h": "Fehérvár FC",
+      "a": "Qabala",
+      "hid": 610,
+      "aid": 627
+    },
+    {
+      "id": 867269,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "M. Lukjančukas",
+      "st": "FT",
+      "h": "Sparta Praha",
+      "a": "Viking",
+      "hid": 628,
+      "aid": 759
+    },
+    {
+      "id": 867259,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Levski Sofia",
+      "a": "PAOK",
+      "hid": 646,
+      "aid": 619
+    },
+    {
+      "id": 898027,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "B36 Torshavn",
+      "a": "Tre Fiori",
+      "hid": 678,
+      "aid": 2260
+    },
+    {
+      "id": 898017,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "I. Kristjánsson",
+      "st": "FT",
+      "h": "St Joseph S Fc",
+      "a": "Slavia Praha",
+      "hid": 698,
+      "aid": 560
+    },
+    {
+      "id": 896985,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "P. Farrugia",
+      "st": "FT",
+      "h": "Antwerp",
+      "a": "Drita",
+      "hid": 740,
+      "aid": 14281
+    },
+    {
+      "id": 898009,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "E. Məsiyev",
+      "st": "FT",
+      "h": "Rapid Vienna",
+      "a": "Lechia Gdansk",
+      "hid": 781,
+      "aid": 343
+    },
+    {
+      "id": 867266,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "U. Schnyder",
+      "st": "FT",
+      "h": "Vorskla Poltava",
+      "a": "AIK Stockholm",
+      "hid": 1121,
+      "aid": 377
+    },
+    {
+      "id": 897995,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "F. Karakó",
+      "st": "FT",
+      "h": "Gzira United",
+      "a": "Radnicki NIS",
+      "hid": 2264,
+      "aid": 2254
+    },
+    {
+      "id": 898033,
+      "date": "2022-07-21T20:00:00+03:00",
+      "ref": "K. Jakubik",
+      "st": "FT",
+      "h": "Petrocub",
+      "a": "Laci",
+      "hid": 2271,
+      "aid": 2256
+    },
+    {
+      "id": 898001,
+      "date": "2022-07-21T20:30:00+03:00",
+      "ref": "E. Eskås",
+      "st": "FT",
+      "h": "Hapoel Beer Sheva",
+      "a": "Dinamo Minsk",
+      "hid": 563,
+      "aid": 394
+    },
+    {
+      "id": 897626,
+      "date": "2022-07-21T20:30:00+03:00",
+      "ref": "A. Troleis",
+      "st": "FT",
+      "h": "CFR 1907 Cluj",
+      "a": "Inter Club d'Escaldes",
+      "hid": 2246,
+      "aid": 3342
+    },
+    {
+      "id": 867231,
+      "date": "2022-07-21T20:30:00+03:00",
+      "ref": "I. Bebek",
+      "st": "FT",
+      "h": "Aris",
+      "a": "Neftchi Baku",
+      "hid": 3408,
+      "aid": 2270
+    },
+    {
+      "id": 867237,
+      "date": "2022-07-21T20:45:00+03:00",
+      "ref": "I. Kvirikashvili",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Maccabi Netanya",
+      "hid": 564,
+      "aid": 4505
+    },
+    {
+      "id": 867272,
+      "date": "2022-07-21T21:00:00+03:00",
+      "ref": "W. Altmann",
+      "st": "FT",
+      "h": "Aris Thessalonikis",
+      "a": "FC Gomel",
+      "hid": 1123,
+      "aid": 389
+    },
+    {
+      "id": 867257,
+      "date": "2022-07-21T21:00:00+03:00",
+      "ref": "V. Shimusik",
+      "st": "FT",
+      "h": "Racing FC Union Luxembourg",
+      "a": "Cukaricki",
+      "hid": 2030,
+      "aid": 2656
+    },
+    {
+      "id": 898005,
+      "date": "2022-07-21T21:00:00+03:00",
+      "ref": "D. Robertson",
+      "st": "FT",
+      "h": "Sepsi OSK Sfantu Gheorghe",
+      "a": "Olimpija Ljubljana",
+      "hid": 2585,
+      "aid": 677
+    },
+    {
+      "id": 898023,
+      "date": "2022-07-21T21:30:00+03:00",
+      "ref": "L. Fähndrich",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Tuzla City",
+      "hid": 201,
+      "aid": 3361
+    },
+    {
+      "id": 867263,
+      "date": "2022-07-21T21:30:00+03:00",
+      "ref": "C. Ciochirca",
+      "st": "FT",
+      "h": "HNK Rijeka",
+      "a": "Djurgardens IF",
+      "hid": 561,
+      "aid": 364
+    },
+    {
+      "id": 897993,
+      "date": "2022-07-21T21:30:00+03:00",
+      "ref": "L. Bilbija",
+      "st": "FT",
+      "h": "Spartak Trnava",
+      "a": "Newtown AFC",
+      "hid": 1120,
+      "aid": 358
+    },
+    {
+      "id": 897997,
+      "date": "2022-07-21T21:30:00+03:00",
+      "ref": "A. Davey",
+      "st": "FT",
+      "h": "Velež",
+      "a": "Hamrun Spartans",
+      "hid": 3381,
+      "aid": 4626
+    },
+    {
+      "id": 898025,
+      "date": "2022-07-21T21:45:00+03:00",
+      "ref": "K. Høvdanum",
+      "st": "FT",
+      "h": "Motherwell",
+      "a": "Sligo Rovers",
+      "hid": 256,
+      "aid": 3842
+    },
+    {
+      "id": 898015,
+      "date": "2022-07-21T21:45:00+03:00",
+      "ref": "I. Barbara",
+      "st": "FT",
+      "h": "St Patrick's Athl.",
+      "a": "Mura",
+      "hid": 3843,
+      "aid": 4197
+    },
+    {
+      "id": 867247,
+      "date": "2022-07-21T22:00:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Bate Borisov",
+      "a": "Konyaspor",
+      "hid": 388,
+      "aid": 607
+    },
+    {
+      "id": 867243,
+      "date": "2022-07-21T22:00:00+03:00",
+      "ref": "P. McLaughlin",
+      "st": "FT",
+      "h": "Vllaznia Shkodër",
+      "a": "CS Universitatea Craiova",
+      "hid": 3339,
+      "aid": 632
+    },
+    {
+      "id": 867267,
+      "date": "2022-07-21T22:00:00+03:00",
+      "ref": "G. Kikacheishvili",
+      "st": "FT",
+      "h": "Raków Częstochowa",
+      "a": "FC Astana",
+      "hid": 3491,
+      "aid": 562
+    },
+    {
+      "id": 898013,
+      "date": "2022-07-21T22:15:00+03:00",
+      "ref": "D. Shurman",
+      "st": "FT",
+      "h": "Breidablik",
+      "a": "Buducnost Podgorica",
+      "hid": 276,
+      "aid": 579
+    },
+    {
+      "id": 867261,
+      "date": "2022-07-21T22:30:00+03:00",
+      "ref": "H. Nalbandyan",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Puskas Academy",
+      "hid": 224,
+      "aid": 2391
+    },
+    {
+      "id": 897634,
+      "date": "2022-07-21T22:30:00+03:00",
+      "ref": "P. Kralovic",
+      "st": "FT",
+      "h": "Vikingur Reykjavik",
+      "a": "The New Saints",
+      "hid": 278,
+      "aid": 354
+    },
+    {
+      "id": 897631,
+      "date": "2022-07-26T19:00:00+03:00",
+      "ref": "G. Laibuvitz",
+      "st": "FT",
+      "h": "Lincoln Red Imps FC",
+      "a": "FK Tobol Kostanay",
+      "hid": 667,
+      "aid": 2259
+    },
+    {
+      "id": 897635,
+      "date": "2022-07-26T20:15:00+03:00",
+      "ref": "I. Stoyanov",
+      "st": "FT",
+      "h": "The New Saints",
+      "a": "Vikingur Reykjavik",
+      "hid": 354,
+      "aid": 278
+    },
+    {
+      "id": 896988,
+      "date": "2022-07-26T21:00:00+03:00",
+      "ref": "A. Ladebäck",
+      "st": "FT",
+      "h": "Ballkani",
+      "a": "La Fiorita",
+      "hid": 12733,
+      "aid": 2249
+    },
+    {
+      "id": 897627,
+      "date": "2022-07-27T18:00:00+03:00",
+      "ref": "K. Hagenes",
+      "st": "FT",
+      "h": "Inter Club d'Escaldes",
+      "a": "CFR 1907 Cluj",
+      "hid": 3342,
+      "aid": 2246
+    },
+    {
+      "id": 867265,
+      "date": "2022-07-27T20:00:00+03:00",
+      "ref": "M. Milanović",
+      "st": "AET",
+      "h": "AIK Stockholm",
+      "a": "Vorskla Poltava",
+      "hid": 377,
+      "aid": 1121
+    },
+    {
+      "id": 867271,
+      "date": "2022-07-27T21:00:00+03:00",
+      "ref": "N. Laforge",
+      "st": "FT",
+      "h": "FC Gomel",
+      "a": "Aris Thessalonikis",
+      "hid": 389,
+      "aid": 1123
+    },
+    {
+      "id": 897633,
+      "date": "2022-07-27T21:00:00+03:00",
+      "ref": "C. Ciochirca",
+      "st": "FT",
+      "h": "KI Klaksvik",
+      "a": "Sutjeska",
+      "hid": 701,
+      "aid": 673
+    },
+    {
+      "id": 867268,
+      "date": "2022-07-28T18:00:00+03:00",
+      "ref": "T. Klíma",
+      "st": "FT",
+      "h": "FC Astana",
+      "a": "Raków Częstochowa",
+      "hid": 562,
+      "aid": 3491
+    },
+    {
+      "id": 867236,
+      "date": "2022-07-28T19:00:00+03:00",
+      "ref": "C. Jäeger",
+      "st": "FT",
+      "h": "Qabala",
+      "a": "Fehérvár FC",
+      "hid": 627,
+      "aid": 610
+    },
+    {
+      "id": 898038,
+      "date": "2022-07-28T19:00:00+03:00",
+      "ref": "T. Farrugia Cann",
+      "st": "FT",
+      "h": "Milsami Orhei",
+      "a": "KuPS",
+      "hid": 691,
+      "aid": 1165
+    },
+    {
+      "id": 867246,
+      "date": "2022-07-28T19:00:00+03:00",
+      "ref": "C. Theouli",
+      "st": "FT",
+      "h": "Kisvarda FC",
+      "a": "Kairat Almaty",
+      "hid": 2394,
+      "aid": 664
+    },
+    {
+      "id": 898004,
+      "date": "2022-07-28T19:00:00+03:00",
+      "ref": "D. Sylwestrzak",
+      "st": "PEN",
+      "h": "Paide",
+      "a": "Ararat-Armenia",
+      "hid": 3528,
+      "aid": 3683
+    },
+    {
+      "id": 867254,
+      "date": "2022-07-28T19:45:00+03:00",
+      "ref": "P. Bankes",
+      "st": "FT",
+      "h": "IF Elfsborg",
+      "a": "Molde",
+      "hid": 372,
+      "aid": 329
+    },
+    {
+      "id": 867238,
+      "date": "2022-07-28T19:45:00+03:00",
+      "ref": "D. Bel",
+      "st": "FT",
+      "h": "Maccabi Netanya",
+      "a": "Başakşehir",
+      "hid": 4505,
+      "aid": 564
+    },
+    {
+      "id": 898012,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "I. Griffith",
+      "st": "FT",
+      "h": "Lillestrom",
+      "a": "SJK",
+      "hid": 321,
+      "aid": 689
+    },
+    {
+      "id": 897994,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "A. Diamantopoulos",
+      "st": "FT",
+      "h": "Newtown AFC",
+      "a": "Spartak Trnava",
+      "hid": 358,
+      "aid": 1120
+    },
+    {
+      "id": 867264,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "S. Levi",
+      "st": "FT",
+      "h": "Djurgardens IF",
+      "a": "HNK Rijeka",
+      "hid": 364,
+      "aid": 561
+    },
+    {
+      "id": 898018,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "T. Musial",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "St Joseph S Fc",
+      "hid": 560,
+      "aid": 698
+    },
+    {
+      "id": 898006,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "PEN",
+      "h": "Olimpija Ljubljana",
+      "a": "Sepsi OSK Sfantu Gheorghe",
+      "hid": 677,
+      "aid": 2585
+    },
+    {
+      "id": 897629,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "I. Stojchevski",
+      "st": "FT",
+      "h": "Dinamo Batumi",
+      "a": "Lech Poznan",
+      "hid": 705,
+      "aid": 347
+    },
+    {
+      "id": 867270,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "V. Kastrati",
+      "st": "FT",
+      "h": "Viking",
+      "a": "Sparta Praha",
+      "hid": 759,
+      "aid": 628
+    },
+    {
+      "id": 867239,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "M. Bîrsan",
+      "st": "FT",
+      "h": "CSKA Sofia",
+      "a": "Makedonija GjP",
+      "hid": 853,
+      "aid": 4196
+    },
+    {
+      "id": 867252,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "J. Robinson",
+      "st": "FT",
+      "h": "Viborg",
+      "a": "Suduva Marijampole",
+      "hid": 2070,
+      "aid": 612
+    },
+    {
+      "id": 867234,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "Apoel Nicosia",
+      "a": "Botev Plovdiv",
+      "hid": 2247,
+      "aid": 634
+    },
+    {
+      "id": 897996,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "A. Chivulete",
+      "st": "PEN",
+      "h": "Radnicki NIS",
+      "a": "Gzira United",
+      "hid": 2254,
+      "aid": 2264
+    },
+    {
+      "id": 867232,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Neftchi Baku",
+      "a": "Aris",
+      "hid": 2270,
+      "aid": 3408
+    },
+    {
+      "id": 896990,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "H. Nalbandyan",
+      "st": "FT",
+      "h": "FC Levadia Tallinn",
+      "a": "Hibernians",
+      "hid": 2273,
+      "aid": 3884
+    },
+    {
+      "id": 898030,
+      "date": "2022-07-28T20:00:00+03:00",
+      "ref": "J. Šabotić",
+      "st": "FT",
+      "h": "Riga",
+      "a": "Ružomberok",
+      "hid": 10124,
+      "aid": 3549
+    },
+    {
+      "id": 898000,
+      "date": "2022-07-28T20:30:00+03:00",
+      "ref": "J. Lardot",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "FC Iberia 1999",
+      "hid": 559,
+      "aid": 3502
+    },
+    {
+      "id": 867242,
+      "date": "2022-07-28T20:30:00+03:00",
+      "ref": "M. Zebec",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "Zira",
+      "hid": 604,
+      "aid": 648
+    },
+    {
+      "id": 867260,
+      "date": "2022-07-28T20:30:00+03:00",
+      "ref": "César Soto",
+      "st": "FT",
+      "h": "PAOK",
+      "a": "Levski Sofia",
+      "hid": 619,
+      "aid": 646
+    },
+    {
+      "id": 867244,
+      "date": "2022-07-28T20:30:00+03:00",
+      "ref": "O. Berka",
+      "st": "FT",
+      "h": "CS Universitatea Craiova",
+      "a": "Vllaznia Shkodër",
+      "hid": 632,
+      "aid": 3339
+    },
+    {
+      "id": 898010,
+      "date": "2022-07-28T20:45:00+03:00",
+      "ref": "A. Dudic",
+      "st": "FT",
+      "h": "Lechia Gdansk",
+      "a": "Rapid Vienna",
+      "hid": 343,
+      "aid": 781
+    },
+    {
+      "id": 898002,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "M. Barbu",
+      "st": "FT",
+      "h": "Dinamo Minsk",
+      "a": "Hapoel Beer Sheva",
+      "hid": 394,
+      "aid": 563
+    },
+    {
+      "id": 898022,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "A. Boucaut",
+      "st": "FT",
+      "h": "Brondby",
+      "a": "Pogon Szczecin",
+      "hid": 407,
+      "aid": 348
+    },
+    {
+      "id": 898008,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "A. Bitigen",
+      "st": "FT",
+      "h": "BSC Young Boys",
+      "a": "FK Liepaja",
+      "hid": 565,
+      "aid": 661
+    },
+    {
+      "id": 867248,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "N. Simović",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Bate Borisov",
+      "hid": 607,
+      "aid": 388
+    },
+    {
+      "id": 898036,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "K. Clancy",
+      "st": "FT",
+      "h": "Shkendija",
+      "a": "Valmiera / BSS",
+      "hid": 609,
+      "aid": 4153
+    },
+    {
+      "id": 867256,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "B. Kasumi",
+      "st": "AET",
+      "h": "FC Vaduz",
+      "a": "Koper",
+      "hid": 660,
+      "aid": 4374
+    },
+    {
+      "id": 898034,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "M. Schüttengruber",
+      "st": "FT",
+      "h": "Laci",
+      "a": "Petrocub",
+      "hid": 2256,
+      "aid": 2271
+    },
+    {
+      "id": 867258,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "B. Saryev",
+      "st": "FT",
+      "h": "Cukaricki",
+      "a": "Racing FC Union Luxembourg",
+      "hid": 2656,
+      "aid": 2030
+    },
+    {
+      "id": 898026,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "B. Pandzic",
+      "st": "FT",
+      "h": "Sligo Rovers",
+      "a": "Motherwell",
+      "hid": 3842,
+      "aid": 256
+    },
+    {
+      "id": 898016,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "U. Schnyder",
+      "st": "PEN",
+      "h": "Mura",
+      "a": "St Patrick's Athl.",
+      "hid": 4197,
+      "aid": 3843
+    },
+    {
+      "id": 897998,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "J. Frischer",
+      "st": "FT",
+      "h": "Hamrun Spartans",
+      "a": "Velež",
+      "hid": 4626,
+      "aid": 3381
+    },
+    {
+      "id": 896986,
+      "date": "2022-07-28T21:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Drita",
+      "a": "Antwerp",
+      "hid": 14281,
+      "aid": 740
+    },
+    {
+      "id": 898014,
+      "date": "2022-07-28T21:30:00+03:00",
+      "ref": "T. Owen",
+      "st": "FT",
+      "h": "Buducnost Podgorica",
+      "a": "Breidablik",
+      "hid": 579,
+      "aid": 276
+    },
+    {
+      "id": 867250,
+      "date": "2022-07-28T21:30:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "NK Osijek",
+      "a": "Kyzyl-Zhar",
+      "hid": 616,
+      "aid": 4554
+    },
+    {
+      "id": 898028,
+      "date": "2022-07-28T21:45:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Tre Fiori",
+      "a": "B36 Torshavn",
+      "hid": 2260,
+      "aid": 678
+    },
+    {
+      "id": 898024,
+      "date": "2022-07-28T21:45:00+03:00",
+      "ref": "A. Ghaltakchyan",
+      "st": "FT",
+      "h": "Tuzla City",
+      "a": "AZ Alkmaar",
+      "hid": 3361,
+      "aid": 201
+    },
+    {
+      "id": 896992,
+      "date": "2022-07-28T22:00:00+03:00",
+      "ref": "Y. Uğurlu",
+      "st": "FT",
+      "h": "Zrinjski",
+      "a": "Tirana",
+      "hid": 588,
+      "aid": 694
+    },
+    {
+      "id": 898032,
+      "date": "2022-07-28T22:00:00+03:00",
+      "ref": "D. Šmajc",
+      "st": "FT",
+      "h": "Crusaders FC",
+      "a": "FC Basel 1893",
+      "hid": 697,
+      "aid": 551
+    },
+    {
+      "id": 898020,
+      "date": "2022-07-28T22:00:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "Dunajska Streda",
+      "a": "Vikingur Gota",
+      "hid": 2257,
+      "aid": 580
+    },
+    {
+      "id": 867262,
+      "date": "2022-07-28T22:00:00+03:00",
+      "ref": "J. A. Sundberg",
+      "st": "FT",
+      "h": "Puskas Academy",
+      "a": "Vitória SC",
+      "hid": 2391,
+      "aid": 224
+    },
+    {
+      "id": 924423,
+      "date": "2022-08-03T20:00:00+03:00",
+      "ref": "H. Nalbandyan",
+      "st": "FT",
+      "h": "Viborg",
+      "a": "B36 Torshavn",
+      "hid": 2070,
+      "aid": 678
+    },
+    {
+      "id": 924457,
+      "date": "2022-08-03T20:00:00+03:00",
+      "ref": "J. Kehlet",
+      "st": "FT",
+      "h": "Riga",
+      "a": "GIL Vicente",
+      "hid": 10124,
+      "aid": 762
+    },
+    {
+      "id": 924441,
+      "date": "2022-08-03T20:30:00+03:00",
+      "ref": "U. Schnyder",
+      "st": "FT",
+      "h": "Wolfsberger AC",
+      "a": "Gzira United",
+      "hid": 1025,
+      "aid": 2264
+    },
+    {
+      "id": 924433,
+      "date": "2022-08-03T21:30:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "Dunajska Streda",
+      "a": "FCSB",
+      "hid": 2257,
+      "aid": 559
+    },
+    {
+      "id": 924413,
+      "date": "2022-08-04T19:00:00+03:00",
+      "ref": "G. Bogár",
+      "st": "FT",
+      "h": "KuPS",
+      "a": "BSC Young Boys",
+      "hid": 1165,
+      "aid": 565
+    },
+    {
+      "id": 924459,
+      "date": "2022-08-04T19:00:00+03:00",
+      "ref": "G. Nuza",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Hibernians",
+      "hid": 4160,
+      "aid": 3884
+    },
+    {
+      "id": 924411,
+      "date": "2022-08-04T19:30:00+03:00",
+      "ref": "I. Pajač",
+      "st": "FT",
+      "h": "Spartak Trnava",
+      "a": "Raków Częstochowa",
+      "hid": 1120,
+      "aid": 3491
+    },
+    {
+      "id": 924455,
+      "date": "2022-08-04T19:45:00+03:00",
+      "ref": "D. Fuxman",
+      "st": "FT",
+      "h": "Paide",
+      "a": "Anderlecht",
+      "hid": 3528,
+      "aid": 554
+    },
+    {
+      "id": 924419,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "D. Stefanski",
+      "st": "FT",
+      "h": "Lillestrom",
+      "a": "Antwerp",
+      "hid": 321,
+      "aid": 740
+    },
+    {
+      "id": 924431,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "I. Stojchevski",
+      "st": "FT",
+      "h": "Molde",
+      "a": "Kisvarda FC",
+      "hid": 329,
+      "aid": 2394
+    },
+    {
+      "id": 924417,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "B. Van Driessche",
+      "st": "FT",
+      "h": "AIK Stockholm",
+      "a": "Shkendija",
+      "hid": 377,
+      "aid": 609
+    },
+    {
+      "id": 923190,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "I. Papadopoulos",
+      "st": "FT",
+      "h": "Shakhter Soligorsk",
+      "a": "CFR 1907 Cluj",
+      "hid": 392,
+      "aid": 2246
+    },
+    {
+      "id": 924453,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "R. Buquet",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "Panathinaikos",
+      "hid": 560,
+      "aid": 617
+    },
+    {
+      "id": 924447,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "Aris Thessalonikis",
+      "hid": 604,
+      "aid": 1123
+    },
+    {
+      "id": 924421,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "R. Petrescu",
+      "st": "FT",
+      "h": "Viking",
+      "a": "Sligo Rovers",
+      "hid": 759,
+      "aid": 3842
+    },
+    {
+      "id": 924425,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "M. Schüttengruber",
+      "st": "FT",
+      "h": "CSKA Sofia",
+      "a": "St Patrick's Athl.",
+      "hid": 853,
+      "aid": 3843
+    },
+    {
+      "id": 924429,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "E. Lambrechts",
+      "st": "FT",
+      "h": "Apoel Nicosia",
+      "a": "Kyzyl-Zhar",
+      "hid": 2247,
+      "aid": 4554
+    },
+    {
+      "id": 924435,
+      "date": "2022-08-04T20:00:00+03:00",
+      "ref": "D. Bel",
+      "st": "FT",
+      "h": "Neftchi Baku",
+      "a": "Rapid Vienna",
+      "hid": 2270,
+      "aid": 781
+    },
+    {
+      "id": 924461,
+      "date": "2022-08-04T20:30:00+03:00",
+      "ref": "G. Davidov",
+      "st": "FT",
+      "h": "Zorya Luhansk",
+      "a": "Universitatea Craiova",
+      "hid": 599,
+      "aid": 632
+    },
+    {
+      "id": 924443,
+      "date": "2022-08-04T20:30:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Hamrun Spartans",
+      "a": "Levski Sofia",
+      "hid": 4626,
+      "aid": 646
+    },
+    {
+      "id": 924463,
+      "date": "2022-08-04T21:00:00+03:00",
+      "ref": "M. Fabbri",
+      "st": "FT",
+      "h": "FC Lugano",
+      "a": "Hapoel Beer Sheva",
+      "hid": 606,
+      "aid": 563
+    },
+    {
+      "id": 924437,
+      "date": "2022-08-04T21:00:00+03:00",
+      "ref": "M. Lukjančukas",
+      "st": "FT",
+      "h": "FC Vaduz",
+      "a": "Konyaspor",
+      "hid": 660,
+      "aid": 607
+    },
+    {
+      "id": 924439,
+      "date": "2022-08-04T21:00:00+03:00",
+      "ref": "P. Raczkowski",
+      "st": "FT",
+      "h": "Sepsi OSK Sfantu Gheorghe",
+      "a": "Djurgardens IF",
+      "hid": 2585,
+      "aid": 364
+    },
+    {
+      "id": 924449,
+      "date": "2022-08-04T21:00:00+03:00",
+      "ref": "H. Lechner",
+      "st": "FT",
+      "h": "Cukaricki",
+      "a": "Twente",
+      "hid": 2656,
+      "aid": 415
+    },
+    {
+      "id": 923188,
+      "date": "2022-08-04T21:00:00+03:00",
+      "ref": "E. Eskås",
+      "st": "FT",
+      "h": "Ballkani",
+      "a": "KI Klaksvik",
+      "hid": 12733,
+      "aid": 701
+    },
+    {
+      "id": 924415,
+      "date": "2022-08-04T21:30:00+03:00",
+      "ref": "F. Glova",
+      "st": "FT",
+      "h": "Brondby",
+      "a": "FC Basel 1893",
+      "hid": 407,
+      "aid": 551
+    },
+    {
+      "id": 924427,
+      "date": "2022-08-04T21:45:00+03:00",
+      "ref": "P. Viljanen",
+      "st": "FT",
+      "h": "Breidablik",
+      "a": "Başakşehir",
+      "hid": 276,
+      "aid": 564
+    },
+    {
+      "id": 924469,
+      "date": "2022-08-04T21:45:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "Vikingur Reykjavik",
+      "a": "Lech Poznan",
+      "hid": 278,
+      "aid": 347
+    },
+    {
+      "id": 924445,
+      "date": "2022-08-04T21:55:00+03:00",
+      "ref": "V. Thórarinsson",
+      "st": "FT",
+      "h": "Fehérvár FC",
+      "a": "Petrocub",
+      "hid": 610,
+      "aid": 2271
+    },
+    {
+      "id": 924451,
+      "date": "2022-08-04T22:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Zrinjski",
+      "a": "FK Tobol Kostanay",
+      "hid": 588,
+      "aid": 2259
+    },
+    {
+      "id": 924465,
+      "date": "2022-08-04T22:00:00+03:00",
+      "ref": "M. Al Hakim",
+      "st": "FT",
+      "h": "HNK Hajduk Split",
+      "a": "Vitória SC",
+      "hid": 608,
+      "aid": 224
+    },
+    {
+      "id": 924467,
+      "date": "2022-08-04T22:00:00+03:00",
+      "ref": "Vitor Ferreira",
+      "st": "FT",
+      "h": "Dundee Utd",
+      "a": "AZ Alkmaar",
+      "hid": 1386,
+      "aid": 201
+    },
+    {
+      "id": 924442,
+      "date": "2022-08-09T19:00:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "Gzira United",
+      "a": "Wolfsberger AC",
+      "hid": 2264,
+      "aid": 1025
+    },
+    {
+      "id": 924424,
+      "date": "2022-08-09T21:00:00+03:00",
+      "ref": "P. Orel",
+      "st": "FT",
+      "h": "B36 Torshavn",
+      "a": "Viborg",
+      "hid": 678,
+      "aid": 2070
+    },
+    {
+      "id": 924466,
+      "date": "2022-08-10T19:00:00+03:00",
+      "ref": "A. Palabıyık",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "HNK Hajduk Split",
+      "hid": 224,
+      "aid": 608
+    },
+    {
+      "id": 924430,
+      "date": "2022-08-11T16:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Kyzyl-Zhar",
+      "a": "Apoel Nicosia",
+      "hid": 4554,
+      "aid": 2247
+    },
+    {
+      "id": 924452,
+      "date": "2022-08-11T17:00:00+03:00",
+      "ref": "N. Verboomen",
+      "st": "FT",
+      "h": "FK Tobol Kostanay",
+      "a": "Zrinjski",
+      "hid": 2259,
+      "aid": 588
+    },
+    {
+      "id": 924412,
+      "date": "2022-08-11T19:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Raków Częstochowa",
+      "a": "Spartak Trnava",
+      "hid": 3491,
+      "aid": 1120
+    },
+    {
+      "id": 924440,
+      "date": "2022-08-11T20:00:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Djurgardens IF",
+      "a": "Sepsi OSK Sfantu Gheorghe",
+      "hid": 364,
+      "aid": 2585
+    },
+    {
+      "id": 924450,
+      "date": "2022-08-11T20:00:00+03:00",
+      "ref": "K. Tohver",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Cukaricki",
+      "hid": 415,
+      "aid": 2656
+    },
+    {
+      "id": 924416,
+      "date": "2022-08-11T20:00:00+03:00",
+      "ref": "C. Dingert",
+      "st": "PEN",
+      "h": "FC Basel 1893",
+      "a": "Brondby",
+      "hid": 551,
+      "aid": 407
+    },
+    {
+      "id": 924464,
+      "date": "2022-08-11T20:00:00+03:00",
+      "ref": "Juan Martínez",
+      "st": "FT",
+      "h": "Hapoel Beer Sheva",
+      "a": "FC Lugano",
+      "hid": 563,
+      "aid": 606
+    },
+    {
+      "id": 924438,
+      "date": "2022-08-11T20:00:00+03:00",
+      "ref": "Guillermo Cuadra",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "FC Vaduz",
+      "hid": 607,
+      "aid": 660
+    },
+    {
+      "id": 923191,
+      "date": "2022-08-11T20:00:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "CFR 1907 Cluj",
+      "a": "Shakhter Soligorsk",
+      "hid": 2246,
+      "aid": 392
+    },
+    {
+      "id": 924446,
+      "date": "2022-08-11T20:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Petrocub",
+      "a": "Fehérvár FC",
+      "hid": 2271,
+      "aid": 610
+    },
+    {
+      "id": 924434,
+      "date": "2022-08-11T20:30:00+03:00",
+      "ref": "Ə. Ağayev",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Dunajska Streda",
+      "hid": 559,
+      "aid": 2257
+    },
+    {
+      "id": 924454,
+      "date": "2022-08-11T20:30:00+03:00",
+      "ref": "P. Bankes",
+      "st": "FT",
+      "h": "Panathinaikos",
+      "a": "Slavia Praha",
+      "hid": 617,
+      "aid": 560
+    },
+    {
+      "id": 924462,
+      "date": "2022-08-11T20:30:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "Universitatea Craiova",
+      "a": "Zorya Luhansk",
+      "hid": 632,
+      "aid": 599
+    },
+    {
+      "id": 924420,
+      "date": "2022-08-11T20:30:00+03:00",
+      "ref": "D. Strukan",
+      "st": "FT",
+      "h": "Antwerp",
+      "a": "Lillestrom",
+      "hid": 740,
+      "aid": 321
+    },
+    {
+      "id": 924428,
+      "date": "2022-08-11T20:45:00+03:00",
+      "ref": "T. Bognár",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Breidablik",
+      "hid": 564,
+      "aid": 276
+    },
+    {
+      "id": 924456,
+      "date": "2022-08-11T21:00:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "Paide",
+      "hid": 554,
+      "aid": 3528
+    },
+    {
+      "id": 924418,
+      "date": "2022-08-11T21:00:00+03:00",
+      "ref": "D. Robertson",
+      "st": "PEN",
+      "h": "Shkendija",
+      "a": "AIK Stockholm",
+      "hid": 609,
+      "aid": 377
+    },
+    {
+      "id": 924444,
+      "date": "2022-08-11T21:00:00+03:00",
+      "ref": "I. Kovacs",
+      "st": "PEN",
+      "h": "Levski Sofia",
+      "a": "Hamrun Spartans",
+      "hid": 646,
+      "aid": 4626
+    },
+    {
+      "id": 923189,
+      "date": "2022-08-11T21:00:00+03:00",
+      "ref": "G. Kikacheishvili",
+      "st": "PEN",
+      "h": "KI Klaksvik",
+      "a": "Ballkani",
+      "hid": 701,
+      "aid": 12733
+    },
+    {
+      "id": 924448,
+      "date": "2022-08-11T21:00:00+03:00",
+      "ref": "J. Beaton",
+      "st": "FT",
+      "h": "Aris Thessalonikis",
+      "a": "Maccabi Tel Aviv",
+      "hid": 1123,
+      "aid": 604
+    },
+    {
+      "id": 924422,
+      "date": "2022-08-11T21:00:00+03:00",
+      "ref": "N. Simović",
+      "st": "FT",
+      "h": "Sligo Rovers",
+      "a": "Viking",
+      "hid": 3842,
+      "aid": 759
+    },
+    {
+      "id": 924460,
+      "date": "2022-08-11T21:00:00+03:00",
+      "ref": "K. Monzul",
+      "st": "FT",
+      "h": "Hibernians",
+      "a": "Rīgas FS",
+      "hid": 3884,
+      "aid": 4160
+    },
+    {
+      "id": 924470,
+      "date": "2022-08-11T21:30:00+03:00",
+      "ref": "J. Weinberger",
+      "st": "AET",
+      "h": "Lech Poznan",
+      "a": "Vikingur Reykjavik",
+      "hid": 347,
+      "aid": 278
+    },
+    {
+      "id": 924436,
+      "date": "2022-08-11T21:30:00+03:00",
+      "ref": "R. Saggi",
+      "st": "AET",
+      "h": "Rapid Vienna",
+      "a": "Neftchi Baku",
+      "hid": 781,
+      "aid": 2270
+    },
+    {
+      "id": 924426,
+      "date": "2022-08-11T21:45:00+03:00",
+      "ref": "H. Feșnic",
+      "st": "FT",
+      "h": "St Patrick's Athl.",
+      "a": "CSKA Sofia",
+      "hid": 3843,
+      "aid": 853
+    },
+    {
+      "id": 924468,
+      "date": "2022-08-11T22:00:00+03:00",
+      "ref": "Antonio Mateu",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Dundee Utd",
+      "hid": 201,
+      "aid": 1386
+    },
+    {
+      "id": 924414,
+      "date": "2022-08-11T22:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "BSC Young Boys",
+      "a": "KuPS",
+      "hid": 565,
+      "aid": 1165
+    },
+    {
+      "id": 924458,
+      "date": "2022-08-11T22:00:00+03:00",
+      "ref": "M. Balakin",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Riga",
+      "hid": 762,
+      "aid": 10124
+    },
+    {
+      "id": 924432,
+      "date": "2022-08-11T22:00:00+03:00",
+      "ref": "A. Durieux",
+      "st": "FT",
+      "h": "Kisvarda FC",
+      "a": "Molde",
+      "hid": 2394,
+      "aid": 329
+    },
+    {
+      "id": 933591,
+      "date": "2022-08-17T19:45:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "Djurgardens IF",
+      "a": "Apoel Nicosia",
+      "hid": 364,
+      "aid": 2247
+    },
+    {
+      "id": 933589,
+      "date": "2022-08-18T19:00:00+03:00",
+      "ref": "R. Saggi",
+      "st": "FT",
+      "h": "Raków Częstochowa",
+      "a": "Slavia Praha",
+      "hid": 3491,
+      "aid": 560
+    },
+    {
+      "id": 933611,
+      "date": "2022-08-18T20:00:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "Molde",
+      "a": "Wolfsberger AC",
+      "hid": 329,
+      "aid": 1025
+    },
+    {
+      "id": 933605,
+      "date": "2022-08-18T20:00:00+03:00",
+      "ref": "A. Stavrev",
+      "st": "FT",
+      "h": "BSC Young Boys",
+      "a": "Anderlecht",
+      "hid": 565,
+      "aid": 554
+    },
+    {
+      "id": 933613,
+      "date": "2022-08-18T20:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Maccabi Tel Aviv",
+      "a": "Nice",
+      "hid": 604,
+      "aid": 84
+    },
+    {
+      "id": 933585,
+      "date": "2022-08-18T20:00:00+03:00",
+      "ref": "D. Strukan",
+      "st": "FT",
+      "h": "CSKA Sofia",
+      "a": "FC Basel 1893",
+      "hid": 853,
+      "aid": 551
+    },
+    {
+      "id": 933607,
+      "date": "2022-08-18T20:00:00+03:00",
+      "ref": "H. Feșnic",
+      "st": "FT",
+      "h": "Slovácko",
+      "a": "AIK Stockholm",
+      "hid": 3719,
+      "aid": 377
+    },
+    {
+      "id": 933579,
+      "date": "2022-08-18T20:00:00+03:00",
+      "ref": "Ə. Ağayev",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Linfield",
+      "hid": 4160,
+      "aid": 583
+    },
+    {
+      "id": 933593,
+      "date": "2022-08-18T20:30:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "Universitatea Craiova",
+      "a": "Hapoel Beer Sheva",
+      "hid": 632,
+      "aid": 563
+    },
+    {
+      "id": 933595,
+      "date": "2022-08-18T20:45:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Antwerp",
+      "hid": 564,
+      "aid": 740
+    },
+    {
+      "id": 933583,
+      "date": "2022-08-18T21:00:00+03:00",
+      "ref": "J. Weinberger",
+      "st": "FT",
+      "h": "Zrinjski",
+      "a": "Slovan Bratislava",
+      "hid": 588,
+      "aid": 656
+    },
+    {
+      "id": 933587,
+      "date": "2022-08-18T21:00:00+03:00",
+      "ref": "K. Tohver",
+      "st": "FT",
+      "h": "FC Vaduz",
+      "a": "Rapid Vienna",
+      "hid": 660,
+      "aid": 781
+    },
+    {
+      "id": 933577,
+      "date": "2022-08-18T21:15:00+03:00",
+      "ref": "P. Orel",
+      "st": "FT",
+      "h": "Maribor",
+      "a": "CFR 1907 Cluj",
+      "hid": 552,
+      "aid": 2246
+    },
+    {
+      "id": 933603,
+      "date": "2022-08-18T21:30:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Fehérvár FC",
+      "hid": 192,
+      "aid": 610
+    },
+    {
+      "id": 933581,
+      "date": "2022-08-18T21:30:00+03:00",
+      "ref": "M. Lukjančukas",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "F91 Dudelange",
+      "hid": 347,
+      "aid": 578
+    },
+    {
+      "id": 933597,
+      "date": "2022-08-18T21:30:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Viking",
+      "hid": 559,
+      "aid": 759
+    },
+    {
+      "id": 932865,
+      "date": "2022-08-18T21:45:00+03:00",
+      "ref": "M. Di Bello",
+      "st": "FT",
+      "h": "West Ham",
+      "a": "Viborg",
+      "hid": 48,
+      "aid": 2070
+    },
+    {
+      "id": 933615,
+      "date": "2022-08-18T21:45:00+03:00",
+      "ref": "A. Kulbakov",
+      "st": "FT",
+      "h": "Villarreal",
+      "a": "HNK Hajduk Split",
+      "hid": 533,
+      "aid": 608
+    },
+    {
+      "id": 933609,
+      "date": "2022-08-18T22:00:00+03:00",
+      "ref": "Guillermo Cuadra",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "GIL Vicente",
+      "hid": 201,
+      "aid": 762
+    },
+    {
+      "id": 933601,
+      "date": "2022-08-18T22:00:00+03:00",
+      "ref": "D. Stefanski",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "Twente",
+      "hid": 502,
+      "aid": 415
+    },
+    {
+      "id": 933599,
+      "date": "2022-08-18T22:00:00+03:00",
+      "ref": "F. Glova",
+      "st": "FT",
+      "h": "FK Partizan",
+      "a": "Hamrun Spartans",
+      "hid": 573,
+      "aid": 4626
+    },
+    {
+      "id": 933617,
+      "date": "2022-08-18T22:00:00+03:00",
+      "ref": "I. Kristjánsson",
+      "st": "FT",
+      "h": "Shkupi 1927",
+      "a": "Ballkani",
+      "hid": 2265,
+      "aid": 12733
+    },
+    {
+      "id": 933592,
+      "date": "2022-08-23T19:00:00+03:00",
+      "ref": "R. Reinshreiber",
+      "st": "FT",
+      "h": "Apoel Nicosia",
+      "a": "Djurgardens IF",
+      "hid": 2247,
+      "aid": 364
+    },
+    {
+      "id": 933608,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "D. Rumšas",
+      "st": "FT",
+      "h": "AIK Stockholm",
+      "a": "Slovácko",
+      "hid": 377,
+      "aid": 3719
+    },
+    {
+      "id": 933602,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "R. Petrescu",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Fiorentina",
+      "hid": 415,
+      "aid": 502
+    },
+    {
+      "id": 933586,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "CSKA Sofia",
+      "hid": 551,
+      "aid": 853
+    },
+    {
+      "id": 933590,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "C. Pawson",
+      "st": "AET",
+      "h": "Slavia Praha",
+      "a": "Raków Częstochowa",
+      "hid": 560,
+      "aid": 3491
+    },
+    {
+      "id": 933594,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "E. Lambrechts",
+      "st": "PEN",
+      "h": "Hapoel Beer Sheva",
+      "a": "Universitatea Craiova",
+      "hid": 563,
+      "aid": 632
+    },
+    {
+      "id": 933604,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "A. Palabıyık",
+      "st": "FT",
+      "h": "Fehérvár FC",
+      "a": "1. FC Köln",
+      "hid": 610,
+      "aid": 192
+    },
+    {
+      "id": 933598,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "T. Bognár",
+      "st": "FT",
+      "h": "Viking",
+      "a": "FCSB",
+      "hid": 759,
+      "aid": 559
+    },
+    {
+      "id": 933612,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "R. Harvey",
+      "st": "FT",
+      "h": "Wolfsberger AC",
+      "a": "Molde",
+      "hid": 1025,
+      "aid": 329
+    },
+    {
+      "id": 932866,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "H. Lechner",
+      "st": "FT",
+      "h": "Viborg",
+      "a": "West Ham",
+      "hid": 2070,
+      "aid": 48
+    },
+    {
+      "id": 933578,
+      "date": "2022-08-25T20:00:00+03:00",
+      "ref": "J. Beaton",
+      "st": "FT",
+      "h": "CFR 1907 Cluj",
+      "a": "Maribor",
+      "hid": 2246,
+      "aid": 552
+    },
+    {
+      "id": 933614,
+      "date": "2022-08-25T21:00:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "AET",
+      "h": "Nice",
+      "a": "Maccabi Tel Aviv",
+      "hid": 84,
+      "aid": 604
+    },
+    {
+      "id": 933606,
+      "date": "2022-08-25T21:00:00+03:00",
+      "ref": "S. Boyko",
+      "st": "PEN",
+      "h": "Anderlecht",
+      "a": "BSC Young Boys",
+      "hid": 554,
+      "aid": 565
+    },
+    {
+      "id": 933600,
+      "date": "2022-08-25T21:00:00+03:00",
+      "ref": "J. Kehlet",
+      "st": "FT",
+      "h": "Hamrun Spartans",
+      "a": "FK Partizan",
+      "hid": 4626,
+      "aid": 573
+    },
+    {
+      "id": 933618,
+      "date": "2022-08-25T21:00:00+03:00",
+      "ref": "I. Vad II",
+      "st": "FT",
+      "h": "Ballkani",
+      "a": "Shkupi 1927",
+      "hid": 12733,
+      "aid": 2265
+    },
+    {
+      "id": 933582,
+      "date": "2022-08-25T21:30:00+03:00",
+      "ref": "N. Dabanović",
+      "st": "FT",
+      "h": "F91 Dudelange",
+      "a": "Lech Poznan",
+      "hid": 578,
+      "aid": 347
+    },
+    {
+      "id": 933584,
+      "date": "2022-08-25T21:30:00+03:00",
+      "ref": "M. Al Hakim",
+      "st": "PEN",
+      "h": "Slovan Bratislava",
+      "a": "Zrinjski",
+      "hid": 656,
+      "aid": 588
+    },
+    {
+      "id": 933580,
+      "date": "2022-08-25T21:45:00+03:00",
+      "ref": "M. Jug",
+      "st": "PEN",
+      "h": "Linfield",
+      "a": "Rīgas FS",
+      "hid": 583,
+      "aid": 4160
+    },
+    {
+      "id": 933596,
+      "date": "2022-08-25T21:45:00+03:00",
+      "ref": "M. Schüttengruber",
+      "st": "FT",
+      "h": "Antwerp",
+      "a": "Başakşehir",
+      "hid": 740,
+      "aid": 564
+    },
+    {
+      "id": 933616,
+      "date": "2022-08-25T22:00:00+03:00",
+      "ref": "A. Treimanis",
+      "st": "FT",
+      "h": "HNK Hajduk Split",
+      "a": "Villarreal",
+      "hid": 608,
+      "aid": 533
+    },
+    {
+      "id": 933610,
+      "date": "2022-08-25T22:00:00+03:00",
+      "ref": "F. Jović",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "AZ Alkmaar",
+      "hid": 762,
+      "aid": 201
+    },
+    {
+      "id": 933588,
+      "date": "2022-08-25T22:00:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "Rapid Vienna",
+      "a": "FC Vaduz",
+      "hid": 781,
+      "aid": 660
+    },
+    {
+      "id": 946663,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "Luis Godinho",
+      "st": "FT",
+      "h": "Nice",
+      "a": "1. FC Köln",
+      "hid": 84,
+      "aid": 192
+    },
+    {
+      "id": 946657,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "K. Jakubik",
+      "st": "FT",
+      "h": "Heart Of Midlothian",
+      "a": "Başakşehir",
+      "hid": 254,
+      "aid": 564
+    },
+    {
+      "id": 946658,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "P. Orel",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "Rīgas FS",
+      "hid": 502,
+      "aid": 4160
+    },
+    {
+      "id": 946660,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "A. Palabıyık",
+      "st": "FT",
+      "h": "Villarreal",
+      "a": "Lech Poznan",
+      "hid": 533,
+      "aid": 347
+    },
+    {
+      "id": 946659,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "I. Vad II",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "Silkeborg",
+      "hid": 554,
+      "aid": 2073
+    },
+    {
+      "id": 946661,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "H. Feșnic",
+      "st": "FT",
+      "h": "Austria Vienna",
+      "a": "Hapoel Beer Sheva",
+      "hid": 601,
+      "aid": 563
+    },
+    {
+      "id": 946662,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "R. Harvey",
+      "st": "FT",
+      "h": "Slovácko",
+      "a": "FK Partizan",
+      "hid": 3719,
+      "aid": 573
+    },
+    {
+      "id": 946664,
+      "date": "2022-09-08T19:45:00+03:00",
+      "ref": "U. Schnyder",
+      "st": "FT",
+      "h": "Ballkani",
+      "a": "CFR 1907 Cluj",
+      "hid": 12733,
+      "aid": 2246
+    },
+    {
+      "id": 946665,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "West Ham",
+      "a": "FCSB",
+      "hid": 48,
+      "aid": 559
+    },
+    {
+      "id": 946668,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "P. Viljanen",
+      "st": "FT",
+      "h": "Molde",
+      "a": "Gent",
+      "hid": 329,
+      "aid": 631
+    },
+    {
+      "id": 946671,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "Juan Martínez",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "Pyunik Yerevan",
+      "hid": 551,
+      "aid": 709
+    },
+    {
+      "id": 946669,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "I. Kristjánsson",
+      "st": "FT",
+      "h": "Shamrock Rovers",
+      "a": "Djurgardens IF",
+      "hid": 652,
+      "aid": 364
+    },
+    {
+      "id": 946672,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "R. Cabarov",
+      "st": "FT",
+      "h": "Slovan Bratislava",
+      "a": "FK Zalgiris Vilnius",
+      "hid": 656,
+      "aid": 586
+    },
+    {
+      "id": 946666,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "D. Muntean",
+      "st": "FT",
+      "h": "FC Vaduz",
+      "a": "Apollon Limassol",
+      "hid": 660,
+      "aid": 602
+    },
+    {
+      "id": 946670,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "F. Jović",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Slavia Praha",
+      "hid": 1002,
+      "aid": 560
+    },
+    {
+      "id": 946667,
+      "date": "2022-09-08T22:00:00+03:00",
+      "ref": "I. Frid",
+      "st": "FT",
+      "h": "Dnipro-1",
+      "a": "AZ Alkmaar",
+      "hid": 3623,
+      "aid": 201
+    },
+    {
+      "id": 946674,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "FC Vaduz",
+      "hid": 201,
+      "aid": 660
+    },
+    {
+      "id": 946675,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "G. Bogár",
+      "st": "FT",
+      "h": "Djurgardens IF",
+      "a": "Molde",
+      "hid": 364,
+      "aid": 329
+    },
+    {
+      "id": 946677,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "Ballkani",
+      "hid": 560,
+      "aid": 12733
+    },
+    {
+      "id": 946679,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "I. Griffith",
+      "st": "FT",
+      "h": "FK Zalgiris Vilnius",
+      "a": "FC Basel 1893",
+      "hid": 586,
+      "aid": 551
+    },
+    {
+      "id": 946673,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "A. Farkas",
+      "st": "FT",
+      "h": "Apollon Limassol",
+      "a": "Dnipro-1",
+      "hid": 602,
+      "aid": 3623
+    },
+    {
+      "id": 946676,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "V. Kastrati",
+      "st": "FT",
+      "h": "Gent",
+      "a": "Shamrock Rovers",
+      "hid": 631,
+      "aid": 652
+    },
+    {
+      "id": 946680,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "G. Laibuvitz",
+      "st": "FT",
+      "h": "Pyunik Yerevan",
+      "a": "Slovan Bratislava",
+      "hid": 709,
+      "aid": 656
+    },
+    {
+      "id": 946678,
+      "date": "2022-09-15T19:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "CFR 1907 Cluj",
+      "a": "Sivasspor",
+      "hid": 2246,
+      "aid": 1002
+    },
+    {
+      "id": 946688,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "Y. Aranovskyi",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Slovácko",
+      "hid": 192,
+      "aid": 3719
+    },
+    {
+      "id": 946685,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "P. Kjærsgaard-Andersen",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "Austria Vienna",
+      "hid": 347,
+      "aid": 601
+    },
+    {
+      "id": 946683,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Anderlecht",
+      "hid": 559,
+      "aid": 554
+    },
+    {
+      "id": 946686,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "W. Collum",
+      "st": "FT",
+      "h": "Hapoel Beer Sheva",
+      "a": "Villarreal",
+      "hid": 563,
+      "aid": 533
+    },
+    {
+      "id": 946682,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "Guillermo Cuadra",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Fiorentina",
+      "hid": 564,
+      "aid": 502
+    },
+    {
+      "id": 946687,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "A. Madley",
+      "st": "FT",
+      "h": "FK Partizan",
+      "a": "Nice",
+      "hid": 573,
+      "aid": 84
+    },
+    {
+      "id": 946684,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Silkeborg",
+      "a": "West Ham",
+      "hid": 2073,
+      "aid": 48
+    },
+    {
+      "id": 946681,
+      "date": "2022-09-15T22:00:00+03:00",
+      "ref": "A. Stavrev",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Heart Of Midlothian",
+      "hid": 4160,
+      "aid": 254
+    },
+    {
+      "id": 946694,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "M. Milanović",
+      "st": "FT",
+      "h": "Molde",
+      "a": "Shamrock Rovers",
+      "hid": 329,
+      "aid": 652
+    },
+    {
+      "id": 946691,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "T. Bognár",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "Hapoel Beer Sheva",
+      "hid": 347,
+      "aid": 563
+    },
+    {
+      "id": 946689,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "N. Simović",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "West Ham",
+      "hid": 554,
+      "aid": 48
+    },
+    {
+      "id": 946696,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "J. Beaton",
+      "st": "FT",
+      "h": "Pyunik Yerevan",
+      "a": "FK Zalgiris Vilnius",
+      "hid": 709,
+      "aid": 586
+    },
+    {
+      "id": 946695,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "José Munuera",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Ballkani",
+      "hid": 1002,
+      "aid": 12733
+    },
+    {
+      "id": 946690,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "M. Balakin",
+      "st": "FT",
+      "h": "Silkeborg",
+      "a": "FCSB",
+      "hid": 2073,
+      "aid": 559
+    },
+    {
+      "id": 946693,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "F. Jović",
+      "st": "FT",
+      "h": "Dnipro-1",
+      "a": "FC Vaduz",
+      "hid": 3623,
+      "aid": 660
+    },
+    {
+      "id": 946692,
+      "date": "2022-10-06T19:45:00+03:00",
+      "ref": "J. Weinberger",
+      "st": "FT",
+      "h": "Slovácko",
+      "a": "Nice",
+      "hid": 3719,
+      "aid": 84
+    },
+    {
+      "id": 946700,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "FK Partizan",
+      "hid": 192,
+      "aid": 573
+    },
+    {
+      "id": 946701,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "R. Saggi",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Apollon Limassol",
+      "hid": 201,
+      "aid": 602
+    },
+    {
+      "id": 946697,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "E. Lambrechts",
+      "st": "FT",
+      "h": "Heart Of Midlothian",
+      "a": "Fiorentina",
+      "hid": 254,
+      "aid": 502
+    },
+    {
+      "id": 946699,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "Villarreal",
+      "a": "Austria Vienna",
+      "hid": 533,
+      "aid": 601
+    },
+    {
+      "id": 946704,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "K. Clancy",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "Slovan Bratislava",
+      "hid": 551,
+      "aid": 656
+    },
+    {
+      "id": 946703,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "F. Maresca",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "CFR 1907 Cluj",
+      "hid": 560,
+      "aid": 2246
+    },
+    {
+      "id": 946702,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "A. Kulbakov",
+      "st": "FT",
+      "h": "Gent",
+      "a": "Djurgardens IF",
+      "hid": 631,
+      "aid": 364
+    },
+    {
+      "id": 946698,
+      "date": "2022-10-06T22:00:00+03:00",
+      "ref": "R. Petrescu",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Başakşehir",
+      "hid": 4160,
+      "aid": 564
+    },
+    {
+      "id": 946710,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "M. Lukjančukas",
+      "st": "FT",
+      "h": "Djurgardens IF",
+      "a": "Gent",
+      "hid": 364,
+      "aid": 631
+    },
+    {
+      "id": 946706,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "I. Bebek",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "Heart Of Midlothian",
+      "hid": 502,
+      "aid": 254
+    },
+    {
+      "id": 946705,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "P. Farrugia",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Rīgas FS",
+      "hid": 564,
+      "aid": 4160
+    },
+    {
+      "id": 946708,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "R. Reinshreiber",
+      "st": "FT",
+      "h": "FK Partizan",
+      "a": "1. FC Köln",
+      "hid": 573,
+      "aid": 192
+    },
+    {
+      "id": 946707,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "G. Kabakov",
+      "st": "FT",
+      "h": "Austria Vienna",
+      "a": "Villarreal",
+      "hid": 601,
+      "aid": 533
+    },
+    {
+      "id": 946709,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "Apollon Limassol",
+      "a": "AZ Alkmaar",
+      "hid": 602,
+      "aid": 201
+    },
+    {
+      "id": 946712,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "S. Boyko",
+      "st": "FT",
+      "h": "Slovan Bratislava",
+      "a": "FC Basel 1893",
+      "hid": 656,
+      "aid": 551
+    },
+    {
+      "id": 946711,
+      "date": "2022-10-13T19:45:00+03:00",
+      "ref": "Luis Godinho",
+      "st": "FT",
+      "h": "CFR 1907 Cluj",
+      "a": "Slavia Praha",
+      "hid": 2246,
+      "aid": 560
+    },
+    {
+      "id": 946714,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "West Ham",
+      "a": "Anderlecht",
+      "hid": 48,
+      "aid": 554
+    },
+    {
+      "id": 946716,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "I. Griffith",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Slovácko",
+      "hid": 84,
+      "aid": 3719
+    },
+    {
+      "id": 946713,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "Silkeborg",
+      "hid": 559,
+      "aid": 2073
+    },
+    {
+      "id": 946715,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "R. Buquet",
+      "st": "FT",
+      "h": "Hapoel Beer Sheva",
+      "a": "Lech Poznan",
+      "hid": 563,
+      "aid": 347
+    },
+    {
+      "id": 946720,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "FK Zalgiris Vilnius",
+      "a": "Pyunik Yerevan",
+      "hid": 586,
+      "aid": 709
+    },
+    {
+      "id": 946718,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "D. Bel",
+      "st": "FT",
+      "h": "Shamrock Rovers",
+      "a": "Molde",
+      "hid": 652,
+      "aid": 329
+    },
+    {
+      "id": 946717,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "M. Barbu",
+      "st": "FT",
+      "h": "FC Vaduz",
+      "a": "Dnipro-1",
+      "hid": 660,
+      "aid": 3623
+    },
+    {
+      "id": 946719,
+      "date": "2022-10-13T22:00:00+03:00",
+      "ref": "M. Schüttengruber",
+      "st": "FT",
+      "h": "Ballkani",
+      "a": "Sivasspor",
+      "hid": 12733,
+      "aid": 1002
+    },
+    {
+      "id": 946726,
+      "date": "2022-10-27T19:45:00+03:00",
+      "ref": "I. Vad II",
+      "st": "FT",
+      "h": "Nice",
+      "a": "FK Partizan",
+      "hid": 84,
+      "aid": 573
+    },
+    {
+      "id": 946721,
+      "date": "2022-10-27T19:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "Başakşehir",
+      "hid": 502,
+      "aid": 564
+    },
+    {
+      "id": 946723,
+      "date": "2022-10-27T19:45:00+03:00",
+      "ref": "J. Xhaja",
+      "st": "FT",
+      "h": "Villarreal",
+      "a": "Hapoel Beer Sheva",
+      "hid": 533,
+      "aid": 563
+    },
+    {
+      "id": 946722,
+      "date": "2022-10-27T19:45:00+03:00",
+      "ref": "M. Lukjančukas",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "FCSB",
+      "hid": 554,
+      "aid": 559
+    },
+    {
+      "id": 946724,
+      "date": "2022-10-27T19:45:00+03:00",
+      "ref": "D. England",
+      "st": "FT",
+      "h": "Austria Vienna",
+      "a": "Lech Poznan",
+      "hid": 601,
+      "aid": 347
+    },
+    {
+      "id": 946727,
+      "date": "2022-10-27T19:45:00+03:00",
+      "ref": "D. Robertson",
+      "st": "FT",
+      "h": "FC Vaduz",
+      "a": "AZ Alkmaar",
+      "hid": 660,
+      "aid": 201
+    },
+    {
+      "id": 946729,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "J. Hyytiä",
+      "st": "FT",
+      "h": "West Ham",
+      "a": "Silkeborg",
+      "hid": 48,
+      "aid": 2073
+    },
+    {
+      "id": 946728,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "B. Van Driessche",
+      "st": "FT",
+      "h": "Heart Of Midlothian",
+      "a": "Rīgas FS",
+      "hid": 254,
+      "aid": 4160
+    },
+    {
+      "id": 946731,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "U. Schnyder",
+      "st": "FT",
+      "h": "Molde",
+      "a": "Djurgardens IF",
+      "hid": 329,
+      "aid": 364
+    },
+    {
+      "id": 946735,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "A. Palabıyık",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "FK Zalgiris Vilnius",
+      "hid": 551,
+      "aid": 586
+    },
+    {
+      "id": 946732,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "J. Weinberger",
+      "st": "FT",
+      "h": "Shamrock Rovers",
+      "a": "Gent",
+      "hid": 652,
+      "aid": 631
+    },
+    {
+      "id": 946736,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "M. Schüttengruber",
+      "st": "FT",
+      "h": "Slovan Bratislava",
+      "a": "Pyunik Yerevan",
+      "hid": 656,
+      "aid": 709
+    },
+    {
+      "id": 946734,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "R. Saggi",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "CFR 1907 Cluj",
+      "hid": 1002,
+      "aid": 2246
+    },
+    {
+      "id": 946730,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Dnipro-1",
+      "a": "Apollon Limassol",
+      "hid": 3623,
+      "aid": 602
+    },
+    {
+      "id": 946733,
+      "date": "2022-10-27T22:00:00+03:00",
+      "ref": "M. Krogh",
+      "st": "FT",
+      "h": "Ballkani",
+      "a": "Slavia Praha",
+      "hid": 12733,
+      "aid": 560
+    },
+    {
+      "id": 946725,
+      "date": "2022-10-28T19:45:00+03:00",
+      "ref": "G. Kruashvili",
+      "st": "FT",
+      "h": "Slovácko",
+      "a": "1. FC Köln",
+      "hid": 3719,
+      "aid": 192
+    },
+    {
+      "id": 946738,
+      "date": "2022-11-03T18:30:00+03:00",
+      "ref": "G. Kikacheishvili",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Heart Of Midlothian",
+      "hid": 564,
+      "aid": 254
+    },
+    {
+      "id": 946737,
+      "date": "2022-11-03T18:30:00+03:00",
+      "ref": "M. Kristoffersen",
+      "st": "FT",
+      "h": "Rīgas FS",
+      "a": "Fiorentina",
+      "hid": 4160,
+      "aid": 502
+    },
+    {
+      "id": 946740,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "A. Papapetrou",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Dnipro-1",
+      "hid": 201,
+      "aid": 3623
+    },
+    {
+      "id": 946741,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "N. Walsh",
+      "st": "FT",
+      "h": "Djurgardens IF",
+      "a": "Shamrock Rovers",
+      "hid": 364,
+      "aid": 652
+    },
+    {
+      "id": 946743,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "Slavia Praha",
+      "a": "Sivasspor",
+      "hid": 560,
+      "aid": 1002
+    },
+    {
+      "id": 946745,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "Luis Godinho",
+      "st": "FT",
+      "h": "FK Zalgiris Vilnius",
+      "a": "Slovan Bratislava",
+      "hid": 586,
+      "aid": 656
+    },
+    {
+      "id": 946739,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "D. Bel",
+      "st": "FT",
+      "h": "Apollon Limassol",
+      "a": "FC Vaduz",
+      "hid": 602,
+      "aid": 660
+    },
+    {
+      "id": 946742,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "S. Gishamer",
+      "st": "FT",
+      "h": "Gent",
+      "a": "Molde",
+      "hid": 631,
+      "aid": 329
+    },
+    {
+      "id": 946746,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "H. Feșnic",
+      "st": "FT",
+      "h": "Pyunik Yerevan",
+      "a": "FC Basel 1893",
+      "hid": 709,
+      "aid": 551
+    },
+    {
+      "id": 946744,
+      "date": "2022-11-03T20:45:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "CFR 1907 Cluj",
+      "a": "Ballkani",
+      "hid": 2246,
+      "aid": 12733
+    },
+    {
+      "id": 946752,
+      "date": "2022-11-03T23:00:00+03:00",
+      "ref": "César Soto",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Nice",
+      "hid": 192,
+      "aid": 84
+    },
+    {
+      "id": 946749,
+      "date": "2022-11-03T23:00:00+03:00",
+      "ref": "N. Verboomen",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "Villarreal",
+      "hid": 347,
+      "aid": 533
+    },
+    {
+      "id": 946747,
+      "date": "2022-11-03T23:00:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "FCSB",
+      "a": "West Ham",
+      "hid": 559,
+      "aid": 48
+    },
+    {
+      "id": 946750,
+      "date": "2022-11-03T23:00:00+03:00",
+      "ref": "E. Məsiyev",
+      "st": "FT",
+      "h": "Hapoel Beer Sheva",
+      "a": "Austria Vienna",
+      "hid": 563,
+      "aid": 601
+    },
+    {
+      "id": 946751,
+      "date": "2022-11-03T23:00:00+03:00",
+      "ref": "P. Raczkowski",
+      "st": "FT",
+      "h": "FK Partizan",
+      "a": "Slovácko",
+      "hid": 573,
+      "aid": 3719
+    },
+    {
+      "id": 946748,
+      "date": "2022-11-03T23:00:00+03:00",
+      "ref": "D. Chiffi",
+      "st": "FT",
+      "h": "Silkeborg",
+      "a": "Anderlecht",
+      "hid": 2073,
+      "aid": 554
+    },
+    {
+      "id": 971785,
+      "date": "2023-02-16T20:45:00+03:00",
+      "ref": "Carlos del Cerro",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Fiorentina",
+      "hid": 217,
+      "aid": 502
+    },
+    {
+      "id": 971783,
+      "date": "2023-02-16T20:45:00+03:00",
+      "ref": "H. Lechner",
+      "st": "FT",
+      "h": "Bodo/Glimt",
+      "a": "Lech Poznan",
+      "hid": 327,
+      "aid": 347
+    },
+    {
+      "id": 971777,
+      "date": "2023-02-16T20:45:00+03:00",
+      "ref": "M. Al Hakim",
+      "st": "FT",
+      "h": "Qarabag",
+      "a": "Gent",
+      "hid": 556,
+      "aid": 631
+    },
+    {
+      "id": 971779,
+      "date": "2023-02-16T20:45:00+03:00",
+      "ref": "D. Rumšas",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "FC Basel 1893",
+      "hid": 998,
+      "aid": 551
+    },
+    {
+      "id": 971781,
+      "date": "2023-02-16T23:00:00+03:00",
+      "ref": "C. Pawson",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "CFR 1907 Cluj",
+      "hid": 487,
+      "aid": 2246
+    },
+    {
+      "id": 971791,
+      "date": "2023-02-16T23:00:00+03:00",
+      "ref": "D. Strukan",
+      "st": "FT",
+      "h": "Ludogorets",
+      "a": "Anderlecht",
+      "hid": 566,
+      "aid": 554
+    },
+    {
+      "id": 971789,
+      "date": "2023-02-16T23:00:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Sheriff Tiraspol",
+      "a": "FK Partizan",
+      "hid": 568,
+      "aid": 573
+    },
+    {
+      "id": 971787,
+      "date": "2023-02-16T23:00:00+03:00",
+      "ref": "J. Kehlet",
+      "st": "FT",
+      "h": "AEK Larnaca",
+      "a": "Dnipro-1",
+      "hid": 614,
+      "aid": 3623
+    },
+    {
+      "id": 971792,
+      "date": "2023-02-23T20:45:00+03:00",
+      "ref": "D. Siebert",
+      "st": "PEN",
+      "h": "Anderlecht",
+      "a": "Ludogorets",
+      "hid": 554,
+      "aid": 566
+    },
+    {
+      "id": 971790,
+      "date": "2023-02-23T20:45:00+03:00",
+      "ref": "A. Ekberg",
+      "st": "FT",
+      "h": "FK Partizan",
+      "a": "Sheriff Tiraspol",
+      "hid": 573,
+      "aid": 568
+    },
+    {
+      "id": 971782,
+      "date": "2023-02-23T20:45:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "CFR 1907 Cluj",
+      "a": "Lazio",
+      "hid": 2246,
+      "aid": 487
+    },
+    {
+      "id": 971788,
+      "date": "2023-02-23T20:45:00+03:00",
+      "ref": "A. Treimanis",
+      "st": "FT",
+      "h": "Dnipro-1",
+      "a": "AEK Larnaca",
+      "hid": 3623,
+      "aid": 614
+    },
+    {
+      "id": 971784,
+      "date": "2023-02-23T23:00:00+03:00",
+      "ref": "N. Dabanović",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "Bodo/Glimt",
+      "hid": 347,
+      "aid": 327
+    },
+    {
+      "id": 971786,
+      "date": "2023-02-23T23:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "SC Braga",
+      "hid": 502,
+      "aid": 217
+    },
+    {
+      "id": 971780,
+      "date": "2023-02-23T23:00:00+03:00",
+      "ref": "Antonio Mateu",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "Trabzonspor",
+      "hid": 551,
+      "aid": 998
+    },
+    {
+      "id": 971778,
+      "date": "2023-02-23T23:00:00+03:00",
+      "ref": "W. Collum",
+      "st": "PEN",
+      "h": "Gent",
+      "a": "Qarabag",
+      "hid": 631,
+      "aid": 556
+    },
+    {
+      "id": 1010842,
+      "date": "2023-03-07T20:45:00+03:00",
+      "ref": "G. Nyberg",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "AZ Alkmaar",
+      "hid": 487,
+      "aid": 201
+    },
+    {
+      "id": 1010848,
+      "date": "2023-03-09T20:45:00+03:00",
+      "ref": "B. Frankowski",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "Villarreal",
+      "hid": 554,
+      "aid": 533
+    },
+    {
+      "id": 1010846,
+      "date": "2023-03-09T20:45:00+03:00",
+      "ref": "Ə. Ağayev",
+      "st": "FT",
+      "h": "Sheriff Tiraspol",
+      "a": "Nice",
+      "hid": 568,
+      "aid": 84
+    },
+    {
+      "id": 1010844,
+      "date": "2023-03-09T20:45:00+03:00",
+      "ref": "E. Eskås",
+      "st": "FT",
+      "h": "AEK Larnaca",
+      "a": "West Ham",
+      "hid": 614,
+      "aid": 48
+    },
+    {
+      "id": 1010854,
+      "date": "2023-03-09T23:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "Djurgardens IF",
+      "hid": 347,
+      "aid": 364
+    },
+    {
+      "id": 1010852,
+      "date": "2023-03-09T23:00:00+03:00",
+      "ref": "E. Jorgji",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "Sivasspor",
+      "hid": 502,
+      "aid": 1002
+    },
+    {
+      "id": 1010856,
+      "date": "2023-03-09T23:00:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "Slovan Bratislava",
+      "hid": 551,
+      "aid": 656
+    },
+    {
+      "id": 1010850,
+      "date": "2023-03-09T23:00:00+03:00",
+      "ref": "K. Tohver",
+      "st": "FT",
+      "h": "Gent",
+      "a": "Başakşehir",
+      "hid": 631,
+      "aid": 564
+    },
+    {
+      "id": 1010851,
+      "date": "2023-03-15T20:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Gent",
+      "hid": 564,
+      "aid": 631
+    },
+    {
+      "id": 1010855,
+      "date": "2023-03-16T20:45:00+03:00",
+      "ref": "D. Strukan",
+      "st": "FT",
+      "h": "Djurgardens IF",
+      "a": "Lech Poznan",
+      "hid": 364,
+      "aid": 347
+    },
+    {
+      "id": 1010857,
+      "date": "2023-03-16T20:45:00+03:00",
+      "ref": "J. Kehlet",
+      "st": "PEN",
+      "h": "Slovan Bratislava",
+      "a": "FC Basel 1893",
+      "hid": 656,
+      "aid": 551
+    },
+    {
+      "id": 1010853,
+      "date": "2023-03-16T20:45:00+03:00",
+      "ref": "N. Dabanović",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Fiorentina",
+      "hid": 1002,
+      "aid": 502
+    },
+    {
+      "id": 1010845,
+      "date": "2023-03-16T23:00:00+03:00",
+      "ref": "G. Kabakov",
+      "st": "FT",
+      "h": "West Ham",
+      "a": "AEK Larnaca",
+      "hid": 48,
+      "aid": 614
+    },
+    {
+      "id": 1010847,
+      "date": "2023-03-16T23:00:00+03:00",
+      "ref": "L. Visser",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Sheriff Tiraspol",
+      "hid": 84,
+      "aid": 568
+    },
+    {
+      "id": 1010843,
+      "date": "2023-03-16T23:00:00+03:00",
+      "ref": "M. Jug",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Lazio",
+      "hid": 201,
+      "aid": 487
+    },
+    {
+      "id": 1010849,
+      "date": "2023-03-16T23:00:00+03:00",
+      "ref": "M. Di Bello",
+      "st": "FT",
+      "h": "Villarreal",
+      "a": "Anderlecht",
+      "hid": 533,
+      "aid": 554
+    },
+    {
+      "id": 1016047,
+      "date": "2023-04-13T19:45:00+03:00",
+      "ref": "A. Sidiropoulos",
+      "st": "FT",
+      "h": "Gent",
+      "a": "West Ham",
+      "hid": 631,
+      "aid": 48
+    },
+    {
+      "id": 1016049,
+      "date": "2023-04-13T22:00:00+03:00",
+      "ref": "I. Peljto",
+      "st": "FT",
+      "h": "Lech Poznan",
+      "a": "Fiorentina",
+      "hid": 347,
+      "aid": 502
+    },
+    {
+      "id": 1016053,
+      "date": "2023-04-13T22:00:00+03:00",
+      "ref": "G. Nyberg",
+      "st": "FT",
+      "h": "FC Basel 1893",
+      "a": "Nice",
+      "hid": 551,
+      "aid": 84
+    },
+    {
+      "id": 1016051,
+      "date": "2023-04-13T22:00:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Anderlecht",
+      "a": "AZ Alkmaar",
+      "hid": 554,
+      "aid": 201
+    },
+    {
+      "id": 1016052,
+      "date": "2023-04-20T19:45:00+03:00",
+      "ref": "D. Massa",
+      "st": "PEN",
+      "h": "AZ Alkmaar",
+      "a": "Anderlecht",
+      "hid": 201,
+      "aid": 554
+    },
+    {
+      "id": 1016050,
+      "date": "2023-04-20T19:45:00+03:00",
+      "ref": "R. Obrenović",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "Lech Poznan",
+      "hid": 502,
+      "aid": 347
+    },
+    {
+      "id": 1016048,
+      "date": "2023-04-20T22:00:00+03:00",
+      "ref": "O. Grinfeeld",
+      "st": "FT",
+      "h": "West Ham",
+      "a": "Gent",
+      "hid": 48,
+      "aid": 631
+    },
+    {
+      "id": 1016054,
+      "date": "2023-04-20T22:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "AET",
+      "h": "Nice",
+      "a": "FC Basel 1893",
+      "hid": 84,
+      "aid": 551
+    },
+    {
+      "id": 1022976,
+      "date": "2023-05-11T22:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "West Ham",
+      "a": "AZ Alkmaar",
+      "hid": 48,
+      "aid": 201
+    },
+    {
+      "id": 1022974,
+      "date": "2023-05-11T22:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "FC Basel 1893",
+      "hid": 502,
+      "aid": 551
+    },
+    {
+      "id": 1022977,
+      "date": "2023-05-18T22:00:00+03:00",
+      "ref": "I. Kružliak",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "West Ham",
+      "hid": 201,
+      "aid": 48
+    },
+    {
+      "id": 1022975,
+      "date": "2023-05-18T22:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "AET",
+      "h": "FC Basel 1893",
+      "a": "Fiorentina",
+      "hid": 551,
+      "aid": 502
+    },
+    {
+      "id": 1027571,
+      "date": "2023-06-07T22:00:00+03:00",
+      "ref": "Carlos del Cerro",
+      "st": "FT",
+      "h": "Fiorentina",
+      "a": "West Ham",
+      "hid": 502,
+      "aid": 48
+    }
+  ]
+}
