@@ -50,6 +50,11 @@ HIST = BASE_DIR / "history"
 LINEUP_DIR = HIST / "lineups"
 PLAYER_DB = HIST / "player_db.json"
 STATE_FILE = HIST / "af_state.json"
+LINKS_FILE = HIST / "af_links.json"        # match_id -> API-Football mac kimligi (gece yarisini asan maclar icin kalici)
+AF_RESULTS = HIST / "af_results.json"      # match_id -> 90 dk skor, ilk yari, korner, kart (grade_results kullanir)
+FD_COMPS = {"TSL", "EPL", "ELC", "ENG1", "ENG2", "LL", "LL2", "SA", "SB", "BL1", "BL2", "FL1", "FL2", "DED", "PPL"}
+RESULT_MAX_DAYS = 4
+DONE_STATUS = {"FT", "AET", "PEN"}
 API = "https://v3.football.api-sports.io"
 TRT = timezone(timedelta(hours=3))
 DAILY_LIMIT = 100
@@ -365,6 +370,54 @@ def map_fixtures(af, matches, today_trt, state):
     return hit
 
 
+def _stat(team_stats, name):
+    for x in team_stats or []:
+        if (x.get("type") or "").lower() == name.lower():
+            v = x.get("value")
+            try:
+                return int(str(v).rstrip("%")) if v is not None else None
+            except ValueError:
+                return None
+    return None
+
+
+def parse_fixture_result(f):
+    """/fixtures?id= cevabindan 90 dk sonucu: skor, ilk yari, korner, sari, kirmizi. Bitmediyse None."""
+    st = ((f.get("fixture") or {}).get("status") or {}).get("short")
+    if st not in DONE_STATUS:
+        return None
+    sc = f.get("score") or {}
+    ft, ht = sc.get("fulltime") or {}, sc.get("halftime") or {}
+    if ft.get("home") is None:
+        ft = f.get("goals") or {}
+    if ft.get("home") is None:
+        return None
+    out = {"hg": int(ft["home"]), "ag": int(ft["away"]),
+           "hthg": ht.get("home"), "htag": ht.get("away")}
+    hid = ((f.get("teams") or {}).get("home") or {}).get("id")
+    stats = {(x.get("team") or {}).get("id"): x.get("statistics") for x in f.get("statistics") or []}
+    if len(stats) == 2:
+        hs = stats.get(hid)
+        as_ = next((v for k, v in stats.items() if k != hid), None)
+        if hs is not None and as_ is not None:
+            out["hc"], out["ac"] = _stat(hs, "Corner Kicks"), _stat(as_, "Corner Kicks")
+            # kart istatistiginde "None" = 0 kart (istatistik listesi doluysa)
+            out["hy"], out["ay"] = _stat(hs, "Yellow Cards") or 0, _stat(as_, "Yellow Cards") or 0
+            out["hr"], out["ar"] = _stat(hs, "Red Cards") or 0, _stat(as_, "Red Cards") or 0
+    out["status"] = st
+    return out
+
+
+def update_links(links, matches, now):
+    for m in matches:
+        if m.get("af") and m["match_id"] not in links:
+            links[m["match_id"]] = {"fid": m["af"]["fixture_id"], "ko": m["kickoff_utc"],
+                                    "comp": m.get("competition"), "sk": m.get("sport_key", ""),
+                                    "name": f"{m['home_team']} - {m['away_team']}"}
+    for k in [k for k, v in links.items() if (now - parse_utc(v["ko"])).days > RESULT_MAX_DAYS + 1]:
+        links.pop(k)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Ilk 11, hakem ve oyuncu veritabani (API-Football).")
     ap.add_argument("--check", action="store_true", help="Anahtar ve sezon erisimini test et.")
@@ -464,29 +517,51 @@ def main():
                 m["lineup_status"] = "unavailable"
             log.append(f"Ilk 11 henuz yok: {m['home_team']} - {m['away_team']} (deneme {m['lineup_try']})")
 
-    # 3) mac sonrasi oyuncu istatistikleri
+    # 3) mac sonrasi: tek istekte (/fixtures?id=) sonuc + ilk yari + korner/kart + oyuncu istatistikleri
+    #    Kupa/UEFA maclarinda football-data yok; ilk yari ve korner/kart yalniz buradan gelir.
     reserve = p1_left_today + 3
     done = set(db.get("fixtures_done", []))
+    links = read_json(LINKS_FILE, {})
+    update_links(links, matches, now)
+    afres = read_json(AF_RESULTS, {})
+    lineup_fids = {f.stem for f in LINEUP_DIR.glob("*.json")}
     finished = []
-    for f in LINEUP_DIR.glob("*.json"):
-        fid = f.stem
-        if fid in done:
+    for mid, ln in links.items():
+        ko = parse_utc(ln["ko"])
+        fid = str(ln["fid"])
+        age_min = (now - ko).total_seconds() / 60
+        if age_min <= FINISHED_AFTER_MIN or age_min > RESULT_MAX_DAYS * 1440:
             continue
-        info = read_json(f, {})
-        ko = parse_utc(info.get("kickoff_utc"))
-        if ko and (now - ko).total_seconds() / 60 > FINISHED_AFTER_MIN:
-            finished.append((prio(info.get("sport_key", "")), ko, fid))
-    got = 0
-    for _, ko, fid in sorted(finished):
-        if af.left() <= reserve:
+        need_res = mid not in afres
+        need_pl = fid in lineup_fids and fid not in done
+        if not (need_res or need_pl):
+            continue
+        # oncelik: football-data'si olmayan (kupa/UEFA) maclar, sonra ilk 11'i cekilmis maclar, sonra ligler
+        rank = 0 if ln.get("comp") not in FD_COMPS else (1 if need_pl else 2)
+        finished.append((rank, prio(ln.get("sk", "")), ko, mid, fid))
+    got_res = got_pl = 0
+    for rank, _, ko, mid, fid in sorted(finished):
+        if af.left() <= reserve + (8 if rank == 2 else 0):
             break
-        body = af.get("fixtures/players", fixture=fid)
+        body = af.get("fixtures", id=fid)
         if body is None:
             continue
-        ingest_fixture_players(db, fid, ko.date().isoformat(), body.get("response"))
-        got += 1
-    if got:
-        log.append(f"Mac sonrasi oyuncu verisi: {got} mac islendi")
+        f = ((body.get("response") or [None])[0]) or {}
+        res = parse_fixture_result(f)
+        if res:
+            res.update(fixture_id=int(fid), fetched_at=now.isoformat())
+            afres[mid] = res
+            got_res += 1
+        if f.get("players") and fid not in done:
+            ingest_fixture_players(db, fid, ko.date().isoformat(), f.get("players"))
+            done.add(fid)
+            got_pl += 1
+    for k in [k for k in afres if k not in links]:
+        afres.pop(k)
+    write_json_atomic(LINKS_FILE, links)
+    write_json_atomic(AF_RESULTS, afres)
+    if got_res or got_pl:
+        log.append(f"Mac sonu: {got_res} macin sonucu (ilk yari/korner/kart), {got_pl} macin oyuncu verisi")
 
     # 4) baslangic doldurma: bugun ve yarin oynayacak takimlar, once 1. oncelik
     teams = []

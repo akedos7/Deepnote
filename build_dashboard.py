@@ -68,6 +68,23 @@ def vec(d):
     return [int(round(d[i] * 1000)) if d.get(i) is not None else -1 for i in ORDER]
 
 
+def results_merged():
+    """results.json + API-Football mac sonu ozeti: panel sonucu ve ilk yari/korner/kart'i hemen gosterir
+    (grade_results 12 saatte bir calisir). Skorlar uyusmuyorsa results.json kazanir."""
+    res = {k: dict(v) for k, v in rj(BASE_DIR / "history" / "results.json", {}).items()}
+    for mid, a in rj(BASE_DIR / "history" / "af_results.json", {}).items():
+        if a.get("hg") is None:
+            continue
+        r = res.get(mid)
+        if r is None:
+            res[mid] = {k: a.get(k) for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar")}
+        elif (r.get("hg"), r.get("ag")) == (a["hg"], a["ag"]):
+            for k in ("hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar"):
+                if r.get(k) is None and a.get(k) is not None:
+                    r[k] = a[k]
+    return res
+
+
 def res_vec(result):
     if not result or im is None or result.get("hg") is None:
         return None
@@ -324,7 +341,7 @@ def body_from_log(r):
 
 def history_days(snaps, now):
     """Gun gun gecmis: snapshot + defter + sonuc. data/<gun>.json olarak yazilir, panel ihtiyac olunca ceker."""
-    res = rj(BASE_DIR / "history" / "results.json", {})
+    res = results_merged()
     logged = logged_records()
     cutoff = (now - timedelta(days=HISTORY_DAYS)).astimezone(TRT).date().isoformat()
     days = {}
@@ -373,7 +390,7 @@ def engine_summary(now):
     Her motor icin: mac sayisi, favori isabeti, 1X2 log-loss / Brier, 2.5 Ust ve KG isabeti,
     piyasaya gore fark (guven araligi), haftalik kararlilik ve son 14 gun / oncesi."""
     import math
-    res = rj(BASE_DIR / "history" / "results.json", {})
+    res = results_merged()
     recs = [r for r in logged_records().values() if r.get("match_id") in res and res[r["match_id"]].get("hg") is not None]
     out = {}
     eps = 1e-6

@@ -195,3 +195,11 @@ run_cycle.py (15 dk)
 - PRO'nun Alt/Üst ve KG aşırı-eminliği için model düzeyinde düzeltme (gol varyansı) denenmedi.
 - İlk 11 katsayıları karnenin anlamlılık kararını bekliyor.
 - Odds API `/scores` biçimi ve takım adı eşleşmeleri gerçek veriyle izlenmeli. Eşleşmeyen adlar için `local_data/clubelo_aliases.json` kullanılır.
+
+## Panel v2.1 (18.12.2026) — renk anlamı ve kupa maçı sonuçları
+- Renkler tek anlama indirildi: MAVİ = motorun en olası gördüğü (görüş), YEŞİL KALIN ÇERÇEVE = maçta gerçekleşen (yalnız biten maçlar), ✓/✗ = motorun seçimi tuttu mu. Yuvarlanınca eşit çıkan seçeneklerin hepsi mavi. Biten maçta detayın başında açıklama satırı var.
+- Kupa/UEFA maçlarında football-data yok; Odds API /scores yalnız skor verir. fetch_lineups artık maç bitince tek istekle `/fixtures?id=` çağırır: 90 dk skor, ilk yarı, korner, sarı/kırmızı ve oyuncu istatistikleri (eski `/fixtures/players` isteğinin yerine, ek istek yalnız ilk 11'i çekilmemiş maçlar için).
+  - history/af_links.json: match_id → API-Football maç kimliği (gece yarısını aşan maçlar için kalıcı, 5 günde temizlenir).
+  - history/af_results.json: maç sonu özeti. Öncelik: kupa/UEFA → ilk 11'i çekilmiş ligler → diğer ligler (kota artarsa).
+  - grade_results: bekleyen maçları önce bundan puanlar (Odds API kredisi harcamaz), var olan sonuçlarda eksik ilk yarı/korner/kart alanlarını doldurur.
+  - build_dashboard: results.json + af_results birleştirilir; panel sonucu grade_results'ın 12 saatlik döngüsünü beklemeden gösterir.

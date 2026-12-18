@@ -297,6 +297,21 @@ def collect(recs, results, allow_net, now, include_cup_et=False):
         print(f"  [FD] {code} {season}: {hit}/{len(items)} mac eslesti "
               f"(football-data genelde 1-3 gun gecikmeli guncellenir)")
 
+    # 1b) API-Football mac sonu ozeti (fetch_lineups yazar; kredi harcamaz, ilk yari + korner/kart da var)
+    afres = read_json(BASE_DIR / "history" / "af_results.json", {})
+    hit = 0
+    for r in pending:
+        a = afres.get(r["match_id"])
+        if r["match_id"] in results or not a or a.get("hg") is None:
+            continue
+        res = {k: a.get(k) for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar")}
+        res.update(source="api_football", graded_at_utc=now.isoformat().replace("+00:00", "Z"))
+        results[r["match_id"]] = res
+        hit += 1
+    if hit:
+        added += hit
+        print(f"  [AF] {hit} mac API-Football mac sonu verisinden puanlandi")
+
     # 2) Odds API /scores (geri kalanlar)
     rest = [r for r in pending if r["match_id"] not in results]
     api_key = os.getenv("ODDS_API_KEY", "").strip()
@@ -337,6 +352,25 @@ def collect(recs, results, allow_net, now, include_cup_et=False):
         print(f"  UYARI: {len(stale)} mac 3 gunden eski ve ligi football-data'da yok; sonuc artik otomatik alinamaz.")
         print("         Elle eklemek icin history/manual_results.csv kullan (match_id,hg,ag).")
     return added
+
+
+def enrich_from_af(results):
+    """Odds API /scores yalniz skor verir; eksik ilk yari / korner / kart alanlarini API-Football ozetinden doldur."""
+    afres = read_json(BASE_DIR / "history" / "af_results.json", {})
+    n = 0
+    for mid, a in afres.items():
+        r = results.get(mid)
+        if not r or a.get("hg") is None or (r.get("hg"), r.get("ag")) != (a["hg"], a["ag"]):
+            continue
+        ch = False
+        for k in ("hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar"):
+            if r.get(k) is None and a.get(k) is not None:
+                r[k] = a[k]
+                ch = True
+        if ch:
+            r["enriched"] = "api_football"
+            n += 1
+    return n
 
 
 def merge_manual(results):
@@ -734,6 +768,9 @@ def main():
     merge_manual(results)
     print(f"=== SONUC TOPLAMA ({now.astimezone(TRT).strftime('%d.%m.%Y %H:%M')} TRT) ===")
     added = collect(recs, results, not args.no_net, now, args.include_cup_et)
+    n_en = enrich_from_af(results)
+    if n_en:
+        print(f"  [AF] {n_en} sonuca ilk yari / korner / kart eklendi")
     write_json_atomic(RESULTS_FILE, results)
     print(f"Yeni sonuc: {added} | Toplam sonuc: {len(results)} -> {RESULTS_FILE.name}")
 
