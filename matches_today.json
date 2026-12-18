@@ -28,11 +28,29 @@
       "away_team": "Toulouse",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 2.21,
+        "draw": 3.66,
+        "away": 3.22,
+        "median_h2h": {
+          "home": 2.08,
+          "draw": 3.6,
+          "away": 3.1
+        },
+        "pinnacle_h2h": {
+          "home": 2.21,
+          "away": 3.22,
+          "draw": 3.66
+        },
+        "fair_probs": {
+          "home": 0.4367,
+          "draw": 0.2637,
+          "away": 0.2997
+        },
+        "overround": 0.0363,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -43,7 +61,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "8988a62f309deebf",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653662,
@@ -55,7 +73,7 @@
         "away_name": "Toulouse"
       },
       "referee": "J. Pignard",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "9be6ca23478fc7fb"
     },
     {
       "match_id": "2026-12-18_CDF_nimes_olympique_cannes",
@@ -71,11 +89,29 @@
       "away_team": "Cannes",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 2.5,
+        "draw": 3.31,
+        "away": 2.44,
+        "median_h2h": {
+          "home": 2.475,
+          "draw": 3.3,
+          "away": 2.575
+        },
+        "pinnacle_h2h": {
+          "away": 2.44,
+          "home": 2.5,
+          "draw": 3.31
+        },
+        "fair_probs": {
+          "home": 0.3597,
+          "draw": 0.2717,
+          "away": 0.3686
+        },
+        "overround": 0.112,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -86,7 +122,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "0d43ebe31bccc45c",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653663,
@@ -98,7 +134,7 @@
         "away_name": "Cannes"
       },
       "referee": "R. Landry",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "c6d102ff1811d84d"
     },
     {
       "match_id": "2026-12-18_CDF_stade_de_reims_fc_rouen",
@@ -114,11 +150,29 @@
       "away_team": "FC Rouen",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 1.7,
+        "draw": 3.76,
+        "away": 4.89,
+        "median_h2h": {
+          "home": 1.65,
+          "draw": 3.6,
+          "away": 5.0
+        },
+        "pinnacle_h2h": {
+          "away": 4.89,
+          "home": 1.7,
+          "draw": 3.76
+        },
+        "fair_probs": {
+          "home": 0.5556,
+          "draw": 0.2512,
+          "away": 0.1932
+        },
+        "overround": 0.0587,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -129,7 +183,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "d66e2cd77189e263",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653668,
@@ -141,7 +195,7 @@
         "away_name": "Rouen"
       },
       "referee": "G. Kubler",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "ac2b89db4e8dac18"
     },
     {
       "match_id": "2026-12-18_TSL_amed_sk_goztepe",
@@ -157,11 +211,29 @@
       "away_team": "Goztepe",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 2.32,
+        "draw": 3.57,
+        "away": 3.13,
+        "median_h2h": {
+          "home": 2.2,
+          "draw": 3.425,
+          "away": 3.05
+        },
+        "pinnacle_h2h": {
+          "home": 2.32,
+          "away": 3.13,
+          "draw": 3.57
+        },
+        "fair_probs": {
+          "home": 0.4182,
+          "draw": 0.2718,
+          "away": 0.31
+        },
+        "overround": 0.0306,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -172,7 +244,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "4cb18fe9719e9be1",
       "needs_resim": false,
       "af": {
         "fixture_id": 1584502,
@@ -183,7 +255,7 @@
         "home_name": "Amed",
         "away_name": "Göztepe"
       },
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "f0924a412e033095"
     },
     {
       "match_id": "2026-12-18_TSL_kasimpasa_sk_fenerbahce",
@@ -199,11 +271,29 @@
       "away_team": "Fenerbahce",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 6.43,
+        "draw": 4.85,
+        "away": 1.49,
+        "median_h2h": {
+          "home": 6.0,
+          "draw": 4.605,
+          "away": 1.445
+        },
+        "pinnacle_h2h": {
+          "away": 1.49,
+          "home": 6.43,
+          "draw": 4.85
+        },
+        "fair_probs": {
+          "home": 0.1506,
+          "draw": 0.1996,
+          "away": 0.6498
+        },
+        "overround": 0.0328,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -214,7 +304,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "cc4a32eb62145c8b",
       "needs_resim": false,
       "af": {
         "fixture_id": 1584507,
@@ -225,7 +315,7 @@
         "home_name": "Kasımpaşa",
         "away_name": "Fenerbahçe"
       },
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "ce5268bda32dbd8d"
     },
     {
       "match_id": "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck",
@@ -241,11 +331,29 @@
       "away_team": "VfL Osnabrück",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 1.88,
+        "draw": 3.99,
+        "away": 4.01,
+        "median_h2h": {
+          "home": 1.8,
+          "draw": 3.8,
+          "away": 3.91
+        },
+        "pinnacle_h2h": {
+          "home": 1.88,
+          "away": 4.01,
+          "draw": 3.99
+        },
+        "fair_probs": {
+          "home": 0.5155,
+          "draw": 0.2429,
+          "away": 0.2417
+        },
+        "overround": 0.0319,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -256,7 +364,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "c4b99536dd01d934",
       "needs_resim": false,
       "af": {
         "fixture_id": 1576275,
@@ -268,7 +376,7 @@
         "away_name": "VfL Osnabrück"
       },
       "referee": "Marc Philip Eckermann",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "a1e497eac837c67d"
     },
     {
       "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
@@ -284,11 +392,29 @@
       "away_team": "Holstein Kiel",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 3.88,
+        "draw": 4.09,
+        "away": 1.89,
+        "median_h2h": {
+          "home": 3.5,
+          "draw": 3.8,
+          "away": 1.85
+        },
+        "pinnacle_h2h": {
+          "home": 3.88,
+          "away": 1.89,
+          "draw": 4.09
+        },
+        "fair_probs": {
+          "home": 0.2499,
+          "draw": 0.2371,
+          "away": 0.513
+        },
+        "overround": 0.0313,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -299,7 +425,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "0dba2a5ee3206df9",
       "needs_resim": false,
       "af": {
         "fixture_id": 1576270,
@@ -311,7 +437,7 @@
         "away_name": "Holstein Kiel"
       },
       "referee": "Cristian Ballweg",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "42b9e1f52e45fe76"
     },
     {
       "match_id": "2026-12-18_SA_frosinone_lazio",
@@ -327,11 +453,29 @@
       "away_team": "Lazio",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 3.26,
+        "draw": 4.02,
+        "away": 2.1,
+        "median_h2h": {
+          "home": 3.12,
+          "draw": 3.9,
+          "away": 2.08
+        },
+        "pinnacle_h2h": {
+          "home": 3.26,
+          "away": 2.1,
+          "draw": 4.02
+        },
+        "fair_probs": {
+          "home": 0.2973,
+          "draw": 0.2411,
+          "away": 0.4616
+        },
+        "overround": 0.0317,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -342,7 +486,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "244996d2f37caa77",
       "needs_resim": false,
       "af": {
         "fixture_id": 1550241,
@@ -354,7 +498,7 @@
         "away_name": "Lazio"
       },
       "referee": "Simone Sozza",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "c4ee34ad8faec34c"
     },
     {
       "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
@@ -370,11 +514,29 @@
       "away_team": "Waldhof Mannheim",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 1.55,
+        "draw": 4.7,
+        "away": 5.09,
+        "median_h2h": {
+          "home": 1.52,
+          "draw": 4.45,
+          "away": 5.0
+        },
+        "pinnacle_h2h": {
+          "home": 1.55,
+          "away": 5.09,
+          "draw": 4.7
+        },
+        "fair_probs": {
+          "home": 0.6119,
+          "draw": 0.2018,
+          "away": 0.1863
+        },
+        "overround": 0.0544,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -385,7 +547,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "fa673f8513bda0ea",
       "needs_resim": false,
       "af": {
         "fixture_id": 1584122,
@@ -397,7 +559,7 @@
         "away_name": "Waldhof Mannheim"
       },
       "referee": "Leonidas Exuzidis",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "bf626b0531fc540a"
     },
     {
       "match_id": "2026-12-18_BL1_bayern_munich_werder_bremen",
@@ -413,11 +575,29 @@
       "away_team": "Werder Bremen",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 1.33,
+        "draw": 6.22,
+        "away": 8.04,
+        "median_h2h": {
+          "home": 1.33,
+          "draw": 5.9,
+          "away": 7.5
+        },
+        "pinnacle_h2h": {
+          "home": 1.33,
+          "away": 8.04,
+          "draw": 6.22
+        },
+        "fair_probs": {
+          "home": 0.725,
+          "draw": 0.155,
+          "away": 0.1199
+        },
+        "overround": 0.037,
+        "bookmaker_count": 23,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -428,7 +608,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "456175554e2c0200",
       "needs_resim": false,
       "af": {
         "fixture_id": 1575257,
@@ -440,7 +620,7 @@
         "away_name": "Werder Bremen"
       },
       "referee": "Timo Gerach",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "a6d97500fec86345"
     },
     {
       "match_id": "2026-12-18_SB_hellas_verona_cremonese",
@@ -456,11 +636,29 @@
       "away_team": "Cremonese",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 1.94,
+        "draw": 3.5,
+        "away": 4.21,
+        "median_h2h": {
+          "home": 1.9,
+          "draw": 3.4,
+          "away": 3.9
+        },
+        "pinnacle_h2h": {
+          "away": 4.21,
+          "home": 1.94,
+          "draw": 3.5
+        },
+        "fair_probs": {
+          "home": 0.4963,
+          "draw": 0.2751,
+          "away": 0.2287
+        },
+        "overround": 0.0387,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -471,7 +669,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "a873ffa1bd2645da",
       "needs_resim": false,
       "af": {
         "fixture_id": 1601672,
@@ -483,7 +681,7 @@
         "away_name": "Cremonese"
       },
       "referee": "Simone Galipo",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "cdfeb22fe5af6db0"
     },
     {
       "match_id": "2026-12-18_CDF_aviron_bayonnais_fc_angers",
@@ -499,11 +697,29 @@
       "away_team": "Angers",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 4.69,
+        "draw": 3.72,
+        "away": 1.66,
+        "median_h2h": {
+          "home": 5.1,
+          "draw": 3.8,
+          "away": 1.575
+        },
+        "pinnacle_h2h": {
+          "away": 1.66,
+          "home": 4.69,
+          "draw": 3.72
+        },
+        "fair_probs": {
+          "home": 0.1966,
+          "draw": 0.2479,
+          "away": 0.5555
+        },
+        "overround": 0.0844,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -514,7 +730,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "07acb5a3424fe665",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653649,
@@ -526,7 +742,7 @@
         "away_name": "Angers"
       },
       "referee": "P. Gaillouste",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "1cb8e9b50aada0ef"
     },
     {
       "match_id": "2026-12-18_CDF_clermont_red_star",
@@ -542,11 +758,29 @@
       "away_team": "Red Star",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 3.19,
+        "draw": 3.26,
+        "away": 2.25,
+        "median_h2h": {
+          "home": 3.1,
+          "draw": 3.3,
+          "away": 2.18
+        },
+        "pinnacle_h2h": {
+          "home": 3.19,
+          "away": 2.25,
+          "draw": 3.26
+        },
+        "fair_probs": {
+          "home": 0.2944,
+          "draw": 0.2881,
+          "away": 0.4174
+        },
+        "overround": 0.0647,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -557,7 +791,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "de10d3c63a011cc4",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653653,
@@ -569,7 +803,7 @@
         "away_name": "RED Star FC 93"
       },
       "referee": "H. Ben El Hadj Salem",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "943b7bb50ce1c681"
     },
     {
       "match_id": "2026-12-18_CDF_fc_versailles_nantes",
@@ -585,11 +819,29 @@
       "away_team": "Nantes",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 3.07,
+        "draw": 3.21,
+        "away": 2.34,
+        "median_h2h": {
+          "home": 3.07,
+          "draw": 3.2,
+          "away": 2.22
+        },
+        "pinnacle_h2h": {
+          "home": 3.07,
+          "away": 2.34,
+          "draw": 3.21
+        },
+        "fair_probs": {
+          "home": 0.306,
+          "draw": 0.2926,
+          "away": 0.4014
+        },
+        "overround": 0.0646,
+        "bookmaker_count": 15,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -600,7 +852,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "24970cbeabffeaa2",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653680,
@@ -612,7 +864,7 @@
         "away_name": "Nantes"
       },
       "referee": "M. Vernice",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "d47ed3d59b6bb078"
     },
     {
       "match_id": "2026-12-18_CDF_stade_bordelais_lorient",
@@ -628,11 +880,29 @@
       "away_team": "Lorient",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 10.88,
+        "draw": 8.03,
+        "away": 1.08,
+        "median_h2h": {
+          "home": 14.5,
+          "draw": 8.265,
+          "away": 1.11
+        },
+        "pinnacle_h2h": {
+          "away": 1.08,
+          "home": 10.88,
+          "draw": 8.03
+        },
+        "fair_probs": {
+          "home": 0.0805,
+          "draw": 0.109,
+          "away": 0.8105
+        },
+        "overround": 0.1424,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -643,7 +913,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "b4e627cf0b1a1148",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653675,
@@ -655,7 +925,7 @@
         "away_name": "Lorient"
       },
       "referee": "P. Retail",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "d363c44c44269cc2"
     },
     {
       "match_id": "2026-12-18_CDF_us_oberlauterbach_strasbourg",
@@ -671,11 +941,25 @@
       "away_team": "Strasbourg",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 51.5,
+        "draw": 20.5,
+        "away": 1.02,
+        "median_h2h": {
+          "home": 51.5,
+          "draw": 20.5,
+          "away": 1.02
+        },
+        "pinnacle_h2h": null,
+        "fair_probs": {
+          "home": 0.0185,
+          "draw": 0.0465,
+          "away": 0.935
+        },
+        "overround": 0.0486,
+        "bookmaker_count": 4,
+        "totals": null,
+        "source": "eu_median",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -686,7 +970,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "1023729587a2df4d",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653664,
@@ -698,7 +982,7 @@
         "away_name": "Strasbourg"
       },
       "referee": "T. Vincent",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "8bab469fa77e6a58"
     },
     {
       "match_id": "2026-12-18_ENG1_cambridge_united_stevenage",
@@ -714,11 +998,29 @@
       "away_team": "Stevenage",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 2.12,
+        "draw": 3.46,
+        "away": 3.55,
+        "median_h2h": {
+          "home": 2.08,
+          "draw": 3.25,
+          "away": 3.435
+        },
+        "pinnacle_h2h": {
+          "home": 2.12,
+          "away": 3.55,
+          "draw": 3.46
+        },
+        "fair_probs": {
+          "home": 0.4525,
+          "draw": 0.2773,
+          "away": 0.2702
+        },
+        "overround": 0.0424,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -729,7 +1031,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "96516edf1afb1394",
       "needs_resim": false,
       "af": {
         "fixture_id": 1564467,
@@ -740,7 +1042,7 @@
         "home_name": "Cambridge United",
         "away_name": "Stevenage"
       },
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "cbe2b1e64fdd26d8"
     },
     {
       "match_id": "2026-12-18_SA_lecce_inter_milan",
@@ -756,11 +1058,29 @@
       "away_team": "Inter Milan",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 9.61,
+        "draw": 5.98,
+        "away": 1.31,
+        "median_h2h": {
+          "home": 9.17,
+          "draw": 5.99,
+          "away": 1.3
+        },
+        "pinnacle_h2h": {
+          "away": 1.31,
+          "home": 9.61,
+          "draw": 5.98
+        },
+        "fair_probs": {
+          "home": 0.1006,
+          "draw": 0.1616,
+          "away": 0.7378
+        },
+        "overround": 0.0346,
+        "bookmaker_count": 24,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -771,7 +1091,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "21712112f6cc18a7",
       "needs_resim": false,
       "af": {
         "fixture_id": 1550243,
@@ -783,7 +1103,7 @@
         "away_name": "Inter"
       },
       "referee": "Juan Luca Sacchi",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "ab9202e4c8ee0e19"
     },
     {
       "match_id": "2026-12-18_CDF_ca_pontarlier_saint_etienne",
@@ -799,11 +1119,29 @@
       "away_team": "Saint Etienne",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 9.41,
+        "draw": 4.7,
+        "away": 1.26,
+        "median_h2h": {
+          "home": 9.41,
+          "draw": 4.7,
+          "away": 1.3
+        },
+        "pinnacle_h2h": {
+          "home": 9.41,
+          "away": 1.26,
+          "draw": 4.7
+        },
+        "fair_probs": {
+          "home": 0.0955,
+          "draw": 0.1912,
+          "away": 0.7133
+        },
+        "overround": 0.1127,
+        "bookmaker_count": 13,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -814,7 +1152,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "2886f2f95a7fa43b",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653666,
@@ -826,7 +1164,7 @@
         "away_name": "Saint Etienne"
       },
       "referee": "B. Roffet",
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "4579a5e016699f3e"
     },
     {
       "match_id": "2026-12-18_ELC_west_bromwich_albion_sheffield_united",
@@ -842,11 +1180,29 @@
       "away_team": "Sheffield United",
       "status": "SCHEDULED",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
+        "home": 2.15,
+        "draw": 3.38,
+        "away": 3.64,
+        "median_h2h": {
+          "home": 2.075,
+          "draw": 3.295,
+          "away": 3.58
+        },
+        "pinnacle_h2h": {
+          "away": 3.64,
+          "home": 2.15,
+          "draw": 3.38
+        },
+        "fair_probs": {
+          "home": 0.4491,
+          "draw": 0.2857,
+          "away": 0.2653
+        },
+        "overround": 0.0357,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
       },
       "clubelo": {
         "home": null,
@@ -857,7 +1213,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "67999a0efa8bde55",
+      "data_hash": "6bfed9433c86607f",
       "needs_resim": false,
       "af": {
         "fixture_id": 1563345,
@@ -868,8 +1224,8 @@
         "home_name": "West Brom",
         "away_name": "Sheffield Utd"
       },
-      "sim_hash": "fc47a270b36c7a55"
+      "sim_hash": "16200ccb2f9cc82a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T01:10:59.619591Z"
+  "odds_updated_at_utc": "2026-12-18T05:43:27.176286Z"
 }
