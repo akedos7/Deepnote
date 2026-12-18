@@ -74,7 +74,8 @@
       },
       "referee": "J. Pignard",
       "sim_hash": "0fd95abc30d380b5",
-      "lineup_try": 2
+      "lineup_try": 3,
+      "lineup_status": "unavailable"
     },
     {
       "match_id": "2026-12-18_CDF_nimes_olympique_cannes",
@@ -136,7 +137,50 @@
       },
       "referee": "R. Landry",
       "sim_hash": "08ad5008b72a572c",
-      "lineup_try": 2
+      "lineup_try": 2,
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-1-3-2",
+          "coach": null,
+          "xi": [
+            "Mickael Salamone",
+            "Mouhamed Coulibaly",
+            "Pierre Mbemba",
+            "Evrald Loubacky",
+            "Najib Bennour",
+            "Vincent Pires",
+            "Oualid Orinel",
+            "Charif Benhamza",
+            "Karim Tlili",
+            "Sory Doumbouya",
+            "Bissourou Touré"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": null,
+          "xi": [
+            "Fabio Vanni",
+            "Yanis Hadjem",
+            "Loup-Diwan Gueho",
+            "Houssen Abderrahmane",
+            "Cédric Makutungu",
+            "Cheikh N'Doye",
+            "Loup Hervieu",
+            "Oumar Sidibé",
+            "Julien López",
+            "Malhory Noc",
+            "Raphael Gerbeaud"
+          ]
+        }
+      },
+      "lineup_status": "done"
     },
     {
       "match_id": "2026-12-18_CDF_stade_de_reims_fc_rouen",
@@ -198,7 +242,50 @@
       },
       "referee": "G. Kubler",
       "sim_hash": "495285ae03dc9c35",
-      "lineup_try": 2
+      "lineup_try": 2,
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": null,
+          "xi": [
+            "Tom Hülsmann",
+            "Armel Zohouri",
+            "N'Tamon Elie Ahouonon",
+            "Joseph Okumu",
+            "Daouda Guindo",
+            "John Otomewo",
+            "Theo Leoni",
+            "Ange Tia",
+            "Seydou Dembele",
+            "Arone Gadou",
+            "Youssef El Kachati"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": null,
+          "xi": [
+            "Didier Desprez",
+            "Jordy Gaspar",
+            "Zakary Lamgahez",
+            "Formose Mendy",
+            "Melvin Borne",
+            "Bakari Camara",
+            "Guiry Egny",
+            "Salim Diaby",
+            "Woobens Pacius",
+            "Issiaka Karamoko",
+            "Malik Tchokounté"
+          ]
+        }
+      },
+      "lineup_status": "done"
     },
     {
       "match_id": "2026-12-18_TSL_amed_sk_goztepe",
@@ -259,7 +346,50 @@
         "away_name": "Göztepe"
       },
       "sim_hash": "fe38277528b24c2b",
-      "lineup_try": 2
+      "lineup_try": 2,
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": "B. Hasi",
+          "xi": [
+            "A. Lafont",
+            "E. Krasniqi",
+            "M. Yeşil",
+            "L. Dellova",
+            "U. Meraş",
+            "R. Raveloson",
+            "F. Soyalp",
+            "R. Lutin",
+            "D. Sabia",
+            "Y. Sor",
+            "G. Orban"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "3-4-1-2",
+          "coach": "S. Stoilov",
+          "xi": [
+            "A. Özçimen",
+            "T. Altıkardeş",
+            "N. Sonko-Sundberg",
+            "M. Bokele",
+            "A. Kurtulan",
+            "Rhaldney",
+            "Alex Matos",
+            "R. Akonnor",
+            "A. Antunes",
+            "S. Armstrong",
+            "Juan"
+          ]
+        }
+      },
+      "lineup_status": "done"
     },
     {
       "match_id": "2026-12-18_TSL_kasimpasa_sk_fenerbahce",
@@ -320,7 +450,50 @@
         "away_name": "Fenerbahçe"
       },
       "sim_hash": "ba4dd2f9b1266d09",
-      "lineup_try": 2
+      "lineup_try": 2,
+      "lineups": {
+        "home": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": "A. Schreuder",
+          "xi": [
+            "A. Gianniotis",
+            "Cláudio Winck",
+            "A. Karapo",
+            "M. Ilie",
+            "J. Jessen",
+            "Elson Mendes",
+            "A. Baldursson",
+            "T. Diarra",
+            "H. Hajradinović",
+            "M. Rafferty",
+            "A. Benedyczak"
+          ]
+        },
+        "away": {
+          "coverage": 0.0,
+          "n_db": 0,
+          "ok": false,
+          "formation": "4-2-3-1",
+          "coach": "E. Belözoğlu",
+          "xi": [
+            "Ederson",
+            "M. Müldür",
+            "M. Škriniar",
+            "N. Aké",
+            "A. Brown",
+            "N. Kanté",
+            "M. Guendouzi",
+            "M. Greenwood",
+            "İ. Kahveci",
+            "O. Aydın",
+            "V. Muriqi"
+          ]
+        }
+      },
+      "lineup_status": "done"
     },
     {
       "match_id": "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck",
@@ -336,29 +509,29 @@
       "away_team": "VfL Osnabrück",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.88,
-        "draw": 3.99,
-        "away": 4.01,
+        "home": 1.81,
+        "draw": 4.08,
+        "away": 4.25,
         "median_h2h": {
           "home": 1.8,
           "draw": 3.8,
-          "away": 3.91
+          "away": 3.8
         },
         "pinnacle_h2h": {
-          "home": 1.88,
-          "away": 4.01,
-          "draw": 3.99
+          "home": 1.81,
+          "away": 4.25,
+          "draw": 4.08
         },
         "fair_probs": {
-          "home": 0.5155,
-          "draw": 0.2429,
-          "away": 0.2417
+          "home": 0.5349,
+          "draw": 0.2373,
+          "away": 0.2278
         },
-        "overround": 0.0319,
+        "overround": 0.0329,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T16:37:31.584117Z"
       },
       "clubelo": {
         "home": null,
@@ -369,7 +542,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "c4b99536dd01d934",
+      "data_hash": "9b79e13b80c56bd1",
       "needs_resim": false,
       "af": {
         "fixture_id": 1576275,
@@ -381,7 +554,8 @@
         "away_name": "VfL Osnabrück"
       },
       "referee": "Marc Philip Eckermann",
-      "sim_hash": "a1e497eac837c67d"
+      "sim_hash": "6ef920db0d8f120f",
+      "lineup_try": 1
     },
     {
       "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
@@ -397,29 +571,29 @@
       "away_team": "Holstein Kiel",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.88,
-        "draw": 4.09,
-        "away": 1.89,
+        "home": 4.33,
+        "draw": 4.32,
+        "away": 1.75,
         "median_h2h": {
-          "home": 3.5,
-          "draw": 3.8,
-          "away": 1.85
+          "home": 4.0,
+          "draw": 4.0,
+          "away": 1.73
         },
         "pinnacle_h2h": {
-          "home": 3.88,
-          "away": 1.89,
-          "draw": 4.09
+          "home": 4.33,
+          "away": 1.75,
+          "draw": 4.32
         },
         "fair_probs": {
-          "home": 0.2499,
-          "draw": 0.2371,
-          "away": 0.513
+          "home": 0.2234,
+          "draw": 0.2239,
+          "away": 0.5527
         },
-        "overround": 0.0313,
+        "overround": 0.0339,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T16:37:31.584117Z"
       },
       "clubelo": {
         "home": null,
@@ -430,7 +604,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "0dba2a5ee3206df9",
+      "data_hash": "e17d4ba3418c1592",
       "needs_resim": false,
       "af": {
         "fixture_id": 1576270,
@@ -442,7 +616,8 @@
         "away_name": "Holstein Kiel"
       },
       "referee": "Cristian Ballweg",
-      "sim_hash": "42b9e1f52e45fe76"
+      "sim_hash": "e5f74b90df19961f",
+      "lineup_try": 1
     },
     {
       "match_id": "2026-12-18_SA_frosinone_lazio",
@@ -458,29 +633,29 @@
       "away_team": "Lazio",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.26,
-        "draw": 4.02,
-        "away": 2.1,
+        "home": 3.25,
+        "draw": 3.9,
+        "away": 2.17,
         "median_h2h": {
-          "home": 3.12,
-          "draw": 3.9,
-          "away": 2.08
+          "home": 3.02,
+          "draw": 3.85,
+          "away": 2.15
         },
         "pinnacle_h2h": {
-          "home": 3.26,
-          "away": 2.1,
-          "draw": 4.02
+          "home": 3.25,
+          "away": 2.17,
+          "draw": 3.9
         },
         "fair_probs": {
-          "home": 0.2973,
-          "draw": 0.2411,
-          "away": 0.4616
+          "home": 0.3002,
+          "draw": 0.2502,
+          "away": 0.4496
         },
-        "overround": 0.0317,
+        "overround": 0.0249,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T16:37:31.584117Z"
       },
       "clubelo": {
         "home": null,
@@ -491,7 +666,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "244996d2f37caa77",
+      "data_hash": "d1e247d9d435c1a7",
       "needs_resim": false,
       "af": {
         "fixture_id": 1550241,
@@ -503,7 +678,8 @@
         "away_name": "Lazio"
       },
       "referee": "Simone Sozza",
-      "sim_hash": "c4ee34ad8faec34c"
+      "sim_hash": "d8ba7cb1c0903401",
+      "lineup_try": 1
     },
     {
       "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
@@ -1064,29 +1240,29 @@
       "away_team": "Inter Milan",
       "status": "SCHEDULED",
       "odds": {
-        "home": 9.61,
-        "draw": 5.98,
-        "away": 1.31,
+        "home": 10.97,
+        "draw": 6.28,
+        "away": 1.28,
         "median_h2h": {
-          "home": 9.17,
-          "draw": 5.99,
-          "away": 1.3
+          "home": 10.5,
+          "draw": 6.0,
+          "away": 1.275
         },
         "pinnacle_h2h": {
-          "away": 1.31,
-          "home": 9.61,
-          "draw": 5.98
+          "away": 1.28,
+          "home": 10.97,
+          "draw": 6.28
         },
         "fair_probs": {
-          "home": 0.1006,
-          "draw": 0.1616,
-          "away": 0.7378
+          "home": 0.0884,
+          "draw": 0.1544,
+          "away": 0.7573
         },
-        "overround": 0.0346,
+        "overround": 0.0316,
         "bookmaker_count": 24,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T16:37:31.584117Z"
       },
       "clubelo": {
         "home": null,
@@ -1097,7 +1273,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "21712112f6cc18a7",
+      "data_hash": "cad2bea4baeda0bb",
       "needs_resim": false,
       "af": {
         "fixture_id": 1550243,
@@ -1109,7 +1285,7 @@
         "away_name": "Inter"
       },
       "referee": "Juan Luca Sacchi",
-      "sim_hash": "ab9202e4c8ee0e19"
+      "sim_hash": "bd13b118b96871a1"
     },
     {
       "match_id": "2026-12-18_CDF_ca_pontarlier_saint_etienne",
@@ -1234,5 +1410,5 @@
       "referee": "Matt Donohue"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T16:22:32.951055Z"
+  "odds_updated_at_utc": "2026-12-18T16:37:31.584117Z"
 }
