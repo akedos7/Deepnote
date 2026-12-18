@@ -161,7 +161,14 @@ def player_totals(rec):
         if fx.get("r"):
             rs, rn = rs + fx["r"], rn + 1
     t["rating"] = rs / rn if rn else None
+    t["rating_n"] = rn
     t["rate90"] = (t["goals"] + t["assists"]) * 90.0 / max(t["minutes"], MIN_MINUTES_RATE)
+    fxm = sum(fx.get("min", 0) for fx in (rec.get("fx") or {}).values() if "fc" in fx)
+    fc = sum(fx.get("fc", 0) for fx in (rec.get("fx") or {}).values() if "fc" in fx)
+    yc = sum(fx.get("yc", 0) for fx in (rec.get("fx") or {}).values() if "fc" in fx)
+    t["fouls90"] = fc * 90.0 / max(fxm, 270) if fxm else None
+    t["cards90"] = yc * 90.0 / max(fxm, 270) if fxm else None
+    t["fc"], t["fxm"] = fc, fxm
     return t
 
 
@@ -170,8 +177,8 @@ def team_players(db, team_id):
     return {pid: r for pid, r in db["players"].items() if str(r.get("team_id")) == tid}
 
 
-def team_features(db, team_id, start_xi):
-    """start_xi: [{id, name, pos}] -> ilk 11 olculeri."""
+def team_features(db, team_id, start_xi, us_rate=None):
+    """start_xi: [{id, name, pos}] -> ilk 11 olculeri. us_rate(ad) -> Understat npxG+xA / 90 (5 buyuk lig)."""
     roster = team_players(db, team_id)
     tot = {pid: player_totals(r) for pid, r in roster.items()}
     known = [p for p in start_xi if str(p["id"]) in tot]
@@ -202,7 +209,59 @@ def team_features(db, team_id, start_xi):
         def_share=round(sum(tot[p]["minutes"] for p in core if p in xi_ids) / core_min, 3),
         gk_changed=bool(gk_reg and gk_xi and gk_reg != gk_xi),
     )
+    # reyting: sahadaki 11 vs duzenli 11 (en az 3 reytingli maci olan oyuncular)
+    rated = lambda pid: tot[pid]["rating"] if pid in tot and tot[pid].get("rating") and tot[pid].get("rating_n", 0) >= 3 else None
+    reg_r = [rated(pid) for pid in reg_ids if rated(pid)]
+    if len(reg_r) >= 7:
+        base_r = sum(reg_r) / len(reg_r)
+        xi_r = [rated(pid) or (base_r - 0.3) for pid in xi_ids]
+        feats.update(reg_rating=round(base_r, 2), xi_rating=round(sum(xi_r) / len(xi_r), 2))
+    # faul egilimi: sahadaki 11'in 90 dk basina faulu / duzenli 11'inki
+    has = [pid for pid in tot if tot[pid].get("fxm")]
+    tm = sum(tot[pid]["fxm"] for pid in has)
+    mean_f = sum(tot[pid]["fc"] for pid in has) * 90.0 / tm if tm else None
+    # az oynayanin orani takim ortalamasina cekilir (270 dk sanal sure)
+    f90 = {pid: (tot[pid]["fc"] * 90.0 + 270 * mean_f) / (tot[pid]["fxm"] + 270) for pid in has} if mean_f is not None else {}
+    if sum(1 for pid in reg_ids if pid in f90) >= 7:
+        reg_f = sum(f90.get(pid, mean_f) for pid in reg_ids)
+        xi_f = sum(f90.get(pid, mean_f) for pid in xi_ids)
+        feats["foul_ratio"] = round(xi_f / reg_f, 3) if reg_f > 0 else None
+    # Understat: sahadaki 11'in npxG+xA katkisi / duzenli 11'inki (5 buyuk lig)
+    if us_rate:
+        name = lambda pid: (roster.get(pid) or {}).get("name")
+        xi_names = {str(p["id"]): p.get("name") for p in start_xi}
+        r_xi = {pid: us_rate(xi_names.get(pid) or name(pid)) for pid in xi_ids}
+        r_reg = {pid: us_rate(name(pid)) for pid in reg_ids}
+        found = [v for v in list(r_xi.values()) + list(r_reg.values()) if v is not None]
+        cov = len(found) / max(1, len(r_xi) + len(r_reg))
+        if cov >= 0.6:
+            mean_x = sum(found) / len(found)
+            sx = sum(v if v is not None else 0.5 * mean_x for v in r_xi.values())
+            sr = sum(v if v is not None else 0.5 * mean_x for v in r_reg.values())
+            feats.update(xg_ratio=round(min(1.6, max(0.4, sx / sr)), 3) if sr > 0 else None, xg_cov=round(cov, 2))
     return feats
+
+
+US_CODES = {"EPL": "E0", "LL": "SP1", "BL1": "D1", "SA": "I1", "FL1": "F1"}
+_US_CACHE = {}
+
+
+def us_getter(m, side):
+    """Understat oyuncu katkisi (5 buyuk lig): ad -> npxG+xA / 90. Yoksa None."""
+    code = US_CODES.get(m.get("competition"))
+    if not code:
+        return None
+    try:
+        import understat_features as uf
+    except Exception:
+        return None
+    if code not in _US_CACHE:
+        _US_CACHE[code] = uf.UnderstatPlayers(code)
+    up = _US_CACHE[code]
+    if not up.n:
+        return None
+    team = m["home_team"] if side == "home" else m["away_team"]
+    return up.getter(team)
 
 
 def ingest_fixture_players(db, fixture_id, date_iso, resp):
@@ -224,10 +283,16 @@ def ingest_fixture_players(db, fixture_id, date_iso, resp):
                 r = float(g.get("rating")) if g.get("rating") else None
             except ValueError:
                 r = None
+            nz = lambda d, k: int(((st.get(d) or {}).get(k)) or 0)
             rec.setdefault("fx", {})[str(fixture_id)] = {
                 "date": date_iso, "min": int(g.get("minutes") or 0), "start": not g.get("substitute", True),
                 "g": int((st.get("goals") or {}).get("total") or 0),
-                "a": int((st.get("goals") or {}).get("assists") or 0), "r": r}
+                "a": int((st.get("goals") or {}).get("assists") or 0), "r": r,
+                # tam istatistik (ayni istekte geliyor; ilk 11 ve kart olculeri icin)
+                "sh": nz("shots", "total"), "so": nz("shots", "on"), "kp": nz("passes", "key"),
+                "tk": nz("tackles", "total"), "du": nz("duels", "total"), "dw": nz("duels", "won"),
+                "dr": nz("dribbles", "success"), "fc": nz("fouls", "committed"), "fd": nz("fouls", "drawn"),
+                "yc": nz("cards", "yellow"), "rc": nz("cards", "red")}
             n += 1
     db["fixtures_done"].append(str(fixture_id))
     return n
@@ -380,7 +445,7 @@ def main():
                     continue
                 xi = [{"id": (p.get("player") or {}).get("id"), "name": (p.get("player") or {}).get("name"),
                        "pos": (p.get("player") or {}).get("pos")} for p in t.get("startXI") or []]
-                f = team_features(db, tid, xi)
+                f = team_features(db, tid, xi, us_getter(m, side))
                 f.update(formation=t.get("formation"), coach=(t.get("coach") or {}).get("name"),
                          xi=[p["name"] for p in xi])
                 out[side] = f
@@ -479,7 +544,7 @@ def main():
                 continue
             xi = [{"id": (p.get("player") or {}).get("id"), "name": (p.get("player") or {}).get("name"),
                    "pos": (p.get("player") or {}).get("pos")} for p in t.get("startXI") or []]
-            f = team_features(db, tid, xi)
+            f = team_features(db, tid, xi, us_getter(m, side))
             f.update(formation=t.get("formation"), coach=(t.get("coach") or {}).get("name"), xi=[p["name"] for p in xi])
             new[side] = f
         old = m.get("lineups") or {}

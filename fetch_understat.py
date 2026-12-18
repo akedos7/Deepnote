@@ -46,13 +46,35 @@ def parse_payload(text):
     t = text.lstrip()
     if t.startswith("{"):
         d = json.loads(t)
+        PLAYERS["last"] = d.get("players") or d.get("playersData")
         return d.get("teams") or d.get("teamsData"), d.get("dates") or d.get("datesData")
     out = {}
-    for name in ("teamsData", "datesData"):
+    for name in ("teamsData", "datesData", "playersData"):
         m = re.search(name + r"\s*=\s*JSON\.parse\('(.+?)'\)", text, re.S)
         if m:
             out[name] = json.loads(codecs.decode(m.group(1), "unicode_escape"))
+    PLAYERS["last"] = out.get("playersData")
     return out.get("teamsData"), out.get("datesData")
+
+
+PLAYERS = {"last": None}
+
+
+def normalize_players(players, fd_names):
+    """Oyuncu sezon satirlari: ad, takim (football-data adi), dakika, npxG, xA, mac."""
+    sys.path.insert(0, str(BASE_DIR))
+    import match_simulator_pro as msp
+    res = msp.Resolver(fd_names) if fd_names else None
+    out = []
+    for p in players or []:
+        f = lambda k: float(p.get(k) or 0)
+        teams = [x.strip() for x in str(p.get("team_title") or "").split(",") if x.strip()]
+        team = res.find(teams[-1]) if (res and teams) else (teams[-1] if teams else None)
+        if not team:
+            continue
+        out.append({"name": p.get("player_name"), "team": team, "min": f("time"), "games": f("games"),
+                    "npxg": f("npxG"), "xa": f("xA"), "pos": p.get("position")})
+    return out
 
 
 def normalize(code, teams, fd_names):
@@ -139,11 +161,15 @@ def main():
                 continue
             fails = 0
             rows, unmatched = normalize(code, teams, fd_names)
+            pl = normalize_players(PLAYERS["last"], fd_names)
+            if pl:
+                pf = LOCAL / f"understat_players_{code}_{year}.json"
+                pf.write_text(json.dumps({"code": code, "season": year, "players": pl}, ensure_ascii=False), encoding="utf-8")
             tmp = out.with_suffix(".tmp")
             tmp.write_text(json.dumps({"code": code, "season": year, "fetched_utc": now.isoformat(), "rows": rows,
                                        "unmatched": unmatched}, ensure_ascii=False), encoding="utf-8")
             os.replace(tmp, out)
-            print(f"  {code} {year}: {len(rows)} takim-mac" + (f" | eslesmeyen takim: {', '.join(unmatched)}" if unmatched else ""))
+            print(f"  {code} {year}: {len(rows)} takim-mac, {len(pl)} oyuncu" + (f" | eslesmeyen takim: {', '.join(unmatched)}" if unmatched else ""))
     print(f"  istek: {n_req}")
 
 

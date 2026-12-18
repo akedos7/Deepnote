@@ -150,6 +150,11 @@ PRO yalnız kanıtlanan pazara (şu an gol) uygular (`pro_bridge.style_policy`).
 - Son 10 maç profili, stil eşleşmesiyle aynı yöntemle ileri yürüyen testten geçer. Ölçülen, PRO'nun şut-bazlı xG vekilinin üstüne gerçek xG ve presin katkısıdır.
 - Sofascore, FotMob ve benzerleri bilerek bağlanmadı. FotMob kullanım şartları otomatik veri çekmeyi açıkça yasaklıyor; Sofascore API erişimini lisanslamıyor ve bot koruması kullanıyor. Oyuncu reytingi ve ısı haritası bu yüzden yok.
 
+**Oyuncu verisi (Aralık 2026).** API-Football maç sonu yanıtından artık her şey saklanıyor: dakika, gol, asist, reyting, şut, isabetli şut, kilit pas, top kapma, ikili mücadele, çalım, yaptığı/çektiği faul, kart. Ek istek yok.
+- Understat lig isteğinden oyuncu sezon verisi (npxG, xA, dakika) da kaydediliyor (`understat_players_*`).
+- İlk 11 ölçülerine eklenenler: reyting (sahadaki vs düzenli 11), faul eğilimi (az süre alanlar takım ortalamasına çekilir), Understat xG katkısı (5 büyük lig).
+- Bu ölçüler henüz tahmine girmiyor; ileriye dönük veri birikince ilk 11 testine eklenecek.
+
 **Temkin notları.** `pro_bridge` her maç için kart/faul/korner güveni üretir (iyi/orta/düşük) ve nedenlerini listeler: hakem yok, hakem geçmişi yok, hakem etkisi kanıtlanmadı, takımın kart geçmişi yok, kupa maçı, ilk 11 yok.
 
 ## 3. Bir döngüde veri akışı

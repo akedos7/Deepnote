@@ -23,6 +23,59 @@ NAMES = ["kendi npxG", "rakibin npxGA'sı", "kendi deep", "rakibin deep izni", "
 KEYS = ("npxg", "npxga", "deep", "deep_allowed", "ppda")
 
 
+def _fold(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+    return " ".join("".join(c if c.isalnum() else " " for c in s).split())
+
+
+class UnderstatPlayers:
+    """Oyuncu basina npxG+xA / 90 (bu sezon + gecen sezon yarim agirlikla). Ilk 11 hucum katkisi icin."""
+    def __init__(self, code):
+        import glob
+        files = sorted(LOCAL.glob(f"understat_players_{code}_*.json"))[-2:]
+        acc = defaultdict(lambda: [0.0, 0.0])
+        self.n = 0
+        for i, f in enumerate(files):
+            w = 1.0 if i == len(files) - 1 else 0.5
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+            except ValueError:
+                continue
+            for p in d.get("players", []):
+                k = (p["team"], _fold(p["name"]))
+                acc[k][0] += w * (p["npxg"] + p["xa"])
+                acc[k][1] += w * p["min"]
+                self.n += 1
+        self.rate = {k: v[0] * 90.0 / max(v[1], 450.0) for k, v in acc.items() if v[1] > 0}
+        self.by_team = defaultdict(dict)
+        for (team, nm), r in self.rate.items():
+            self.by_team[team][nm] = r
+        self.teams = list(self.by_team)
+
+    def getter(self, team_name):
+        import sys
+        sys.path.insert(0, str(BASE_DIR))
+        import match_simulator_pro as msp
+        t = msp.Resolver(self.teams).find(team_name) if self.teams else None
+        if not t:
+            return None
+        pool = self.by_team[t]
+
+        def rate(player_name):
+            q = _fold(player_name)
+            if not q:
+                return None
+            if q in pool:
+                return pool[q]
+            last = q.split()[-1]
+            c = [k for k in pool if k.split()[-1] == last]
+            if len(c) > 1:
+                c = [k for k in c if k[0] == q[0]] or c
+            return pool[c[0]] if len(c) == 1 else None
+        return rate
+
+
 class Understat:
     def __init__(self, code):
         self.rows = defaultdict(list)

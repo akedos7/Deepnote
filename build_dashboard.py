@@ -186,7 +186,7 @@ def make_row(m, p, q):
         "m1": m1, "pro": pr,
         "mkt": {"1": fp.get("home"), "X": fp.get("draw"), "2": fp.get("away"), "src": o.get("source"),
                 "upd": o.get("updated_at"), "odds": [o.get("home"), o.get("draw"), o.get("away")]} if fp else None,
-        "lu": {s: {k: (lu.get(s) or {}).get(k) for k in ("att_ratio", "missing_regulars", "missing_names",
+        "lu": {s: {k: (lu.get(s) or {}).get(k) for k in ("att_ratio", "missing_regulars", "missing_names", "xi_rating", "reg_rating", "foul_ratio", "xg_ratio",
                                                            "gk_changed", "coverage", "formation", "ok")}
                for s in ("home", "away")} if lu else None,
         "lus": m.get("lineup_status"),
@@ -313,7 +313,7 @@ def body_from_log(r):
     else:
         mkt = None
     lu = r.get("lineups") or {}
-    lus = {sd: {k: (lu.get(sd) or {}).get(k) for k in ("att_ratio", "missing_regulars", "missing_names",
+    lus = {sd: {k: (lu.get(sd) or {}).get(k) for k in ("att_ratio", "missing_regulars", "missing_names", "xi_rating", "reg_rating", "foul_ratio", "xg_ratio",
                                                       "gk_changed", "coverage", "formation", "ok")}
            for sd in ("home", "away")} if lu else None
     return {"m1": m1, "pro": pr, "mkt": mkt, "ref": r.get("referee"), "lu": lus, "lus": r.get("lineup_status"), "conf": r.get("confidence"),
@@ -571,7 +571,7 @@ function iddaa(id,r){const e=r.e||{};const have=['pro','m1'].filter(k=>e[k]);if(
  return `<div class="mk"><div class="mkh"><h4>TÜM İDDAA PAZARLARI</h4><div class="row">${s}${btns}</div></div><div class="idd">${h}</div>
   <div class="note">Mavi çerçeve: gruptaki (Alt/Üst'te her çizgideki) en olası seçenek${rs?' · yeşil: gerçekleşen':''}. Motor 1 pazarları onun gol/korner/kart ortalamalarından türetilir.</div></div>`}
 function luTxt(s){if(!s)return '<span class="mu">–</span>';if(!s.ok)return `<span class="mu">açıklandı (oyuncu verisi yetersiz, kapsama ${pct(s.coverage)})</span>`;
- return `${esc(s.formation||'')} · hücum gücü ${f2(s.att_ratio)} · eksik düzenli ${s.missing_regulars}${(s.missing_names||[]).length?' ('+esc(s.missing_names.join(', '))+')':''}${s.gk_changed?' · <span class="miss">kaleci değişti</span>':''}`}
+ return `${esc(s.formation||'')} · hücum gücü ${f2(s.att_ratio)}${s.xg_ratio!=null?` · xG katkısı ×${f2(s.xg_ratio)}`:''}${s.xi_rating!=null?` · reyting ${(+s.xi_rating).toFixed(2)} (düzenli ${(+s.reg_rating).toFixed(2)})`:''}${s.foul_ratio!=null?` · faul eğilimi ×${f2(s.foul_ratio)}`:''} · eksik düzenli ${s.missing_regulars}${(s.missing_names||[]).length?' ('+esc(s.missing_names.join(', '))+')':''}${s.gk_changed?' · <span class="miss">kaleci değişti</span>':''}`}
 function scores(p){const t=(p&&p.top)||[];if(!t.length)return '<span class="mu">–</span>';
  return `<div class="tiles">${t.slice(0,6).map(([s,v])=>`<div class="tile mono"><b>${esc(String(s).replace('-',' - '))}</b><span>${pct(v)}</span></div>`).join('')}</div>`}
 function todayCard(r){const p=prim(r)||{},xg=p.xg||[];const tot=xg[0]!=null?xg[0]+xg[1]:null;
@@ -672,6 +672,7 @@ const HELP=`<div class="help" style="margin-top:14px">
 <dt>2.5 Üst / KG Var / Korner rozeti</dt><dd>Toplam 3+ gol, iki takım da gol atar, beklenen korner. %58 ve üstü yeşil yanar.</dd>
 <dt>Olası skorlar</dt><dd>En olası 5-6 skor ve olasılığı. En olası skor bile genelde %10-13'tür.</dd>
 <dt>1/1: 26% · 0/X…</dt><dd>İlk yarı / maç sonu. 1 = ev, 0 veya X = beraberlik, 2 = deplasman. "0/1": ilk yarı berabere, maçı ev kazanır.</dd>
+<dt>İlk 11 satırı</dt><dd>Hücum gücü: sahadaki 11'in gol+asist katkısı / düzenli 11'inki (1.00 = tam kadro). xG katkısı: aynısı Understat npxG+xA ile (5 büyük lig; şansa daha az bağlı). Reyting: sahadaki 11'in ortalama maç reytingi (API-Football) ve düzenli 11'inki. Faul eğilimi: sahadakilerin 90 dk başına faulü / düzenli 11'inki; 1'in üstü daha sert bir 11. Bu ölçüler henüz tahmine katılmıyor; yeterli maç birikince karnede test edilecek.</dd>
 <dt>Hakem ×0.93 kart</dt><dd>Hakemin geçmiş maçlarında kart ortalamasının lig ortalamasına oranı (az maçı olan hakem 1'e çekilir).</dd>
 <dt>Oran 1.98 / 3.81 / 3.70 (pinnacle, saat)</dt><dd>Kullanılan oran, kaynağı ve çekildiği an.</dd>
 <dt>PRO / Motor 1 (kart başlığında)</dt><dd>Bütün kartı (çubuk, skorlar, İY/MS, toplamlar, pazarlar) seçilen motora göre gösterir.</dd>
