@@ -1,158 +1,422 @@
 {
-  "generated_at_utc": "2026-12-18T20:54:17.544695Z",
-  "count": 7,
+  "generated_at_utc": "2026-12-18T21:09:30.794928Z",
+  "count": 19,
   "unmatched": [
     {
-      "team": "FC Viktoria Köln 1904",
-      "competition": "BL3",
-      "match": "FC Viktoria Köln 1904 - Waldhof Mannheim",
+      "team": "Les Ulis",
+      "competition": "CDF",
+      "match": "Les Ulis - Saint-Ouen-l'Aumône",
       "candidates": [
         {
-          "key": "viktoria koln",
-          "score": 0.839,
-          "elo": 1538.0
+          "key": "es tunis",
+          "score": 0.75,
+          "elo": 1564.0
         },
+        {
+          "key": "st pauli",
+          "score": 0.625,
+          "elo": 1606.0
+        },
+        {
+          "key": "levski",
+          "score": 0.571,
+          "elo": 1576.0
+        }
+      ]
+    },
+    {
+      "team": "Saint-Ouen-l'Aumône",
+      "competition": "CDF",
+      "match": "Les Ulis - Saint-Ouen-l'Aumône",
+      "candidates": [
+        {
+          "key": "saint etienne",
+          "score": 0.78,
+          "elo": 1625.0
+        },
+        {
+          "key": "saint eloi lupopo",
+          "score": 0.78,
+          "elo": 1485.0
+        },
+        {
+          "key": "santos laguna",
+          "score": 0.625,
+          "elo": 1518.0
+        }
+      ]
+    },
+    {
+      "team": "FC Würzburger Kickers",
+      "competition": "BL3",
+      "match": "FC Würzburger Kickers - SG Sonnenhof Großaspach",
+      "candidates": [
+        {
+          "key": "arges pitesti",
+          "score": 0.452,
+          "elo": 1435.0
+        },
+        {
+          "key": "kaizer chiefs",
+          "score": 0.452,
+          "elo": 1400.0
+        },
+        {
+          "key": "kruger united",
+          "score": 0.452,
+          "elo": 1198.0
+        }
+      ]
+    },
+    {
+      "team": "SG Sonnenhof Großaspach",
+      "competition": "BL3",
+      "match": "FC Würzburger Kickers - SG Sonnenhof Großaspach",
+      "candidates": [
+        {
+          "key": "gd sagrada esperanca",
+          "score": 0.476,
+          "elo": 1259.0
+        },
+        {
+          "key": "de graafschap",
+          "score": 0.457,
+          "elo": 1354.0
+        },
+        {
+          "key": "golden arrows",
+          "score": 0.457,
+          "elo": 1344.0
+        }
+      ]
+    },
+    {
+      "team": "SC Fortuna Köln",
+      "competition": "BL3",
+      "match": "Jahn Regensburg - SC Fortuna Köln",
+      "candidates": [
         {
           "key": "koln",
           "score": 0.78,
           "elo": 1681.0
         },
         {
-          "key": "viktoria plzen",
+          "key": "viktoria koln",
           "score": 0.78,
-          "elo": 1668.0
+          "elo": 1538.0
+        },
+        {
+          "key": "fortaleza",
+          "score": 0.571,
+          "elo": 1520.0
         }
       ]
     },
     {
-      "team": "Aviron Bayonnais FC",
-      "competition": "CDF",
-      "match": "Aviron Bayonnais FC - Angers",
+      "team": "1. FC Köln",
+      "competition": "BL1",
+      "match": "FSV Mainz 05 - 1. FC Köln",
       "candidates": [
         {
-          "key": "js kairouanaise",
-          "score": 0.581,
+          "key": "koln",
+          "score": 0.8,
+          "elo": 1681.0
+        },
+        {
+          "key": "viktoria koln",
+          "score": 0.78,
+          "elo": 1538.0
+        },
+        {
+          "key": "kolos",
+          "score": 0.545,
+          "elo": 1425.0
+        }
+      ]
+    },
+    {
+      "team": "FC Chambly Oise",
+      "competition": "CDF",
+      "match": "FC Chambly Oise - SAS Épinal",
+      "candidates": [
+        {
+          "key": "carlisle",
+          "score": 0.6,
+          "elo": 1327.0
+        },
+        {
+          "key": "charleroi",
+          "score": 0.571,
+          "elo": 1639.0
+        },
+        {
+          "key": "charlotte",
+          "score": 0.571,
+          "elo": 1635.0
+        }
+      ]
+    },
+    {
+      "team": "SAS Épinal",
+      "competition": "CDF",
+      "match": "FC Chambly Oise - SAS Épinal",
+      "candidates": [
+        {
+          "key": "casa pia",
+          "score": 0.667,
+          "elo": 1494.0
+        },
+        {
+          "key": "as pirae",
+          "score": 0.667,
           "elo": 1229.0
         },
         {
-          "key": "national bank sc",
-          "score": 0.562,
-          "elo": 1384.0
-        },
-        {
-          "key": "national bank",
-          "score": 0.552,
-          "elo": 1384.0
+          "key": "sao paulo",
+          "score": 0.632,
+          "elo": 1714.0
         }
       ]
     },
     {
-      "team": "Stade Bordelais",
+      "team": "FC Limonest",
       "competition": "CDF",
-      "match": "Stade Bordelais - Lorient",
+      "match": "FC Limonest - Annecy FC",
       "candidates": [
         {
-          "key": "stade malien",
-          "score": 0.78,
-          "elo": 1569.0
+          "key": "linares",
+          "score": 0.667,
+          "elo": 1470.0
         },
         {
-          "key": "stade tunisien",
-          "score": 0.78,
-          "elo": 1429.0
+          "key": "leixoes",
+          "score": 0.667,
+          "elo": 1399.0
         },
         {
-          "key": "stade briochin",
-          "score": 0.78,
-          "elo": 1405.0
+          "key": "floresta",
+          "score": 0.625,
+          "elo": 1520.0
         }
       ]
     },
     {
-      "team": "US Oberlauterbach",
+      "team": "Saint-Pryvé Saint-Hilaire",
       "competition": "CDF",
-      "match": "US Oberlauterbach - Strasbourg",
+      "match": "Saint-Pryvé Saint-Hilaire - Orléans",
       "candidates": [
         {
-          "key": "lautern",
-          "score": 0.571,
-          "elo": 1618.0
+          "key": "saint etienne",
+          "score": 0.78,
+          "elo": 1625.0
         },
         {
-          "key": "gladbach",
+          "key": "saint eloi lupopo",
+          "score": 0.78,
+          "elo": 1485.0
+        },
+        {
+          "key": "union de santa fe",
+          "score": 0.524,
+          "elo": 1637.0
+        }
+      ]
+    },
+    {
+      "team": "Thaon",
+      "competition": "CDF",
+      "match": "Thaon - US Quevilly-Rouen",
+      "candidates": [
+        {
+          "key": "thun",
+          "score": 0.667,
+          "elo": 1540.0
+        },
+        {
+          "key": "southampton",
+          "score": 0.625,
+          "elo": 1696.0
+        },
+        {
+          "key": "northampton",
+          "score": 0.625,
+          "elo": 1339.0
+        }
+      ]
+    },
+    {
+      "team": "Milton Keynes Dons",
+      "competition": "ENG1",
+      "match": "Stockport County FC - Milton Keynes Dons",
+      "candidates": [
+        {
+          "key": "mk dons",
+          "score": 0.78,
+          "elo": 1497.0
+        },
+        {
+          "key": "apollon lemesos",
           "score": 0.545,
-          "elo": 1659.0
+          "elo": 1510.0
         },
         {
-          "key": "unterhaching",
-          "score": 0.538,
-          "elo": 1385.0
+          "key": "minnesota utd",
+          "score": 0.516,
+          "elo": 1586.0
         }
       ]
     },
     {
-      "team": "Inter Milan",
-      "competition": "SA",
-      "match": "Lecce - Inter Milan",
+      "team": "Peterborough United",
+      "competition": "ENG1",
+      "match": "Wigan Athletic - Peterborough United",
       "candidates": [
+        {
+          "key": "man united",
+          "score": 0.78,
+          "elo": 1826.0
+        },
+        {
+          "key": "sheffield united",
+          "score": 0.78,
+          "elo": 1636.0
+        },
+        {
+          "key": "buriram united",
+          "score": 0.78,
+          "elo": 1530.0
+        }
+      ]
+    },
+    {
+      "team": "Hull City",
+      "competition": "EPL",
+      "match": "Manchester City - Hull City",
+      "candidates": [
+        {
+          "key": "man city",
+          "score": 0.78,
+          "elo": 1989.0
+        },
+        {
+          "key": "hull",
+          "score": 0.78,
+          "elo": 1692.0
+        },
+        {
+          "key": "st louis city",
+          "score": 0.78,
+          "elo": 1597.0
+        }
+      ]
+    },
+    {
+      "team": "Châteaubriant",
+      "competition": "CDF",
+      "match": "Châteaubriant - Brest",
+      "candidates": [
+        {
+          "key": "chateauroux",
+          "score": 0.667,
+          "elo": 1386.0
+        },
+        {
+          "key": "catania",
+          "score": 0.6,
+          "elo": 1456.0
+        },
+        {
+          "key": "atalanta",
+          "score": 0.571,
+          "elo": 1796.0
+        }
+      ]
+    },
+    {
+      "team": "Cosne UCS",
+      "competition": "CDF",
+      "match": "Cosne UCS - Auxerre",
+      "candidates": [
+        {
+          "key": "san luis",
+          "score": 0.588,
+          "elo": 1550.0
+        },
+        {
+          "key": "ca los andes",
+          "score": 0.571,
+          "elo": 1520.0
+        },
+        {
+          "key": "cremonese",
+          "score": 0.556,
+          "elo": 1620.0
+        }
+      ]
+    },
+    {
+      "team": "Lannion FC",
+      "competition": "CDF",
+      "match": "Lannion FC - Le Mans FC",
+      "candidates": [
+        {
+          "key": "lazio",
+          "score": 0.667,
+          "elo": 1823.0
+        },
+        {
+          "key": "dungannon",
+          "score": 0.625,
+          "elo": 1141.0
+        },
+        {
+          "key": "lugano",
+          "score": 0.615,
+          "elo": 1662.0
+        }
+      ]
+    },
+    {
+      "team": "Racing Club de France",
+      "competition": "CDF",
+      "match": "Racing Club de France - Le Havre",
+      "candidates": [
+        {
+          "key": "racing club",
+          "score": 0.78,
+          "elo": 1692.0
+        },
+        {
+          "key": "racing",
+          "score": 0.78,
+          "elo": 1579.0
+        },
+        {
+          "key": "racing de cordoba",
+          "score": 0.78,
+          "elo": 1494.0
+        }
+      ]
+    },
+    {
+      "team": "La Saint-Pierre Milizac",
+      "competition": "CDF",
+      "match": "La Saint-Pierre Milizac - Paris Saint Germain",
+      "candidates": [
+        {
+          "key": "saint etienne",
+          "score": 0.78,
+          "elo": 1625.0
+        },
+        {
+          "key": "saint eloi lupopo",
+          "score": 0.78,
+          "elo": 1485.0
+        },
         {
           "key": "inter miami",
-          "score": 0.78,
+          "score": 0.581,
           "elo": 1670.0
-        },
-        {
-          "key": "inter de limeira sp",
-          "score": 0.78,
-          "elo": 1541.0
-        },
-        {
-          "key": "inter limeira sp",
-          "score": 0.78,
-          "elo": 1541.0
-        }
-      ]
-    },
-    {
-      "team": "CA Pontarlier",
-      "competition": "CDF",
-      "match": "CA Pontarlier - Saint Etienne",
-      "candidates": [
-        {
-          "key": "montpellier",
-          "score": 0.583,
-          "elo": 1592.0
-        },
-        {
-          "key": "cf talavera",
-          "score": 0.583,
-          "elo": 1478.0
-        },
-        {
-          "key": "carlisle",
-          "score": 0.571,
-          "elo": 1327.0
-        }
-      ]
-    },
-    {
-      "team": "West Bromwich Albion",
-      "competition": "ELC",
-      "match": "West Bromwich Albion - Sheffield United",
-      "candidates": [
-        {
-          "key": "west ham",
-          "score": 0.78,
-          "elo": 1728.0
-        },
-        {
-          "key": "west brom",
-          "score": 0.78,
-          "elo": 1632.0
-        },
-        {
-          "key": "albion",
-          "score": 0.78,
-          "elo": 1535.0
         }
       ]
     }

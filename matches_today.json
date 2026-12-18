@@ -1,917 +1,518 @@
 {
-  "generated_at_utc": "2026-12-17T23:26:08.255023Z",
-  "date_trt": "2026-12-18",
-  "match_count": 20,
+  "generated_at_utc": "2026-12-18T21:07:33.167862Z",
+  "date_trt": "2026-12-19",
+  "match_count": 84,
   "active_leagues": [
     "soccer_efl_champ",
     "soccer_england_league1",
+    "soccer_england_league2",
+    "soccer_epl",
     "soccer_france_coupe_de_france",
     "soccer_germany_bundesliga",
     "soccer_germany_bundesliga2",
     "soccer_germany_liga3",
     "soccer_italy_serie_a",
     "soccer_italy_serie_b",
+    "soccer_spain_la_liga",
+    "soccer_spain_segunda_division",
     "soccer_turkey_super_league"
   ],
   "matches": [
     {
-      "match_id": "2026-12-18_CDF_nice_toulouse",
-      "odds_event_id": "4a3565537d396a29ebffa3bfa59b1b41",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Nice",
-      "away_team": "Toulouse",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 2.35,
-        "draw": 3.73,
-        "away": 2.85,
-        "median_h2h": {
-          "home": 2.15,
-          "draw": 3.65,
-          "away": 2.85
-        },
-        "pinnacle_h2h": {
-          "home": 2.35,
-          "away": 2.85,
-          "draw": 3.73
-        },
-        "fair_probs": {
-          "home": 0.4074,
-          "draw": 0.2567,
-          "away": 0.3359
-        },
-        "overround": 0.0445,
-        "bookmaker_count": 15,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "42acd918d83e160c",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1653662,
-        "home_id": 84,
-        "away_id": 96,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Nice",
-        "away_name": "Toulouse"
-      },
-      "referee": "J. Pignard",
-      "sim_hash": "0fd95abc30d380b5",
-      "lineup_try": 3,
-      "lineup_status": "unavailable"
-    },
-    {
-      "match_id": "2026-12-18_CDF_nimes_olympique_cannes",
-      "odds_event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Nîmes Olympique",
-      "away_team": "Cannes",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 2.53,
-        "draw": 3.38,
-        "away": 2.45,
-        "median_h2h": {
-          "home": 2.515,
-          "draw": 3.3,
-          "away": 2.6
-        },
-        "pinnacle_h2h": {
-          "away": 2.45,
-          "home": 2.53,
-          "draw": 3.38
-        },
-        "fair_probs": {
-          "home": 0.3596,
-          "draw": 0.2691,
-          "away": 0.3713
-        },
-        "overround": 0.0993,
-        "bookmaker_count": 14,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "e428f397aadfbf4c",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1653663,
-        "home_id": 92,
-        "away_id": 9932,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Nimes",
-        "away_name": "Cannes"
-      },
-      "referee": "R. Landry",
-      "sim_hash": "08ad5008b72a572c",
-      "lineup_try": 2,
-      "lineups": {
-        "home": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "4-1-3-2",
-          "coach": null,
-          "xi": [
-            "Mickael Salamone",
-            "Mouhamed Coulibaly",
-            "Pierre Mbemba",
-            "Evrald Loubacky",
-            "Najib Bennour",
-            "Vincent Pires",
-            "Oualid Orinel",
-            "Charif Benhamza",
-            "Karim Tlili",
-            "Sory Doumbouya",
-            "Bissourou Touré"
-          ]
-        },
-        "away": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "4-2-3-1",
-          "coach": null,
-          "xi": [
-            "Fabio Vanni",
-            "Yanis Hadjem",
-            "Loup-Diwan Gueho",
-            "Houssen Abderrahmane",
-            "Cédric Makutungu",
-            "Cheikh N'Doye",
-            "Loup Hervieu",
-            "Oumar Sidibé",
-            "Julien López",
-            "Malhory Noc",
-            "Raphael Gerbeaud"
-          ]
-        }
-      },
-      "lineup_status": "done"
-    },
-    {
-      "match_id": "2026-12-18_CDF_stade_de_reims_fc_rouen",
-      "odds_event_id": "81124b51924f3c37645c39f801e4c687",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Stade de Reims",
-      "away_team": "FC Rouen",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 1.7,
-        "draw": 3.8,
-        "away": 4.86,
-        "median_h2h": {
-          "home": 1.65,
-          "draw": 3.6,
-          "away": 5.0
-        },
-        "pinnacle_h2h": {
-          "away": 4.86,
-          "home": 1.7,
-          "draw": 3.8
-        },
-        "fair_probs": {
-          "home": 0.5564,
-          "draw": 0.2489,
-          "away": 0.1946
-        },
-        "overround": 0.0572,
-        "bookmaker_count": 15,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "81deea246c7a2218",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1653668,
-        "home_id": 93,
-        "away_id": 3221,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Reims",
-        "away_name": "Rouen"
-      },
-      "referee": "G. Kubler",
-      "sim_hash": "495285ae03dc9c35",
-      "lineup_try": 2,
-      "lineups": {
-        "home": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "4-2-3-1",
-          "coach": null,
-          "xi": [
-            "Tom Hülsmann",
-            "Armel Zohouri",
-            "N'Tamon Elie Ahouonon",
-            "Joseph Okumu",
-            "Daouda Guindo",
-            "John Otomewo",
-            "Theo Leoni",
-            "Ange Tia",
-            "Seydou Dembele",
-            "Arone Gadou",
-            "Youssef El Kachati"
-          ]
-        },
-        "away": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "4-2-3-1",
-          "coach": null,
-          "xi": [
-            "Didier Desprez",
-            "Jordy Gaspar",
-            "Zakary Lamgahez",
-            "Formose Mendy",
-            "Melvin Borne",
-            "Bakari Camara",
-            "Guiry Egny",
-            "Salim Diaby",
-            "Woobens Pacius",
-            "Issiaka Karamoko",
-            "Malik Tchokounté"
-          ]
-        }
-      },
-      "lineup_status": "done"
-    },
-    {
-      "match_id": "2026-12-18_TSL_amed_sk_goztepe",
-      "odds_event_id": "d1f98c3fc3a70c5b287e38df88abfb23",
+      "match_id": "2026-12-19_TSL_torku_konyaspor_eyupspor",
+      "odds_event_id": "409fc477840fe4437aac6b3bc58de234",
       "sport_key": "soccer_turkey_super_league",
       "competition": "TSL",
       "competition_name": "Turkey Super League",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Amed SK",
-      "away_team": "Goztepe",
-      "status": "STARTED_OR_LIVE",
+      "kickoff_utc": "2026-12-19T10:30:00Z",
+      "kickoff_trt": "2026-12-19 13:30",
+      "kickoff_time_trt": "13:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Torku Konyaspor",
+      "away_team": "Eyüpspor",
+      "status": "SCHEDULED",
       "odds": {
-        "home": 2.35,
-        "draw": 3.6,
-        "away": 3.07,
+        "home": 1.3,
+        "draw": 5.49,
+        "away": 11.4,
         "median_h2h": {
-          "home": 2.26,
-          "draw": 3.375,
-          "away": 2.975
+          "home": 1.295,
+          "draw": 5.05,
+          "away": 9.62
         },
         "pinnacle_h2h": {
-          "home": 2.35,
-          "away": 3.07,
+          "away": 11.4,
+          "home": 1.3,
+          "draw": 5.49
+        },
+        "fair_probs": {
+          "home": 0.7403,
+          "draw": 0.1753,
+          "away": 0.0844
+        },
+        "overround": 0.0391,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T16:07:36.961865Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "5f650a9af5d7d6de",
+      "needs_resim": false,
+      "sim_hash": "ce0588746d5bb997"
+    },
+    {
+      "match_id": "2026-12-19_BL2_fc_st_pauli_hertha_berlin",
+      "odds_event_id": "2ff05e8e8937a89b83cd5a39dc6ece49",
+      "sport_key": "soccer_germany_bundesliga2",
+      "competition": "BL2",
+      "competition_name": "Bundesliga 2",
+      "kickoff_utc": "2026-12-19T12:00:00Z",
+      "kickoff_trt": "2026-12-19 15:00",
+      "kickoff_time_trt": "15:00",
+      "date_trt": "2026-12-19",
+      "home_team": "FC St. Pauli",
+      "away_team": "Hertha Berlin",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.86,
+        "draw": 3.65,
+        "away": 2.43,
+        "median_h2h": {
+          "home": 2.75,
+          "draw": 3.5,
+          "away": 2.32
+        },
+        "pinnacle_h2h": {
+          "home": 2.86,
+          "away": 2.43,
+          "draw": 3.65
+        },
+        "fair_probs": {
+          "home": 0.3378,
+          "draw": 0.2647,
+          "away": 0.3976
+        },
+        "overround": 0.0351,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T16:37:31.584117Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "a7c4ab0bfe90f0e0",
+      "needs_resim": false,
+      "sim_hash": "91f9d6fcaa570886"
+    },
+    {
+      "match_id": "2026-12-19_BL2_karlsruher_sc_dynamo_dresden",
+      "odds_event_id": "1f28fe807b802cbad109dce6cc6c4d7c",
+      "sport_key": "soccer_germany_bundesliga2",
+      "competition": "BL2",
+      "competition_name": "Bundesliga 2",
+      "kickoff_utc": "2026-12-19T12:00:00Z",
+      "kickoff_trt": "2026-12-19 15:00",
+      "kickoff_time_trt": "15:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Karlsruher SC",
+      "away_team": "Dynamo Dresden",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.74,
+        "draw": 3.69,
+        "away": 2.51,
+        "median_h2h": {
+          "home": 2.55,
+          "draw": 3.55,
+          "away": 2.45
+        },
+        "pinnacle_h2h": {
+          "away": 2.51,
+          "home": 2.74,
+          "draw": 3.69
+        },
+        "fair_probs": {
+          "home": 0.3528,
+          "draw": 0.262,
+          "away": 0.3852
+        },
+        "overround": 0.0344,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T16:37:31.584117Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e5a2dabb0bb77c56",
+      "needs_resim": false,
+      "sim_hash": "eb9bb6523d1b7a86"
+    },
+    {
+      "match_id": "2026-12-19_BL2_vfl_wolfsburg_arminia_bielefeld",
+      "odds_event_id": "d68263f80e37846c3f4acd72ba4ce01f",
+      "sport_key": "soccer_germany_bundesliga2",
+      "competition": "BL2",
+      "competition_name": "Bundesliga 2",
+      "kickoff_utc": "2026-12-19T12:00:00Z",
+      "kickoff_trt": "2026-12-19 15:00",
+      "kickoff_time_trt": "15:00",
+      "date_trt": "2026-12-19",
+      "home_team": "VfL Wolfsburg",
+      "away_team": "Arminia Bielefeld",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.85,
+        "draw": 3.87,
+        "away": 4.18,
+        "median_h2h": {
+          "home": 1.81,
+          "draw": 3.7,
+          "away": 3.9
+        },
+        "pinnacle_h2h": {
+          "away": 4.18,
+          "home": 1.85,
+          "draw": 3.87
+        },
+        "fair_probs": {
+          "home": 0.5207,
+          "draw": 0.2489,
+          "away": 0.2304
+        },
+        "overround": 0.0382,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T16:37:31.584117Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "30825847c77be3e8",
+      "needs_resim": false,
+      "sim_hash": "1b25b31543ddc726"
+    },
+    {
+      "match_id": "2026-12-19_CDF_les_ulis_saint_ouen_l_aumone",
+      "odds_event_id": "981c806c81bee58c0b0f6ee7fa041e1a",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T12:00:00Z",
+      "kickoff_trt": "2026-12-19 15:00",
+      "kickoff_time_trt": "15:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Les Ulis",
+      "away_team": "Saint-Ouen-l'Aumône",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.53,
+        "draw": 3.35,
+        "away": 2.22,
+        "median_h2h": {
+          "home": 2.825,
+          "draw": 3.325,
+          "away": 2.25
+        },
+        "pinnacle_h2h": {
+          "home": 2.53,
+          "away": 2.22,
+          "draw": 3.35
+        },
+        "fair_probs": {
+          "home": 0.3454,
+          "draw": 0.2609,
+          "away": 0.3937
+        },
+        "overround": 0.1442,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "d7956899aaa25514",
+      "needs_resim": false,
+      "sim_hash": "abf02386233c2979"
+    },
+    {
+      "match_id": "2026-12-19_ELC_birmingham_city_west_ham_united",
+      "odds_event_id": "b2f32707c4c710e7e6990083eb43f6c4",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Birmingham City",
+      "away_team": "West Ham United",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.82,
+        "draw": 3.53,
+        "away": 2.51,
+        "median_h2h": {
+          "home": 2.71,
+          "draw": 3.4,
+          "away": 2.445
+        },
+        "pinnacle_h2h": {
+          "home": 2.82,
+          "away": 2.51,
+          "draw": 3.53
+        },
+        "fair_probs": {
+          "home": 0.3422,
+          "draw": 0.2734,
+          "away": 0.3844
+        },
+        "overround": 0.0363,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "b5f443ebb1a7f8bc",
+      "needs_resim": false,
+      "sim_hash": "e394437d161cc41f"
+    },
+    {
+      "match_id": "2026-12-19_ELC_bristol_city_cardiff_city",
+      "odds_event_id": "9789a7f8225a374b763c6b2b9c925168",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Bristol City",
+      "away_team": "Cardiff City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.75,
+        "draw": 3.79,
+        "away": 2.45,
+        "median_h2h": {
+          "home": 2.65,
+          "draw": 3.6,
+          "away": 2.41
+        },
+        "pinnacle_h2h": {
+          "home": 2.75,
+          "away": 2.45,
+          "draw": 3.79
+        },
+        "fair_probs": {
+          "home": 0.3511,
+          "draw": 0.2548,
+          "away": 0.3941
+        },
+        "overround": 0.0357,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "49480698902ae1e5",
+      "needs_resim": false,
+      "sim_hash": "57a13355f866d553"
+    },
+    {
+      "match_id": "2026-12-19_ELC_millwall_charlton_athletic",
+      "odds_event_id": "bab6fbb8177710d49f5fc7187ebc1dea",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Millwall",
+      "away_team": "Charlton Athletic",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.81,
+        "draw": 3.82,
+        "away": 4.42,
+        "median_h2h": {
+          "home": 1.795,
+          "draw": 3.66,
+          "away": 4.2
+        },
+        "pinnacle_h2h": {
+          "away": 4.42,
+          "home": 1.81,
+          "draw": 3.82
+        },
+        "fair_probs": {
+          "home": 0.531,
+          "draw": 0.2516,
+          "away": 0.2174
+        },
+        "overround": 0.0405,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "4bb1218a3f46d0e7",
+      "needs_resim": false,
+      "sim_hash": "317e4071adac530b"
+    },
+    {
+      "match_id": "2026-12-19_ELC_swansea_city_preston_north_end",
+      "odds_event_id": "605eac3313b1367fa84ee7bddc2e4fce",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Swansea City",
+      "away_team": "Preston North End",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.56,
+        "draw": 4.55,
+        "away": 5.6,
+        "median_h2h": {
+          "home": 1.54,
+          "draw": 4.25,
+          "away": 5.455
+        },
+        "pinnacle_h2h": {
+          "away": 5.6,
+          "home": 1.56,
+          "draw": 4.55
+        },
+        "fair_probs": {
+          "home": 0.6167,
+          "draw": 0.2115,
+          "away": 0.1718
+        },
+        "overround": 0.0394,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "0b73c7446ac807bf",
+      "needs_resim": false,
+      "sim_hash": "019f0e0bbfd593c3"
+    },
+    {
+      "match_id": "2026-12-19_ELC_watford_bolton_wanderers",
+      "odds_event_id": "35a3e963cb6e430287abe6e6e2f8cb37",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Watford",
+      "away_team": "Bolton Wanderers",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.45,
+        "draw": 3.6,
+        "away": 2.86,
+        "median_h2h": {
+          "home": 2.38,
+          "draw": 3.45,
+          "away": 2.765
+        },
+        "pinnacle_h2h": {
+          "away": 2.86,
+          "home": 2.45,
           "draw": 3.6
         },
         "fair_probs": {
-          "home": 0.4135,
-          "draw": 0.2699,
-          "away": 0.3165
+          "home": 0.3941,
+          "draw": 0.2682,
+          "away": 0.3376
         },
-        "overround": 0.029,
+        "overround": 0.0356,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "a6d71986e405842f",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1584502,
-        "home_id": 3579,
-        "away_id": 994,
-        "league_id": 203,
-        "season": 2026,
-        "home_name": "Amed",
-        "away_name": "Göztepe"
-      },
-      "sim_hash": "fe38277528b24c2b",
-      "lineup_try": 2,
-      "lineups": {
-        "home": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "4-2-3-1",
-          "coach": "B. Hasi",
-          "xi": [
-            "A. Lafont",
-            "E. Krasniqi",
-            "M. Yeşil",
-            "L. Dellova",
-            "U. Meraş",
-            "R. Raveloson",
-            "F. Soyalp",
-            "R. Lutin",
-            "D. Sabia",
-            "Y. Sor",
-            "G. Orban"
-          ]
-        },
-        "away": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "3-4-1-2",
-          "coach": "S. Stoilov",
-          "xi": [
-            "A. Özçimen",
-            "T. Altıkardeş",
-            "N. Sonko-Sundberg",
-            "M. Bokele",
-            "A. Kurtulan",
-            "Rhaldney",
-            "Alex Matos",
-            "R. Akonnor",
-            "A. Antunes",
-            "S. Armstrong",
-            "Juan"
-          ]
-        }
-      },
-      "lineup_status": "done"
-    },
-    {
-      "match_id": "2026-12-18_TSL_kasimpasa_sk_fenerbahce",
-      "odds_event_id": "f29d1de5158ec45a01d328bf59624bf1",
-      "sport_key": "soccer_turkey_super_league",
-      "competition": "TSL",
-      "competition_name": "Turkey Super League",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Kasimpasa SK",
-      "away_team": "Fenerbahce",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 7.35,
-        "draw": 5.19,
-        "away": 1.41,
-        "median_h2h": {
-          "home": 6.75,
-          "draw": 4.8,
-          "away": 1.4
-        },
-        "pinnacle_h2h": {
-          "away": 1.41,
-          "home": 7.35,
-          "draw": 5.19
-        },
-        "fair_probs": {
-          "home": 0.1311,
-          "draw": 0.1856,
-          "away": 0.6833
-        },
-        "overround": 0.038,
-        "bookmaker_count": 22,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "2b9db7301eb4c98f",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1584507,
-        "home_id": 1004,
-        "away_id": 611,
-        "league_id": 203,
-        "season": 2026,
-        "home_name": "Kasımpaşa",
-        "away_name": "Fenerbahçe"
-      },
-      "sim_hash": "ba4dd2f9b1266d09",
-      "lineup_try": 2,
-      "lineups": {
-        "home": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "4-2-3-1",
-          "coach": "A. Schreuder",
-          "xi": [
-            "A. Gianniotis",
-            "Cláudio Winck",
-            "A. Karapo",
-            "M. Ilie",
-            "J. Jessen",
-            "Elson Mendes",
-            "A. Baldursson",
-            "T. Diarra",
-            "H. Hajradinović",
-            "M. Rafferty",
-            "A. Benedyczak"
-          ]
-        },
-        "away": {
-          "coverage": 0.0,
-          "n_db": 0,
-          "ok": false,
-          "formation": "4-2-3-1",
-          "coach": "E. Belözoğlu",
-          "xi": [
-            "Ederson",
-            "M. Müldür",
-            "M. Škriniar",
-            "N. Aké",
-            "A. Brown",
-            "N. Kanté",
-            "M. Guendouzi",
-            "M. Greenwood",
-            "İ. Kahveci",
-            "O. Aydın",
-            "V. Muriqi"
-          ]
-        }
-      },
-      "lineup_status": "done"
-    },
-    {
-      "match_id": "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck",
-      "odds_event_id": "dabea24cefadb8aaa223153c97fa0eb7",
-      "sport_key": "soccer_germany_bundesliga2",
-      "competition": "BL2",
-      "competition_name": "Bundesliga 2",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "kickoff_trt": "2026-12-18 20:30",
-      "kickoff_time_trt": "20:30",
-      "date_trt": "2026-12-18",
-      "home_team": "1. FC Nürnberg",
-      "away_team": "VfL Osnabrück",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 1.81,
-        "draw": 4.08,
-        "away": 4.25,
-        "median_h2h": {
-          "home": 1.8,
-          "draw": 3.8,
-          "away": 3.8
-        },
-        "pinnacle_h2h": {
-          "home": 1.81,
-          "away": 4.25,
-          "draw": 4.08
-        },
-        "fair_probs": {
-          "home": 0.5349,
-          "draw": 0.2373,
-          "away": 0.2278
-        },
-        "overround": 0.0329,
-        "bookmaker_count": 21,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T16:37:31.584117Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "9b79e13b80c56bd1",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1576275,
-        "home_id": 171,
-        "away_id": 1324,
-        "league_id": 79,
-        "season": 2026,
-        "home_name": "1. FC Nürnberg",
-        "away_name": "VfL Osnabrück"
-      },
-      "referee": "Marc Philip Eckermann",
-      "sim_hash": "6ef920db0d8f120f",
-      "lineup_try": 2,
-      "af_odds_try": 1,
-      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
-    },
-    {
-      "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
-      "odds_event_id": "55a14bce29704111c3648050324caa1f",
-      "sport_key": "soccer_germany_bundesliga2",
-      "competition": "BL2",
-      "competition_name": "Bundesliga 2",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "kickoff_trt": "2026-12-18 20:30",
-      "kickoff_time_trt": "20:30",
-      "date_trt": "2026-12-18",
-      "home_team": "FC Energie Cottbus",
-      "away_team": "Holstein Kiel",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 4.33,
-        "draw": 4.32,
-        "away": 1.75,
-        "median_h2h": {
-          "home": 4.0,
-          "draw": 4.0,
-          "away": 1.73
-        },
-        "pinnacle_h2h": {
-          "home": 4.33,
-          "away": 1.75,
-          "draw": 4.32
-        },
-        "fair_probs": {
-          "home": 0.2234,
-          "draw": 0.2239,
-          "away": 0.5527
-        },
-        "overround": 0.0339,
-        "bookmaker_count": 21,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T16:37:31.584117Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "e17d4ba3418c1592",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1576270,
-        "home_id": 1320,
-        "away_id": 191,
-        "league_id": 79,
-        "season": 2026,
-        "home_name": "Energie Cottbus",
-        "away_name": "Holstein Kiel"
-      },
-      "referee": "Cristian Ballweg",
-      "sim_hash": "e5f74b90df19961f",
-      "lineup_try": 2,
-      "af_odds_try": 1,
-      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
-    },
-    {
-      "match_id": "2026-12-18_SA_frosinone_lazio",
-      "odds_event_id": "a59c135ff20f24b122d68dc19653f8b5",
-      "sport_key": "soccer_italy_serie_a",
-      "competition": "SA",
-      "competition_name": "Serie A",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "kickoff_trt": "2026-12-18 20:30",
-      "kickoff_time_trt": "20:30",
-      "date_trt": "2026-12-18",
-      "home_team": "Frosinone",
-      "away_team": "Lazio",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 3.25,
-        "draw": 3.9,
-        "away": 2.17,
-        "median_h2h": {
-          "home": 3.02,
-          "draw": 3.85,
-          "away": 2.15
-        },
-        "pinnacle_h2h": {
-          "home": 3.25,
-          "away": 2.17,
-          "draw": 3.9
-        },
-        "fair_probs": {
-          "home": 0.3002,
-          "draw": 0.2502,
-          "away": 0.4496
-        },
-        "overround": 0.0249,
-        "bookmaker_count": 25,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T16:37:31.584117Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "d1e247d9d435c1a7",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1550241,
-        "home_id": 512,
-        "away_id": 487,
-        "league_id": 135,
-        "season": 2026,
-        "home_name": "Frosinone",
-        "away_name": "Lazio"
-      },
-      "referee": "Simone Sozza",
-      "sim_hash": "d8ba7cb1c0903401",
-      "lineup_try": 2,
-      "af_odds_try": 1,
-      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
-    },
-    {
-      "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
-      "odds_event_id": "4e8045bd4d6b0f7f06349c1d67e17c7d",
-      "sport_key": "soccer_germany_liga3",
-      "competition": "BL3",
-      "competition_name": "3. Liga",
-      "kickoff_utc": "2026-12-18T18:00:00Z",
-      "kickoff_trt": "2026-12-18 21:00",
-      "kickoff_time_trt": "21:00",
-      "date_trt": "2026-12-18",
-      "home_team": "FC Viktoria Köln 1904",
-      "away_team": "Waldhof Mannheim",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 1.51,
-        "draw": 4.78,
-        "away": 5.66,
-        "median_h2h": {
-          "home": 1.49,
-          "draw": 4.45,
-          "away": 5.1
-        },
-        "pinnacle_h2h": {
-          "home": 1.51,
-          "away": 5.66,
-          "draw": 4.78
-        },
-        "fair_probs": {
-          "home": 0.6318,
-          "draw": 0.1996,
-          "away": 0.1686
-        },
-        "overround": 0.0481,
-        "bookmaker_count": 14,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T17:07:58.759863Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "d3e83113505344eb",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1584122,
-        "home_id": 1620,
-        "away_id": 4268,
-        "league_id": 80,
-        "season": 2026,
-        "home_name": "FC Viktoria Köln",
-        "away_name": "Waldhof Mannheim"
-      },
-      "referee": "Leonidas Exuzidis",
-      "sim_hash": "bd7daae494937dd9",
-      "af_odds_try": 1,
-      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
-    },
-    {
-      "match_id": "2026-12-18_BL1_bayern_munich_werder_bremen",
-      "odds_event_id": "026080c40e97796947786400a5843ec9",
-      "sport_key": "soccer_germany_bundesliga",
-      "competition": "BL1",
-      "competition_name": "Bundesliga",
-      "kickoff_utc": "2026-12-18T19:30:00Z",
-      "kickoff_trt": "2026-12-18 22:30",
-      "kickoff_time_trt": "22:30",
-      "date_trt": "2026-12-18",
-      "home_team": "Bayern Munich",
-      "away_team": "Werder Bremen",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 1.29,
-        "draw": 6.54,
-        "away": 9.36,
-        "median_h2h": {
-          "home": 1.28,
-          "draw": 6.54,
-          "away": 8.5
-        },
-        "pinnacle_h2h": {
-          "home": 1.29,
-          "away": 9.36,
-          "draw": 6.54
-        },
-        "fair_probs": {
-          "home": 0.749,
-          "draw": 0.1477,
-          "away": 0.1032
-        },
-        "overround": 0.0349,
-        "bookmaker_count": 23,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T18:37:39.706855Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "4d98a3e41c82307d",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1575257,
-        "home_id": 157,
-        "away_id": 162,
-        "league_id": 78,
-        "season": 2026,
-        "home_name": "Bayern München",
-        "away_name": "Werder Bremen"
-      },
-      "referee": "Timo Gerach",
-      "sim_hash": "a1921e281b59118e",
-      "af_odds_try": 2,
-      "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
-    },
-    {
-      "match_id": "2026-12-18_SB_hellas_verona_cremonese",
-      "odds_event_id": "47207b74621d2e64ed17987fcaf67b01",
-      "sport_key": "soccer_italy_serie_b",
-      "competition": "SB",
-      "competition_name": "Serie B",
-      "kickoff_utc": "2026-12-18T19:30:00Z",
-      "kickoff_trt": "2026-12-18 22:30",
-      "kickoff_time_trt": "22:30",
-      "date_trt": "2026-12-18",
-      "home_team": "Hellas Verona",
-      "away_team": "Cremonese",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 1.89,
-        "draw": 3.55,
-        "away": 4.48,
-        "median_h2h": {
-          "home": 1.82,
-          "draw": 3.5,
-          "away": 4.0
-        },
-        "pinnacle_h2h": {
-          "away": 4.48,
-          "home": 1.89,
-          "draw": 3.55
-        },
-        "fair_probs": {
-          "home": 0.5117,
-          "draw": 0.2724,
-          "away": 0.2159
-        },
-        "overround": 0.034,
-        "bookmaker_count": 21,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T18:37:39.706855Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "d044caee86e3140b",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1601672,
-        "home_id": 504,
-        "away_id": 520,
-        "league_id": 136,
-        "season": 2026,
-        "home_name": "Hellas Verona",
-        "away_name": "Cremonese"
-      },
-      "referee": "Simone Galipo",
-      "sim_hash": "feff134b6aa9be1e",
-      "af_odds_try": 2,
-      "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
-    },
-    {
-      "match_id": "2026-12-18_CDF_aviron_bayonnais_fc_angers",
-      "odds_event_id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "Aviron Bayonnais FC",
-      "away_team": "Angers",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 3.93,
-        "draw": 3.48,
-        "away": 1.88,
-        "median_h2h": {
-          "home": 4.0,
-          "draw": 3.5,
-          "away": 1.82
-        },
-        "pinnacle_h2h": {
-          "away": 1.88,
-          "home": 3.93,
-          "draw": 3.48
-        },
-        "fair_probs": {
-          "home": 0.237,
-          "draw": 0.2676,
-          "away": 0.4954
-        },
-        "overround": 0.0737,
-        "bookmaker_count": 14,
-        "totals": null,
-        "source": "pinnacle",
         "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
@@ -923,303 +524,43 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "bf0ca7e95b062f37",
+      "data_hash": "09b181c985d7542f",
       "needs_resim": false,
-      "af": {
-        "fixture_id": 1653649,
-        "home_id": 10166,
-        "away_id": 77,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Bayonne",
-        "away_name": "Angers"
-      },
-      "referee": "P. Gaillouste",
-      "sim_hash": "48a01e93b299f579",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
+      "sim_hash": "affe0c00f33b9812"
     },
     {
-      "match_id": "2026-12-18_CDF_clermont_red_star",
-      "odds_event_id": "aade37a549732a500c410e205ce8acb7",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "Clermont",
-      "away_team": "Red Star",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 3.63,
-        "draw": 3.5,
-        "away": 2.01,
-        "median_h2h": {
-          "home": 3.5,
-          "draw": 3.3,
-          "away": 2.0
-        },
-        "pinnacle_h2h": {
-          "home": 3.63,
-          "away": 2.01,
-          "draw": 3.5
-        },
-        "fair_probs": {
-          "home": 0.2602,
-          "draw": 0.2699,
-          "away": 0.4699
-        },
-        "overround": 0.0587,
-        "bookmaker_count": 15,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T19:07:34.350208Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "67b806c20b147a76",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1653653,
-        "home_id": 99,
-        "away_id": 104,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Clermont Foot",
-        "away_name": "RED Star FC 93"
-      },
-      "referee": "H. Ben El Hadj Salem",
-      "sim_hash": "f1af110902cd91fa",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
-    },
-    {
-      "match_id": "2026-12-18_CDF_fc_versailles_nantes",
-      "odds_event_id": "13d45bffdf3c58f1504d344e68d2a919",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "FC Versailles",
-      "away_team": "Nantes",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 3.35,
-        "draw": 3.36,
-        "away": 2.17,
-        "median_h2h": {
-          "home": 3.23,
-          "draw": 3.25,
-          "away": 2.15
-        },
-        "pinnacle_h2h": {
-          "home": 3.35,
-          "away": 2.17,
-          "draw": 3.36
-        },
-        "fair_probs": {
-          "home": 0.2824,
-          "draw": 0.2816,
-          "away": 0.436
-        },
-        "overround": 0.057,
-        "bookmaker_count": 15,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T19:07:34.350208Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "0f13412dec7c70ae",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1653680,
-        "home_id": 3131,
-        "away_id": 83,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Versailles",
-        "away_name": "Nantes"
-      },
-      "referee": "M. Vernice",
-      "sim_hash": "6187f69ae158aa68",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
-    },
-    {
-      "match_id": "2026-12-18_CDF_stade_bordelais_lorient",
-      "odds_event_id": "7f4c635944895fdc54597b4189201364",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "Stade Bordelais",
-      "away_team": "Lorient",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 9.63,
-        "draw": 7.58,
-        "away": 1.12,
-        "median_h2h": {
-          "home": 15.0,
-          "draw": 8.0,
-          "away": 1.12
-        },
-        "pinnacle_h2h": {
-          "away": 1.12,
-          "home": 9.63,
-          "draw": 7.58
-        },
-        "fair_probs": {
-          "home": 0.092,
-          "draw": 0.1169,
-          "away": 0.7911
-        },
-        "overround": 0.1286,
-        "bookmaker_count": 14,
-        "totals": null,
-        "source": "pinnacle",
-        "updated_at": "2026-12-18T19:07:34.350208Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "294e03b7e6a753a1",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1653675,
-        "home_id": 3228,
-        "away_id": 97,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Stade Bordelais",
-        "away_name": "Lorient"
-      },
-      "referee": "P. Retail",
-      "sim_hash": "a3ad8001e72a34cf",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
-    },
-    {
-      "match_id": "2026-12-18_CDF_us_oberlauterbach_strasbourg",
-      "odds_event_id": "9fb3ab6869cda00e04b83e55ee535a34",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "US Oberlauterbach",
-      "away_team": "Strasbourg",
-      "status": "STARTED_OR_LIVE",
-      "odds": {
-        "home": 35.0,
-        "draw": 20.0,
-        "away": 1.01,
-        "median_h2h": {
-          "home": 35.0,
-          "draw": 20.0,
-          "away": 1.01
-        },
-        "pinnacle_h2h": null,
-        "fair_probs": {
-          "home": 0.0267,
-          "draw": 0.0468,
-          "away": 0.9265
-        },
-        "overround": 0.0687,
-        "bookmaker_count": 7,
-        "totals": null,
-        "source": "eu_median",
-        "updated_at": "2026-12-18T19:07:34.350208Z"
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      },
-      "data_hash": "c0f402ca47bf67d4",
-      "needs_resim": false,
-      "af": {
-        "fixture_id": 1653664,
-        "home_id": 3279,
-        "away_id": 95,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Oberlauterbach",
-        "away_name": "Strasbourg"
-      },
-      "referee": "T. Vincent",
-      "sim_hash": "74a7e22d0d2565dd",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
-    },
-    {
-      "match_id": "2026-12-18_ENG1_cambridge_united_stevenage",
-      "odds_event_id": "6643db6e02e75ccb90cf34a7b29d6ff0",
+      "match_id": "2026-12-19_ENG1_barnsley_huddersfield_town",
+      "odds_event_id": "64122fe82719138bf8e93e4947cf07a0",
       "sport_key": "soccer_england_league1",
       "competition": "ENG1",
       "competition_name": "League 1",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "Cambridge United",
-      "away_team": "Stevenage",
-      "status": "STARTED_OR_LIVE",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Barnsley",
+      "away_team": "Huddersfield Town",
+      "status": "SCHEDULED",
       "odds": {
-        "home": 2.28,
-        "draw": 3.17,
-        "away": 3.55,
+        "home": 4.34,
+        "draw": 4.24,
+        "away": 1.72,
         "median_h2h": {
-          "home": 2.185,
-          "draw": 3.1,
-          "away": 3.425
+          "home": 4.275,
+          "draw": 4.1,
+          "away": 1.68
         },
         "pinnacle_h2h": {
-          "home": 2.28,
-          "away": 3.55,
-          "draw": 3.17
+          "home": 4.34,
+          "away": 1.72,
+          "draw": 4.24
         },
         "fair_probs": {
-          "home": 0.4235,
-          "draw": 0.3046,
-          "away": 0.272
+          "home": 0.2199,
+          "draw": 0.2251,
+          "away": 0.5549
         },
-        "overround": 0.0357,
+        "overround": 0.0477,
         "bookmaker_count": 16,
         "totals": null,
         "source": "pinnacle",
@@ -1234,56 +575,44 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "c678d73d492fc8ad",
+      "data_hash": "da5ba9c297ab9008",
       "needs_resim": false,
-      "af": {
-        "fixture_id": 1564467,
-        "home_id": 1370,
-        "away_id": 1368,
-        "league_id": 41,
-        "season": 2026,
-        "home_name": "Cambridge United",
-        "away_name": "Stevenage"
-      },
-      "sim_hash": "5ce9cd7f3110700c",
-      "referee": "Blair Harrison",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
+      "sim_hash": "75b13165c5dc6899"
     },
     {
-      "match_id": "2026-12-18_SA_lecce_inter_milan",
-      "odds_event_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-      "sport_key": "soccer_italy_serie_a",
-      "competition": "SA",
-      "competition_name": "Serie A",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "Lecce",
-      "away_team": "Inter Milan",
-      "status": "STARTED_OR_LIVE",
+      "match_id": "2026-12-19_ENG1_sheffield_wednesday_luton",
+      "odds_event_id": "d546a647838262433fda16ef639cd299",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Sheffield Wednesday",
+      "away_team": "Luton",
+      "status": "SCHEDULED",
       "odds": {
-        "home": 11.23,
-        "draw": 6.1,
-        "away": 1.28,
+        "home": 3.13,
+        "draw": 3.66,
+        "away": 2.22,
         "median_h2h": {
-          "home": 10.0,
-          "draw": 5.95,
-          "away": 1.28
+          "home": 3.0,
+          "draw": 3.575,
+          "away": 2.18
         },
         "pinnacle_h2h": {
-          "away": 1.28,
-          "home": 11.23,
-          "draw": 6.1
+          "away": 2.22,
+          "home": 3.13,
+          "draw": 3.66
         },
         "fair_probs": {
-          "home": 0.0861,
-          "draw": 0.1585,
-          "away": 0.7554
+          "home": 0.3063,
+          "draw": 0.2619,
+          "away": 0.4318
         },
-        "overround": 0.0342,
-        "bookmaker_count": 24,
+        "overround": 0.0432,
+        "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
         "updated_at": "2026-12-18T18:52:38.366775Z"
@@ -1297,56 +626,1064 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "d413241f4b319e3c",
+      "data_hash": "7924d195d3e9c9c8",
       "needs_resim": false,
-      "af": {
-        "fixture_id": 1550243,
-        "home_id": 867,
-        "away_id": 505,
-        "league_id": 135,
-        "season": 2026,
-        "home_name": "Lecce",
-        "away_name": "Inter"
-      },
-      "referee": "Juan Luca Sacchi",
-      "sim_hash": "ef2ea866af4b65fd",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
+      "sim_hash": "72e560b5500942a5"
     },
     {
-      "match_id": "2026-12-18_CDF_ca_pontarlier_saint_etienne",
-      "odds_event_id": "e5c8e722a6d26191d87b28c3da889e9d",
+      "match_id": "2026-12-19_ENG2_northampton_town_exeter_city",
+      "odds_event_id": "37e3874f7b3ccd942fd61504dbc7c6aa",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Northampton Town",
+      "away_team": "Exeter City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.31,
+        "draw": 2.93,
+        "away": 3.5,
+        "median_h2h": {
+          "home": 2.2,
+          "draw": 3.05,
+          "away": 3.4
+        },
+        "pinnacle_h2h": {
+          "away": 3.5,
+          "home": 2.31,
+          "draw": 2.93
+        },
+        "fair_probs": {
+          "home": 0.4084,
+          "draw": 0.322,
+          "away": 0.2696
+        },
+        "overround": 0.0599,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "9c7c345a6120a284",
+      "needs_resim": false,
+      "sim_hash": "01916f64d51d2964"
+    },
+    {
+      "match_id": "2026-12-19_EPL_brentford_newcastle_united",
+      "odds_event_id": "fc73f0c76cc7c7d2a4c371486578dddd",
+      "sport_key": "soccer_epl",
+      "competition": "EPL",
+      "competition_name": "Premier League",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "kickoff_trt": "2026-12-19 15:30",
+      "kickoff_time_trt": "15:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Brentford",
+      "away_team": "Newcastle United",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.97,
+        "draw": 3.91,
+        "away": 3.71,
+        "median_h2h": {
+          "home": 1.95,
+          "draw": 3.8,
+          "away": 3.65
+        },
+        "pinnacle_h2h": {
+          "home": 1.97,
+          "away": 3.71,
+          "draw": 3.91
+        },
+        "fair_probs": {
+          "home": 0.4914,
+          "draw": 0.2476,
+          "away": 0.261
+        },
+        "overround": 0.0329,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "69962b76836e42a6",
+      "needs_resim": false,
+      "sim_hash": "4241734b465dee40"
+    },
+    {
+      "match_id": "2026-12-19_BL3_fc_wurzburger_kickers_sg_sonnenhof_groaspach",
+      "odds_event_id": "ee1c0ee2cfc8292b2c8400de31bb7770",
+      "sport_key": "soccer_germany_liga3",
+      "competition": "BL3",
+      "competition_name": "3. Liga",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "FC Würzburger Kickers",
+      "away_team": "SG Sonnenhof Großaspach",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.65,
+        "draw": 3.77,
+        "away": 2.46,
+        "median_h2h": {
+          "home": 2.535,
+          "draw": 3.45,
+          "away": 2.45
+        },
+        "pinnacle_h2h": {
+          "home": 2.65,
+          "away": 2.46,
+          "draw": 3.77
+        },
+        "fair_probs": {
+          "home": 0.3597,
+          "draw": 0.2528,
+          "away": 0.3875
+        },
+        "overround": 0.0491,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T17:07:58.759863Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2c80e96708899312",
+      "needs_resim": false,
+      "sim_hash": "b1e3138a6539a18e"
+    },
+    {
+      "match_id": "2026-12-19_BL3_hansa_rostock_sc_preuen_munster",
+      "odds_event_id": "bf55c50904cec8ddaded9f5671e7937e",
+      "sport_key": "soccer_germany_liga3",
+      "competition": "BL3",
+      "competition_name": "3. Liga",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Hansa Rostock",
+      "away_team": "SC Preußen Münster",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.72,
+        "draw": 4.1,
+        "away": 4.34,
+        "median_h2h": {
+          "home": 1.675,
+          "draw": 3.875,
+          "away": 4.25
+        },
+        "pinnacle_h2h": {
+          "home": 1.72,
+          "away": 4.34,
+          "draw": 4.1
+        },
+        "fair_probs": {
+          "home": 0.5507,
+          "draw": 0.231,
+          "away": 0.2183
+        },
+        "overround": 0.0557,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T17:07:58.759863Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "27295894ed4719c6",
+      "needs_resim": false,
+      "sim_hash": "3b6d00a18eb566c4"
+    },
+    {
+      "match_id": "2026-12-19_BL3_jahn_regensburg_sc_fortuna_koln",
+      "odds_event_id": "7222b68a1ff46b883c849c2e52748f3c",
+      "sport_key": "soccer_germany_liga3",
+      "competition": "BL3",
+      "competition_name": "3. Liga",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Jahn Regensburg",
+      "away_team": "SC Fortuna Köln",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.06,
+        "draw": 3.52,
+        "away": 3.54,
+        "median_h2h": {
+          "home": 2.0,
+          "draw": 3.4,
+          "away": 3.375
+        },
+        "pinnacle_h2h": {
+          "home": 2.06,
+          "away": 3.54,
+          "draw": 3.52
+        },
+        "fair_probs": {
+          "home": 0.4614,
+          "draw": 0.27,
+          "away": 0.2685
+        },
+        "overround": 0.052,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T17:07:58.759863Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "6dcb5325529d7ba0",
+      "needs_resim": false,
+      "sim_hash": "01853a523ebf0f2e"
+    },
+    {
+      "match_id": "2026-12-19_BL3_msv_duisburg_alemannia_aachen",
+      "odds_event_id": "b205232bb25b49d01c597715b8156700",
+      "sport_key": "soccer_germany_liga3",
+      "competition": "BL3",
+      "competition_name": "3. Liga",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "MSV Duisburg",
+      "away_team": "Alemannia Aachen",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.27,
+        "draw": 3.63,
+        "away": 2.99,
+        "median_h2h": {
+          "home": 2.15,
+          "draw": 3.545,
+          "away": 2.93
+        },
+        "pinnacle_h2h": {
+          "away": 2.99,
+          "home": 2.27,
+          "draw": 3.63
+        },
+        "fair_probs": {
+          "home": 0.4194,
+          "draw": 0.2622,
+          "away": 0.3184
+        },
+        "overround": 0.0505,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T17:07:58.759863Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "b60c5757e3ffc015",
+      "needs_resim": false,
+      "sim_hash": "061680f466d6d73f"
+    },
+    {
+      "match_id": "2026-12-19_BL3_tsg_hoffenheim_ii_wehen_wiesbaden",
+      "odds_event_id": "867f60541d202f93a3b039496dabad9d",
+      "sport_key": "soccer_germany_liga3",
+      "competition": "BL3",
+      "competition_name": "3. Liga",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "TSG Hoffenheim II",
+      "away_team": "Wehen Wiesbaden",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.27,
+        "draw": 3.69,
+        "away": 2.96,
+        "median_h2h": {
+          "home": 2.2,
+          "draw": 3.55,
+          "away": 2.85
+        },
+        "pinnacle_h2h": {
+          "home": 2.27,
+          "away": 2.96,
+          "draw": 3.69
+        },
+        "fair_probs": {
+          "home": 0.4198,
+          "draw": 0.2583,
+          "away": 0.3219
+        },
+        "overround": 0.0494,
+        "bookmaker_count": 11,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T17:07:58.759863Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "ee12985dd25f490d",
+      "needs_resim": false,
+      "sim_hash": "f2ce58028db73f49"
+    },
+    {
+      "match_id": "2026-12-19_LL_sevilla_real_racing_club_de_santander",
+      "odds_event_id": "4e063d889e9d5d8bc623315204500961",
+      "sport_key": "soccer_spain_la_liga",
+      "competition": "LL",
+      "competition_name": "La Liga",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Sevilla",
+      "away_team": "Real Racing Club de Santander",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.56,
+        "draw": 4.88,
+        "away": 5.25,
+        "median_h2h": {
+          "home": 1.52,
+          "draw": 4.55,
+          "away": 5.3
+        },
+        "pinnacle_h2h": {
+          "away": 5.25,
+          "home": 1.56,
+          "draw": 4.88
+        },
+        "fair_probs": {
+          "home": 0.6185,
+          "draw": 0.1977,
+          "away": 0.1838
+        },
+        "overround": 0.0364,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "de9e1dc5bcd5947a",
+      "needs_resim": false,
+      "sim_hash": "6dd5762fa226e073"
+    },
+    {
+      "match_id": "2026-12-19_LL2_sabadell_fc_las_palmas",
+      "odds_event_id": "29121be04f9999a9537f38b5d0c45da4",
+      "sport_key": "soccer_spain_segunda_division",
+      "competition": "LL2",
+      "competition_name": "La Liga 2",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Sabadell FC",
+      "away_team": "Las Palmas",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.93,
+        "draw": 3.45,
+        "away": 4.11,
+        "median_h2h": {
+          "home": 1.905,
+          "draw": 3.275,
+          "away": 3.865
+        },
+        "pinnacle_h2h": {
+          "away": 4.11,
+          "home": 1.93,
+          "draw": 3.45
+        },
+        "fair_probs": {
+          "home": 0.4929,
+          "draw": 0.2757,
+          "away": 0.2314
+        },
+        "overround": 0.0513,
+        "bookmaker_count": 20,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e9bd7b0a845cbdc5",
+      "needs_resim": false,
+      "sim_hash": "b21cbc760fbfba69"
+    },
+    {
+      "match_id": "2026-12-19_TSL_basaksehir_erzurum_bb",
+      "odds_event_id": "8ac5b003b54f97671b2b630b57721a36",
+      "sport_key": "soccer_turkey_super_league",
+      "competition": "TSL",
+      "competition_name": "Turkey Super League",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "kickoff_trt": "2026-12-19 16:00",
+      "kickoff_time_trt": "16:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Basaksehir",
+      "away_team": "Erzurum BB",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.6,
+        "draw": 4.31,
+        "away": 5.48,
+        "median_h2h": {
+          "home": 1.57,
+          "draw": 4.105,
+          "away": 5.235
+        },
+        "pinnacle_h2h": {
+          "home": 1.6,
+          "away": 5.48,
+          "draw": 4.31
+        },
+        "fair_probs": {
+          "home": 0.6013,
+          "draw": 0.2232,
+          "away": 0.1755
+        },
+        "overround": 0.0395,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T16:07:36.961865Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "ed4cc7dc54a24859",
+      "needs_resim": false,
+      "sim_hash": "ed0d619cbca204eb"
+    },
+    {
+      "match_id": "2026-12-19_SA_sassuolo_parma",
+      "odds_event_id": "b857ec611e5bcede079ed808e01ddc22",
+      "sport_key": "soccer_italy_serie_a",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "kickoff_utc": "2026-12-19T14:00:00Z",
+      "kickoff_trt": "2026-12-19 17:00",
+      "kickoff_time_trt": "17:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Sassuolo",
+      "away_team": "Parma",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.75,
+        "away": 4.19,
+        "median_h2h": {
+          "home": 1.85,
+          "draw": 3.63,
+          "away": 4.1
+        },
+        "pinnacle_h2h": {
+          "away": 4.19,
+          "home": 1.9,
+          "draw": 3.75
+        },
+        "fair_probs": {
+          "home": 0.5102,
+          "draw": 0.2585,
+          "away": 0.2313
+        },
+        "overround": 0.0316,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "ccc68be31ebea939",
+      "needs_resim": false,
+      "sim_hash": "a4b12535409dce6c"
+    },
+    {
+      "match_id": "2026-12-19_SB_benevento_pisa",
+      "odds_event_id": "483e85c0dee47c1ad15d6dbe1ea1446f",
+      "sport_key": "soccer_italy_serie_b",
+      "competition": "SB",
+      "competition_name": "Serie B",
+      "kickoff_utc": "2026-12-19T14:00:00Z",
+      "kickoff_trt": "2026-12-19 17:00",
+      "kickoff_time_trt": "17:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Benevento",
+      "away_team": "Pisa",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.33,
+        "draw": 3.4,
+        "away": 3.2,
+        "median_h2h": {
+          "home": 2.23,
+          "draw": 3.23,
+          "away": 3.02
+        },
+        "pinnacle_h2h": {
+          "home": 2.33,
+          "away": 3.2,
+          "draw": 3.4
+        },
+        "fair_probs": {
+          "home": 0.4143,
+          "draw": 0.284,
+          "away": 0.3017
+        },
+        "overround": 0.0358,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "b593023f33f0ad68",
+      "needs_resim": false,
+      "sim_hash": "4beac50cc20ccea1"
+    },
+    {
+      "match_id": "2026-12-19_SB_carrarese_avellino",
+      "odds_event_id": "c1eac13401d6f10ac009eff853faf412",
+      "sport_key": "soccer_italy_serie_b",
+      "competition": "SB",
+      "competition_name": "Serie B",
+      "kickoff_utc": "2026-12-19T14:00:00Z",
+      "kickoff_trt": "2026-12-19 17:00",
+      "kickoff_time_trt": "17:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Carrarese",
+      "away_team": "Avellino",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.19,
+        "draw": 3.2,
+        "away": 3.74,
+        "median_h2h": {
+          "home": 2.13,
+          "draw": 3.2,
+          "away": 3.3
+        },
+        "pinnacle_h2h": {
+          "away": 3.74,
+          "home": 2.19,
+          "draw": 3.2
+        },
+        "fair_probs": {
+          "home": 0.4405,
+          "draw": 0.3015,
+          "away": 0.258
+        },
+        "overround": 0.0365,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "28beacaa1883e165",
+      "needs_resim": false,
+      "sim_hash": "d19c22720acecf2c"
+    },
+    {
+      "match_id": "2026-12-19_SB_juve_stabia_mantova",
+      "odds_event_id": "d273149428777c91fb2e2caeea5e18d6",
+      "sport_key": "soccer_italy_serie_b",
+      "competition": "SB",
+      "competition_name": "Serie B",
+      "kickoff_utc": "2026-12-19T14:00:00Z",
+      "kickoff_trt": "2026-12-19 17:00",
+      "kickoff_time_trt": "17:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Juve Stabia",
+      "away_team": "Mantova",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.19,
+        "draw": 3.34,
+        "away": 2.36,
+        "median_h2h": {
+          "home": 2.95,
+          "draw": 3.35,
+          "away": 2.25
+        },
+        "pinnacle_h2h": {
+          "home": 3.19,
+          "away": 2.36,
+          "draw": 3.34
+        },
+        "fair_probs": {
+          "home": 0.3024,
+          "draw": 0.2888,
+          "away": 0.4088
+        },
+        "overround": 0.0366,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "5faf1e49e902622f",
+      "needs_resim": false,
+      "sim_hash": "027a30625f6c4713"
+    },
+    {
+      "match_id": "2026-12-19_SB_padova_cesena_fc",
+      "odds_event_id": "3bef3bad1b2b9e9efce577c099539689",
+      "sport_key": "soccer_italy_serie_b",
+      "competition": "SB",
+      "competition_name": "Serie B",
+      "kickoff_utc": "2026-12-19T14:00:00Z",
+      "kickoff_trt": "2026-12-19 17:00",
+      "kickoff_time_trt": "17:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Padova",
+      "away_team": "Cesena FC",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.2,
+        "draw": 3.31,
+        "away": 2.37,
+        "median_h2h": {
+          "home": 2.96,
+          "draw": 3.2,
+          "away": 2.3
+        },
+        "pinnacle_h2h": {
+          "away": 2.37,
+          "home": 3.2,
+          "draw": 3.31
+        },
+        "fair_probs": {
+          "home": 0.3015,
+          "draw": 0.2915,
+          "away": 0.4071
+        },
+        "overround": 0.0366,
+        "bookmaker_count": 20,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e25832ac7cb32901",
+      "needs_resim": false,
+      "sim_hash": "6cfc5180e1ef47b1"
+    },
+    {
+      "match_id": "2026-12-19_SB_vicenza_sudtirol",
+      "odds_event_id": "963131def7259a44820e61116b525312",
+      "sport_key": "soccer_italy_serie_b",
+      "competition": "SB",
+      "competition_name": "Serie B",
+      "kickoff_utc": "2026-12-19T14:00:00Z",
+      "kickoff_trt": "2026-12-19 17:00",
+      "kickoff_time_trt": "17:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Vicenza",
+      "away_team": "Südtirol",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.7,
+        "draw": 3.17,
+        "away": 2.86,
+        "median_h2h": {
+          "home": 2.52,
+          "draw": 3.05,
+          "away": 2.75
+        },
+        "pinnacle_h2h": {
+          "away": 2.86,
+          "home": 2.7,
+          "draw": 3.17
+        },
+        "fair_probs": {
+          "home": 0.3577,
+          "draw": 0.3046,
+          "away": 0.3377
+        },
+        "overround": 0.0355,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "3e7cbf699a4f693c",
+      "needs_resim": false,
+      "sim_hash": "3ce9c128e0b2802d"
+    },
+    {
+      "match_id": "2026-12-19_BL1_augsburg_sc_paderborn",
+      "odds_event_id": "89ba6600a4435ce9f3105249d817181f",
+      "sport_key": "soccer_germany_bundesliga",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Augsburg",
+      "away_team": "SC Paderborn",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.6,
+        "draw": 4.76,
+        "away": 5.05,
+        "median_h2h": {
+          "home": 1.59,
+          "draw": 4.5,
+          "away": 4.75
+        },
+        "pinnacle_h2h": {
+          "home": 1.6,
+          "away": 5.05,
+          "draw": 4.76
+        },
+        "fair_probs": {
+          "home": 0.605,
+          "draw": 0.2034,
+          "away": 0.1917
+        },
+        "overround": 0.0331,
+        "bookmaker_count": 23,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "103aa72f8382aa4f",
+      "needs_resim": false,
+      "sim_hash": "144b40ea3d0daf5b"
+    },
+    {
+      "match_id": "2026-12-19_BL1_bayer_leverkusen_eintracht_frankfurt",
+      "odds_event_id": "93366399c3dcfe51628430ae56bb543d",
+      "sport_key": "soccer_germany_bundesliga",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Eintracht Frankfurt",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.44,
+        "draw": 5.67,
+        "away": 6.01,
+        "median_h2h": {
+          "home": 1.44,
+          "draw": 5.4,
+          "away": 5.75
+        },
+        "pinnacle_h2h": {
+          "home": 1.44,
+          "away": 6.01,
+          "draw": 5.67
+        },
+        "fair_probs": {
+          "home": 0.6695,
+          "draw": 0.17,
+          "away": 0.1604
+        },
+        "overround": 0.0372,
+        "bookmaker_count": 23,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "577cbeadbc595408",
+      "needs_resim": false,
+      "sim_hash": "5c093a7eee762c48"
+    },
+    {
+      "match_id": "2026-12-19_BL1_elversberg_hamburger_sv",
+      "odds_event_id": "49b6a52e56428849ae93399bf72cae75",
+      "sport_key": "soccer_germany_bundesliga",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Elversberg",
+      "away_team": "Hamburger SV",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.75,
+        "draw": 4.31,
+        "away": 4.35,
+        "median_h2h": {
+          "home": 1.73,
+          "draw": 4.15,
+          "away": 4.3
+        },
+        "pinnacle_h2h": {
+          "home": 1.75,
+          "away": 4.35,
+          "draw": 4.31
+        },
+        "fair_probs": {
+          "home": 0.553,
+          "draw": 0.2245,
+          "away": 0.2225
+        },
+        "overround": 0.0333,
+        "bookmaker_count": 23,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "6c14fa40d644bb4f",
+      "needs_resim": false,
+      "sim_hash": "f4e325f930d4b169"
+    },
+    {
+      "match_id": "2026-12-19_BL1_fsv_mainz_05_1_fc_koln",
+      "odds_event_id": "592b678b0f51776333175cc4990ca4fd",
+      "sport_key": "soccer_germany_bundesliga",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "FSV Mainz 05",
+      "away_team": "1. FC Köln",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.07,
+        "draw": 3.88,
+        "away": 3.44,
+        "median_h2h": {
+          "home": 2.0,
+          "draw": 3.75,
+          "away": 3.4
+        },
+        "pinnacle_h2h": {
+          "away": 3.44,
+          "home": 2.07,
+          "draw": 3.88
+        },
+        "fair_probs": {
+          "home": 0.4683,
+          "draw": 0.2499,
+          "away": 0.2818
+        },
+        "overround": 0.0315,
+        "bookmaker_count": 23,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "3921ad97e5936500",
+      "needs_resim": false,
+      "sim_hash": "525a789c3c7e77ab"
+    },
+    {
+      "match_id": "2026-12-19_CDF_fc_chambly_oise_sas_epinal",
+      "odds_event_id": "3add2b0849d274730c90f9efa0dbbfcb",
       "sport_key": "soccer_france_coupe_de_france",
       "competition": "CDF",
       "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T20:00:00Z",
-      "kickoff_trt": "2026-12-18 23:00",
-      "kickoff_time_trt": "23:00",
-      "date_trt": "2026-12-18",
-      "home_team": "CA Pontarlier",
-      "away_team": "Saint Etienne",
-      "status": "STARTED_OR_LIVE",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "FC Chambly Oise",
+      "away_team": "SAS Épinal",
+      "status": "SCHEDULED",
       "odds": {
-        "home": 7.71,
-        "draw": 4.43,
-        "away": 1.29,
+        "home": 1.88,
+        "draw": 3.5,
+        "away": 3.76,
         "median_h2h": {
-          "home": 9.0,
-          "draw": 4.8,
-          "away": 1.31
+          "home": 1.83,
+          "draw": 3.5,
+          "away": 3.9
         },
         "pinnacle_h2h": {
-          "home": 7.71,
-          "away": 1.29,
-          "draw": 4.43
+          "home": 1.88,
+          "away": 3.76,
+          "draw": 3.5
         },
         "fair_probs": {
-          "home": 0.1147,
-          "draw": 0.1997,
-          "away": 0.6856
+          "home": 0.4909,
+          "draw": 0.2637,
+          "away": 0.2454
         },
-        "overround": 0.1306,
-        "bookmaker_count": 13,
+        "overround": 0.0836,
+        "bookmaker_count": 7,
         "totals": null,
         "source": "pinnacle",
         "updated_at": "2026-12-18T19:07:34.350208Z"
@@ -1360,55 +1697,196 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "090cf35d9bc63841",
+      "data_hash": "a9d0896a5776236c",
       "needs_resim": false,
-      "af": {
-        "fixture_id": 1653666,
-        "home_id": 3214,
-        "away_id": 1063,
-        "league_id": 66,
-        "season": 2026,
-        "home_name": "Pontarlier",
-        "away_name": "Saint Etienne"
-      },
-      "referee": "B. Roffet",
-      "sim_hash": "d768f7e30f2b8a45",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
+      "sim_hash": "26b0d9b87d939286"
     },
     {
-      "match_id": "2026-12-18_ELC_west_bromwich_albion_sheffield_united",
-      "odds_event_id": "96cbc54c1ea6c6e96fbd93cfab86b736",
+      "match_id": "2026-12-19_CDF_fc_limonest_annecy_fc",
+      "odds_event_id": "642cc1cc4af12fd1c035d2032fb9e56b",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "FC Limonest",
+      "away_team": "Annecy FC",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.87,
+        "draw": 3.56,
+        "away": 1.74,
+        "median_h2h": {
+          "home": 4.3,
+          "draw": 3.675,
+          "away": 1.7
+        },
+        "pinnacle_h2h": {
+          "away": 1.74,
+          "home": 3.87,
+          "draw": 3.56
+        },
+        "fair_probs": {
+          "home": 0.232,
+          "draw": 0.2522,
+          "away": 0.5159
+        },
+        "overround": 0.114,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "3c96f5b4b581c30c",
+      "needs_resim": false,
+      "sim_hash": "6ff3da9ae1e47c86"
+    },
+    {
+      "match_id": "2026-12-19_CDF_saint_pryve_saint_hilaire_orleans",
+      "odds_event_id": "07ca7499be5410330e97fdfe8c1006fe",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Saint-Pryvé Saint-Hilaire",
+      "away_team": "Orléans",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 4.43,
+        "draw": 4.39,
+        "away": 1.58,
+        "median_h2h": {
+          "home": 4.85,
+          "draw": 4.0,
+          "away": 1.57
+        },
+        "pinnacle_h2h": {
+          "away": 1.58,
+          "home": 4.43,
+          "draw": 4.39
+        },
+        "fair_probs": {
+          "home": 0.2078,
+          "draw": 0.2097,
+          "away": 0.5826
+        },
+        "overround": 0.0864,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "7c956c5a31c46d67",
+      "needs_resim": false,
+      "sim_hash": "ef888bb7ea4cefb7"
+    },
+    {
+      "match_id": "2026-12-19_CDF_thaon_us_quevilly_rouen",
+      "odds_event_id": "5bafa1b758a20126ef088dbf3846ab74",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "kickoff_trt": "2026-12-19 17:30",
+      "kickoff_time_trt": "17:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Thaon",
+      "away_team": "US Quevilly-Rouen",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 4.8,
+        "draw": 4.37,
+        "away": 1.54,
+        "median_h2h": {
+          "home": 4.9,
+          "draw": 4.36,
+          "away": 1.495
+        },
+        "pinnacle_h2h": {
+          "home": 4.8,
+          "away": 1.54,
+          "draw": 4.37
+        },
+        "fair_probs": {
+          "home": 0.1917,
+          "draw": 0.2106,
+          "away": 0.5976
+        },
+        "overround": 0.0865,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "f4fb1c4c5141a80a",
+      "needs_resim": false,
+      "sim_hash": "731c5bf7d066bbdd"
+    },
+    {
+      "match_id": "2026-12-19_ELC_burnley_stoke_city",
+      "odds_event_id": "716a71781cfd2a2fe8c573ce066ec64a",
       "sport_key": "soccer_efl_champ",
       "competition": "ELC",
       "competition_name": "Championship",
-      "kickoff_utc": "2026-12-18T20:00:00Z",
-      "kickoff_trt": "2026-12-18 23:00",
-      "kickoff_time_trt": "23:00",
-      "date_trt": "2026-12-18",
-      "home_team": "West Bromwich Albion",
-      "away_team": "Sheffield United",
-      "status": "STARTED_OR_LIVE",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Burnley",
+      "away_team": "Stoke City",
+      "status": "SCHEDULED",
       "odds": {
-        "home": 2.03,
-        "draw": 3.42,
-        "away": 4.04,
+        "home": 2.62,
+        "draw": 3.53,
+        "away": 2.69,
         "median_h2h": {
-          "home": 2.025,
-          "draw": 3.26,
-          "away": 3.675
+          "home": 2.5,
+          "draw": 3.305,
+          "away": 2.695
         },
         "pinnacle_h2h": {
-          "away": 4.04,
-          "home": 2.03,
-          "draw": 3.42
+          "home": 2.62,
+          "away": 2.69,
+          "draw": 3.53
         },
         "fair_probs": {
-          "home": 0.4771,
-          "draw": 0.2832,
-          "away": 0.2397
+          "home": 0.3682,
+          "draw": 0.2733,
+          "away": 0.3586
         },
-        "overround": 0.0325,
+        "overround": 0.0367,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
@@ -1423,22 +1901,2395 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "830b8847c4070006",
+      "data_hash": "a1a8c98504246a14",
       "needs_resim": false,
-      "af": {
-        "fixture_id": 1563345,
-        "home_id": 60,
-        "away_id": 62,
-        "league_id": 40,
-        "season": 2026,
-        "home_name": "West Brom",
-        "away_name": "Sheffield Utd"
+      "sim_hash": "4802bb7b481ae9d3"
+    },
+    {
+      "match_id": "2026-12-19_ELC_derby_county_lincoln_city",
+      "odds_event_id": "cfcbdc102bed265806a56fe1ccb83684",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Derby County",
+      "away_team": "Lincoln City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.49,
+        "draw": 3.34,
+        "away": 2.99,
+        "median_h2h": {
+          "home": 2.385,
+          "draw": 3.245,
+          "away": 2.95
+        },
+        "pinnacle_h2h": {
+          "home": 2.49,
+          "away": 2.99,
+          "draw": 3.34
+        },
+        "fair_probs": {
+          "home": 0.3879,
+          "draw": 0.2891,
+          "away": 0.323
+        },
+        "overround": 0.0355,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
-      "sim_hash": "a93a1217550712b2",
-      "referee": "Matt Donohue",
-      "af_odds_try": 3,
-      "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "c2755a20e752f0f9",
+      "needs_resim": false,
+      "sim_hash": "f8d80957eeeaa50e"
+    },
+    {
+      "match_id": "2026-12-19_ELC_middlesbrough_portsmouth",
+      "odds_event_id": "db105e76eb13ff904ca46ec5c40a3edf",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Middlesbrough",
+      "away_team": "Portsmouth",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.43,
+        "draw": 4.82,
+        "away": 7.38,
+        "median_h2h": {
+          "home": 1.405,
+          "draw": 4.6,
+          "away": 6.98
+        },
+        "pinnacle_h2h": {
+          "home": 1.43,
+          "away": 7.38,
+          "draw": 4.82
+        },
+        "fair_probs": {
+          "home": 0.6709,
+          "draw": 0.1991,
+          "away": 0.13
+        },
+        "overround": 0.0423,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "255bc5d98893317d",
+      "needs_resim": false,
+      "sim_hash": "90a217980000fdcb"
+    },
+    {
+      "match_id": "2026-12-19_ELC_norwich_city_wolverhampton_wanderers",
+      "odds_event_id": "ebc41bd1b9bad71c2a6bae1d6acea5f7",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Norwich City",
+      "away_team": "Wolverhampton Wanderers",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.18,
+        "draw": 3.63,
+        "away": 2.24,
+        "median_h2h": {
+          "home": 3.075,
+          "draw": 3.445,
+          "away": 2.2
+        },
+        "pinnacle_h2h": {
+          "home": 3.18,
+          "away": 2.24,
+          "draw": 3.63
+        },
+        "fair_probs": {
+          "home": 0.3034,
+          "draw": 0.2658,
+          "away": 0.4308
+        },
+        "overround": 0.0364,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "fe16f5010128e7a7",
+      "needs_resim": false,
+      "sim_hash": "0eca0c10c961568e"
+    },
+    {
+      "match_id": "2026-12-19_ELC_southampton_blackburn_rovers",
+      "odds_event_id": "02ace7616ffddd2ba9e6334067f28600",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Southampton",
+      "away_team": "Blackburn Rovers",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.59,
+        "draw": 4.46,
+        "away": 5.31,
+        "median_h2h": {
+          "home": 1.59,
+          "draw": 4.225,
+          "away": 4.95
+        },
+        "pinnacle_h2h": {
+          "away": 5.31,
+          "home": 1.59,
+          "draw": 4.46
+        },
+        "fair_probs": {
+          "home": 0.6039,
+          "draw": 0.2153,
+          "away": 0.1808
+        },
+        "overround": 0.0415,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "493e505a71ee8cde",
+      "needs_resim": false,
+      "sim_hash": "d47b4f0007dd7257"
+    },
+    {
+      "match_id": "2026-12-19_ELC_wrexham_afc_queens_park_rangers",
+      "odds_event_id": "44106665948f3a384bbf2a244d2eef7a",
+      "sport_key": "soccer_efl_champ",
+      "competition": "ELC",
+      "competition_name": "Championship",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Wrexham AFC",
+      "away_team": "Queens Park Rangers",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.37,
+        "draw": 3.34,
+        "away": 3.18,
+        "median_h2h": {
+          "home": 2.3,
+          "draw": 3.2,
+          "away": 3.1
+        },
+        "pinnacle_h2h": {
+          "away": 3.18,
+          "home": 2.37,
+          "draw": 3.34
+        },
+        "fair_probs": {
+          "home": 0.4074,
+          "draw": 0.2891,
+          "away": 0.3036
+        },
+        "overround": 0.0358,
+        "bookmaker_count": 22,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "f08eb7d7e01cae17",
+      "needs_resim": false,
+      "sim_hash": "6b6a43b22a163c65"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_blackpool_burton_albion",
+      "odds_event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.0,
+        "draw": 3.81,
+        "away": 3.58,
+        "median_h2h": {
+          "home": 1.95,
+          "draw": 3.65,
+          "away": 3.5
+        },
+        "pinnacle_h2h": {
+          "home": 2.0,
+          "away": 3.58,
+          "draw": 3.81
+        },
+        "fair_probs": {
+          "home": 0.4799,
+          "draw": 0.2519,
+          "away": 0.2681
+        },
+        "overround": 0.0418,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "b2311ecb7e2dcca8",
+      "needs_resim": false,
+      "sim_hash": "2572b121ee2af8b5"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_bromley_fc_bradford_city",
+      "odds_event_id": "1bf9dbe4e180ab785b3cde64bf93ee53",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Bromley FC",
+      "away_team": "Bradford City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 4.83,
+        "draw": 3.91,
+        "away": 1.72,
+        "median_h2h": {
+          "home": 4.79,
+          "draw": 3.82,
+          "away": 1.67
+        },
+        "pinnacle_h2h": {
+          "away": 1.72,
+          "home": 4.83,
+          "draw": 3.91
+        },
+        "fair_probs": {
+          "home": 0.1983,
+          "draw": 0.2449,
+          "away": 0.5568
+        },
+        "overround": 0.0442,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "a17396ca6e5249d5",
+      "needs_resim": false,
+      "sim_hash": "9a712e62f3b5ec0d"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_leyton_orient_notts_county",
+      "odds_event_id": "c60cfd665bba02cf3a421ba5a1421cee",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Leyton Orient",
+      "away_team": "Notts County",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.43,
+        "draw": 3.45,
+        "away": 2.95,
+        "median_h2h": {
+          "home": 2.415,
+          "draw": 3.32,
+          "away": 2.775
+        },
+        "pinnacle_h2h": {
+          "home": 2.43,
+          "away": 2.95,
+          "draw": 3.45
+        },
+        "fair_probs": {
+          "home": 0.3956,
+          "draw": 0.2786,
+          "away": 0.3258
+        },
+        "overround": 0.0404,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "0f803304d04e5bc7",
+      "needs_resim": false,
+      "sim_hash": "80819e400549eef7"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_plymouth_argyle_mansfield_town",
+      "odds_event_id": "d0a5ab1f9ad5c127ad57e33f522d59bc",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Plymouth Argyle",
+      "away_team": "Mansfield Town",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.21,
+        "draw": 3.62,
+        "away": 3.2,
+        "median_h2h": {
+          "home": 2.135,
+          "draw": 3.5,
+          "away": 3.1
+        },
+        "pinnacle_h2h": {
+          "away": 3.2,
+          "home": 2.21,
+          "draw": 3.62
+        },
+        "fair_probs": {
+          "home": 0.4346,
+          "draw": 0.2653,
+          "away": 0.3001
+        },
+        "overround": 0.0412,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "9b4558e83d81df5d",
+      "needs_resim": false,
+      "sim_hash": "32d6890772c513c3"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_reading_leicester_city",
+      "odds_event_id": "3829d5014e843b5076d7bba0bd775e26",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Reading",
+      "away_team": "Leicester City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.53,
+        "draw": 3.8,
+        "away": 2.61,
+        "median_h2h": {
+          "home": 2.47,
+          "draw": 3.625,
+          "away": 2.535
+        },
+        "pinnacle_h2h": {
+          "away": 2.61,
+          "home": 2.53,
+          "draw": 3.8
+        },
+        "fair_probs": {
+          "home": 0.3795,
+          "draw": 0.2527,
+          "away": 0.3679
+        },
+        "overround": 0.0416,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "a0b0615d1ece386e",
+      "needs_resim": false,
+      "sim_hash": "d934135d281fa8b8"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_stockport_county_fc_milton_keynes_dons",
+      "odds_event_id": "34fb31bf6f40b651a737f36fbefb2c38",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Stockport County FC",
+      "away_team": "Milton Keynes Dons",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.7,
+        "draw": 4.04,
+        "away": 4.79,
+        "median_h2h": {
+          "home": 1.645,
+          "draw": 3.98,
+          "away": 4.7
+        },
+        "pinnacle_h2h": {
+          "away": 4.79,
+          "home": 1.7,
+          "draw": 4.04
+        },
+        "fair_probs": {
+          "home": 0.5632,
+          "draw": 0.237,
+          "away": 0.1999
+        },
+        "overround": 0.0445,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "45fee07e467ebbcd",
+      "needs_resim": false,
+      "sim_hash": "85d85350979866df"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_wigan_athletic_peterborough_united",
+      "odds_event_id": "a0b6fdb5295a71a74b429fb5a40c7b9d",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Wigan Athletic",
+      "away_team": "Peterborough United",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.19,
+        "draw": 3.63,
+        "away": 3.22,
+        "median_h2h": {
+          "home": 2.155,
+          "draw": 3.54,
+          "away": 3.075
+        },
+        "pinnacle_h2h": {
+          "away": 3.22,
+          "home": 2.19,
+          "draw": 3.63
+        },
+        "fair_probs": {
+          "home": 0.4379,
+          "draw": 0.2642,
+          "away": 0.2979
+        },
+        "overround": 0.0427,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2b17d7e072f97748",
+      "needs_resim": false,
+      "sim_hash": "a4109e6eee93b722"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_wimbledon_oxford_united",
+      "odds_event_id": "a032434a31244db32641b15f224568b4",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Wimbledon",
+      "away_team": "Oxford United",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.92,
+        "draw": 3.67,
+        "away": 1.93,
+        "median_h2h": {
+          "home": 3.815,
+          "draw": 3.575,
+          "away": 1.905
+        },
+        "pinnacle_h2h": {
+          "away": 1.93,
+          "home": 3.92,
+          "draw": 3.67
+        },
+        "fair_probs": {
+          "home": 0.2439,
+          "draw": 0.2606,
+          "away": 0.4955
+        },
+        "overround": 0.0457,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "31faaeb2741bf34f",
+      "needs_resim": false,
+      "sim_hash": "74a1bdad316da4da"
+    },
+    {
+      "match_id": "2026-12-19_ENG1_wycombe_wanderers_doncaster_rovers",
+      "odds_event_id": "9dd42e92d8bdd4f00d3e2edff87ca23b",
+      "sport_key": "soccer_england_league1",
+      "competition": "ENG1",
+      "competition_name": "League 1",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Wycombe Wanderers",
+      "away_team": "Doncaster Rovers",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.85,
+        "draw": 3.98,
+        "away": 3.95,
+        "median_h2h": {
+          "home": 1.835,
+          "draw": 3.85,
+          "away": 3.845
+        },
+        "pinnacle_h2h": {
+          "away": 3.95,
+          "home": 1.85,
+          "draw": 3.98
+        },
+        "fair_probs": {
+          "home": 0.5173,
+          "draw": 0.2404,
+          "away": 0.2423
+        },
+        "overround": 0.045,
+        "bookmaker_count": 16,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "b0d5a514bbf5dbc5",
+      "needs_resim": false,
+      "sim_hash": "2e300b9b22ac14cb"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_accrington_stanley_chesterfield_fc",
+      "odds_event_id": "ed0590fdbf26bab1770afd39ff6d7d12",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Accrington Stanley",
+      "away_team": "Chesterfield FC",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.96,
+        "draw": 3.56,
+        "away": 1.88,
+        "median_h2h": {
+          "home": 3.7,
+          "draw": 3.45,
+          "away": 1.91
+        },
+        "pinnacle_h2h": {
+          "home": 3.96,
+          "away": 1.88,
+          "draw": 3.56
+        },
+        "fair_probs": {
+          "home": 0.237,
+          "draw": 0.2637,
+          "away": 0.4993
+        },
+        "overround": 0.0653,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "063fa37b35bcdd11",
+      "needs_resim": false,
+      "sim_hash": "f6bd32def895475c"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_gillingham_cheltenham_town",
+      "odds_event_id": "9d85666ba78a341c8ed0ff83172c327b",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Gillingham",
+      "away_team": "Cheltenham Town",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.83,
+        "draw": 3.53,
+        "away": 4.31,
+        "median_h2h": {
+          "home": 1.85,
+          "draw": 3.42,
+          "away": 4.0
+        },
+        "pinnacle_h2h": {
+          "away": 4.31,
+          "home": 1.83,
+          "draw": 3.53
+        },
+        "fair_probs": {
+          "home": 0.5147,
+          "draw": 0.2668,
+          "away": 0.2185
+        },
+        "overround": 0.0618,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "a066b2100022b776",
+      "needs_resim": false,
+      "sim_hash": "519e0fa3def3e9d3"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_grimsby_town_barnet",
+      "odds_event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.09,
+        "draw": 3.99,
+        "away": 3.03,
+        "median_h2h": {
+          "home": 2.06,
+          "draw": 3.75,
+          "away": 3.0
+        },
+        "pinnacle_h2h": {
+          "away": 3.03,
+          "home": 2.09,
+          "draw": 3.99
+        },
+        "fair_probs": {
+          "home": 0.4518,
+          "draw": 0.2366,
+          "away": 0.3116
+        },
+        "overround": 0.0591,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "1ce9b99a4d7b2cf2",
+      "needs_resim": false,
+      "sim_hash": "5e77565bd95f7f16"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_newport_county_oldham_athletic",
+      "odds_event_id": "834c865f2541c138dfdfd6bb5f515b7d",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Newport County",
+      "away_team": "Oldham Athletic",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.23,
+        "draw": 3.17,
+        "away": 3.39,
+        "median_h2h": {
+          "home": 2.17,
+          "draw": 3.2,
+          "away": 3.25
+        },
+        "pinnacle_h2h": {
+          "home": 2.23,
+          "away": 3.39,
+          "draw": 3.17
+        },
+        "fair_probs": {
+          "home": 0.4235,
+          "draw": 0.2979,
+          "away": 0.2786
+        },
+        "overround": 0.0589,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "3267b3978e913ac4",
+      "needs_resim": false,
+      "sim_hash": "eda8d72a94536e30"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_port_vale_rotherham_united",
+      "odds_event_id": "5b1924a8cf7efc6a70ed1e9f4955920d",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Port Vale",
+      "away_team": "Rotherham United",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.63,
+        "draw": 3.9,
+        "away": 5.17,
+        "median_h2h": {
+          "home": 1.65,
+          "draw": 3.78,
+          "away": 4.8
+        },
+        "pinnacle_h2h": {
+          "home": 1.63,
+          "away": 5.17,
+          "draw": 3.9
+        },
+        "fair_probs": {
+          "home": 0.577,
+          "draw": 0.2411,
+          "away": 0.1819
+        },
+        "overround": 0.0633,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "645982518906d1aa",
+      "needs_resim": false,
+      "sim_hash": "52973f96617deb1b"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_rochdale_bristol_rovers",
+      "odds_event_id": "46d8c3249d5e25332d951381c7f6cc3c",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Rochdale",
+      "away_team": "Bristol Rovers",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.33,
+        "draw": 3.64,
+        "away": 2.06,
+        "median_h2h": {
+          "home": 3.33,
+          "draw": 3.45,
+          "away": 2.04
+        },
+        "pinnacle_h2h": {
+          "away": 2.06,
+          "home": 3.33,
+          "draw": 3.64
+        },
+        "fair_probs": {
+          "home": 0.2832,
+          "draw": 0.2591,
+          "away": 0.4578
+        },
+        "overround": 0.0605,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e140337b93fe32d2",
+      "needs_resim": false,
+      "sim_hash": "41045355296be876"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_swindon_town_tranmere_rovers",
+      "odds_event_id": "ac8eef8a626d467638186dc3d5adf33c",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Swindon Town",
+      "away_team": "Tranmere Rovers",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.71,
+        "draw": 3.74,
+        "away": 2.37,
+        "median_h2h": {
+          "home": 2.71,
+          "draw": 3.46,
+          "away": 2.33
+        },
+        "pinnacle_h2h": {
+          "home": 2.71,
+          "away": 2.37,
+          "draw": 3.74
+        },
+        "fair_probs": {
+          "home": 0.3487,
+          "draw": 0.2526,
+          "away": 0.3987
+        },
+        "overround": 0.0583,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "1c057426d3dc512d",
+      "needs_resim": false,
+      "sim_hash": "3bfcc095b6b4510b"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_walsall_shrewsbury_town",
+      "odds_event_id": "123eb3245cb35119f7e92cb22c1232be",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Walsall",
+      "away_team": "Shrewsbury Town",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.91,
+        "draw": 3.67,
+        "away": 3.76,
+        "median_h2h": {
+          "home": 1.91,
+          "draw": 3.6,
+          "away": 3.7
+        },
+        "pinnacle_h2h": {
+          "away": 3.76,
+          "home": 1.91,
+          "draw": 3.67
+        },
+        "fair_probs": {
+          "home": 0.493,
+          "draw": 0.2566,
+          "away": 0.2504
+        },
+        "overround": 0.062,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "14ab158f1e00d387",
+      "needs_resim": false,
+      "sim_hash": "fc13c7726f6e0468"
+    },
+    {
+      "match_id": "2026-12-19_ENG2_york_city_crawley_town",
+      "odds_event_id": "9fdbfdbfc4a79ce2b9adf5bcd893a9fb",
+      "sport_key": "soccer_england_league2",
+      "competition": "ENG2",
+      "competition_name": "League 2",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "York City",
+      "away_team": "Crawley Town",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.39,
+        "draw": 5.09,
+        "away": 6.64,
+        "median_h2h": {
+          "home": 1.39,
+          "draw": 4.8,
+          "away": 6.64
+        },
+        "pinnacle_h2h": {
+          "away": 6.64,
+          "home": 1.39,
+          "draw": 5.09
+        },
+        "fair_probs": {
+          "home": 0.6746,
+          "draw": 0.1842,
+          "away": 0.1412
+        },
+        "overround": 0.0665,
+        "bookmaker_count": 17,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "96e3487e11f8b590",
+      "needs_resim": false,
+      "sim_hash": "7bf2b5140aa3e271"
+    },
+    {
+      "match_id": "2026-12-19_EPL_bournemouth_coventry_city",
+      "odds_event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+      "sport_key": "soccer_epl",
+      "competition": "EPL",
+      "competition_name": "Premier League",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Bournemouth",
+      "away_team": "Coventry City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.4,
+        "draw": 5.02,
+        "away": 8.1,
+        "median_h2h": {
+          "home": 1.38,
+          "draw": 5.0,
+          "away": 7.8
+        },
+        "pinnacle_h2h": {
+          "home": 1.4,
+          "away": 8.1,
+          "draw": 5.02
+        },
+        "fair_probs": {
+          "home": 0.6888,
+          "draw": 0.1921,
+          "away": 0.1191
+        },
+        "overround": 0.0369,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "24b86b6b0af07f39",
+      "needs_resim": false,
+      "sim_hash": "a49d839e435425d1"
+    },
+    {
+      "match_id": "2026-12-19_EPL_leeds_united_fulham",
+      "odds_event_id": "66284619d2539becc21eabc92bcfdc67",
+      "sport_key": "soccer_epl",
+      "competition": "EPL",
+      "competition_name": "Premier League",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Leeds United",
+      "away_team": "Fulham",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.83,
+        "draw": 3.78,
+        "away": 4.49,
+        "median_h2h": {
+          "home": 1.8,
+          "draw": 3.65,
+          "away": 4.46
+        },
+        "pinnacle_h2h": {
+          "away": 4.49,
+          "home": 1.83,
+          "draw": 3.78
+        },
+        "fair_probs": {
+          "home": 0.5286,
+          "draw": 0.2559,
+          "away": 0.2155
+        },
+        "overround": 0.0337,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "569b1148be917475",
+      "needs_resim": false,
+      "sim_hash": "aceeb03dd99bbf4e"
+    },
+    {
+      "match_id": "2026-12-19_EPL_manchester_city_hull_city",
+      "odds_event_id": "071f9e0e91b0a046d4ea64ceb0634310",
+      "sport_key": "soccer_epl",
+      "competition": "EPL",
+      "competition_name": "Premier League",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "kickoff_trt": "2026-12-19 18:00",
+      "kickoff_time_trt": "18:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Manchester City",
+      "away_team": "Hull City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.24,
+        "draw": 7.23,
+        "away": 10.26,
+        "median_h2h": {
+          "home": 1.23,
+          "draw": 6.9,
+          "away": 10.45
+        },
+        "pinnacle_h2h": {
+          "away": 10.26,
+          "home": 1.24,
+          "draw": 7.23
+        },
+        "fair_probs": {
+          "home": 0.7738,
+          "draw": 0.1327,
+          "away": 0.0935
+        },
+        "overround": 0.0422,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "be620d6d9b198b34",
+      "needs_resim": false,
+      "sim_hash": "8a5334f6015b099b"
+    },
+    {
+      "match_id": "2026-12-19_LL_valencia_espanyol",
+      "odds_event_id": "3e1b08cd98612c721defb58a375b1920",
+      "sport_key": "soccer_spain_la_liga",
+      "competition": "LL",
+      "competition_name": "La Liga",
+      "kickoff_utc": "2026-12-19T15:15:00Z",
+      "kickoff_trt": "2026-12-19 18:15",
+      "kickoff_time_trt": "18:15",
+      "date_trt": "2026-12-19",
+      "home_team": "Valencia",
+      "away_team": "Espanyol",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.19,
+        "draw": 3.41,
+        "away": 3.55,
+        "median_h2h": {
+          "home": 2.15,
+          "draw": 3.3,
+          "away": 3.4
+        },
+        "pinnacle_h2h": {
+          "away": 3.55,
+          "home": 2.19,
+          "draw": 3.41
+        },
+        "fair_probs": {
+          "home": 0.4426,
+          "draw": 0.2843,
+          "away": 0.2731
+        },
+        "overround": 0.0316,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "1f3696b43aafdc2a",
+      "needs_resim": false,
+      "sim_hash": "9c30835dfe01d0ad"
+    },
+    {
+      "match_id": "2026-12-19_LL2_ad_ceuta_fc_sd_eibar",
+      "odds_event_id": "bc3e193ba924a678657051f4d6dbf258",
+      "sport_key": "soccer_spain_segunda_division",
+      "competition": "LL2",
+      "competition_name": "La Liga 2",
+      "kickoff_utc": "2026-12-19T15:15:00Z",
+      "kickoff_trt": "2026-12-19 18:15",
+      "kickoff_time_trt": "18:15",
+      "date_trt": "2026-12-19",
+      "home_team": "AD Ceuta FC",
+      "away_team": "SD Eibar",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.56,
+        "draw": 3.54,
+        "away": 2.06,
+        "median_h2h": {
+          "home": 3.35,
+          "draw": 3.35,
+          "away": 2.04
+        },
+        "pinnacle_h2h": {
+          "home": 3.56,
+          "away": 2.06,
+          "draw": 3.54
+        },
+        "fair_probs": {
+          "home": 0.2678,
+          "draw": 0.2693,
+          "away": 0.4628
+        },
+        "overround": 0.0488,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "9368c7467d1ca638",
+      "needs_resim": false,
+      "sim_hash": "ebea86fe6f2bcee3"
+    },
+    {
+      "match_id": "2026-12-19_BL3_sv_meppen_fc_ingolstadt_04",
+      "odds_event_id": "65e8c64f8035f4e3ef4e934d7df3d5ca",
+      "sport_key": "soccer_germany_liga3",
+      "competition": "BL3",
+      "competition_name": "3. Liga",
+      "kickoff_utc": "2026-12-19T15:30:00Z",
+      "kickoff_trt": "2026-12-19 18:30",
+      "kickoff_time_trt": "18:30",
+      "date_trt": "2026-12-19",
+      "home_team": "SV Meppen",
+      "away_team": "FC Ingolstadt 04",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.55,
+        "draw": 3.73,
+        "away": 2.57,
+        "median_h2h": {
+          "home": 2.49,
+          "draw": 3.535,
+          "away": 2.465
+        },
+        "pinnacle_h2h": {
+          "away": 2.57,
+          "home": 2.55,
+          "draw": 3.73
+        },
+        "fair_probs": {
+          "home": 0.3737,
+          "draw": 0.2555,
+          "away": 0.3708
+        },
+        "overround": 0.0494,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T17:07:58.759863Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "427a6a5f0ff37f41",
+      "needs_resim": false,
+      "sim_hash": "6122b00dbd4c5c2a"
+    },
+    {
+      "match_id": "2026-12-19_TSL_galatasaray_alanyaspor",
+      "odds_event_id": "e94f5c71026ade0f402b327edd012325",
+      "sport_key": "soccer_turkey_super_league",
+      "competition": "TSL",
+      "competition_name": "Turkey Super League",
+      "kickoff_utc": "2026-12-19T16:00:00Z",
+      "kickoff_trt": "2026-12-19 19:00",
+      "kickoff_time_trt": "19:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Galatasaray",
+      "away_team": "Alanyaspor",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.18,
+        "draw": 7.82,
+        "away": 12.54,
+        "median_h2h": {
+          "home": 1.17,
+          "draw": 7.0,
+          "away": 13.0
+        },
+        "pinnacle_h2h": {
+          "away": 12.54,
+          "home": 1.18,
+          "draw": 7.82
+        },
+        "fair_probs": {
+          "home": 0.8032,
+          "draw": 0.1212,
+          "away": 0.0756
+        },
+        "overround": 0.0551,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T16:07:36.961865Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2bed7d5601a23d39",
+      "needs_resim": false,
+      "sim_hash": "49b2359b3f4f0d69"
+    },
+    {
+      "match_id": "2026-12-19_SB_empoli_sampdoria",
+      "odds_event_id": "bee0de3c1751a82a55302f952660018d",
+      "sport_key": "soccer_italy_serie_b",
+      "competition": "SB",
+      "competition_name": "Serie B",
+      "kickoff_utc": "2026-12-19T16:15:00Z",
+      "kickoff_trt": "2026-12-19 19:15",
+      "kickoff_time_trt": "19:15",
+      "date_trt": "2026-12-19",
+      "home_team": "Empoli",
+      "away_team": "Sampdoria",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.59,
+        "draw": 3.18,
+        "away": 2.26,
+        "median_h2h": {
+          "home": 3.3,
+          "draw": 3.1,
+          "away": 2.2
+        },
+        "pinnacle_h2h": {
+          "home": 3.59,
+          "away": 2.26,
+          "draw": 3.18
+        },
+        "fair_probs": {
+          "home": 0.269,
+          "draw": 0.3037,
+          "away": 0.4273
+        },
+        "overround": 0.0355,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "5801ca7fcb569542",
+      "needs_resim": false,
+      "sim_hash": "1ec48a58b403baa9"
+    },
+    {
+      "match_id": "2026-12-19_CDF_chateaubriant_brest",
+      "odds_event_id": "6017e5d5feed92bce2181b86254d5d53",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "kickoff_trt": "2026-12-19 20:00",
+      "kickoff_time_trt": "20:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Châteaubriant",
+      "away_team": "Brest",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 8.68,
+        "draw": 5.76,
+        "away": 1.26,
+        "median_h2h": {
+          "home": 8.5,
+          "draw": 5.73,
+          "away": 1.255
+        },
+        "pinnacle_h2h": {
+          "away": 1.26,
+          "home": 8.68,
+          "draw": 5.76
+        },
+        "fair_probs": {
+          "home": 0.1064,
+          "draw": 0.1604,
+          "away": 0.7332
+        },
+        "overround": 0.0825,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "7315ea7b64dba030",
+      "needs_resim": false,
+      "sim_hash": "4cf2d9d5c2cf3000"
+    },
+    {
+      "match_id": "2026-12-19_CDF_cosne_ucs_auxerre",
+      "odds_event_id": "0fe3f3a0db484ba132d4aa84557f0064",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "kickoff_trt": "2026-12-19 20:00",
+      "kickoff_time_trt": "20:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Cosne UCS",
+      "away_team": "Auxerre",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 25.0,
+        "draw": 13.0,
+        "away": 1.04,
+        "median_h2h": {
+          "home": 25.0,
+          "draw": 13.0,
+          "away": 1.04
+        },
+        "pinnacle_h2h": null,
+        "fair_probs": {
+          "home": 0.0371,
+          "draw": 0.0713,
+          "away": 0.8916
+        },
+        "overround": 0.0785,
+        "bookmaker_count": 10,
+        "totals": null,
+        "source": "eu_median",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "ecd3caa6369685e0",
+      "needs_resim": false,
+      "sim_hash": "e87058f79cf3eb23"
+    },
+    {
+      "match_id": "2026-12-19_CDF_lannion_fc_le_mans_fc",
+      "odds_event_id": "724a9fdbbc06a202742f814919025c8f",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "kickoff_trt": "2026-12-19 20:00",
+      "kickoff_time_trt": "20:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Lannion FC",
+      "away_team": "Le Mans FC",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 21.0,
+        "draw": 14.0,
+        "away": 1.02,
+        "median_h2h": {
+          "home": 21.0,
+          "draw": 14.0,
+          "away": 1.02
+        },
+        "pinnacle_h2h": null,
+        "fair_probs": {
+          "home": 0.0433,
+          "draw": 0.065,
+          "away": 0.8917
+        },
+        "overround": 0.0994,
+        "bookmaker_count": 7,
+        "totals": null,
+        "source": "eu_median",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e2dc12dcd93b7441",
+      "needs_resim": false,
+      "sim_hash": "86c939a9cb0a7056"
+    },
+    {
+      "match_id": "2026-12-19_CDF_racing_club_de_france_le_havre",
+      "odds_event_id": "095c19f80bd35e205b1282593ac16f21",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "kickoff_trt": "2026-12-19 20:00",
+      "kickoff_time_trt": "20:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Racing Club de France",
+      "away_team": "Le Havre",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.76,
+        "draw": 4.08,
+        "away": 1.72,
+        "median_h2h": {
+          "home": 4.0,
+          "draw": 3.7,
+          "away": 1.735
+        },
+        "pinnacle_h2h": {
+          "away": 1.72,
+          "home": 3.76,
+          "draw": 4.08
+        },
+        "fair_probs": {
+          "home": 0.2435,
+          "draw": 0.2244,
+          "away": 0.5322
+        },
+        "overround": 0.0925,
+        "bookmaker_count": 14,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "e45bdca3a18e3899",
+      "needs_resim": false,
+      "sim_hash": "99f4d34800050e8a"
+    },
+    {
+      "match_id": "2026-12-19_SA_ac_milan_como",
+      "odds_event_id": "63ec986b44f57f7b3ac8236fcb1f5436",
+      "sport_key": "soccer_italy_serie_a",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "kickoff_trt": "2026-12-19 20:00",
+      "kickoff_time_trt": "20:00",
+      "date_trt": "2026-12-19",
+      "home_team": "AC Milan",
+      "away_team": "Como",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.58,
+        "draw": 3.57,
+        "away": 2.76,
+        "median_h2h": {
+          "home": 2.52,
+          "draw": 3.45,
+          "away": 2.67
+        },
+        "pinnacle_h2h": {
+          "home": 2.58,
+          "away": 2.76,
+          "draw": 3.57
+        },
+        "fair_probs": {
+          "home": 0.3763,
+          "draw": 0.2719,
+          "away": 0.3518
+        },
+        "overround": 0.03,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2491e19dbeb3f1ee",
+      "needs_resim": false,
+      "sim_hash": "8ef559ecc55e871b"
+    },
+    {
+      "match_id": "2026-12-19_BL1_rb_leipzig_borussia_dortmund",
+      "odds_event_id": "97932228df42d4a81f22f3863058756c",
+      "sport_key": "soccer_germany_bundesliga",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "kickoff_trt": "2026-12-19 20:30",
+      "kickoff_time_trt": "20:30",
+      "date_trt": "2026-12-19",
+      "home_team": "RB Leipzig",
+      "away_team": "Borussia Dortmund",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.92,
+        "draw": 4.43,
+        "away": 3.51,
+        "median_h2h": {
+          "home": 1.92,
+          "draw": 4.2,
+          "away": 3.27
+        },
+        "pinnacle_h2h": {
+          "away": 3.51,
+          "home": 1.92,
+          "draw": 4.43
+        },
+        "fair_probs": {
+          "home": 0.5049,
+          "draw": 0.2188,
+          "away": 0.2762
+        },
+        "overround": 0.0315,
+        "bookmaker_count": 23,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "c41c928276ca73af",
+      "needs_resim": false,
+      "sim_hash": "ac9add74d92d2c20"
+    },
+    {
+      "match_id": "2026-12-19_EPL_liverpool_tottenham_hotspur",
+      "odds_event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+      "sport_key": "soccer_epl",
+      "competition": "EPL",
+      "competition_name": "Premier League",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "kickoff_trt": "2026-12-19 20:30",
+      "kickoff_time_trt": "20:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Liverpool",
+      "away_team": "Tottenham Hotspur",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.88,
+        "draw": 3.99,
+        "away": 4.03,
+        "median_h2h": {
+          "home": 1.83,
+          "draw": 3.85,
+          "away": 4.03
+        },
+        "pinnacle_h2h": {
+          "home": 1.88,
+          "away": 4.03,
+          "draw": 3.99
+        },
+        "fair_probs": {
+          "home": 0.5161,
+          "draw": 0.2432,
+          "away": 0.2408
+        },
+        "overround": 0.0307,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "412f81f9e06b783c",
+      "needs_resim": false,
+      "sim_hash": "9e5e4f4b5f629a45"
+    },
+    {
+      "match_id": "2026-12-19_LL_ca_osasuna_villarreal",
+      "odds_event_id": "031ed5df797e224f00ff459e454c7013",
+      "sport_key": "soccer_spain_la_liga",
+      "competition": "LL",
+      "competition_name": "La Liga",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "kickoff_trt": "2026-12-19 20:30",
+      "kickoff_time_trt": "20:30",
+      "date_trt": "2026-12-19",
+      "home_team": "CA Osasuna",
+      "away_team": "Villarreal",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.23,
+        "draw": 3.67,
+        "away": 2.23,
+        "median_h2h": {
+          "home": 3.1,
+          "draw": 3.5,
+          "away": 2.2
+        },
+        "pinnacle_h2h": {
+          "home": 3.23,
+          "away": 2.23,
+          "draw": 3.67
+        },
+        "fair_probs": {
+          "home": 0.3004,
+          "draw": 0.2644,
+          "away": 0.4352
+        },
+        "overround": 0.0305,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "9f446bcfed738207",
+      "needs_resim": false,
+      "sim_hash": "7669087400fa8247"
+    },
+    {
+      "match_id": "2026-12-19_LL2_burgos_cf_girona_fc",
+      "odds_event_id": "68636ac76f2d2ac706276db6347b60ef",
+      "sport_key": "soccer_spain_segunda_division",
+      "competition": "LL2",
+      "competition_name": "La Liga 2",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "kickoff_trt": "2026-12-19 20:30",
+      "kickoff_time_trt": "20:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Burgos CF",
+      "away_team": "Girona FC",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.89,
+        "draw": 3.19,
+        "away": 2.59,
+        "median_h2h": {
+          "home": 2.8,
+          "draw": 3.15,
+          "away": 2.42
+        },
+        "pinnacle_h2h": {
+          "home": 2.89,
+          "away": 2.59,
+          "draw": 3.19
+        },
+        "fair_probs": {
+          "home": 0.3309,
+          "draw": 0.2998,
+          "away": 0.3693
+        },
+        "overround": 0.0456,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2dce7349a0d55730",
+      "needs_resim": false,
+      "sim_hash": "ae32f7a65f35c209"
+    },
+    {
+      "match_id": "2026-12-19_LL2_real_sociedad_b_cordoba",
+      "odds_event_id": "f3b6e395fb327ab70a2c83978303586a",
+      "sport_key": "soccer_spain_segunda_division",
+      "competition": "LL2",
+      "competition_name": "La Liga 2",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "kickoff_trt": "2026-12-19 20:30",
+      "kickoff_time_trt": "20:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Real Sociedad B",
+      "away_team": "Córdoba",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.94,
+        "draw": 3.87,
+        "away": 2.23,
+        "median_h2h": {
+          "home": 2.795,
+          "draw": 3.665,
+          "away": 2.2
+        },
+        "pinnacle_h2h": {
+          "away": 2.23,
+          "home": 2.94,
+          "draw": 3.87
+        },
+        "fair_probs": {
+          "home": 0.3249,
+          "draw": 0.2468,
+          "away": 0.4283
+        },
+        "overround": 0.047,
+        "bookmaker_count": 20,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "c2952fc27cdad471",
+      "needs_resim": false,
+      "sim_hash": "612b969adac33366"
+    },
+    {
+      "match_id": "2026-12-19_SB_ascoli_modena",
+      "odds_event_id": "b3b477c9804e50af5e98af16a603b3e0",
+      "sport_key": "soccer_italy_serie_b",
+      "competition": "SB",
+      "competition_name": "Serie B",
+      "kickoff_utc": "2026-12-19T18:30:00Z",
+      "kickoff_trt": "2026-12-19 21:30",
+      "kickoff_time_trt": "21:30",
+      "date_trt": "2026-12-19",
+      "home_team": "Ascoli",
+      "away_team": "Modena",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 3.24,
+        "draw": 3.34,
+        "away": 2.28,
+        "median_h2h": {
+          "home": 2.92,
+          "draw": 3.3,
+          "away": 2.25
+        },
+        "pinnacle_h2h": {
+          "home": 3.24,
+          "away": 2.28,
+          "draw": 3.34
+        },
+        "fair_probs": {
+          "home": 0.2949,
+          "draw": 0.2861,
+          "away": 0.4191
+        },
+        "overround": 0.0466,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:37:39.706855Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "44baf75495c0f29f",
+      "needs_resim": false,
+      "sim_hash": "5c866385a2e62fcf"
+    },
+    {
+      "match_id": "2026-12-19_BL2_vfl_bochum_1_fc_magdeburg",
+      "odds_event_id": "08766679f4ad8f95c34742dba38da9df",
+      "sport_key": "soccer_germany_bundesliga2",
+      "competition": "BL2",
+      "competition_name": "Bundesliga 2",
+      "kickoff_utc": "2026-12-19T19:30:00Z",
+      "kickoff_trt": "2026-12-19 22:30",
+      "kickoff_time_trt": "22:30",
+      "date_trt": "2026-12-19",
+      "home_team": "VfL Bochum",
+      "away_team": "1. FC Magdeburg",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 2.36,
+        "draw": 3.66,
+        "away": 2.86,
+        "median_h2h": {
+          "home": 2.35,
+          "draw": 3.52,
+          "away": 2.65
+        },
+        "pinnacle_h2h": {
+          "away": 2.86,
+          "home": 2.36,
+          "draw": 3.66
+        },
+        "fair_probs": {
+          "home": 0.4049,
+          "draw": 0.2611,
+          "away": 0.3341
+        },
+        "overround": 0.0466,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T16:37:31.584117Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "29988d60088431fa",
+      "needs_resim": false,
+      "sim_hash": "c97291a4ffa2821c"
+    },
+    {
+      "match_id": "2026-12-19_SA_as_roma_juventus",
+      "odds_event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer_italy_serie_a",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "kickoff_utc": "2026-12-19T19:45:00Z",
+      "kickoff_trt": "2026-12-19 22:45",
+      "kickoff_time_trt": "22:45",
+      "date_trt": "2026-12-19",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.96,
+        "draw": 3.64,
+        "away": 4.04,
+        "median_h2h": {
+          "home": 1.92,
+          "draw": 3.58,
+          "away": 3.85
+        },
+        "pinnacle_h2h": {
+          "home": 1.96,
+          "away": 4.04,
+          "draw": 3.64
+        },
+        "fair_probs": {
+          "home": 0.4942,
+          "draw": 0.2661,
+          "away": 0.2397
+        },
+        "overround": 0.0325,
+        "bookmaker_count": 25,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T18:52:38.366775Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "6be49100b5fc79de",
+      "needs_resim": false,
+      "sim_hash": "53d310731c960c42"
+    },
+    {
+      "match_id": "2026-12-19_CDF_la_saint_pierre_milizac_paris_saint_germain",
+      "odds_event_id": "a90601b768f09fe6c95f4fbf5ff895cb",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T20:00:00Z",
+      "kickoff_trt": "2026-12-19 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-19",
+      "home_team": "La Saint-Pierre Milizac",
+      "away_team": "Paris Saint Germain",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 45.5,
+        "draw": 26.0,
+        "away": 1.02,
+        "median_h2h": {
+          "home": 45.5,
+          "draw": 26.0,
+          "away": 1.02
+        },
+        "pinnacle_h2h": null,
+        "fair_probs": {
+          "home": 0.0211,
+          "draw": 0.037,
+          "away": 0.9419
+        },
+        "overround": 0.0408,
+        "bookmaker_count": 8,
+        "totals": null,
+        "source": "eu_median",
+        "updated_at": "2026-12-18T19:07:34.350208Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "93203e85644ba521",
+      "needs_resim": false,
+      "sim_hash": "8c311ac828ea3b6f"
+    },
+    {
+      "match_id": "2026-12-19_LL_barcelona_real_sociedad",
+      "odds_event_id": "c12d606772a0fb6a8391f1fb99b89f91",
+      "sport_key": "soccer_spain_la_liga",
+      "competition": "LL",
+      "competition_name": "La Liga",
+      "kickoff_utc": "2026-12-19T20:00:00Z",
+      "kickoff_trt": "2026-12-19 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Barcelona",
+      "away_team": "Real Sociedad",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.13,
+        "draw": 10.85,
+        "away": 17.64,
+        "median_h2h": {
+          "home": 1.11,
+          "draw": 10.85,
+          "away": 17.25
+        },
+        "pinnacle_h2h": {
+          "home": 1.13,
+          "away": 17.64,
+          "draw": 10.85
+        },
+        "fair_probs": {
+          "home": 0.856,
+          "draw": 0.0892,
+          "away": 0.0548
+        },
+        "overround": 0.0338,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "3c81e27740c28e41",
+      "needs_resim": false,
+      "sim_hash": "c8d61f4045421414"
+    },
+    {
+      "match_id": "2026-12-19_LL2_almeria_real_valladolid_cf",
+      "odds_event_id": "03d1f4b1fddf44d9feb5ef15bd00c6bb",
+      "sport_key": "soccer_spain_segunda_division",
+      "competition": "LL2",
+      "competition_name": "La Liga 2",
+      "kickoff_utc": "2026-12-19T20:00:00Z",
+      "kickoff_trt": "2026-12-19 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Almería",
+      "away_team": "Real Valladolid CF",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": 1.84,
+        "draw": 3.8,
+        "away": 4.12,
+        "median_h2h": {
+          "home": 1.8,
+          "draw": 3.65,
+          "away": 3.9
+        },
+        "pinnacle_h2h": {
+          "home": 1.84,
+          "away": 4.12,
+          "draw": 3.8
+        },
+        "fair_probs": {
+          "home": 0.5179,
+          "draw": 0.2508,
+          "away": 0.2313
+        },
+        "overround": 0.0494,
+        "bookmaker_count": 21,
+        "totals": null,
+        "source": "pinnacle",
+        "updated_at": "2026-12-18T05:43:27.176286Z"
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      },
+      "data_hash": "2bc571743c05cbd6",
+      "needs_resim": false,
+      "sim_hash": "0d3121a38c3634a5"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T20:52:35.972881Z"
+  "odds_updated_at_utc": "2026-12-18T21:07:38.074078Z"
 }
