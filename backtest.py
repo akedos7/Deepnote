@@ -197,9 +197,11 @@ def run_league(code, df, now, cups=None):
                 ih, idr, ia = 1 / oh, 1 / od_, 1 / oa
                 s = ih + idr + ia
                 rec["q"] = [ih / s, idr / s, ia / s]
+                rec["o"] = [oh, od_, oa]
             oo, ou = getattr(r, "oo", np.nan), getattr(r, "ou", np.nan)
             if isinstance(oo, float) and isinstance(ou, float) and oo > 1 and ou > 1:
                 rec["qo25"] = (1 / oo) / (1 / oo + 1 / ou)
+                rec["oou"] = [oo, ou]
             # hakem
             rname = r.Referee if isinstance(r.Referee, str) and r.Referee.strip() else None
             rm = ref.mod(rname) if (ref and rname) else {"name": None, "n": 0, "cards": 1.0, "fouls": 1.0}

@@ -207,6 +207,8 @@ def make_row(m, p, q):
                                                            "gk_changed", "coverage", "formation", "ok")}
                for s in ("home", "away")} if lu else None,
         "lus": m.get("lineup_status"),
+        "od": (m.get("af_odds") or {}).get("o") or None,
+        "odn": (m.get("af_odds") or {}).get("n_bm"),
         "e": {"pro": vec({x["id"]: x["p"] for x in q.get("iddaa") or []}) if q else None,
               "m1": vec(m1_iddaa(m.get("competition"), lam)) if p else None},
     }
@@ -385,6 +387,68 @@ BT = BASE_DIR / "history" / "backtest_report.txt"
 TEMPLATE_FILE = BASE_DIR / "dashboard_template.html"
 
 
+COUPON_DIR = BASE_DIR / "coupons"
+
+
+def coupon_ledger():
+    """coupons/*.json (panelden disa aktarilan kupon arsivleri) -> mod ve profil bazinda karne.
+    Ayni kupon birden fazla dosyada olabilir (her hafta tum arsiv aktarilir): kimlikle tekillestirilir."""
+    if im is None or not COUPON_DIR.exists():
+        return None
+    seen = {}
+    for f in sorted(COUPON_DIR.glob("*.json")):
+        try:
+            j = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for c in (j.get("coupons") if isinstance(j, dict) else j) or []:
+            if isinstance(c, dict) and c.get("id") and c.get("legs"):
+                seen[c["id"]] = c
+    if not seen:
+        return None
+    res = results_merged()
+    groups = {}
+    for c in seen.values():
+        st, ok_all = [], True
+        for lg in c["legs"]:
+            r = res.get(lg.get("mid"))
+            v = im.settle(lg.get("cid", ""), r) if r and r.get("hg") is not None else None
+            st.append(v)
+        first_ko = min((lg.get("ko") or "9") for lg in c["legs"])
+        late = bool(c.get("created")) and c["created"] > first_ko
+        key = f"{c.get('mode', '?')}|{c.get('prof', '?')}"
+        g = groups.setdefault(key, {"n": 0, "settled": 0, "won": 0, "pending": 0, "late": 0, "pay": 0.0,
+                                    "pred": 0.0, "pay_src": {}})
+        g["n"] += 1
+        if late:
+            g["late"] += 1
+            continue
+        if any(v is False for v in st):
+            g["settled"] += 1
+            g["pred"] += float(c.get("cp") or 0)
+        elif all(v is True for v in st):
+            io = c.get("iddaa") or []
+            if len(io) == len(c["legs"]) and all(isinstance(x, (int, float)) and x > 1 for x in io):
+                tot, src = math.prod(io), "iddaa"
+            elif c.get("tot_odd"):
+                tot, src = float(c["tot_odd"]), "ortalama"
+            else:
+                tot, src = float(c.get("tot_fair") or 0), "adil"
+            g["settled"] += 1
+            g["won"] += 1
+            g["pay"] += tot
+            g["pred"] += float(c.get("cp") or 0)
+            g["pay_src"][src] = g["pay_src"].get(src, 0) + 1
+        else:
+            g["pending"] += 1
+    for g in groups.values():
+        n = g["settled"]
+        g["hit"] = g["won"] / n if n else None
+        g["pred_hit"] = g["pred"] / n if n else None
+        g["roi"] = (g["pay"] / n - 1) if n else None
+    return {"n": len(seen), "groups": groups}
+
+
 def engine_summary(now):
     """Karne (motor bazinda): defterdeki mac oncesi tahminler + sonuclar.
     Her motor icin: mac sayisi, favori isabeti, 1X2 log-loss / Brier, 2.5 Ust ve KG isabeti,
@@ -495,7 +559,7 @@ def main():
             "report": (rep.read_text(encoding="utf-8") if rep.exists() else "Henüz karne yok.")
             + ("\n\n" + BT.read_text(encoding="utf-8") if BT.exists() else ""),
             "cal": (rj(BASE_DIR / "history" / "backtest_summary.json", {}).get("calibration") or {}),
-            "eng": engine_summary(now), "status": status_info()}
+            "eng": engine_summary(now), "status": status_info(), "ck": coupon_ledger()}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     template = TEMPLATE_FILE.read_text(encoding="utf-8") if TEMPLATE_FILE.exists() else TEMPLATE
     html = template.replace("__DATA__", blob)

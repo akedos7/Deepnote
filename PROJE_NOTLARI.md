@@ -203,3 +203,9 @@ run_cycle.py (15 dk)
   - history/af_results.json: maç sonu özeti. Öncelik: kupa/UEFA → ilk 11'i çekilmiş ligler → diğer ligler (kota artarsa).
   - grade_results: bekleyen maçları önce bundan puanlar (Odds API kredisi harcamaz), var olan sonuçlarda eksik ilk yarı/korner/kart alanlarını doldurur.
   - build_dashboard: results.json + af_results birleştirilir; panel sonucu grade_results'ın 12 saatlik döngüsünü beklemeden gösterir.
+
+## Kupon motoru (18.12.2026)
+- Vizyon dokümanı: Claude Docs "Deepnote Kupon Motoru — Vizyon". Aşama 1 (coupon_backtest.py): 16.6 bin maç, 5 sezon; MS/ÇŞ/2.5 ayaklarıyla hiçbir profil kâr etmedi (piyasa Banko %−7…−15, Sürpriz %−33…−42; PRO bu pazarlarda aşırı emin). Kupon veri toplama aracıdır.
+- Oranlar: API-Football ücretsiz planı (fetch_lineups.fetch_af_odds). Bir ligin günün ilk maçına ≤4 saat kala lig+tarih başına tek istek; şirketlerin ORTALAMA oranı matches_today[].af_odds.o (katalog kimlikleriyle: MS_, CS_, OU_, KG_, H1_, HTFT_, CO_, CH_, CA_, YO_). Oran yoksa saatte bir, en fazla 3 deneme. Kart oranı Süper Lig maçında yoktu; büyük liglerde kontrol edilecek.
+- Panel: Kupon sekmesi. Yüzde modu (yalnız olasılık, adil oran 1/p) ve Harman modu (olasılık + ortalama oran, değer). Profiller Banko/Standart/Sürpriz (KP tablosu, dashboard_template.html). Olasılık: MS/ÇŞ/Alt-Üst/KG piyasa (yoksa PRO ×0.85 + eşit dağılım ×0.15), korner PRO, kart PRO (kart güveni düşükse yok). Bir maçtan bir ayak; üç profil en fazla bir maç paylaşır.
+- Arşiv telefonda (localStorage deepnote_kupon_v1); ayaklar gün dosyalarındaki r vektörüyle ✓/✗; sanal kasa her kupon 1 birim. "Dışa aktar" → coupons/*.json → build_dashboard.coupon_ledger() bulutta puanlar (D.ck).

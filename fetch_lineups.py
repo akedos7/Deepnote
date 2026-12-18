@@ -453,6 +453,113 @@ def odds_check(af, matches, now, path):
     return f"Oran kontrolu: mac orani donmedi (hatalar: {out['errors'][:2]}) -> {path.name}"
 
 
+# ------------------------------------------------------------------ oranlar (API-Football, ucretsiz)
+ODDS_WINDOW_MIN = 240      # bir ligin o gunku ilk macina <= 4 saat kala o ligin oranlari bir istekle cekilir
+SIDE = {"Home": "1", "Draw": "X", "Away": "2"}
+
+
+def _ou(val, prefix, lines):
+    t = str(val).split()
+    if len(t) == 2 and t[0] in ("Over", "Under") and t[1] in lines:
+        return f"{prefix}_{t[1]}_{'O' if t[0] == 'Over' else 'U'}"
+    return None
+
+
+def bet_ids(name, val):
+    """API-Football pazar/secenek adi -> panel katalog kimligi (yoksa None)."""
+    n = (name or "").strip().lower()
+    v = str(val or "").strip()
+    if n == "match winner":
+        return f"MS_{SIDE[v]}" if v in SIDE else None
+    if n == "double chance":
+        return {"Home/Draw": "CS_1X", "Home/Away": "CS_12", "Draw/Away": "CS_X2"}.get(v)
+    if n == "goals over/under":
+        return _ou(v, "OU", {"0.5", "1.5", "2.5", "3.5", "4.5", "5.5"})
+    if n == "both teams score":
+        return {"Yes": "KG_Y", "No": "KG_N"}.get(v)
+    if n == "first half winner":
+        return f"H1_{SIDE[v]}" if v in SIDE else None
+    if n == "ht/ft double":
+        a = v.split("/")
+        return f"HTFT_{SIDE[a[0]]}_{SIDE[a[1]]}" if len(a) == 2 and a[0] in SIDE and a[1] in SIDE else None
+    if n == "corners over under":
+        return _ou(v, "CO", {"7.5", "8.5", "9.5", "10.5", "11.5", "12.5"})
+    if n == "home corners over/under":
+        return _ou(v, "CH", {"2.5", "3.5", "4.5", "5.5", "6.5"})
+    if n == "away corners over/under":
+        return _ou(v, "CA", {"2.5", "3.5", "4.5", "5.5", "6.5"})
+    if n in ("cards over/under", "yellow cards over/under"):
+        return _ou(v, "YO", {"2.5", "3.5", "4.5", "5.5", "6.5"})
+    return None
+
+
+def average_odds(bookmakers):
+    """Sirketlerin ortalama orani (veri toplama icin: tek sirketin uc fiyati karari oynatmasin)."""
+    acc = {}
+    for bm in bookmakers or []:
+        seen = set()
+        for b in bm.get("bets") or []:
+            for v in b.get("values") or []:
+                k = bet_ids(b.get("name"), v.get("value"))
+                try:
+                    o = float(v.get("odd"))
+                except (TypeError, ValueError):
+                    continue
+                if k and o > 1.0 and k not in seen:
+                    seen.add(k)
+                    acc.setdefault(k, []).append(o)
+    return {k: round(sum(v) / len(v), 3) for k, v in acc.items()}, {k: len(v) for k, v in acc.items()}
+
+
+def fetch_af_odds(af, matches, now, reserve):
+    """Lig + tarih basina tek istek (sayfa basina 10 mac). Donmeyen mac icin mac basina tek istek."""
+    groups = {}
+    for m in matches:
+        if not m.get("af") or m.get("af_odds") or int(m.get("af_odds_try", 0)) >= 3:
+            continue
+        last = parse_utc(m.get("af_odds_last"))
+        if last and (now - last).total_seconds() < 60 * 60:       # oran yoksa en erken bir saat sonra tekrar dene
+            continue
+        ko = parse_utc(m["kickoff_utc"])
+        to_ko = (ko - now).total_seconds() / 60
+        if to_ko <= LINEUP_CLOSE_MIN:
+            continue
+        key = (m["af"]["league_id"], m["af"].get("season"), ko.astimezone(TRT).date().isoformat())
+        groups.setdefault(key, []).append((to_ko, m))
+    done = 0
+    for (lid, season, day), items in sorted(groups.items(), key=lambda kv: min(x[0] for x in kv[1])):
+        if min(x[0] for x in items) > ODDS_WINDOW_MIN or af.left() <= reserve:
+            continue
+        by_fid = {}
+        page, pages = 1, 1
+        while page <= min(pages, 3) and af.left() > reserve:
+            body = af.get("odds", league=lid, season=season, date=day, timezone="Europe/Istanbul", page=page)
+            if body is None:
+                break
+            for x in body.get("response") or []:
+                by_fid[(x.get("fixture") or {}).get("id")] = x.get("bookmakers") or []
+            pages = int((body.get("paging") or {}).get("total") or 1)
+            page += 1
+        singles = 0
+        for _, m in items:
+            bms = by_fid.get(m["af"]["fixture_id"])
+            # lig cevabi dolu ama bu mac yoksa tek istekle dene (en fazla 3); lig cevabi bossa oranlar henuz acilmamis
+            if bms is None and by_fid and singles < 3 and af.left() > reserve:
+                singles += 1
+                b2 = af.get("odds", fixture=m["af"]["fixture_id"])
+                r2 = (b2 or {}).get("response") or []
+                bms = r2[0].get("bookmakers") if r2 else None
+            if bms:
+                avg, cnt = average_odds(bms)
+                m["af_odds"] = {"at": now.isoformat(), "n_bm": len(bms), "o": avg,
+                                "n": {k: c for k, c in cnt.items() if k.startswith(("MS_", "OU_2.5", "CO_9.5"))}}
+                done += 1
+            else:
+                m["af_odds_try"] = int(m.get("af_odds_try", 0)) + 1
+                m["af_odds_last"] = now.isoformat()
+    return done
+
+
 def update_links(links, matches, now):
     for m in matches:
         if m.get("af") and m["match_id"] not in links:
@@ -519,6 +626,13 @@ def main():
     chk = HIST / "af_odds_check.json"
     if not chk.exists() and af.left() > 25:
         log.append(odds_check(af, matches, now, chk))
+
+    # 1c) oranlar: o ligin ilk macina 4 saat kala, lig basina bir istek (ilk 11'lere yer birakarak)
+    p1_need = sum(1 for m in matches if m.get("af") and prio(m.get("sport_key", "")) == 1
+                  and m.get("lineup_status") not in ("done", "unavailable") and parse_utc(m["kickoff_utc"]) > now)
+    n_odds = fetch_af_odds(af, matches, now, reserve=p1_need + 8)
+    if n_odds:
+        log.append(f"Oranlar (API-Football, sirket ortalamasi): {n_odds} mac")
 
     # 2) ilk 11
     window = []
