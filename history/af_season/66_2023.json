@@ -1,0 +1,1978 @@
+{
+  "league": 66,
+  "season": 2023,
+  "code": "CDF",
+  "fetched_utc": "2026-12-18T09:23:00.884759+00:00",
+  "fixtures": [
+    {
+      "id": 1141197,
+      "date": "2023-11-17T21:00:00+03:00",
+      "ref": "G. Henry",
+      "st": "FT",
+      "h": "Les Herbiers",
+      "a": "Avranches",
+      "hid": 1308,
+      "aid": 1303
+    },
+    {
+      "id": 1141196,
+      "date": "2023-11-17T21:00:00+03:00",
+      "ref": "B. Lepaysant",
+      "st": "FT",
+      "h": "Stade Briochin",
+      "a": "Concarneau",
+      "hid": 3229,
+      "aid": 1300
+    },
+    {
+      "id": 1141225,
+      "date": "2023-11-17T21:30:00+03:00",
+      "ref": "M. Leleu",
+      "st": "FT",
+      "h": "Sochaux",
+      "a": "Jura Sud Foot",
+      "hid": 115,
+      "aid": 9255
+    },
+    {
+      "id": 1141247,
+      "date": "2023-11-17T21:30:00+03:00",
+      "ref": "R. Delpech",
+      "st": "FT",
+      "h": "Villefranche",
+      "a": "Grenoble",
+      "hid": 1302,
+      "aid": 101
+    },
+    {
+      "id": 1141236,
+      "date": "2023-11-17T22:00:00+03:00",
+      "ref": "K. Abed",
+      "st": "FT",
+      "h": "Canet Roussillon",
+      "a": "Bordeaux",
+      "hid": 3030,
+      "aid": 78
+    },
+    {
+      "id": 1141205,
+      "date": "2023-11-18T15:45:00+03:00",
+      "ref": "O. Thual",
+      "st": "FT",
+      "h": "Chateauroux",
+      "a": "RED Star FC 93",
+      "hid": 107,
+      "aid": 104
+    },
+    {
+      "id": 1141249,
+      "date": "2023-11-18T15:45:00+03:00",
+      "ref": "A. Petit",
+      "st": "FT",
+      "h": "Bourg-en-bresse 01",
+      "a": "Saint Etienne",
+      "hid": 430,
+      "aid": 1063
+    },
+    {
+      "id": 1141216,
+      "date": "2023-11-18T15:45:00+03:00",
+      "ref": "A. Valnet",
+      "st": "FT",
+      "h": "Epinal",
+      "a": "Estac Troyes",
+      "hid": 1309,
+      "aid": 110
+    },
+    {
+      "id": 1141243,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Lyon Duchere",
+      "a": "Bastia",
+      "hid": 1295,
+      "aid": 1305
+    },
+    {
+      "id": 1141221,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "G. Kubler",
+      "st": "FT",
+      "h": "Chaumont",
+      "a": "Dunkerque",
+      "hid": 3165,
+      "aid": 1304
+    },
+    {
+      "id": 1141218,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "J. Reynet",
+      "st": "FT",
+      "h": "Entente Itancourt-Neu.",
+      "a": "Croix Football IC",
+      "hid": 3171,
+      "aid": 3043
+    },
+    {
+      "id": 1141245,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "J. Rouquette",
+      "st": "FT",
+      "h": "Hauts Lyonnais",
+      "a": "Neuville",
+      "hid": 3187,
+      "aid": 13741
+    },
+    {
+      "id": 1141208,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "W. Toulliou",
+      "st": "FT",
+      "h": "Houilles",
+      "a": "Angers",
+      "hid": 3188,
+      "aid": 77
+    },
+    {
+      "id": 1141226,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "A. Perreau Niel",
+      "st": "FT",
+      "h": "Hombourg-Haut",
+      "a": "Amiens",
+      "hid": 9282,
+      "aid": 87
+    },
+    {
+      "id": 1141214,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "F. Gazon",
+      "st": "FT",
+      "h": "Saint-Meziery",
+      "a": "Pirae",
+      "hid": 16413,
+      "aid": 8143
+    },
+    {
+      "id": 1141217,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "M. Plat",
+      "st": "FT",
+      "h": "Bondues",
+      "a": "Feignies-Aulnoye",
+      "hid": 20599,
+      "aid": 3176
+    },
+    {
+      "id": 1141273,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "G. Martin",
+      "st": "PEN",
+      "h": "Chaponnay-Marennes",
+      "a": "Hyères",
+      "hid": 22730,
+      "aid": 3061
+    },
+    {
+      "id": 1141254,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "A. Djedid",
+      "st": "FT",
+      "h": "Provin",
+      "a": "Laval",
+      "hid": 22743,
+      "aid": 433
+    },
+    {
+      "id": 1141259,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "B. Roffet",
+      "st": "FT",
+      "h": "Villejuif",
+      "a": "Paris FC",
+      "hid": 22752,
+      "aid": 114
+    },
+    {
+      "id": 1141270,
+      "date": "2023-11-18T16:00:00+03:00",
+      "ref": "S. Chamel",
+      "st": "FT",
+      "h": "Lavernose Lherm",
+      "a": "Orleans",
+      "hid": 22806,
+      "aid": 103
+    },
+    {
+      "id": 1141193,
+      "date": "2023-11-18T16:30:00+03:00",
+      "ref": "N. Rainville",
+      "st": "FT",
+      "h": "Hienghène Sport",
+      "a": "Thionville Lusitanos",
+      "hid": 8002,
+      "aid": 22039
+    },
+    {
+      "id": 1141261,
+      "date": "2023-11-18T16:30:00+03:00",
+      "ref": "S. Llewellyn",
+      "st": "FT",
+      "h": "Doullens",
+      "a": "Dijon",
+      "hid": 22733,
+      "aid": 89
+    },
+    {
+      "id": 1141229,
+      "date": "2023-11-18T17:00:00+03:00",
+      "ref": "R. Landry",
+      "st": "FT",
+      "h": "Haguenau",
+      "a": "Valenciennes",
+      "hid": 3058,
+      "aid": 105
+    },
+    {
+      "id": 1141272,
+      "date": "2023-11-18T17:00:00+03:00",
+      "ref": "S. Zolota",
+      "st": "FT",
+      "h": "Olympique d'Alès",
+      "a": "Rosador",
+      "hid": 3093,
+      "aid": 22747
+    },
+    {
+      "id": 1141233,
+      "date": "2023-11-18T17:00:00+03:00",
+      "ref": "T. Leprodhomme",
+      "st": "FT",
+      "h": "Liffré",
+      "a": "Rodez",
+      "hid": 3197,
+      "aid": 1301
+    },
+    {
+      "id": 1141268,
+      "date": "2023-11-18T17:00:00+03:00",
+      "ref": "M. Jamet",
+      "st": "FT",
+      "h": "Coulaines",
+      "a": "Cholet",
+      "hid": 22732,
+      "aid": 1292
+    },
+    {
+      "id": 1141244,
+      "date": "2023-11-18T18:00:00+03:00",
+      "ref": "R. Chapapria",
+      "st": "FT",
+      "h": "Thonon Évian",
+      "a": "Aubagne",
+      "hid": 9313,
+      "aid": 9930
+    },
+    {
+      "id": 1141256,
+      "date": "2023-11-18T18:00:00+03:00",
+      "ref": "P. Revel",
+      "st": "FT",
+      "h": "Plessis Robinson 92",
+      "a": "Brissac",
+      "hid": 13708,
+      "aid": 22729
+    },
+    {
+      "id": 1141241,
+      "date": "2023-11-18T19:00:00+03:00",
+      "ref": "N. Houguet",
+      "st": "PEN",
+      "h": "Limonest",
+      "a": "Domerat",
+      "hid": 3071,
+      "aid": 13768
+    },
+    {
+      "id": 1141227,
+      "date": "2023-11-18T19:00:00+03:00",
+      "ref": "C. Tani",
+      "st": "FT",
+      "h": "Sarre Union",
+      "a": "APM Metz",
+      "hid": 3297,
+      "aid": 3245
+    },
+    {
+      "id": 1141219,
+      "date": "2023-11-18T19:00:00+03:00",
+      "ref": "E. Barenton",
+      "st": "FT",
+      "h": "Loon-Plage",
+      "a": "Caen",
+      "hid": 13654,
+      "aid": 88
+    },
+    {
+      "id": 1141242,
+      "date": "2023-11-18T19:00:00+03:00",
+      "ref": "A. Souifi",
+      "st": "FT",
+      "h": "Velay",
+      "a": "Martigues",
+      "hid": 15121,
+      "aid": 3200
+    },
+    {
+      "id": 1141212,
+      "date": "2023-11-18T19:00:00+03:00",
+      "ref": "V. Beyer",
+      "st": "FT",
+      "h": "Union Cosnoise",
+      "a": "Chantilly",
+      "hid": 16417,
+      "aid": 3162
+    },
+    {
+      "id": 1141251,
+      "date": "2023-11-18T19:00:00+03:00",
+      "ref": "A. Baert",
+      "st": "FT",
+      "h": "Fos",
+      "a": "Annecy",
+      "hid": 22030,
+      "aid": 3012
+    },
+    {
+      "id": 1141203,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "R. Zamo",
+      "st": "FT",
+      "h": "AG Caennaise",
+      "a": "Drapeau Fougères",
+      "hid": 3007,
+      "aid": 9959
+    },
+    {
+      "id": 1141238,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "E. Rochebilière",
+      "st": "FT",
+      "h": "Poitiers",
+      "a": "Castanet",
+      "hid": 3097,
+      "aid": 15115
+    },
+    {
+      "id": 1141253,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "Y. Gagnant",
+      "st": "FT",
+      "h": "Pontivy GSI",
+      "a": "Plougastel",
+      "hid": 3098,
+      "aid": 22742
+    },
+    {
+      "id": 1141202,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "M. Lesage",
+      "st": "FT",
+      "h": "Saint-Malo",
+      "a": "Guingamp",
+      "hid": 3108,
+      "aid": 90
+    },
+    {
+      "id": 1141231,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "M. Apruzzese",
+      "st": "FT",
+      "h": "Blagnac",
+      "a": "Bayonne",
+      "hid": 3251,
+      "aid": 10166
+    },
+    {
+      "id": 1141211,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "T. Vincent",
+      "st": "FT",
+      "h": "Mâcon",
+      "a": "Louhans-Cuiseaux",
+      "hid": 3277,
+      "aid": 3073
+    },
+    {
+      "id": 1141198,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "J. Gueguen",
+      "st": "FT",
+      "h": "Dinan Léhon",
+      "a": "TA Rennes",
+      "hid": 9275,
+      "aid": 3310
+    },
+    {
+      "id": 1141194,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "T. Rocaboy",
+      "st": "FT",
+      "h": "Stade Plabennec",
+      "a": "Challans",
+      "hid": 9311,
+      "aid": 3032
+    },
+    {
+      "id": 1141250,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "J. Schmitt",
+      "st": "FT",
+      "h": "Cannes",
+      "a": "Bourgoin-Jallieu",
+      "hid": 9932,
+      "aid": 9268
+    },
+    {
+      "id": 1141248,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "T. Kani",
+      "st": "FT",
+      "h": "Chambéry",
+      "a": "Volvic",
+      "hid": 9969,
+      "aid": 3139
+    },
+    {
+      "id": 1141228,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "R. Perpinan",
+      "st": "FT",
+      "h": "Colmar",
+      "a": "Pontarlier",
+      "hid": 13583,
+      "aid": 3214
+    },
+    {
+      "id": 1141240,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "V. Ougier",
+      "st": "FT",
+      "h": "Roche Saint-Genest",
+      "a": "Saint-Priest",
+      "hid": 13709,
+      "aid": 3296
+    },
+    {
+      "id": 1141213,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "T. Bouille",
+      "st": "PEN",
+      "h": "Le Pays du Valois",
+      "a": "Auxerre",
+      "hid": 20601,
+      "aid": 108
+    },
+    {
+      "id": 1141263,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "L. L'Henoret",
+      "st": "FT",
+      "h": "RC Calais",
+      "a": "Longueau",
+      "hid": 22744,
+      "aid": 3072
+    },
+    {
+      "id": 1141265,
+      "date": "2023-11-18T20:00:00+03:00",
+      "ref": "S. Préaux",
+      "st": "FT",
+      "h": "St-Aubin Guérande",
+      "a": "Revel",
+      "hid": 22751,
+      "aid": 22745
+    },
+    {
+      "id": 1141230,
+      "date": "2023-11-18T20:30:00+03:00",
+      "ref": "D. De Quarti",
+      "st": "FT",
+      "h": "Mulhouse",
+      "a": "Jura Dolois",
+      "hid": 3205,
+      "aid": 9937
+    },
+    {
+      "id": 1141237,
+      "date": "2023-11-18T20:30:00+03:00",
+      "ref": "P. Retail",
+      "st": "FT",
+      "h": "Vierzon FC",
+      "a": "Angoulême",
+      "hid": 19617,
+      "aid": 3011
+    },
+    {
+      "id": 1141267,
+      "date": "2023-11-18T20:30:00+03:00",
+      "ref": "L. Beulet",
+      "st": "FT",
+      "h": "France Aizenay",
+      "a": "Libourne",
+      "hid": 22735,
+      "aid": 13609
+    },
+    {
+      "id": 1141260,
+      "date": "2023-11-18T20:30:00+03:00",
+      "ref": "A. Ustaritz",
+      "st": "FT",
+      "h": "Montdidier",
+      "a": "Quevilly",
+      "hid": 22740,
+      "aid": 431
+    },
+    {
+      "id": 1141232,
+      "date": "2023-11-18T21:00:00+03:00",
+      "ref": "P. Legat",
+      "st": "FT",
+      "h": "Chauray",
+      "a": "PAU",
+      "hid": 3037,
+      "aid": 1297
+    },
+    {
+      "id": 1141215,
+      "date": "2023-11-18T21:00:00+03:00",
+      "ref": "G. Deneuve",
+      "st": "FT",
+      "h": "Saint-Omer",
+      "a": "Saint-Denis",
+      "hid": 3109,
+      "aid": 18149
+    },
+    {
+      "id": 1141885,
+      "date": "2023-11-18T21:00:00+03:00",
+      "ref": "V. Giorgetti",
+      "st": "FT",
+      "h": "Bassin d'Arcachon Sud",
+      "a": "Saumur",
+      "hid": 3249,
+      "aid": 3225
+    },
+    {
+      "id": 1141235,
+      "date": "2023-11-18T22:00:00+03:00",
+      "ref": "T. Bonnot",
+      "st": "FT",
+      "h": "Montlouis",
+      "a": "Bergerac",
+      "hid": 9293,
+      "aid": 3022
+    },
+    {
+      "id": 1141239,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "V. Petigny",
+      "st": "FT",
+      "h": "Auch",
+      "a": "Romorantin",
+      "hid": 3014,
+      "aid": 3220
+    },
+    {
+      "id": 1141257,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "G. Danglade",
+      "st": "FT",
+      "h": "Villers Houlgate CF",
+      "a": "FC Equeurdreville",
+      "hid": 3135,
+      "aid": 22734
+    },
+    {
+      "id": 1141276,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "L. Lungeri",
+      "st": "FT",
+      "h": "Fabrègues",
+      "a": "Squadra Valincu ARR",
+      "hid": 3175,
+      "aid": 22750
+    },
+    {
+      "id": 1141246,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "W. Bertolotti",
+      "st": "FT",
+      "h": "Feurs",
+      "a": "Espaly-Saint-Marcel",
+      "hid": 3177,
+      "aid": 13601
+    },
+    {
+      "id": 1141224,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "B. Bayour",
+      "st": "PEN",
+      "h": "Forbach",
+      "a": "Geispolsheim",
+      "hid": 3180,
+      "aid": 3183
+    },
+    {
+      "id": 1141206,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "H. Dutech",
+      "st": "FT",
+      "h": "Nœux-les-Mines",
+      "a": "Avoine OCC",
+      "hid": 3207,
+      "aid": 3151
+    },
+    {
+      "id": 1141199,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "Y. Flament",
+      "st": "FT",
+      "h": "Dives-Cabourg",
+      "a": "Dieppe",
+      "hid": 3261,
+      "aid": 9274
+    },
+    {
+      "id": 1141222,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "A. Mercier",
+      "st": "FT",
+      "h": "Jarville",
+      "a": "Sarreguemines",
+      "hid": 3268,
+      "aid": 3113
+    },
+    {
+      "id": 1141195,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "R. Rétif",
+      "st": "FT",
+      "h": "Paimpol",
+      "a": "Flers",
+      "hid": 9301,
+      "aid": 22036
+    },
+    {
+      "id": 1141220,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "E. Rosier",
+      "st": "FT",
+      "h": "Reims Sainte-Anne",
+      "a": "Boulogne",
+      "hid": 9303,
+      "aid": 1299
+    },
+    {
+      "id": 1141207,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "A. Chancioux",
+      "st": "FT",
+      "h": "Torcy",
+      "a": "Fleury 91",
+      "hid": 9967,
+      "aid": 3179
+    },
+    {
+      "id": 1141210,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "G. Paradis",
+      "st": "FT",
+      "h": "Noisy-le-Sec",
+      "a": "Furiani-Agliani",
+      "hid": 13615,
+      "aid": 3181
+    },
+    {
+      "id": 1141209,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "V. Cardon",
+      "st": "FT",
+      "h": "US Laon",
+      "a": "Racing Colombes 92",
+      "hid": 13674,
+      "aid": 3218
+    },
+    {
+      "id": 1141223,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "Y. Gazagnes",
+      "st": "FT",
+      "h": "Villerupt Thil",
+      "a": "Biesheim",
+      "hid": 13675,
+      "aid": 3025
+    },
+    {
+      "id": 1141266,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "E. Daupeux",
+      "st": "FT",
+      "h": "Villenave",
+      "a": "Isle",
+      "hid": 13716,
+      "aid": 22737
+    },
+    {
+      "id": 1141659,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "M. Michout",
+      "st": "FT",
+      "h": "Camon",
+      "a": "Chambly Thelle FC",
+      "hid": 13721,
+      "aid": 1291
+    },
+    {
+      "id": 1141204,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "A. Grizon",
+      "st": "FT",
+      "h": "St-Philbert Gd Lieu",
+      "a": "Le Poiré sur Vie",
+      "hid": 15110,
+      "aid": 3068
+    },
+    {
+      "id": 1141252,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "E. Douart",
+      "st": "FT",
+      "h": "Châteaugiron",
+      "a": "Vitré",
+      "hid": 22731,
+      "aid": 3138
+    },
+    {
+      "id": 1141255,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "B. Lalbie",
+      "st": "FT",
+      "h": "JS Douvres",
+      "a": "Choisy au Bac",
+      "hid": 22738,
+      "aid": 3166
+    },
+    {
+      "id": 1141258,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "J. Esponde",
+      "st": "FT",
+      "h": "Le Quesnoy",
+      "a": "Métropole Troyenne",
+      "hid": 22739,
+      "aid": 9943
+    },
+    {
+      "id": 1141271,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "C. Mouysset",
+      "st": "FT",
+      "h": "Morlaas Est-Bearn",
+      "a": "Panazol",
+      "hid": 22741,
+      "aid": 13618
+    },
+    {
+      "id": 1141275,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "A. Taleb",
+      "st": "FT",
+      "h": "Roannais Foot",
+      "a": "Nimes",
+      "hid": 22746,
+      "aid": 92
+    },
+    {
+      "id": 1141264,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "A. Guillon",
+      "st": "FT",
+      "h": "Schweighouse s/Moder",
+      "a": "Thaon",
+      "hid": 22748,
+      "aid": 3123
+    },
+    {
+      "id": 1141274,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "G. Janin",
+      "st": "FT",
+      "h": "Seyssins",
+      "a": "Le Puy Foot",
+      "hid": 22749,
+      "aid": 3069
+    },
+    {
+      "id": 1141438,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "F. Della Tomasina",
+      "st": "FT",
+      "h": "Saint-Michel 91",
+      "a": "Entente S St Gratien",
+      "hid": 22755,
+      "aid": 1294
+    },
+    {
+      "id": 1141487,
+      "date": "2023-11-19T16:00:00+03:00",
+      "ref": "R. Bénéteau",
+      "st": "FT",
+      "h": "Aunis Avenir",
+      "a": "Stade Mayennais",
+      "hid": 22756,
+      "aid": 22757
+    },
+    {
+      "id": 1141201,
+      "date": "2023-11-19T17:00:00+03:00",
+      "ref": "J. Lomi",
+      "st": "FT",
+      "h": "Stade Pontivy",
+      "a": "Rouen",
+      "hid": 3119,
+      "aid": 3221
+    },
+    {
+      "id": 1141200,
+      "date": "2023-11-19T17:00:00+03:00",
+      "ref": "L. Olivier",
+      "st": "FT",
+      "h": "Ergué-Gaberic",
+      "a": "Saint-Renan",
+      "hid": 9960,
+      "aid": 13626
+    },
+    {
+      "id": 1141234,
+      "date": "2023-11-19T17:00:00+03:00",
+      "ref": "F. Benchabane",
+      "st": "FT",
+      "h": "Toulouse Métropole",
+      "a": "Ajaccio",
+      "hid": 18155,
+      "aid": 98
+    },
+    {
+      "id": 1141262,
+      "date": "2023-11-26T16:00:00+03:00",
+      "ref": "P. Lucas",
+      "st": "PEN",
+      "h": "Blériot-Plage",
+      "a": "ASPTT Dijon",
+      "hid": 22728,
+      "aid": 22040
+    },
+    {
+      "id": 1141269,
+      "date": "2023-12-02T16:00:00+03:00",
+      "ref": "L. L'Henoret",
+      "st": "FT",
+      "h": "Étoile Maritime",
+      "a": "Trélissac",
+      "hid": 22753,
+      "aid": 9246
+    },
+    {
+      "id": 1143631,
+      "date": "2023-12-09T15:30:00+03:00",
+      "ref": "A. Petit",
+      "st": "FT",
+      "h": "Reims Sainte-Anne",
+      "a": "Dunkerque",
+      "hid": 9303,
+      "aid": 1304
+    },
+    {
+      "id": 1143627,
+      "date": "2023-12-09T15:30:00+03:00",
+      "ref": "J. Gueguen",
+      "st": "FT",
+      "h": "JS Douvres",
+      "a": "Chateauroux",
+      "hid": 22738,
+      "aid": 107
+    },
+    {
+      "id": 1143637,
+      "date": "2023-12-09T16:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Ajaccio",
+      "a": "Orleans",
+      "hid": 98,
+      "aid": 103
+    },
+    {
+      "id": 1143104,
+      "date": "2023-12-09T16:00:00+03:00",
+      "ref": "M. Lesage",
+      "st": "FT",
+      "h": "Angoulême",
+      "a": "Bordeaux",
+      "hid": 3011,
+      "aid": 78
+    },
+    {
+      "id": 1143634,
+      "date": "2023-12-09T16:00:00+03:00",
+      "ref": "A. Mercier",
+      "st": "FT",
+      "h": "Thaon",
+      "a": "Amiens",
+      "hid": 3123,
+      "aid": 87
+    },
+    {
+      "id": 1143630,
+      "date": "2023-12-09T16:00:00+03:00",
+      "ref": "M. Michout",
+      "st": "FT",
+      "h": "Avoine OCC",
+      "a": "Le Geldar",
+      "hid": 3151,
+      "aid": 3194
+    },
+    {
+      "id": 1143098,
+      "date": "2023-12-09T16:00:00+03:00",
+      "ref": "Y. Gagnant",
+      "st": "FT",
+      "h": "Entente Itancourt-Neu.",
+      "a": "Feignies-Aulnoye",
+      "hid": 3171,
+      "aid": 3176
+    },
+    {
+      "id": 1143633,
+      "date": "2023-12-09T16:00:00+03:00",
+      "ref": "T. Kani",
+      "st": "FT",
+      "h": "Geispolsheim",
+      "a": "Sochaux",
+      "hid": 3183,
+      "aid": 115
+    },
+    {
+      "id": 1143103,
+      "date": "2023-12-09T16:00:00+03:00",
+      "ref": "L. Beulet",
+      "st": "FT",
+      "h": "Coulaines",
+      "a": "PAU",
+      "hid": 22732,
+      "aid": 1297
+    },
+    {
+      "id": 1143644,
+      "date": "2023-12-09T16:30:00+03:00",
+      "ref": "M. Jamet",
+      "st": "FT",
+      "h": "St-Philbert Gd Lieu",
+      "a": "Laval",
+      "hid": 15110,
+      "aid": 433
+    },
+    {
+      "id": 1143097,
+      "date": "2023-12-09T17:00:00+03:00",
+      "ref": "G. Paradis",
+      "st": "FT",
+      "h": "Quevilly",
+      "a": "Dijon",
+      "hid": 431,
+      "aid": 89
+    },
+    {
+      "id": 1143642,
+      "date": "2023-12-09T17:00:00+03:00",
+      "ref": "A. Valnet",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Nimes",
+      "hid": 1063,
+      "aid": 92
+    },
+    {
+      "id": 1143626,
+      "date": "2023-12-09T17:00:00+03:00",
+      "ref": "T. Bouille",
+      "st": "FT",
+      "h": "Moulien",
+      "a": "Fleury",
+      "hid": 3203,
+      "aid": 3179
+    },
+    {
+      "id": 1143094,
+      "date": "2023-12-09T17:00:00+03:00",
+      "ref": "V. Giorgetti",
+      "st": "FT",
+      "h": "Plessis Robinson 92",
+      "a": "Angers",
+      "hid": 13708,
+      "aid": 77
+    },
+    {
+      "id": 1143636,
+      "date": "2023-12-09T17:00:00+03:00",
+      "ref": "Y. Flament",
+      "st": "FT",
+      "h": "Stade Mayennais",
+      "a": "Rodez",
+      "hid": 22757,
+      "aid": 1301
+    },
+    {
+      "id": 1143107,
+      "date": "2023-12-09T18:00:00+03:00",
+      "ref": "M. Apruzzese",
+      "st": "FT",
+      "h": "Lyon Duchere",
+      "a": "Thonon Évian",
+      "hid": 1295,
+      "aid": 9313
+    },
+    {
+      "id": 1144393,
+      "date": "2023-12-09T19:00:00+03:00",
+      "ref": "K. Abed",
+      "st": "FT",
+      "h": "Paris FC",
+      "a": "Saint-Denis",
+      "hid": 114,
+      "aid": 18149
+    },
+    {
+      "id": 1144394,
+      "date": "2023-12-09T19:00:00+03:00",
+      "ref": "R. Delpech",
+      "st": "FT",
+      "h": "Golden Lion",
+      "a": "Métropole Troyenne",
+      "hid": 3053,
+      "aid": 9943
+    },
+    {
+      "id": 1143105,
+      "date": "2023-12-09T19:00:00+03:00",
+      "ref": "C. Tani",
+      "st": "FT",
+      "h": "Saint-Priest",
+      "a": "Domerat",
+      "hid": 3296,
+      "aid": 13768
+    },
+    {
+      "id": 1143100,
+      "date": "2023-12-09T19:00:00+03:00",
+      "ref": "R. Zamo",
+      "st": "PEN",
+      "h": "Sarre Union",
+      "a": "Pontarlier",
+      "hid": 3297,
+      "aid": 3214
+    },
+    {
+      "id": 1143095,
+      "date": "2023-12-09T19:00:00+03:00",
+      "ref": "M. Leleu",
+      "st": "FT",
+      "h": "Saint-Meziery",
+      "a": "Auxerre",
+      "hid": 16413,
+      "aid": 108
+    },
+    {
+      "id": 1143109,
+      "date": "2023-12-09T19:00:00+03:00",
+      "ref": "P. Lucas",
+      "st": "FT",
+      "h": "Thionville Lusitanos",
+      "a": "Annecy",
+      "hid": 22039,
+      "aid": 3012
+    },
+    {
+      "id": 1143099,
+      "date": "2023-12-09T19:00:00+03:00",
+      "ref": "F. Gazon",
+      "st": "FT",
+      "h": "RC Calais",
+      "a": "Caen",
+      "hid": 22744,
+      "aid": 88
+    },
+    {
+      "id": 1143625,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "K. Barbin",
+      "st": "FT",
+      "h": "Pontivy GSI",
+      "a": "Rouen",
+      "hid": 3098,
+      "aid": 3221
+    },
+    {
+      "id": 1143096,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "G. Prevot",
+      "st": "FT",
+      "h": "Saint-Omer",
+      "a": "Epinal",
+      "hid": 3109,
+      "aid": 1309
+    },
+    {
+      "id": 1143632,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "V. Cardon",
+      "st": "FT",
+      "h": "Sarreguemines",
+      "a": "Biesheim",
+      "hid": 3113,
+      "aid": 3025
+    },
+    {
+      "id": 1143106,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "C. Mouysset",
+      "st": "FT",
+      "h": "Martigues",
+      "a": "Olympique d'Alès",
+      "hid": 3200,
+      "aid": 3093
+    },
+    {
+      "id": 1143624,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "C. Goncalves",
+      "st": "FT",
+      "h": "Dieppe",
+      "a": "Ergué-Gaberic",
+      "hid": 9274,
+      "aid": 9960
+    },
+    {
+      "id": 1143623,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "H. Dutech",
+      "st": "FT",
+      "h": "Dinan Léhon",
+      "a": "Vitré",
+      "hid": 9275,
+      "aid": 3138
+    },
+    {
+      "id": 1143639,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "G. Janin",
+      "st": "FT",
+      "h": "Castanet",
+      "a": "Romorantin",
+      "hid": 15115,
+      "aid": 3220
+    },
+    {
+      "id": 1143102,
+      "date": "2023-12-09T20:00:00+03:00",
+      "ref": "L. Lungeri",
+      "st": "AET",
+      "h": "Revel",
+      "a": "Blagnac",
+      "hid": 22745,
+      "aid": 3251
+    },
+    {
+      "id": 1143093,
+      "date": "2023-12-09T21:00:00+03:00",
+      "ref": "S. Llewellyn",
+      "st": "FT",
+      "h": "AG Caennaise",
+      "a": "Guingamp",
+      "hid": 3007,
+      "aid": 90
+    },
+    {
+      "id": 1142527,
+      "date": "2023-12-09T21:00:00+03:00",
+      "ref": "A. Grizon",
+      "st": "FT",
+      "h": "Stade Briochin",
+      "a": "Les Herbiers",
+      "hid": 3229,
+      "aid": 1308
+    },
+    {
+      "id": 1145389,
+      "date": "2023-12-09T21:00:00+03:00",
+      "ref": "A. Chancioux",
+      "st": "FT",
+      "h": "Bassin d'Arcachon Sud",
+      "a": "Trélissac",
+      "hid": 3249,
+      "aid": 9246
+    },
+    {
+      "id": 1143108,
+      "date": "2023-12-09T21:00:00+03:00",
+      "ref": "F. Benchabane",
+      "st": "FT",
+      "h": "Chambéry",
+      "a": "Grenoble",
+      "hid": 9969,
+      "aid": 101
+    },
+    {
+      "id": 1143635,
+      "date": "2023-12-09T22:00:00+03:00",
+      "ref": "J. Rouquette",
+      "st": "FT",
+      "h": "Villenave",
+      "a": "Libourne",
+      "hid": 13716,
+      "aid": 13609
+    },
+    {
+      "id": 1143638,
+      "date": "2023-12-10T15:30:00+03:00",
+      "ref": "G. Martin",
+      "st": "FT",
+      "h": "Bergerac",
+      "a": "Panazol",
+      "hid": 3022,
+      "aid": 13618
+    },
+    {
+      "id": 1143628,
+      "date": "2023-12-10T15:30:00+03:00",
+      "ref": "T. Vincent",
+      "st": "FT",
+      "h": "Villers Houlgate CF",
+      "a": "Racing Colombes 92",
+      "hid": 3135,
+      "aid": 3218
+    },
+    {
+      "id": 1143640,
+      "date": "2023-12-10T15:30:00+03:00",
+      "ref": "J. Schmitt",
+      "st": "FT",
+      "h": "Hauts Lyonnais",
+      "a": "Feurs",
+      "hid": 3187,
+      "aid": 3177
+    },
+    {
+      "id": 1144370,
+      "date": "2023-12-10T15:30:00+03:00",
+      "ref": "F. Della Tomasina",
+      "st": "FT",
+      "h": "Blériot-Plage",
+      "a": "Chambly Thelle FC",
+      "hid": 22728,
+      "aid": 1291
+    },
+    {
+      "id": 1143643,
+      "date": "2023-12-10T16:00:00+03:00",
+      "ref": "B. Bayour",
+      "st": "FT",
+      "h": "Fabrègues",
+      "a": "Cannes",
+      "hid": 3175,
+      "aid": 9932
+    },
+    {
+      "id": 1143622,
+      "date": "2023-12-10T16:00:00+03:00",
+      "ref": "G. Deneuve",
+      "st": "FT",
+      "h": "Paimpol",
+      "a": "Challans",
+      "hid": 9301,
+      "aid": 3032
+    },
+    {
+      "id": 1143641,
+      "date": "2023-12-10T16:00:00+03:00",
+      "ref": "V. Ougier",
+      "st": "FT",
+      "h": "Chaponnay-Marennes",
+      "a": "Le Puy Foot",
+      "hid": 22730,
+      "aid": 3069
+    },
+    {
+      "id": 1143629,
+      "date": "2023-12-10T17:00:00+03:00",
+      "ref": "B. Lepaysant",
+      "st": "FT",
+      "h": "Entente S St Gratien",
+      "a": "Furiani-Agliani",
+      "hid": 1294,
+      "aid": 3181
+    },
+    {
+      "id": 1143101,
+      "date": "2023-12-10T17:00:00+03:00",
+      "ref": "Y. Gazagnes",
+      "st": "FT",
+      "h": "Mulhouse",
+      "a": "Valenciennes",
+      "hid": 3205,
+      "aid": 105
+    },
+    {
+      "id": 1143716,
+      "date": "2023-12-16T20:00:00+03:00",
+      "ref": "T. Bonnot",
+      "st": "FT",
+      "h": "Louhans-Cuiseaux",
+      "a": "Union Cosnoise",
+      "hid": 3073,
+      "aid": 16417
+    },
+    {
+      "id": 1147265,
+      "date": "2024-01-05T20:00:00+03:00",
+      "ref": "F. Benchabane",
+      "st": "FT",
+      "h": "Chambly Thelle FC",
+      "a": "Racing Colombes 92",
+      "hid": 1291,
+      "aid": 3218
+    },
+    {
+      "id": 1147284,
+      "date": "2024-01-05T20:00:00+03:00",
+      "ref": "P. Gaillouste",
+      "st": "FT",
+      "h": "PAU",
+      "a": "Nantes",
+      "hid": 1297,
+      "aid": 83
+    },
+    {
+      "id": 1147288,
+      "date": "2024-01-05T20:00:00+03:00",
+      "ref": "W. Toulliou",
+      "st": "FT",
+      "h": "Challans",
+      "a": "Rodez",
+      "hid": 3032,
+      "aid": 1301
+    },
+    {
+      "id": 1147262,
+      "date": "2024-01-05T20:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Sarreguemines",
+      "a": "Valenciennes",
+      "hid": 3113,
+      "aid": 105
+    },
+    {
+      "id": 1147264,
+      "date": "2024-01-05T20:00:00+03:00",
+      "ref": "R. Landry",
+      "st": "FT",
+      "h": "Feignies-Aulnoye",
+      "a": "Quevilly",
+      "hid": 3176,
+      "aid": 431
+    },
+    {
+      "id": 1147277,
+      "date": "2024-01-05T22:45:00+03:00",
+      "ref": "J. Pignard",
+      "st": "PEN",
+      "h": "Metz",
+      "a": "Clermont Foot",
+      "hid": 112,
+      "aid": 99
+    },
+    {
+      "id": 1147281,
+      "date": "2024-01-06T15:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Fabrègues",
+      "a": "Trélissac",
+      "hid": 3175,
+      "aid": 9246
+    },
+    {
+      "id": 1147261,
+      "date": "2024-01-06T17:30:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Golden Lion",
+      "hid": 79,
+      "aid": 3053
+    },
+    {
+      "id": 1147279,
+      "date": "2024-01-06T17:30:00+03:00",
+      "ref": "K. Abed",
+      "st": "FT",
+      "h": "Orleans",
+      "a": "Nimes",
+      "hid": 103,
+      "aid": 92
+    },
+    {
+      "id": 1147270,
+      "date": "2024-01-06T17:30:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Angers",
+      "hid": 106,
+      "aid": 77
+    },
+    {
+      "id": 1147267,
+      "date": "2024-01-06T17:30:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Lyon Duchere",
+      "a": "Le Puy Foot",
+      "hid": 1295,
+      "aid": 3069
+    },
+    {
+      "id": 1147278,
+      "date": "2024-01-06T17:30:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Olympique d'Alès",
+      "a": "Paris FC",
+      "hid": 3093,
+      "aid": 114
+    },
+    {
+      "id": 1147276,
+      "date": "2024-01-06T17:30:00+03:00",
+      "ref": "M. Leleu",
+      "st": "FT",
+      "h": "Romorantin",
+      "a": "Moulien",
+      "hid": 3220,
+      "aid": 3203
+    },
+    {
+      "id": 1147260,
+      "date": "2024-01-06T20:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Amiens",
+      "a": "Montpellier",
+      "hid": 87,
+      "aid": 82
+    },
+    {
+      "id": 1147269,
+      "date": "2024-01-06T20:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Sochaux",
+      "a": "Lorient",
+      "hid": 115,
+      "aid": 97
+    },
+    {
+      "id": 1147280,
+      "date": "2024-01-06T20:00:00+03:00",
+      "ref": "G. Paradis",
+      "st": "PEN",
+      "h": "Entente S St Gratien",
+      "a": "Bordeaux",
+      "hid": 1294,
+      "aid": 78
+    },
+    {
+      "id": 1148354,
+      "date": "2024-01-06T20:00:00+03:00",
+      "ref": "O. Thual",
+      "st": "PEN",
+      "h": "Les Herbiers",
+      "a": "Chateauroux",
+      "hid": 1308,
+      "aid": 107
+    },
+    {
+      "id": 1148353,
+      "date": "2024-01-06T20:00:00+03:00",
+      "ref": "A. Valnet",
+      "st": "FT",
+      "h": "Saint-Omer",
+      "a": "Dunkerque",
+      "hid": 3109,
+      "aid": 1304
+    },
+    {
+      "id": 1147287,
+      "date": "2024-01-06T20:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Avoine OCC",
+      "a": "Strasbourg",
+      "hid": 3151,
+      "aid": 95
+    },
+    {
+      "id": 1147273,
+      "date": "2024-01-06T22:45:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "PEN",
+      "h": "Nice",
+      "a": "Auxerre",
+      "hid": 84,
+      "aid": 108
+    },
+    {
+      "id": 1147266,
+      "date": "2024-01-07T16:30:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Guingamp",
+      "a": "Rennes",
+      "hid": 90,
+      "aid": 94
+    },
+    {
+      "id": 1147275,
+      "date": "2024-01-07T16:30:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Caen",
+      "hid": 111,
+      "aid": 88
+    },
+    {
+      "id": 1147274,
+      "date": "2024-01-07T16:30:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "PEN",
+      "h": "Lens",
+      "a": "Monaco",
+      "hid": 116,
+      "aid": 91
+    },
+    {
+      "id": 1147272,
+      "date": "2024-01-07T16:30:00+03:00",
+      "ref": "N. Rainville",
+      "st": "FT",
+      "h": "Pontarlier",
+      "a": "Lyon",
+      "hid": 3214,
+      "aid": 80
+    },
+    {
+      "id": 1147263,
+      "date": "2024-01-07T16:30:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Thionville Lusitanos",
+      "a": "Marseille",
+      "hid": 22039,
+      "aid": 81
+    },
+    {
+      "id": 1147282,
+      "date": "2024-01-07T19:30:00+03:00",
+      "ref": "M. Lesage",
+      "st": "FT",
+      "h": "Bergerac",
+      "a": "Libourne",
+      "hid": 3022,
+      "aid": 13609
+    },
+    {
+      "id": 1148355,
+      "date": "2024-01-07T19:30:00+03:00",
+      "ref": "A. Taleb",
+      "st": "FT",
+      "h": "Louhans-Cuiseaux",
+      "a": "Rouen",
+      "hid": 3073,
+      "aid": 3221
+    },
+    {
+      "id": 1147271,
+      "date": "2024-01-07T19:30:00+03:00",
+      "ref": "A. Petit",
+      "st": "FT",
+      "h": "Feurs",
+      "a": "Saint-Priest",
+      "hid": 3177,
+      "aid": 3296
+    },
+    {
+      "id": 1147283,
+      "date": "2024-01-07T19:30:00+03:00",
+      "ref": "T. Bouille",
+      "st": "FT",
+      "h": "Dieppe",
+      "a": "Laval",
+      "hid": 9274,
+      "aid": 433
+    },
+    {
+      "id": 1147286,
+      "date": "2024-01-07T19:30:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Dinan Léhon",
+      "a": "Reims",
+      "hid": 9275,
+      "aid": 93
+    },
+    {
+      "id": 1147268,
+      "date": "2024-01-07T19:30:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Chambéry",
+      "a": "Toulouse",
+      "hid": 9969,
+      "aid": 96
+    },
+    {
+      "id": 1147285,
+      "date": "2024-01-07T22:45:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Revel",
+      "a": "Paris Saint Germain",
+      "hid": 22745,
+      "aid": 85
+    },
+    {
+      "id": 1157508,
+      "date": "2024-01-19T22:45:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Bergerac",
+      "a": "Lyon",
+      "hid": 3022,
+      "aid": 80
+    },
+    {
+      "id": 1157515,
+      "date": "2024-01-20T19:30:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Bordeaux",
+      "a": "Nice",
+      "hid": 78,
+      "aid": 84
+    },
+    {
+      "id": 1157509,
+      "date": "2024-01-20T19:30:00+03:00",
+      "ref": "R. Buquet",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Laval",
+      "hid": 83,
+      "aid": 433
+    },
+    {
+      "id": 1157513,
+      "date": "2024-01-20T19:30:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Valenciennes",
+      "a": "Paris FC",
+      "hid": 105,
+      "aid": 114
+    },
+    {
+      "id": 1157514,
+      "date": "2024-01-20T19:30:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Rodez",
+      "a": "Monaco",
+      "hid": 1301,
+      "aid": 91
+    },
+    {
+      "id": 1157511,
+      "date": "2024-01-20T19:30:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Le Puy Foot",
+      "a": "Dunkerque",
+      "hid": 3069,
+      "aid": 1304
+    },
+    {
+      "id": 1157512,
+      "date": "2024-01-20T19:30:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Trélissac",
+      "a": "Stade Brestois 29",
+      "hid": 9246,
+      "aid": 106
+    },
+    {
+      "id": 1157516,
+      "date": "2024-01-20T22:45:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Orleans",
+      "a": "Paris Saint Germain",
+      "hid": 103,
+      "aid": 85
+    },
+    {
+      "id": 1157518,
+      "date": "2024-01-21T19:30:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Clermont Foot",
+      "a": "Strasbourg",
+      "hid": 99,
+      "aid": 95
+    },
+    {
+      "id": 1157521,
+      "date": "2024-01-21T19:30:00+03:00",
+      "ref": "N. Rainville",
+      "st": "FT",
+      "h": "Chateauroux",
+      "a": "Le Havre",
+      "hid": 107,
+      "aid": 111
+    },
+    {
+      "id": 1157519,
+      "date": "2024-01-21T19:30:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "PEN",
+      "h": "Sochaux",
+      "a": "Reims",
+      "hid": 115,
+      "aid": 93
+    },
+    {
+      "id": 1157517,
+      "date": "2024-01-21T19:30:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Racing Colombes 92",
+      "a": "Lille",
+      "hid": 3218,
+      "aid": 79
+    },
+    {
+      "id": 1157520,
+      "date": "2024-01-21T19:30:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "PEN",
+      "h": "Rouen",
+      "a": "Toulouse",
+      "hid": 3221,
+      "aid": 96
+    },
+    {
+      "id": 1157522,
+      "date": "2024-01-21T19:30:00+03:00",
+      "ref": "P. Gaillouste",
+      "st": "FT",
+      "h": "Saint-Priest",
+      "a": "Romorantin",
+      "hid": 3296,
+      "aid": 3220
+    },
+    {
+      "id": 1157523,
+      "date": "2024-01-21T23:05:00+03:00",
+      "ref": "J. Pignard",
+      "st": "PEN",
+      "h": "Rennes",
+      "a": "Marseille",
+      "hid": 94,
+      "aid": 81
+    },
+    {
+      "id": 1157510,
+      "date": "2024-01-24T20:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Feignies-Aulnoye",
+      "a": "Montpellier",
+      "hid": 3176,
+      "aid": 82
+    },
+    {
+      "id": 1162552,
+      "date": "2024-02-06T22:45:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Sochaux",
+      "a": "Rennes",
+      "hid": 115,
+      "aid": 94
+    },
+    {
+      "id": 1162553,
+      "date": "2024-02-07T20:30:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Lille",
+      "hid": 80,
+      "aid": 79
+    },
+    {
+      "id": 1167794,
+      "date": "2024-02-07T22:30:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Nice",
+      "hid": 82,
+      "aid": 84
+    },
+    {
+      "id": 1162555,
+      "date": "2024-02-07T22:30:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Le Havre",
+      "hid": 95,
+      "aid": 111
+    },
+    {
+      "id": 1162554,
+      "date": "2024-02-07T22:30:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Le Puy Foot",
+      "a": "Laval",
+      "hid": 3069,
+      "aid": 433
+    },
+    {
+      "id": 1162556,
+      "date": "2024-02-07T22:30:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Saint-Priest",
+      "a": "Valenciennes",
+      "hid": 3296,
+      "aid": 105
+    },
+    {
+      "id": 1162557,
+      "date": "2024-02-07T23:10:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Stade Brestois 29",
+      "hid": 85,
+      "aid": 106
+    },
+    {
+      "id": 1162558,
+      "date": "2024-02-08T22:45:00+03:00",
+      "ref": "R. Buquet",
+      "st": "PEN",
+      "h": "Rouen",
+      "a": "Monaco",
+      "hid": 3221,
+      "aid": 91
+    },
+    {
+      "id": 1172708,
+      "date": "2024-02-27T22:45:00+03:00",
+      "ref": "B. Bastien",
+      "st": "PEN",
+      "h": "Lyon",
+      "a": "Strasbourg",
+      "hid": 80,
+      "aid": 95
+    },
+    {
+      "id": 1172709,
+      "date": "2024-02-28T23:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "PEN",
+      "h": "Rouen",
+      "a": "Valenciennes",
+      "hid": 3221,
+      "aid": 105
+    },
+    {
+      "id": 1172710,
+      "date": "2024-02-29T22:45:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Le Puy Foot",
+      "a": "Rennes",
+      "hid": 3069,
+      "aid": 94
+    },
+    {
+      "id": 1172711,
+      "date": "2024-03-13T23:10:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Nice",
+      "hid": 85,
+      "aid": 84
+    },
+    {
+      "id": 1180282,
+      "date": "2024-04-02T21:45:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Valenciennes",
+      "hid": 80,
+      "aid": 105
+    },
+    {
+      "id": 1184698,
+      "date": "2024-04-03T22:10:00+03:00",
+      "ref": "R. Buquet",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Rennes",
+      "hid": 85,
+      "aid": 94
+    },
+    {
+      "id": 1193081,
+      "date": "2024-05-25T22:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Paris Saint Germain",
+      "hid": 80,
+      "aid": 85
+    }
+  ]
+}

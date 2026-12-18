@@ -1,0 +1,458 @@
+{
+  "league": 137,
+  "season": 2024,
+  "code": "CI",
+  "fetched_utc": "2026-12-18T09:23:00.884759+00:00",
+  "fixtures": [
+    {
+      "id": 1232068,
+      "date": "2024-08-03T19:00:00+03:00",
+      "ref": "A. Calzavara",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Catania",
+      "hid": 1581,
+      "aid": 1580
+    },
+    {
+      "id": 1232069,
+      "date": "2024-08-03T21:30:00+03:00",
+      "ref": "A. Zanotti",
+      "st": "FT",
+      "h": "Torres",
+      "a": "Mantova",
+      "hid": 9534,
+      "aid": 1693
+    },
+    {
+      "id": 1232070,
+      "date": "2024-08-04T21:30:00+03:00",
+      "ref": "L. De Angeli",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Padova",
+      "hid": 509,
+      "aid": 870
+    },
+    {
+      "id": 1232067,
+      "date": "2024-08-04T21:45:00+03:00",
+      "ref": "R. Lovison",
+      "st": "FT",
+      "h": "Avellino",
+      "a": "Juve Stabia",
+      "hid": 528,
+      "aid": 863
+    },
+    {
+      "id": 1232055,
+      "date": "2024-08-09T19:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Cittadella",
+      "hid": 488,
+      "aid": 510
+    },
+    {
+      "id": 1279552,
+      "date": "2024-08-09T19:30:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Udinese",
+      "a": "Avellino",
+      "hid": 494,
+      "aid": 528
+    },
+    {
+      "id": 1232056,
+      "date": "2024-08-09T21:45:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Genoa",
+      "a": "Reggiana",
+      "hid": 495,
+      "aid": 880
+    },
+    {
+      "id": 1232057,
+      "date": "2024-08-09T22:15:00+03:00",
+      "ref": "F. Cosso",
+      "st": "PEN",
+      "h": "Monza",
+      "a": "Sudtirol",
+      "hid": 1579,
+      "aid": 1578
+    },
+    {
+      "id": 1232058,
+      "date": "2024-08-10T19:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "PEN",
+      "h": "Cremonese",
+      "a": "Bari",
+      "hid": 520,
+      "aid": 508
+    },
+    {
+      "id": 1279553,
+      "date": "2024-08-10T19:30:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Hellas Verona",
+      "a": "Cesena",
+      "hid": 504,
+      "aid": 509
+    },
+    {
+      "id": 1232059,
+      "date": "2024-08-10T21:45:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Empoli",
+      "a": "Catanzaro",
+      "hid": 511,
+      "aid": 1687
+    },
+    {
+      "id": 1232060,
+      "date": "2024-08-10T22:15:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "PEN",
+      "h": "Napoli",
+      "a": "Modena",
+      "hid": 492,
+      "aid": 899
+    },
+    {
+      "id": 1232061,
+      "date": "2024-08-11T19:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Venezia",
+      "hid": 518,
+      "aid": 517
+    },
+    {
+      "id": 1232062,
+      "date": "2024-08-11T19:30:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Parma",
+      "a": "Palermo",
+      "hid": 523,
+      "aid": 522
+    },
+    {
+      "id": 1232063,
+      "date": "2024-08-11T21:45:00+03:00",
+      "ref": "G. Collu",
+      "st": "PEN",
+      "h": "Sampdoria",
+      "a": "Como",
+      "hid": 498,
+      "aid": 895
+    },
+    {
+      "id": 1232064,
+      "date": "2024-08-11T22:15:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Torino",
+      "a": "Cosenza",
+      "hid": 503,
+      "aid": 10137
+    },
+    {
+      "id": 1232065,
+      "date": "2024-08-12T19:00:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Pisa",
+      "hid": 512,
+      "aid": 801
+    },
+    {
+      "id": 1279554,
+      "date": "2024-08-12T19:30:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Lecce",
+      "a": "Mantova",
+      "hid": 867,
+      "aid": 1693
+    },
+    {
+      "id": 1232066,
+      "date": "2024-08-12T21:45:00+03:00",
+      "ref": "D. Rutella",
+      "st": "PEN",
+      "h": "Salernitana",
+      "a": "Spezia",
+      "hid": 514,
+      "aid": 515
+    },
+    {
+      "id": 1279555,
+      "date": "2024-08-12T22:15:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Cagliari",
+      "a": "Carrarese",
+      "hid": 490,
+      "aid": 1581
+    },
+    {
+      "id": 1286331,
+      "date": "2024-09-24T17:00:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Lecce",
+      "a": "Sassuolo",
+      "hid": 867,
+      "aid": 488
+    },
+    {
+      "id": 1286329,
+      "date": "2024-09-24T19:30:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Cagliari",
+      "a": "Cremonese",
+      "hid": 490,
+      "aid": 520
+    },
+    {
+      "id": 1286187,
+      "date": "2024-09-24T22:00:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Torino",
+      "a": "Empoli",
+      "hid": 503,
+      "aid": 511
+    },
+    {
+      "id": 1286330,
+      "date": "2024-09-25T17:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Cesena",
+      "hid": 801,
+      "aid": 509
+    },
+    {
+      "id": 1286332,
+      "date": "2024-09-25T19:30:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Udinese",
+      "a": "Salernitana",
+      "hid": 494,
+      "aid": 514
+    },
+    {
+      "id": 1286189,
+      "date": "2024-09-25T22:00:00+03:00",
+      "ref": "F. La Penna",
+      "st": "PEN",
+      "h": "Genoa",
+      "a": "Sampdoria",
+      "hid": 495,
+      "aid": 498
+    },
+    {
+      "id": 1286188,
+      "date": "2024-09-26T19:30:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Monza",
+      "a": "Brescia",
+      "hid": 1579,
+      "aid": 518
+    },
+    {
+      "id": 1286190,
+      "date": "2024-09-26T22:00:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Napoli",
+      "a": "Palermo",
+      "hid": 492,
+      "aid": 522
+    },
+    {
+      "id": 1309294,
+      "date": "2024-12-03T20:30:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Bologna",
+      "a": "Monza",
+      "hid": 500,
+      "aid": 1579
+    },
+    {
+      "id": 1308637,
+      "date": "2024-12-03T23:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "AC Milan",
+      "a": "Sassuolo",
+      "hid": 489,
+      "aid": 488
+    },
+    {
+      "id": 1308635,
+      "date": "2024-12-04T23:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "PEN",
+      "h": "Fiorentina",
+      "a": "Empoli",
+      "hid": 502,
+      "aid": 511
+    },
+    {
+      "id": 1309295,
+      "date": "2024-12-05T23:00:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Lazio",
+      "a": "Napoli",
+      "hid": 487,
+      "aid": 492
+    },
+    {
+      "id": 1308634,
+      "date": "2024-12-17T23:00:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Juventus",
+      "a": "Cagliari",
+      "hid": 496,
+      "aid": 490
+    },
+    {
+      "id": 1308636,
+      "date": "2024-12-18T20:30:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Atalanta",
+      "a": "Cesena",
+      "hid": 499,
+      "aid": 509
+    },
+    {
+      "id": 1308638,
+      "date": "2024-12-18T23:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "AS Roma",
+      "a": "Sampdoria",
+      "hid": 497,
+      "aid": 498
+    },
+    {
+      "id": 1308639,
+      "date": "2024-12-19T23:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Inter",
+      "a": "Udinese",
+      "hid": 505,
+      "aid": 494
+    },
+    {
+      "id": 1323909,
+      "date": "2025-02-04T23:00:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Atalanta",
+      "a": "Bologna",
+      "hid": 499,
+      "aid": 500
+    },
+    {
+      "id": 1323910,
+      "date": "2025-02-05T23:00:00+03:00",
+      "ref": "M. Piccinini",
+      "st": "FT",
+      "h": "AC Milan",
+      "a": "AS Roma",
+      "hid": 489,
+      "aid": 497
+    },
+    {
+      "id": 1325897,
+      "date": "2025-02-25T23:00:00+03:00",
+      "ref": "M. Fabbri",
+      "st": "FT",
+      "h": "Inter",
+      "a": "Lazio",
+      "hid": 505,
+      "aid": 487
+    },
+    {
+      "id": 1323908,
+      "date": "2025-02-26T23:00:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "PEN",
+      "h": "Juventus",
+      "a": "Empoli",
+      "hid": 496,
+      "aid": 511
+    },
+    {
+      "id": 1355083,
+      "date": "2025-04-01T22:00:00+03:00",
+      "ref": "L. Zufferli",
+      "st": "FT",
+      "h": "Empoli",
+      "a": "Bologna",
+      "hid": 511,
+      "aid": 500
+    },
+    {
+      "id": 1355085,
+      "date": "2025-04-02T22:00:00+03:00",
+      "ref": "M. Fabbri",
+      "st": "FT",
+      "h": "AC Milan",
+      "a": "Inter",
+      "hid": 489,
+      "aid": 505
+    },
+    {
+      "id": 1355086,
+      "date": "2025-04-23T22:00:00+03:00",
+      "ref": "D. Doveri",
+      "st": "FT",
+      "h": "Inter",
+      "a": "AC Milan",
+      "hid": 505,
+      "aid": 489
+    },
+    {
+      "id": 1355084,
+      "date": "2025-04-24T22:00:00+03:00",
+      "ref": "M. Marcenaro",
+      "st": "FT",
+      "h": "Bologna",
+      "a": "Empoli",
+      "hid": 500,
+      "aid": 511
+    },
+    {
+      "id": 1373026,
+      "date": "2025-05-14T22:00:00+03:00",
+      "ref": "M. Mariani",
+      "st": "FT",
+      "h": "AC Milan",
+      "a": "Bologna",
+      "hid": 489,
+      "aid": 500
+    }
+  ]
+}

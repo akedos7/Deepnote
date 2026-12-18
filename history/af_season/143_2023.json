@@ -1,0 +1,1268 @@
+{
+  "league": 143,
+  "season": 2023,
+  "code": "CDR",
+  "fetched_utc": "2026-12-18T09:23:00.884759+00:00",
+  "fixtures": [
+    {
+      "id": 1136273,
+      "date": "2023-10-11T20:30:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Pradejón",
+      "a": "Atlético Lugones",
+      "hid": 9870,
+      "aid": 20440
+    },
+    {
+      "id": 1136276,
+      "date": "2023-10-11T21:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Mijas Las Lagunas",
+      "a": "Chiclana",
+      "hid": 22569,
+      "aid": 21905
+    },
+    {
+      "id": 1136278,
+      "date": "2023-10-11T22:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Ceuta 6 de Junio",
+      "a": "Buñol",
+      "hid": 18090,
+      "aid": 15524
+    },
+    {
+      "id": 1136279,
+      "date": "2023-10-12T13:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Hernán Cortés",
+      "a": "Sauzal",
+      "hid": 22568,
+      "aid": 22573
+    },
+    {
+      "id": 1136271,
+      "date": "2023-10-12T17:30:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Turégano",
+      "a": "Santurtzi",
+      "hid": 20449,
+      "aid": 9664
+    },
+    {
+      "id": 1136275,
+      "date": "2023-10-12T18:00:00+03:00",
+      "ref": null,
+      "st": "PEN",
+      "h": "Rubí",
+      "a": "Rotlet Molinar",
+      "hid": 22572,
+      "aid": 17600
+    },
+    {
+      "id": 1136274,
+      "date": "2023-10-12T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Tardienta",
+      "a": "Zirauki",
+      "hid": 22574,
+      "aid": 22576
+    },
+    {
+      "id": 1136277,
+      "date": "2023-10-12T18:30:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Melilla CD",
+      "a": "Deportivo Murcia",
+      "hid": 7524,
+      "aid": 22567
+    },
+    {
+      "id": 1136272,
+      "date": "2023-10-12T18:30:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Monte",
+      "a": "Boiro",
+      "hid": 22570,
+      "aid": 22566
+    },
+    {
+      "id": 1136280,
+      "date": "2023-10-12T18:30:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Quintanar",
+      "a": "Unión Zona Norte",
+      "hid": 22571,
+      "aid": 22575
+    },
+    {
+      "id": 1139034,
+      "date": "2023-10-31T22:00:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Mensajero",
+      "a": "Espanyol",
+      "hid": 5269,
+      "aid": 540
+    },
+    {
+      "id": 1139028,
+      "date": "2023-10-31T22:00:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Varea",
+      "a": "Levante",
+      "hid": 9873,
+      "aid": 539
+    },
+    {
+      "id": 1139063,
+      "date": "2023-10-31T22:45:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "AET",
+      "h": "Cacereño",
+      "a": "Castellón",
+      "hid": 9384,
+      "aid": 5254
+    },
+    {
+      "id": 1139066,
+      "date": "2023-10-31T23:00:00+03:00",
+      "ref": "Mateo Busquets",
+      "st": "FT",
+      "h": "CF Talavera",
+      "a": "Almeria",
+      "hid": 5253,
+      "aid": 723
+    },
+    {
+      "id": 1139029,
+      "date": "2023-10-31T23:00:00+03:00",
+      "ref": "Iván Caparrós",
+      "st": "FT",
+      "h": "Lorca Deportiva",
+      "a": "Eibar",
+      "hid": 9400,
+      "aid": 545
+    },
+    {
+      "id": 1139026,
+      "date": "2023-10-31T23:00:00+03:00",
+      "ref": "Jorge Figueroa",
+      "st": "FT",
+      "h": "Manacor",
+      "a": "Las Palmas",
+      "hid": 9784,
+      "aid": 534
+    },
+    {
+      "id": 1139061,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "David Cambronero",
+      "st": "PEN",
+      "h": "Ucam Murcia",
+      "a": "Linares Deportivo",
+      "hid": 800,
+      "aid": 9398
+    },
+    {
+      "id": 1139067,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Miguel Ortiz",
+      "st": "PEN",
+      "h": "Badalona",
+      "a": "Cadiz",
+      "hid": 5250,
+      "aid": 724
+    },
+    {
+      "id": 1139045,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Compostela",
+      "a": "Tenerife",
+      "hid": 5256,
+      "aid": 719
+    },
+    {
+      "id": 1139035,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Luis Milla",
+      "st": "FT",
+      "h": "Navalcarnero",
+      "a": "Alcorcon",
+      "hid": 5271,
+      "aid": 711
+    },
+    {
+      "id": 1139033,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Peña Deportiva",
+      "a": "Valladolid",
+      "hid": 9405,
+      "aid": 720
+    },
+    {
+      "id": 1139069,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Francisco Hernández",
+      "st": "FT",
+      "h": "San Roque Lepe",
+      "a": "Girona",
+      "hid": 9767,
+      "aid": 547
+    },
+    {
+      "id": 1139031,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "PEN",
+      "h": "Azuaga",
+      "a": "FC Cartagena",
+      "hid": 9826,
+      "aid": 5262
+    },
+    {
+      "id": 1139043,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Llerenense",
+      "a": "Leganes",
+      "hid": 9833,
+      "aid": 537
+    },
+    {
+      "id": 1139057,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Pablo Monterrubio",
+      "st": "FT",
+      "h": "Náxara",
+      "a": "Melilla",
+      "hid": 9868,
+      "aid": 5268
+    },
+    {
+      "id": 1139059,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Pol Gòdia",
+      "st": "FT",
+      "h": "Barbastro",
+      "a": "Ponferradina",
+      "hid": 9879,
+      "aid": 4907
+    },
+    {
+      "id": 1139018,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "Alejandro Muñiz",
+      "st": "FT",
+      "h": "Atlético Lugones",
+      "a": "Rayo Vallecano",
+      "hid": 20440,
+      "aid": 728
+    },
+    {
+      "id": 1139021,
+      "date": "2023-11-01T17:30:00+03:00",
+      "ref": "Mario Melero",
+      "st": "FT",
+      "h": "Turégano",
+      "a": "Celta Vigo",
+      "hid": 20449,
+      "aid": 538
+    },
+    {
+      "id": 1139019,
+      "date": "2023-11-01T17:30:00+03:00",
+      "ref": "Juan Martínez",
+      "st": "FT",
+      "h": "Quintanar",
+      "a": "Sevilla",
+      "hid": 22571,
+      "aid": 536
+    },
+    {
+      "id": 1139058,
+      "date": "2023-11-01T18:00:00+03:00",
+      "ref": "Álvaro Rodríguez",
+      "st": "FT",
+      "h": "Antoniano",
+      "a": "Lugo",
+      "hid": 7522,
+      "aid": 716
+    },
+    {
+      "id": 1139027,
+      "date": "2023-11-01T18:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Atlético Astorga",
+      "a": "FC Andorra",
+      "hid": 9723,
+      "aid": 8157
+    },
+    {
+      "id": 1139047,
+      "date": "2023-11-01T18:00:00+03:00",
+      "ref": "Fernando Román",
+      "st": "AET",
+      "h": "Valle Egüés",
+      "a": "Teruel",
+      "hid": 9858,
+      "aid": 5278
+    },
+    {
+      "id": 1139030,
+      "date": "2023-11-01T18:30:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Real Jaén",
+      "a": "Eldense",
+      "hid": 5274,
+      "aid": 9692
+    },
+    {
+      "id": 1139053,
+      "date": "2023-11-01T18:30:00+03:00",
+      "ref": "José Pardeiro",
+      "st": "FT",
+      "h": "Real Avilés",
+      "a": "Arenteiro",
+      "hid": 9632,
+      "aid": 9604
+    },
+    {
+      "id": 1139054,
+      "date": "2023-11-01T19:00:00+03:00",
+      "ref": "Imanol Irurtzun",
+      "st": "AET",
+      "h": "Covadonga",
+      "a": "Deportivo La Coruna",
+      "hid": 9623,
+      "aid": 544
+    },
+    {
+      "id": 1139065,
+      "date": "2023-11-01T19:00:00+03:00",
+      "ref": "Fernando Moreno",
+      "st": "FT",
+      "h": "Ursaria",
+      "a": "Cayón",
+      "hid": 17591,
+      "aid": 15339
+    },
+    {
+      "id": 1139037,
+      "date": "2023-11-01T19:30:00+03:00",
+      "ref": "José López",
+      "st": "FT",
+      "h": "Guijuelo",
+      "a": "Sporting Gijon",
+      "hid": 9388,
+      "aid": 731
+    },
+    {
+      "id": 1139042,
+      "date": "2023-11-01T19:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "PEN",
+      "h": "Zamora",
+      "a": "Racing Santander",
+      "hid": 9418,
+      "aid": 4665
+    },
+    {
+      "id": 1139062,
+      "date": "2023-11-01T19:30:00+03:00",
+      "ref": "Guillermo Conejero",
+      "st": "FT",
+      "h": "Arandina",
+      "a": "Real Murcia",
+      "hid": 9722,
+      "aid": 5275
+    },
+    {
+      "id": 1139052,
+      "date": "2023-11-01T19:30:00+03:00",
+      "ref": "Jorge Díaz",
+      "st": "FT",
+      "h": "Manchego",
+      "a": "Antequera",
+      "hid": 9905,
+      "aid": 9742
+    },
+    {
+      "id": 1139040,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Europa Fc",
+      "a": "Elche",
+      "hid": 593,
+      "aid": 797
+    },
+    {
+      "id": 1139048,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Manuel Pozueta",
+      "st": "PEN",
+      "h": "Barakaldo",
+      "a": "Malaga",
+      "hid": 5251,
+      "aid": 535
+    },
+    {
+      "id": 1139055,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Alejandro Morilla",
+      "st": "FT",
+      "h": "Gernika",
+      "a": "Unionistas de Salamanca",
+      "hid": 5263,
+      "aid": 5281
+    },
+    {
+      "id": 1139050,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Sergio Usón",
+      "st": "AET",
+      "h": "Tudelano",
+      "a": "Recreativo Huelva",
+      "hid": 5279,
+      "aid": 9410
+    },
+    {
+      "id": 1139060,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Francisco Ortega",
+      "st": "AET",
+      "h": "Yeclano",
+      "a": "Sanluqueño",
+      "hid": 5283,
+      "aid": 9601
+    },
+    {
+      "id": 1139064,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Juan Manrique",
+      "st": "PEN",
+      "h": "Orihuela",
+      "a": "Gimnastic",
+      "hid": 9404,
+      "aid": 714
+    },
+    {
+      "id": 1139036,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Terrassa",
+      "a": "Albacete",
+      "hid": 9681,
+      "aid": 722
+    },
+    {
+      "id": 1139038,
+      "date": "2023-11-01T20:00:00+03:00",
+      "ref": "Adrián Cordero",
+      "st": "AET",
+      "h": "Utebo",
+      "a": "Mirandes",
+      "hid": 9891,
+      "aid": 799
+    },
+    {
+      "id": 1139022,
+      "date": "2023-11-01T20:30:00+03:00",
+      "ref": "Guillermo Cuadra",
+      "st": "FT",
+      "h": "Buñol",
+      "a": "Real Sociedad",
+      "hid": 15524,
+      "aid": 548
+    },
+    {
+      "id": 1139024,
+      "date": "2023-11-01T20:30:00+03:00",
+      "ref": "Javier Alberola",
+      "st": "FT",
+      "h": "Boiro",
+      "a": "Mallorca",
+      "hid": 22566,
+      "aid": 798
+    },
+    {
+      "id": 1139017,
+      "date": "2023-11-01T20:30:00+03:00",
+      "ref": "Víctor García",
+      "st": "FT",
+      "h": "Tardienta",
+      "a": "Getafe",
+      "hid": 22574,
+      "aid": 546
+    },
+    {
+      "id": 1139046,
+      "date": "2023-11-01T21:00:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Águilas",
+      "a": "Huesca",
+      "hid": 9823,
+      "aid": 726
+    },
+    {
+      "id": 1139049,
+      "date": "2023-11-01T21:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "AET",
+      "h": "Andratx",
+      "a": "Tarazona",
+      "hid": 8151,
+      "aid": 9416
+    },
+    {
+      "id": 1139041,
+      "date": "2023-11-01T22:00:00+03:00",
+      "ref": "Daniel Trujillo",
+      "st": "AET",
+      "h": "Marbella",
+      "a": "Racing Ferrol",
+      "hid": 5267,
+      "aid": 9409
+    },
+    {
+      "id": 1139039,
+      "date": "2023-11-01T22:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "AET",
+      "h": "Manresa",
+      "a": "Oviedo",
+      "hid": 9675,
+      "aid": 718
+    },
+    {
+      "id": 1139015,
+      "date": "2023-11-01T22:30:00+03:00",
+      "ref": "Isidro Díaz de Mera",
+      "st": "FT",
+      "h": "Hernán Cortés",
+      "a": "Real Betis",
+      "hid": 22568,
+      "aid": 543
+    },
+    {
+      "id": 1139023,
+      "date": "2023-11-01T23:30:00+03:00",
+      "ref": "César Soto",
+      "st": "FT",
+      "h": "Rubí",
+      "a": "Athletic Club",
+      "hid": 22572,
+      "aid": 531
+    },
+    {
+      "id": 1139025,
+      "date": "2023-11-02T21:00:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "Arosa",
+      "a": "Granada CF",
+      "hid": 9605,
+      "aid": 715
+    },
+    {
+      "id": 1139016,
+      "date": "2023-11-02T21:00:00+03:00",
+      "ref": "Juan Pulido",
+      "st": "FT",
+      "h": "Chiclana",
+      "a": "Villarreal",
+      "hid": 21905,
+      "aid": 533
+    },
+    {
+      "id": 1139068,
+      "date": "2023-11-02T22:00:00+03:00",
+      "ref": "Javier Iglesias",
+      "st": "FT",
+      "h": "UD Logroñés",
+      "a": "Valencia",
+      "hid": 5280,
+      "aid": 532
+    },
+    {
+      "id": 1139044,
+      "date": "2023-11-02T22:30:00+03:00",
+      "ref": "Raúl González",
+      "st": "FT",
+      "h": "Hércules",
+      "a": "Burgos",
+      "hid": 4666,
+      "aid": 9580
+    },
+    {
+      "id": 1139056,
+      "date": "2023-11-02T22:30:00+03:00",
+      "ref": "Abraham Domínguez",
+      "st": "FT",
+      "h": "Villanovense",
+      "a": "Ibiza",
+      "hid": 5282,
+      "aid": 9390
+    },
+    {
+      "id": 1139020,
+      "date": "2023-11-02T23:00:00+03:00",
+      "ref": "José Munuera",
+      "st": "FT",
+      "h": "Deportivo Murcia",
+      "a": "Alaves",
+      "hid": 22567,
+      "aid": 542
+    },
+    {
+      "id": 1139051,
+      "date": "2023-11-08T20:00:00+03:00",
+      "ref": "Alexandre Alemán",
+      "st": "AET",
+      "h": "Gimnástica Segoviana",
+      "a": "Sestao River",
+      "hid": 9387,
+      "aid": 9413
+    },
+    {
+      "id": 1139032,
+      "date": "2023-11-14T22:00:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Atzeneta",
+      "a": "Zaragoza",
+      "hid": 9688,
+      "aid": 732
+    },
+    {
+      "id": 1142280,
+      "date": "2023-11-22T23:00:00+03:00",
+      "ref": "Miguel Ortiz",
+      "st": "AET",
+      "h": "Zamora",
+      "a": "Villarreal",
+      "hid": 9418,
+      "aid": 533
+    },
+    {
+      "id": 1142281,
+      "date": "2023-12-05T21:00:00+03:00",
+      "ref": "José Munuera",
+      "st": "FT",
+      "h": "Atzeneta",
+      "a": "Getafe",
+      "hid": 9688,
+      "aid": 546
+    },
+    {
+      "id": 1142284,
+      "date": "2023-12-05T23:00:00+03:00",
+      "ref": "José Lax",
+      "st": "FT",
+      "h": "Espanyol",
+      "a": "Valladolid",
+      "hid": 540,
+      "aid": 720
+    },
+    {
+      "id": 1142283,
+      "date": "2023-12-05T23:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Oviedo",
+      "hid": 5254,
+      "aid": 718
+    },
+    {
+      "id": 1142282,
+      "date": "2023-12-05T23:00:00+03:00",
+      "ref": "Isidro Díaz de Mera",
+      "st": "FT",
+      "h": "Arosa",
+      "a": "Valencia",
+      "hid": 9605,
+      "aid": 532
+    },
+    {
+      "id": 1142288,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "Luis Milla",
+      "st": "AET",
+      "h": "Deportivo La Coruna",
+      "a": "Tenerife",
+      "hid": 544,
+      "aid": 719
+    },
+    {
+      "id": 1142289,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "PEN",
+      "h": "Alcorcon",
+      "a": "FC Cartagena",
+      "hid": 711,
+      "aid": 5262
+    },
+    {
+      "id": 1142286,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "Mario Melero",
+      "st": "FT",
+      "h": "Yeclano",
+      "a": "Rayo Vallecano",
+      "hid": 5283,
+      "aid": 728
+    },
+    {
+      "id": 1142287,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Antequera",
+      "a": "Huesca",
+      "hid": 9742,
+      "aid": 726
+    },
+    {
+      "id": 1142285,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "Víctor García",
+      "st": "FT",
+      "h": "Barbastro",
+      "a": "Almeria",
+      "hid": 9879,
+      "aid": 723
+    },
+    {
+      "id": 1142293,
+      "date": "2023-12-06T18:00:00+03:00",
+      "ref": "Adrián Cordero",
+      "st": "FT",
+      "h": "Unionistas de Salamanca",
+      "a": "Sporting Gijon",
+      "hid": 5281,
+      "aid": 731
+    },
+    {
+      "id": 1142291,
+      "date": "2023-12-06T18:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Andratx",
+      "a": "Real Sociedad",
+      "hid": 8151,
+      "aid": 548
+    },
+    {
+      "id": 1142292,
+      "date": "2023-12-06T18:00:00+03:00",
+      "ref": "José López",
+      "st": "FT",
+      "h": "Arenteiro",
+      "a": "Burgos",
+      "hid": 9604,
+      "aid": 9580
+    },
+    {
+      "id": 1142290,
+      "date": "2023-12-06T18:00:00+03:00",
+      "ref": "Jesús Gil",
+      "st": "FT",
+      "h": "Terrassa",
+      "a": "Alaves",
+      "hid": 9681,
+      "aid": 542
+    },
+    {
+      "id": 1142301,
+      "date": "2023-12-06T19:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Eldense",
+      "hid": 535,
+      "aid": 9692
+    },
+    {
+      "id": 1142297,
+      "date": "2023-12-06T21:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Amorebieta",
+      "hid": 539,
+      "aid": 9380
+    },
+    {
+      "id": 1142296,
+      "date": "2023-12-06T21:00:00+03:00",
+      "ref": "Alejandro Quintero",
+      "st": "FT",
+      "h": "Lugo",
+      "a": "Mirandes",
+      "hid": 716,
+      "aid": 799
+    },
+    {
+      "id": 1142294,
+      "date": "2023-12-06T21:00:00+03:00",
+      "ref": "Javier Alberola",
+      "st": "FT",
+      "h": "Villanovense",
+      "a": "Real Betis",
+      "hid": 5282,
+      "aid": 543
+    },
+    {
+      "id": 1142295,
+      "date": "2023-12-06T21:00:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "Valle Egüés",
+      "a": "Mallorca",
+      "hid": 9858,
+      "aid": 798
+    },
+    {
+      "id": 1142299,
+      "date": "2023-12-06T23:00:00+03:00",
+      "ref": "Juan Martínez",
+      "st": "AET",
+      "h": "Tudelano",
+      "a": "Las Palmas",
+      "hid": 5279,
+      "aid": 534
+    },
+    {
+      "id": 1142298,
+      "date": "2023-12-06T23:00:00+03:00",
+      "ref": "Alejandro Muñiz",
+      "st": "FT",
+      "h": "Atlético Astorga",
+      "a": "Sevilla",
+      "hid": 9723,
+      "aid": 536
+    },
+    {
+      "id": 1142300,
+      "date": "2023-12-07T21:00:00+03:00",
+      "ref": "Francisco Hernández",
+      "st": "FT",
+      "h": "Arandina",
+      "a": "Cadiz",
+      "hid": 9722,
+      "aid": 724
+    },
+    {
+      "id": 1142302,
+      "date": "2023-12-07T22:00:00+03:00",
+      "ref": "José Guzmán",
+      "st": "PEN",
+      "h": "Melilla",
+      "a": "Eibar",
+      "hid": 5268,
+      "aid": 545
+    },
+    {
+      "id": 1142303,
+      "date": "2023-12-07T22:00:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Linares Deportivo",
+      "a": "Elche",
+      "hid": 9398,
+      "aid": 797
+    },
+    {
+      "id": 1142304,
+      "date": "2023-12-07T22:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Leganes",
+      "hid": 9409,
+      "aid": 537
+    },
+    {
+      "id": 1142305,
+      "date": "2023-12-07T23:00:00+03:00",
+      "ref": "Mateo Busquets",
+      "st": "FT",
+      "h": "Orihuela",
+      "a": "Girona",
+      "hid": 9404,
+      "aid": 547
+    },
+    {
+      "id": 1142307,
+      "date": "2023-12-07T23:00:00+03:00",
+      "ref": "Pablo González",
+      "st": "FT",
+      "h": "Sestao River",
+      "a": "Celta Vigo",
+      "hid": 9413,
+      "aid": 538
+    },
+    {
+      "id": 1142306,
+      "date": "2023-12-07T23:00:00+03:00",
+      "ref": "Javier Iglesias",
+      "st": "FT",
+      "h": "Cayón",
+      "a": "Athletic Club",
+      "hid": 15339,
+      "aid": 531
+    },
+    {
+      "id": 1147419,
+      "date": "2024-01-06T18:00:00+03:00",
+      "ref": "Pablo González",
+      "st": "FT",
+      "h": "Lugo",
+      "a": "Atletico Madrid",
+      "hid": 716,
+      "aid": 530
+    },
+    {
+      "id": 1147425,
+      "date": "2024-01-06T19:00:00+03:00",
+      "ref": "Mario Melero",
+      "st": "FT",
+      "h": "Espanyol",
+      "a": "Getafe",
+      "hid": 540,
+      "aid": 546
+    },
+    {
+      "id": 1147422,
+      "date": "2024-01-06T20:00:00+03:00",
+      "ref": "Javier Alberola",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Girona",
+      "hid": 797,
+      "aid": 547
+    },
+    {
+      "id": 1147427,
+      "date": "2024-01-06T21:00:00+03:00",
+      "ref": "César Soto",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Rayo Vallecano",
+      "hid": 726,
+      "aid": 728
+    },
+    {
+      "id": 1147431,
+      "date": "2024-01-06T22:00:00+03:00",
+      "ref": "Javier Iglesias",
+      "st": "FT",
+      "h": "Alaves",
+      "a": "Real Betis",
+      "hid": 542,
+      "aid": 543
+    },
+    {
+      "id": 1147417,
+      "date": "2024-01-06T23:30:00+03:00",
+      "ref": "Víctor García",
+      "st": "FT",
+      "h": "Arandina",
+      "a": "Real Madrid",
+      "hid": 9722,
+      "aid": 541
+    },
+    {
+      "id": 1147428,
+      "date": "2024-01-07T14:00:00+03:00",
+      "ref": "José Munuera",
+      "st": "FT",
+      "h": "Amorebieta",
+      "a": "Celta Vigo",
+      "hid": 9380,
+      "aid": 538
+    },
+    {
+      "id": 1147423,
+      "date": "2024-01-07T14:00:00+03:00",
+      "ref": "Isidro Díaz de Mera",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Mallorca",
+      "hid": 9580,
+      "aid": 798
+    },
+    {
+      "id": 1147418,
+      "date": "2024-01-07T18:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Osasuna",
+      "hid": 5254,
+      "aid": 727
+    },
+    {
+      "id": 1147426,
+      "date": "2024-01-07T18:00:00+03:00",
+      "ref": "Guillermo Cuadra",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Sevilla",
+      "hid": 9409,
+      "aid": 536
+    },
+    {
+      "id": 1147430,
+      "date": "2024-01-07T21:00:00+03:00",
+      "ref": "Alejandro Hernández",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Athletic Club",
+      "hid": 545,
+      "aid": 531
+    },
+    {
+      "id": 1147429,
+      "date": "2024-01-07T21:00:00+03:00",
+      "ref": "Jorge Figueroa",
+      "st": "AET",
+      "h": "FC Cartagena",
+      "a": "Valencia",
+      "hid": 5262,
+      "aid": 532
+    },
+    {
+      "id": 1147420,
+      "date": "2024-01-07T23:00:00+03:00",
+      "ref": "Jesús Gil",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Real Sociedad",
+      "hid": 535,
+      "aid": 548
+    },
+    {
+      "id": 1147416,
+      "date": "2024-01-07T23:00:00+03:00",
+      "ref": "Juan Pulido",
+      "st": "FT",
+      "h": "Barbastro",
+      "a": "Barcelona",
+      "hid": 9879,
+      "aid": 529
+    },
+    {
+      "id": 1147424,
+      "date": "2024-01-08T00:00:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Las Palmas",
+      "hid": 719,
+      "aid": 534
+    },
+    {
+      "id": 1147421,
+      "date": "2024-01-08T20:00:00+03:00",
+      "ref": "Mateo Busquets",
+      "st": "PEN",
+      "h": "Unionistas de Salamanca",
+      "a": "Villarreal",
+      "hid": 5281,
+      "aid": 533
+    },
+    {
+      "id": 1157500,
+      "date": "2024-01-16T22:00:00+03:00",
+      "ref": "Alejandro Muñiz",
+      "st": "FT",
+      "h": "Getafe",
+      "a": "Sevilla",
+      "hid": 546,
+      "aid": 536
+    },
+    {
+      "id": 1157501,
+      "date": "2024-01-16T23:00:00+03:00",
+      "ref": "César Soto",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "Alaves",
+      "hid": 531,
+      "aid": 542
+    },
+    {
+      "id": 1157502,
+      "date": "2024-01-17T00:00:00+03:00",
+      "ref": "Mario Melero",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Mallorca",
+      "hid": 719,
+      "aid": 798
+    },
+    {
+      "id": 1157505,
+      "date": "2024-01-17T22:00:00+03:00",
+      "ref": "Ricardo De Burgos",
+      "st": "FT",
+      "h": "Valencia",
+      "a": "Celta Vigo",
+      "hid": 532,
+      "aid": 538
+    },
+    {
+      "id": 1157504,
+      "date": "2024-01-17T23:00:00+03:00",
+      "ref": "Alejandro Hernández",
+      "st": "FT",
+      "h": "Osasuna",
+      "a": "Real Sociedad",
+      "hid": 727,
+      "aid": 548
+    },
+    {
+      "id": 1157506,
+      "date": "2024-01-17T23:30:00+03:00",
+      "ref": "Jorge Figueroa",
+      "st": "FT",
+      "h": "Girona",
+      "a": "Rayo Vallecano",
+      "hid": 547,
+      "aid": 728
+    },
+    {
+      "id": 1157503,
+      "date": "2024-01-18T21:30:00+03:00",
+      "ref": "Francisco Hernández",
+      "st": "FT",
+      "h": "Unionistas de Salamanca",
+      "a": "Barcelona",
+      "hid": 5281,
+      "aid": 529
+    },
+    {
+      "id": 1157507,
+      "date": "2024-01-18T23:30:00+03:00",
+      "ref": "Guillermo Cuadra",
+      "st": "AET",
+      "h": "Atletico Madrid",
+      "a": "Real Madrid",
+      "hid": 530,
+      "aid": 541
+    },
+    {
+      "id": 1162323,
+      "date": "2024-01-23T23:30:00+03:00",
+      "ref": "César Soto",
+      "st": "FT",
+      "h": "Celta Vigo",
+      "a": "Real Sociedad",
+      "hid": 538,
+      "aid": 548
+    },
+    {
+      "id": 1162324,
+      "date": "2024-01-24T21:30:00+03:00",
+      "ref": "José Munuera",
+      "st": "FT",
+      "h": "Mallorca",
+      "a": "Girona",
+      "hid": 798,
+      "aid": 547
+    },
+    {
+      "id": 1162325,
+      "date": "2024-01-24T23:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "AET",
+      "h": "Athletic Club",
+      "a": "Barcelona",
+      "hid": 531,
+      "aid": 529
+    },
+    {
+      "id": 1162326,
+      "date": "2024-01-25T23:00:00+03:00",
+      "ref": "Jesús Gil",
+      "st": "FT",
+      "h": "Atletico Madrid",
+      "a": "Sevilla",
+      "hid": 530,
+      "aid": 536
+    },
+    {
+      "id": 1168794,
+      "date": "2024-02-06T23:00:00+03:00",
+      "ref": "Alejandro Muñiz",
+      "st": "FT",
+      "h": "Mallorca",
+      "a": "Real Sociedad",
+      "hid": 798,
+      "aid": 548
+    },
+    {
+      "id": 1168795,
+      "date": "2024-02-07T23:30:00+03:00",
+      "ref": "Alejandro Hernández",
+      "st": "FT",
+      "h": "Atletico Madrid",
+      "a": "Athletic Club",
+      "hid": 530,
+      "aid": 531
+    },
+    {
+      "id": 1168796,
+      "date": "2024-02-27T23:30:00+03:00",
+      "ref": "Jesús Gil",
+      "st": "PEN",
+      "h": "Real Sociedad",
+      "a": "Mallorca",
+      "hid": 548,
+      "aid": 798
+    },
+    {
+      "id": 1168797,
+      "date": "2024-02-29T23:30:00+03:00",
+      "ref": "Juan Martínez",
+      "st": "FT",
+      "h": "Athletic Club",
+      "a": "Atletico Madrid",
+      "hid": 531,
+      "aid": 530
+    },
+    {
+      "id": 1180037,
+      "date": "2024-04-06T23:00:00+03:00",
+      "ref": "José Munuera",
+      "st": "PEN",
+      "h": "Athletic Club",
+      "a": "Mallorca",
+      "hid": 531,
+      "aid": 798
+    }
+  ]
+}
