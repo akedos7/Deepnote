@@ -41,6 +41,7 @@ BASE_DIR = Path(__file__).resolve().parent
 os.chdir(BASE_DIR)
 sys.path.insert(0, str(BASE_DIR))
 import match_simulator_pro as msp  # noqa: E402
+import context_features as cf  # noqa: E402
 
 HIST = BASE_DIR / "history"
 LOCAL = BASE_DIR / "local_data"
@@ -57,8 +58,16 @@ EPS = 1e-6
 VERSION = 1
 
 
+N_SEASONS = 5          # yerelde varsa 5 sezon (eski sezonlar bir kez indirilir); test ag kullanmaz
+
+
+def _no_net(*a, **k):
+    raise RuntimeError("backtest ag kullanmaz")
+
+
 def load_league(code):
-    df = msp.load_history(code, 3)
+    msp.http_get = _no_net
+    df = msp.load_history(code, N_SEASONS)
     if df.empty:
         return df
     try:
@@ -135,8 +144,9 @@ def month_starts(first, last):
 def run_league(code, df, now):
     recs = []
     cur_season_start = pd.Timestamp(msp.season_start_year(now.date()), 7, 1)
-    first_test = pd.Timestamp(cur_season_start.year - 1, 8, 1)          # gecen sezon + bu sezon test edilir
     done = df[df.Date < pd.Timestamp(now.date())]
+    first_test = done.Date.min() + pd.Timedelta(days=120)              # model kurulacak kadar veri birikince
+    ctxmap = cf.league_context(done)
     for ms in month_starts(first_test, done.Date.max()):
         me = (ms + pd.offsets.MonthBegin(1)).normalize()
         train = done[(done.Date < ms) & (done.Date >= ms - pd.Timedelta(days=3 * 365))]
@@ -163,7 +173,10 @@ def run_league(code, df, now):
             g = np.arange(M.shape[0])
             p1, px, p2 = float(np.tril(M, -1).sum()), float(np.trace(M)), float(np.triu(M, 1).sum())
             tot = np.add.outer(g, g)
+            fh_, fa_ = ctxmap.get((r.Date.normalize(), r.HomeTeam, r.AwayTeam), ({}, {}))
             rec = {"lg": code, "d": r.Date.strftime("%Y-%m-%d"), "h": r.HomeTeam, "a": r.AwayTeam,
+                   "lh0": float((M.sum(axis=1) * g).sum()), "la0": float((M.sum(axis=0) * g).sum()),
+                   "xh": cf.side_x(fh_, fa_), "xa": cf.side_x(fa_, fh_),
                    "p": [p1, px, p2], "o25": float(M[tot > 2.5].sum()), "btts": float(M[1:, 1:].sum()),
                    "y": int(0 if r.FTHG > r.FTAG else 1 if r.FTHG == r.FTAG else 2), "hg": int(r.FTHG), "ag": int(r.FTAG)}
             oh, od_, oa = getattr(r, "oh", np.nan), getattr(r, "od", np.nan), getattr(r, "oa", np.nan)
@@ -198,6 +211,7 @@ def run_league(code, df, now):
                 rec["y35x"], rec["y45x"] = nb_total_over(lh * kx, la * kx, ym.r, 3.5), nb_total_over(lh * kx, la * kx, ym.r, 4.5)
                 rec["ye"], rec["yer"], rec["yex"] = lh + la, (lh + la) * k, (lh + la) * kx
                 rec["yn"] = int(r.HY + r.AY)
+                rec["ylh"], rec["yla"], rec["yr"], rec["hy"], rec["ay"] = lh, la, ym.r, int(r.HY), int(r.AY)
             if red and not np.isnan(getattr(r, "HR", np.nan)):
                 lr = red[0] + red[1]
                 rec["red"], rec["redr"] = 1 - math.exp(-lr), 1 - math.exp(-lr * math.sqrt(rm["cards"]))
@@ -301,6 +315,83 @@ def blend_forward(R, min_train=800):
         out_mkt += [ll_cat(r["q"], r["y"]) for r in te]
     w_full = min(grid, key=lambda w: sum(ll_cat(mix(r, w), r["y"]) for r in xs)) if len(xs) >= min_train else None
     return out_raw, out_mix, out_mkt, w_full
+
+
+def _rows(R, kind):
+    """Her mac iki satir (ev, dep): ozellikler, gercek sayi, temel beklenti."""
+    out = []
+    for r in R:
+        if kind == "goals":
+            out += [(r["d"], r["xh"], r["hg"], r["lh0"]), (r["d"], r["xa"], r["ag"], r["la0"])]
+        elif "ylh" in r:
+            out += [(r["d"], r["xh"], r["hy"], r["ylh"]), (r["d"], r["xa"], r["ay"], r["yla"])]
+    return out
+
+
+def _pois_matrix(lh, la, n=11, rho=-0.05):
+    return msp.matrix_from_lams(lh, la, rho=rho, maxg=n - 1)
+
+
+def context_section(R, P):
+    """Ozellikler gol/kart beklentisini degistiriyor mu? 1) betimsel oran 2) ileri yuruyen test."""
+    res = {}
+    late = [r for r in R if any(r["xh"]) or any(r["xa"])]
+    P(f" Sezon sonu durumu işaretlenmiş maç: {len(late)} (toplam {len(R)})")
+    for kind, nm in (("goals", "Gol"), ("yellow", "Sarı kart")):
+        rows = _rows(R, kind)
+        P(f" {nm}: gerçek / beklenen (1.00 = model zaten doğru; parantez %95 aralık)")
+        for j, xn in enumerate(cf.X_NAMES):
+            sel = [(y, lam) for _, x, y, lam in rows if x[j]]
+            if len(sel) < 40:
+                P(f"   {xn:<30} yetersiz ({len(sel)})")
+                continue
+            Y, L = sum(y for y, _ in sel), sum(l for _, l in sel)
+            ratio, half = Y / L, 1.96 * math.sqrt(Y) / L
+            P(f"   {xn:<30} {len(sel):>5} takım-maç | {ratio:.2f} [{ratio - half:.2f}, {ratio + half:.2f}]")
+    # ileri yuruyen: once ogren, sonra uygula
+    months = sorted({r["d"][:7] for r in late})
+    for kind in ("goals", "yellow"):
+        rows = _rows(R, kind)
+        base_ll, adj_ll, n_eval, b_last = [], [], 0, None
+        for m in months:
+            tr = [(x, y, lam) for d, x, y, lam in rows if d[:7] < m and any(x)]
+            te = [r for r in late if r["d"][:7] == m and (kind == "goals" or "ylh" in r)]
+            if len(tr) < 300 or not te:
+                continue
+            b, _ = cf.fit_offset_poisson([x for x, _, _ in tr], [y for _, y, _ in tr], [math.log(max(l, 1e-3)) for _, _, l in tr])
+            b_last = b
+            for r in te:
+                fh, fa = math.exp(float(np.dot(b, r["xh"]))), math.exp(float(np.dot(b, r["xa"])))
+                if kind == "goals":
+                    y = r["y"]
+                    for lh, la, acc in ((r["lh0"], r["la0"], base_ll), (r["lh0"] * fh, r["la0"] * fa, adj_ll)):
+                        M = _pois_matrix(lh, la)
+                        ps = [float(np.tril(M, -1).sum()), float(np.trace(M)), float(np.triu(M, 1).sum())]
+                        acc.append(ll_cat(ps, y))
+                else:
+                    yv = int(r["yn"] > 4.5)
+                    base_ll.append(ll_bin(nb_total_over(r["ylh"], r["yla"], r["yr"], 4.5), yv))
+                    adj_ll.append(ll_bin(nb_total_over(r["ylh"] * fh, r["yla"] * fa, r["yr"], 4.5), yv))
+        rows_all = [(x, y, lam) for _, x, y, lam in rows if any(x)]
+        full = None
+        if len(rows_all) >= 300:
+            b, se = cf.fit_offset_poisson([x for x, _, _ in rows_all], [y for _, y, _ in rows_all],
+                                          [math.log(max(l, 1e-3)) for _, _, l in rows_all])
+            full = {"beta": [float(v) for v in b], "se": [float(v) for v in se]}
+        nm = "Gol (maç sonucu)" if kind == "goals" else "Sarı kart 4.5 Üst"
+        if len(base_ll) >= 50:
+            m_, lo, hi = paired(adj_ll, base_ll)
+            v = verdict(m_, lo, hi, "BAĞLAMLI", "BAĞLAMSIZ", len(base_ll))
+            P(f" İleri yürüyen test, {nm}: {len(base_ll)} maç | bağlamsız {np.mean(base_ll):.4f} | bağlamlı {np.mean(adj_ll):.4f} | "
+              f"fark {m_:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
+        else:
+            v = f"yetersiz veri ({len(base_ll)} maç)"
+            P(f" İleri yürüyen test, {nm}: {v}")
+        if full:
+            P("   öğrenilen etki (tüm veri): " + ", ".join(f"{xn} ×{math.exp(bb):.2f}" for xn, bb in zip(cf.X_NAMES, full["beta"])))
+        res[kind] = {"verdict": v, **(full or {})}
+    P(" Kural: 'BAĞLAMLI DAHA İYİ' çıkmadıkça puan durumu canlı tahmine KATILMAZ, panelde yalnız not olarak görünür.")
+    return res
 
 
 def calib(pairs, bins):
@@ -489,7 +580,11 @@ def report(R, now, coverage, lineup_info):
     P(" Yorum: 'DÜZELTME DAHA İYİ' çıkan pazarlarda PRO'nun ham yüzdesi sistematik olarak fazla/az emin;")
     P(" düzeltilmiş yüzde daha güvenilir. Piyasa ağırlığı yüksekse PRO'nun piyasaya ekledigi bilgi azdır.")
     P("")
-    P("7) İLK 11 ETKİSİ")
+    P("7) PUAN DURUMU / MOTİVASYON (sezonun son 10 haftası)")
+    ctx_s = context_section(R, P)
+    summ["context"] = ctx_s
+    P("")
+    P("8) İLK 11 ETKİSİ")
     P(f" Geçmiş kadro verisi: {lineup_info}")
     P(" Kadro etkisi ileriye dönük ölçülür (Karne -> İLK 11 ETKİSİ). Gerekli veri dolana kadar")
     P(" kadro bilgisi tahmini DEĞİŞTİRMEZ; kart/faul pazarlarında kadro etkisi hiç kullanılmaz.")

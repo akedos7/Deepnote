@@ -127,6 +127,12 @@ Neden iki motor: hangisinin daha iyi olduğunu karne ölçsün; tek motora kör�
 - Lig-sezon maç listeleri (hakem adlarıyla) çekilir ve football-data satırlarıyla eşleştirilir (`local_data/referees_<KOD>.csv`). Böylece hakem profili her ligde birikir.
 - Bu sezonun oynanmış maçlarının oyuncu verisi (`/fixtures/players`) çekilir. "Düzenli 11" ve ilk 11 etkisi bundan hesaplanır, çünkü ücretsiz planın sezon oyuncu listesi kapalı olabilir.
 
+**Puan durumu / motivasyon (`context_features.py`).** Her maç için maç öncesi tablo hesaplanır. Sezonun son 10 haftasında takım şöyle işaretlenir: "oynayacak şeyi yok", "üst sıra yarışında", "düşme hattında".
+- 7.588 maçlık testte (1.571 sezon sonu maçı) gol tahminine katkısı yok.
+- Sarı kart tahminini ileri yürüyen testte anlamlı iyileştiriyor. Etkinin çoğu genel sezon sonu düşüşü (×0.94); "rakibin oynayacak şeyi yok" ek ×0.94; diğer motivasyon durumları ~×1.0.
+- PRO yalnız kanıtlanan kısmı (şu an sarı kart) uygular (`pro_bridge.context_policy`). Panel puan durumunu her maçta not olarak gösterir.
+- Motor 1'deki elle girilen motivasyon/stil çarpanları (MUST_WIN, LOW_BLOCK…) hâlâ test edilmemiş.
+
 **Temkin notları.** `pro_bridge` her maç için kart/faul/korner güveni üretir (iyi/orta/düşük) ve nedenlerini listeler: hakem yok, hakem geçmişi yok, hakem etkisi kanıtlanmadı, takımın kart geçmişi yok, kupa maçı, ilk 11 yok.
 
 ## 3. Bir döngüde veri akışı

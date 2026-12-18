@@ -67,7 +67,7 @@ def write_json_atomic(path, payload):
     os.replace(tmp, path)
 
 
-BRIDGE_VERSION = 3          # hesap yontemi degisince eski tahminler yeniden hesaplanir
+BRIDGE_VERSION = 4          # hesap yontemi degisince eski tahminler yeniden hesaplanir
 
 
 def signature(m):
@@ -189,7 +189,7 @@ def ensure_history(msp, code, fetcher, report):
     LOCAL.mkdir(exist_ok=True)
     cur = msp.season_codes(1)[0]
     rev = [k for k, v in CODE_MAP.items() if v == code]
-    for sc in msp.season_codes(3):
+    for sc in msp.season_codes(5):                  # 3 sezon canli model, 5 sezon geriye donuk test
         target = LOCAL / f"{code}_{sc}.csv"
         is_cur = sc == cur
         age_h = (time.time() - target.stat().st_mtime) / 3600 if target.exists() else None
@@ -297,6 +297,49 @@ def cautions(msp, ctx, code, m, S, ref_apply, bt_done, orig_ref_mod):
     out.append("İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)")
     level = "düşük" if (not raw.get("name") or code not in ctx.leagues) else ("orta" if not ref_apply else "iyi")
     return out, level
+
+
+def context_policy():
+    """Geriye donuk test puan durumu/motivasyonun hangi tahmini iyilestirdigini soyler; yalniz o kisim uygulanir."""
+    sm = read_json(BASE_DIR / "history" / "backtest_summary.json", {}).get("context") or {}
+    out = {}
+    for kind in ("goals", "yellow"):
+        c = sm.get(kind) or {}
+        if str(c.get("verdict", "")).startswith("BAĞLAMLI") and c.get("beta"):
+            out[kind] = c["beta"]
+    return out
+
+
+def patch_context(msp, ctx, policy, feats):
+    """feats: {(canon ev, canon dep): (xh, xa)}. Kanitlanan etkiyi sari kart (ve kanitlanirsa gol) beklentisine uygular."""
+    import math
+    orig_rl, orig_gm = msp.rate_lams, msp.goal_matrix
+
+    def mult(kind, home, away):
+        b = policy.get(kind)
+        x = feats.get((msp.canon(home), msp.canon(away)))
+        if not b or not x:
+            return 1.0, 1.0
+        return (math.exp(sum(bi * xi for bi, xi in zip(b, x[0]))), math.exp(sum(bi * xi for bi, xi in zip(b, x[1]))))
+
+    def rate_lams(stat, code, home, away, ctx_):
+        r = orig_rl(stat, code, home, away, ctx_)
+        if r and stat == "yellow":
+            fh, fa = mult("yellow", home, away)
+            if (fh, fa) != (1.0, 1.0):
+                r = dict(r, lh=r["lh"] * fh, la=r["la"] * fa)
+        return r
+
+    def goal_matrix(code, home, away, ctx_):
+        M, src = orig_gm(code, home, away, ctx_)
+        fh, fa = mult("goals", home, away)
+        if M is None or (fh, fa) == (1.0, 1.0):
+            return M, src
+        g = np.arange(M.shape[0])
+        lh, la = float((M.sum(axis=1) * g).sum()), float((M.sum(axis=0) * g).sum())
+        return msp.matrix_from_lams(lh * fh, la * fa, rho=-0.05, maxg=M.shape[0] - 1), (src or "") + " + puan durumu"
+
+    msp.rate_lams, msp.goal_matrix = rate_lams, goal_matrix
 
 
 def install_guards(msp, fetcher):
@@ -498,7 +541,29 @@ def main():
     orig_ref_mod = patch_referee(msp, ref_apply)
     print(f"Hakem carpani: {'UYGULANIYOR (geriye donuk test kanitladi)' if ref_apply else 'yalniz bilgi (test kanitlamadi)' if bt_done else 'yalniz bilgi (test henuz yok)'}")
     helper = CupHelper(msp, ctx, load_elo_country())
+    import context_features as cf
+    policy = context_policy()
+    standing, feats = {}, {}
+    for m in todo:
+        code = CODE_MAP[m["competition"]]
+        L = ctx.leagues.get(code)
+        if not L:
+            continue
+        hn, an = L.names.find(m["home_team"]), L.names.find(m["away_team"])
+        if not (hn and an):
+            continue
+        try:
+            fh, fa = cf.current_features(L.df, hn, an, m["kickoff_utc"][:10])
+        except Exception:
+            continue
+        if fh and fa:
+            feats[(msp.canon(m["home_team"]), msp.canon(m["away_team"]))] = (cf.side_x(fh, fa), cf.side_x(fa, fh))
+            standing[m["match_id"]] = {"home": cf.describe(fh), "away": cf.describe(fa),
+                                       "late": bool(cf.side_x(fh, fa)[0] or cf.side_x(fa, fh)[0])}
+    print("Puan durumu etkisi: " + (", ".join({"goals": "gol", "yellow": "sari kart"}[k] for k in policy) + " (geriye donuk test kanitladi)"
+                                    if policy else "yalniz bilgi (test kanitlamadi)"))
     patch_cup_logic(msp, helper)
+    patch_context(msp, ctx, policy, feats)
     for m in todo:
         if m.get("referee"):
             ctx.referees[(msp.canon(m["home_team"]), msp.canon(m["away_team"]))] = m["referee"]
@@ -544,6 +609,8 @@ def main():
             "model_source": S.get("src"), "note": S.get("note"),
             "degraded": degraded, "data_level": data_level,
             "caution": caut, "card_conf": card_conf,
+            "standing": standing.get(m["match_id"]),
+            "ctx_applied": [k for k in policy if (standing.get(m["match_id"]) or {}).get("late")],
             "lambdas": {"home": round(S["xg_h"], 3), "away": round(S["xg_a"], 3),
                         "corners_h": _r(S.get("c_h")), "corners_a": _r(S.get("c_a")), "corners_t": _r(S.get("c_t")),
                         "yellow_h": _r(S.get("y_h")), "yellow_a": _r(S.get("y_a")), "yellow_t": _r(S.get("y_t")),
