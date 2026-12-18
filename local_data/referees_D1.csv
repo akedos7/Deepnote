@@ -1,0 +1,307 @@
+Date,HomeTeam,AwayTeam,Referee,af_fixture,af_home,af_away
+23/08/2024,M'gladbach,Leverkusen,R. Schröder,1223975,163,168
+24/08/2024,Augsburg,Werder Bremen,S. Stegemann,1223980,170,162
+24/08/2024,Freiburg,Stuttgart,T. Welz,1223979,160,172
+24/08/2024,Hoffenheim,Holstein Kiel,T. Stieler,1223978,167,191
+24/08/2024,Mainz,Union Berlin,H. Osmers,1223982,164,182
+24/08/2024,RB Leipzig,Bochum,B. Brand,1223976,173,176
+24/08/2024,Dortmund,Ein Frankfurt,F. Zwayer,1223977,165,169
+25/08/2024,Wolfsburg,Bayern Munich,D. Siebert,1223981,161,157
+25/08/2024,St Pauli,Heidenheim,S. Jablonski,1223983,186,180
+30/08/2024,Union Berlin,St Pauli,B. Dankert,1223990,182,186
+31/08/2024,Bochum,M'gladbach,S. Storks,1223991,176,163
+31/08/2024,Ein Frankfurt,Hoffenheim,F. Badstübner,1223987,169,167
+31/08/2024,Holstein Kiel,Wolfsburg,F. Exner,1223992,191,161
+31/08/2024,Stuttgart,Mainz,T. Gerach,1223985,172,164
+31/08/2024,Werder Bremen,Dortmund,R. Hartmann,1223989,162,165
+31/08/2024,Leverkusen,RB Leipzig,M. Jöllenbeck,1223984,168,173
+01/09/2024,Heidenheim,Augsburg,M. Petersen,1223988,180,170
+01/09/2024,Bayern Munich,Freiburg,C. Dingert,1223986,157,160
+13/09/2024,Dortmund,Heidenheim,R. Schröder,1223994,165,180
+14/09/2024,Freiburg,Bochum,D. Siebert,1223996,160,176
+14/09/2024,Hoffenheim,Leverkusen,D. Schlager,1223995,167,168
+14/09/2024,M'gladbach,Stuttgart,F. Brych,1224000,163,172
+14/09/2024,RB Leipzig,Union Berlin,S. Jablonski,1223993,173,182
+14/09/2024,Wolfsburg,Ein Frankfurt,H. Osmers,1223998,161,169
+14/09/2024,Holstein Kiel,Bayern Munich,T. Reichel,1224001,191,157
+15/09/2024,Augsburg,St Pauli,F. Zwayer,1223997,170,186
+15/09/2024,Mainz,Werder Bremen,B. Brand,1223999,164,162
+20/09/2024,Augsburg,Mainz,S. Storks,1224007,170,164
+21/09/2024,Bochum,Holstein Kiel,M. Petersen,1224009,176,191
+21/09/2024,Heidenheim,Freiburg,B. Brand,1224005,180,160
+21/09/2024,Union Berlin,Hoffenheim,M. Jöllenbeck,1224008,182,167
+21/09/2024,Werder Bremen,Bayern Munich,B. Dankert,1224006,162,157
+21/09/2024,Ein Frankfurt,M'gladbach,T. Welz,1224004,169,163
+22/09/2024,Leverkusen,Wolfsburg,S. Stegemann,1224002,168,161
+22/09/2024,Stuttgart,Dortmund,F. Badstübner,1224003,172,165
+22/09/2024,St Pauli,RB Leipzig,R. Hartmann,1224010,186,173
+27/09/2024,Dortmund,Bochum,F. Brych,1224013,165,176
+28/09/2024,Freiburg,St Pauli,T. Gerach,1224015,160,186
+28/09/2024,Mainz,Heidenheim,F. Exner,1224017,164,180
+28/09/2024,M'gladbach,Union Berlin,D. Schlager,1224018,163,182
+28/09/2024,RB Leipzig,Augsburg,D. Siebert,1224012,173,170
+28/09/2024,Wolfsburg,Stuttgart,S. Jablonski,1224016,161,172
+28/09/2024,Bayern Munich,Leverkusen,F. Zwayer,1224011,157,168
+29/09/2024,Holstein Kiel,Ein Frankfurt,T. Stieler,1224019,191,169
+29/09/2024,Hoffenheim,Werder Bremen,T. Reichel,1224014,167,162
+04/10/2024,Augsburg,M'gladbach,F. Badstübner,1224025,170,163
+05/10/2024,Bochum,Wolfsburg,M. Burda,1224027,176,161
+05/10/2024,Leverkusen,Holstein Kiel,R. Hartmann,1224020,168,191
+05/10/2024,Union Berlin,Dortmund,T. Reichel,1224026,182,165
+05/10/2024,Werder Bremen,Freiburg,T. Welz,1224024,162,160
+05/10/2024,St Pauli,Mainz,C. Dingert,1224028,186,164
+06/10/2024,Heidenheim,RB Leipzig,S. Stegemann,1224023,180,173
+06/10/2024,Ein Frankfurt,Bayern Munich,B. Brand,1224022,169,157
+06/10/2024,Stuttgart,Hoffenheim,H. Osmers,1224021,172,167
+18/10/2024,Dortmund,St Pauli,M. Jöllenbeck,1224031,165,186
+19/10/2024,Freiburg,Augsburg,B. Dankert,1224033,160,170
+19/10/2024,Hoffenheim,Bochum,S. Storks,1224032,167,176
+19/10/2024,Leverkusen,Ein Frankfurt,F. Brych,1224029,168,169
+19/10/2024,Mainz,RB Leipzig,F. Zwayer,1224035,164,173
+19/10/2024,M'gladbach,Heidenheim,D. Siebert,1224036,163,180
+19/10/2024,Bayern Munich,Stuttgart,T. Stieler,1224030,157,172
+20/10/2024,Holstein Kiel,Union Berlin,T. Gerach,1224037,191,182
+20/10/2024,Wolfsburg,Werder Bremen,D. Schlager,1224034,161,162
+25/10/2024,Mainz,M'gladbach,M. Petersen,1224043,164,163
+26/10/2024,Augsburg,Dortmund,T. Welz,1224042,170,165
+26/10/2024,RB Leipzig,Freiburg,S. Jablonski,1224039,173,160
+26/10/2024,St Pauli,Wolfsburg,T. Reichel,1224046,186,161
+26/10/2024,Stuttgart,Holstein Kiel,R. Hartmann,1224038,172,191
+26/10/2024,Werder Bremen,Leverkusen,F. Badstübner,1224041,162,168
+27/10/2024,Bochum,Bayern Munich,F. Exner,1224045,176,157
+27/10/2024,Union Berlin,Ein Frankfurt,H. Osmers,1224044,182,169
+27/10/2024,Heidenheim,Hoffenheim,C. Dingert,1224040,180,167
+01/11/2024,Leverkusen,Stuttgart,D. Siebert,1224047,168,172
+02/11/2024,Bayern Munich,Union Berlin,M. Jöllenbeck,1224048,157,182
+02/11/2024,Ein Frankfurt,Bochum,D. Schlager,1224050,169,176
+02/11/2024,Hoffenheim,St Pauli,S. Stegemann,1224051,167,186
+02/11/2024,Holstein Kiel,Heidenheim,F. Willenborg,1224055,191,180
+02/11/2024,Wolfsburg,Augsburg,F. Brych,1224053,161,170
+02/11/2024,Dortmund,RB Leipzig,T. Stieler,1224049,165,173
+03/11/2024,Freiburg,Mainz,B. Brand,1224052,160,164
+03/11/2024,M'gladbach,Werder Bremen,B. Dankert,1224054,163,162
+08/11/2024,Union Berlin,Freiburg,T. Reichel,1224062,182,160
+09/11/2024,Bochum,Leverkusen,R. Hartmann,1224063,176,168
+09/11/2024,Mainz,Dortmund,F. Badstübner,1224061,164,165
+09/11/2024,St Pauli,Bayern Munich,T. Gerach,1224064,186,157
+09/11/2024,Werder Bremen,Holstein Kiel,S. Storks,1224059,162,191
+09/11/2024,RB Leipzig,M'gladbach,C. Dingert,1224057,173,163
+10/11/2024,Augsburg,Hoffenheim,M. Petersen,1224060,170,167
+10/11/2024,Stuttgart,Ein Frankfurt,F. Zwayer,1224056,172,169
+10/11/2024,Heidenheim,Wolfsburg,H. Osmers,1224058,180,161
+22/11/2024,Bayern Munich,Augsburg,D. Schlager,1224067,157,170
+23/11/2024,Dortmund,Freiburg,F. Brych,1224068,165,160
+23/11/2024,Hoffenheim,RB Leipzig,F. Willenborg,1224070,167,173
+23/11/2024,Leverkusen,Heidenheim,B. Dankert,1224065,168,180
+23/11/2024,Stuttgart,Bochum,B. Brand,1224066,172,176
+23/11/2024,Wolfsburg,Union Berlin,T. Stieler,1224071,161,182
+23/11/2024,Ein Frankfurt,Werder Bremen,F. Badstübner,1224069,169,162
+24/11/2024,Holstein Kiel,Mainz,S. Stegemann,1224073,191,164
+24/11/2024,M'gladbach,St Pauli,R. Braun,1224072,163,186
+29/11/2024,St Pauli,Holstein Kiel,F. Zwayer,1224082,186,191
+30/11/2024,Augsburg,Bochum,T. Reichel,1224079,170,176
+30/11/2024,Freiburg,M'gladbach,R. Hartmann,1224078,160,163
+30/11/2024,RB Leipzig,Wolfsburg,M. Petersen,1224074,173,161
+30/11/2024,Union Berlin,Leverkusen,C. Dingert,1224081,182,168
+30/11/2024,Werder Bremen,Stuttgart,H. Osmers,1224077,162,172
+30/11/2024,Dortmund,Bayern Munich,S. Jablonski,1224075,165,157
+01/12/2024,Mainz,Hoffenheim,D. Siebert,1224080,164,167
+01/12/2024,Heidenheim,Ein Frankfurt,F. Exner,1224076,180,169
+06/12/2024,Stuttgart,Union Berlin,T. Welz,1224084,172,182
+07/12/2024,Bayern Munich,Heidenheim,S. Storks,1224085,157,180
+07/12/2024,Bochum,Werder Bremen,F. Brych,1224090,176,162
+07/12/2024,Ein Frankfurt,Augsburg,B. Dankert,1224086,169,170
+07/12/2024,Holstein Kiel,RB Leipzig,F. Badstübner,1224091,191,173
+07/12/2024,Leverkusen,St Pauli,M. Jöllenbeck,1224083,168,186
+07/12/2024,M'gladbach,Dortmund,T. Stieler,1224089,163,165
+08/12/2024,Wolfsburg,Mainz,T. Gerach,1224088,161,164
+08/12/2024,Hoffenheim,Freiburg,S. Jablonski,1224087,167,160
+13/12/2024,Freiburg,Wolfsburg,S. Stegemann,1224095,160,161
+14/12/2024,Augsburg,Leverkusen,F. Zwayer,1224096,170,168
+14/12/2024,Mainz,Bayern Munich,F. Willenborg,1224097,164,157
+14/12/2024,M'gladbach,Holstein Kiel,D. Schlager,1224098,163,191
+14/12/2024,Union Berlin,Bochum,M. Petersen,1224099,182,176
+14/12/2024,St Pauli,Werder Bremen,R. Hartmann,1224100,186,162
+15/12/2024,Heidenheim,Stuttgart,C. Dingert,1224094,180,172
+15/12/2024,Dortmund,Hoffenheim,H. Osmers,1224093,165,167
+15/12/2024,RB Leipzig,Ein Frankfurt,B. Brand,1224092,173,169
+20/12/2024,Bayern Munich,RB Leipzig,D. Siebert,1224103,157,173
+21/12/2024,Ein Frankfurt,Mainz,F. Badstübner,1224104,169,164
+21/12/2024,Hoffenheim,M'gladbach,B. Dankert,1224105,167,163
+21/12/2024,Holstein Kiel,Augsburg,T. Welz,1224109,191,170
+21/12/2024,Stuttgart,St Pauli,F. Brych,1224102,172,186
+21/12/2024,Werder Bremen,Union Berlin,F. Exner,1224106,162,182
+21/12/2024,Leverkusen,Freiburg,T. Stieler,1224101,168,160
+22/12/2024,Bochum,Heidenheim,S. Jablonski,1224108,176,180
+22/12/2024,Wolfsburg,Dortmund,M. Jöllenbeck,1224107,161,165
+10/01/2025,Dortmund,Leverkusen,T. Stieler,1224111,165,168
+11/01/2025,Freiburg,Holstein Kiel,S. Storks,1224114,160,191
+11/01/2025,Heidenheim,Union Berlin,R. Hartmann,1224113,180,182
+11/01/2025,Hoffenheim,Wolfsburg,C. Dingert,1224112,167,161
+11/01/2025,Mainz,Bochum,B. Brand,1224116,164,176
+11/01/2025,St Pauli,Ein Frankfurt,H. Osmers,1224118,186,169
+11/01/2025,M'gladbach,Bayern Munich,F. Zwayer,1224117,163,157
+12/01/2025,RB Leipzig,Werder Bremen,T. Reichel,1224110,173,162
+12/01/2025,Augsburg,Stuttgart,D. Schlager,1224115,170,172
+14/01/2025,Holstein Kiel,Dortmund,M. Petersen,1224127,191,165
+14/01/2025,Ein Frankfurt,Freiburg,S. Jablonski,1224122,169,160
+14/01/2025,Leverkusen,Mainz,T. Welz,1224119,168,164
+14/01/2025,Wolfsburg,M'gladbach,F. Badstübner,1224124,161,163
+15/01/2025,Bochum,St Pauli,D. Siebert,1224126,176,186
+15/01/2025,Bayern Munich,Hoffenheim,T. Gerach,1224121,157,167
+15/01/2025,Stuttgart,RB Leipzig,S. Stegemann,1224120,172,173
+15/01/2025,Union Berlin,Augsburg,F. Willenborg,1224125,182,170
+15/01/2025,Werder Bremen,Heidenheim,M. Jöllenbeck,1224123,162,180
+17/01/2025,Ein Frankfurt,Dortmund,D. Schlager,1224131,169,165
+18/01/2025,Bayern Munich,Wolfsburg,T. Reichel,1224130,157,161
+18/01/2025,Bochum,RB Leipzig,R. Hartmann,1224135,176,173
+18/01/2025,Heidenheim,St Pauli,B. Dankert,1224132,180,186
+18/01/2025,Holstein Kiel,Hoffenheim,F. Brych,1224136,191,167
+18/01/2025,Stuttgart,Freiburg,F. Zwayer,1224129,172,160
+18/01/2025,Leverkusen,M'gladbach,H. Osmers,1224128,168,163
+19/01/2025,Union Berlin,Mainz,F. Exner,1224134,182,164
+19/01/2025,Werder Bremen,Augsburg,B. Brand,1224133,162,170
+24/01/2025,Wolfsburg,Holstein Kiel,S. Jablonski,1224142,161,191
+25/01/2025,Augsburg,Heidenheim,F. Badstübner,1224141,170,180
+25/01/2025,Dortmund,Werder Bremen,C. Dingert,1224138,165,162
+25/01/2025,Freiburg,Bayern Munich,D. Siebert,1224140,160,157
+25/01/2025,Mainz,Stuttgart,T. Stieler,1224143,164,172
+25/01/2025,RB Leipzig,Leverkusen,B. Dankert,1224137,173,168
+25/01/2025,M'gladbach,Bochum,M. Jöllenbeck,1224144,163,176
+26/01/2025,Hoffenheim,Ein Frankfurt,S. Stegemann,1224139,167,169
+26/01/2025,St Pauli,Union Berlin,S. Storks,1224145,186,182
+31/01/2025,Werder Bremen,Mainz,M. Petersen,1224151,162,164
+01/02/2025,Bayern Munich,Holstein Kiel,F. Exner,1224148,157,191
+01/02/2025,Bochum,Freiburg,T. Welz,1224153,176,160
+01/02/2025,Heidenheim,Dortmund,F. Willenborg,1224150,180,165
+01/02/2025,St Pauli,Augsburg,T. Reichel,1224154,186,170
+01/02/2025,Stuttgart,M'gladbach,R. Hartmann,1224147,172,163
+01/02/2025,Union Berlin,RB Leipzig,D. Schlager,1224152,182,173
+02/02/2025,Ein Frankfurt,Wolfsburg,B. Brand,1224149,169,161
+02/02/2025,Leverkusen,Hoffenheim,R. Braun,1224146,168,167
+07/02/2025,Bayern Munich,Werder Bremen,S. Storks,1224155,157,162
+08/02/2025,Dortmund,Stuttgart,D. Siebert,1224157,165,172
+08/02/2025,Freiburg,Heidenheim,T. Reichel,1224159,160,180
+08/02/2025,Hoffenheim,Union Berlin,T. Stieler,1224158,167,182
+08/02/2025,Mainz,Augsburg,D. Schlager,1224161,164,170
+08/02/2025,Wolfsburg,Leverkusen,S. Stegemann,1224160,161,168
+08/02/2025,M'gladbach,Ein Frankfurt,C. Dingert,1224162,163,169
+09/02/2025,Holstein Kiel,Bochum,F. Zwayer,1224163,191,176
+09/02/2025,RB Leipzig,St Pauli,F. Badstübner,1224156,173,186
+14/02/2025,Augsburg,RB Leipzig,S. Stegemann,1224169,170,173
+15/02/2025,Bochum,Dortmund,H. Osmers,1224171,176,165
+15/02/2025,St Pauli,Freiburg,B. Brand,1224172,186,160
+15/02/2025,Stuttgart,Wolfsburg,T. Welz,1224165,172,161
+15/02/2025,Union Berlin,M'gladbach,S. Jablonski,1224170,182,163
+15/02/2025,Leverkusen,Bayern Munich,D. Siebert,1224164,168,157
+16/02/2025,Werder Bremen,Hoffenheim,F. Willenborg,1224168,162,167
+16/02/2025,Ein Frankfurt,Holstein Kiel,R. Hartmann,1224166,169,191
+16/02/2025,Heidenheim,Mainz,F. Brych,1224167,180,164
+21/02/2025,Freiburg,Werder Bremen,M. Burda,1224177,160,162
+22/02/2025,Holstein Kiel,Leverkusen,D. Schlager,1224181,191,168
+22/02/2025,Mainz,St Pauli,F. Zwayer,1224179,164,186
+22/02/2025,M'gladbach,Augsburg,F. Exner,1224180,163,170
+22/02/2025,Wolfsburg,Bochum,T. Gerach,1224178,161,176
+22/02/2025,Dortmund,Union Berlin,B. Dankert,1224175,165,182
+23/02/2025,RB Leipzig,Heidenheim,M. Petersen,1224174,173,180
+23/02/2025,Bayern Munich,Ein Frankfurt,S. Stegemann,1224173,157,169
+23/02/2025,Hoffenheim,Stuttgart,C. Dingert,1224176,167,172
+28/02/2025,Stuttgart,Bayern Munich,B. Brand,1224182,172,157
+01/03/2025,Bochum,Hoffenheim,F. Badstübner,1224189,176,167
+01/03/2025,Heidenheim,M'gladbach,S. Storks,1224185,180,163
+01/03/2025,RB Leipzig,Mainz,D. Siebert,1224183,173,164
+01/03/2025,St Pauli,Dortmund,T. Stieler,1224190,186,165
+01/03/2025,Werder Bremen,Wolfsburg,F. Brych,1224186,162,161
+01/03/2025,Ein Frankfurt,Leverkusen,F. Zwayer,1224184,169,168
+02/03/2025,Union Berlin,Holstein Kiel,T. Reichel,1224188,182,191
+02/03/2025,Augsburg,Freiburg,H. Osmers,1224187,170,160
+07/03/2025,M'gladbach,Mainz,S. Stegemann,1224198,163,164
+08/03/2025,Bayern Munich,Bochum,C. Dingert,1224192,157,176
+08/03/2025,Dortmund,Augsburg,D. Aytekin,1224193,165,170
+08/03/2025,Holstein Kiel,Stuttgart,B. Dankert,1224199,191,172
+08/03/2025,Leverkusen,Werder Bremen,T. Welz,1224191,168,162
+08/03/2025,Wolfsburg,St Pauli,R. Hartmann,1224197,161,186
+08/03/2025,Freiburg,RB Leipzig,S. Jablonski,1224196,160,173
+09/03/2025,Ein Frankfurt,Union Berlin,F. Willenborg,1224194,169,182
+09/03/2025,Hoffenheim,Heidenheim,D. Schlager,1224195,167,180
+14/03/2025,St Pauli,Hoffenheim,F. Brych,1224208,186,167
+15/03/2025,Augsburg,Wolfsburg,M. Petersen,1224204,170,161
+15/03/2025,Mainz,Freiburg,B. Brand,1224205,164,160
+15/03/2025,Union Berlin,Bayern Munich,F. Exner,1224206,182,157
+15/03/2025,Werder Bremen,M'gladbach,T. Gerach,1224203,162,163
+15/03/2025,RB Leipzig,Dortmund,M. Jöllenbeck,1224201,173,165
+16/03/2025,Bochum,Ein Frankfurt,F. Zwayer,1224207,176,169
+16/03/2025,Heidenheim,Holstein Kiel,H. Osmers,1224202,180,191
+16/03/2025,Stuttgart,Leverkusen,D. Siebert,1224200,172,168
+28/03/2025,Leverkusen,Bochum,S. Jablonski,1224209,168,176
+29/03/2025,Bayern Munich,St Pauli,F. Badstübner,1224210,157,186
+29/03/2025,Hoffenheim,Augsburg,T. Reichel,1224213,167,170
+29/03/2025,Holstein Kiel,Werder Bremen,S. Stegemann,1224217,191,162
+29/03/2025,M'gladbach,RB Leipzig,T. Stieler,1224216,163,173
+29/03/2025,Wolfsburg,Heidenheim,B. Dankert,1224215,161,180
+29/03/2025,Ein Frankfurt,Stuttgart,D. Aytekin,1224212,169,172
+30/03/2025,Freiburg,Union Berlin,S. Storks,1224214,160,182
+30/03/2025,Dortmund,Mainz,D. Schlager,1224211,165,164
+04/04/2025,Augsburg,Bayern Munich,M. Jöllenbeck,1224222,170,157
+05/04/2025,Bochum,Stuttgart,F. Brych,1224225,176,172
+05/04/2025,Freiburg,Dortmund,F. Zwayer,1224221,160,165
+05/04/2025,Heidenheim,Leverkusen,T. Stieler,1224219,180,168
+05/04/2025,Mainz,Holstein Kiel,F. Willenborg,1224223,164,191
+05/04/2025,RB Leipzig,Hoffenheim,R. Hartmann,1224218,173,167
+05/04/2025,Werder Bremen,Ein Frankfurt,D. Siebert,1224220,162,169
+06/04/2025,St Pauli,M'gladbach,C. Dingert,1224226,186,163
+06/04/2025,Union Berlin,Wolfsburg,H. Osmers,1224224,182,161
+11/04/2025,Wolfsburg,RB Leipzig,F. Exner,1224232,161,173
+12/04/2025,Bochum,Augsburg,M. Petersen,1224234,176,170
+12/04/2025,Hoffenheim,Mainz,S. Jablonski,1224231,167,164
+12/04/2025,Holstein Kiel,St Pauli,B. Brand,1224235,191,186
+12/04/2025,Leverkusen,Union Berlin,B. Dankert,1224227,168,182
+12/04/2025,M'gladbach,Freiburg,D. Aytekin,1224233,163,160
+12/04/2025,Bayern Munich,Dortmund,T. Welz,1224229,157,165
+13/04/2025,Stuttgart,Werder Bremen,D. Schlager,1224228,172,162
+13/04/2025,Ein Frankfurt,Heidenheim,T. Gerach,1224230,169,180
+19/04/2025,Freiburg,Hoffenheim,S. Stegemann,1224240,160,167
+19/04/2025,Heidenheim,Bayern Munich,F. Willenborg,1224238,180,157
+19/04/2025,Mainz,Wolfsburg,F. Zwayer,1224242,164,161
+19/04/2025,RB Leipzig,Holstein Kiel,F. Brych,1224236,173,191
+19/04/2025,Werder Bremen,Bochum,R. Schröder,1224239,162,176
+19/04/2025,Union Berlin,Stuttgart,T. Stieler,1224243,182,172
+20/04/2025,Augsburg,Ein Frankfurt,F. Badstübner,1224241,170,169
+20/04/2025,Dortmund,M'gladbach,D. Siebert,1224237,165,163
+20/04/2025,St Pauli,Leverkusen,S. Storks,1224244,186,168
+25/04/2025,Stuttgart,Heidenheim,T. Welz,1224246,172,180
+26/04/2025,Bayern Munich,Mainz,B. Dankert,1224247,157,164
+26/04/2025,Hoffenheim,Dortmund,B. Brand,1224249,167,165
+26/04/2025,Holstein Kiel,M'gladbach,R. Hartmann,1224253,191,163
+26/04/2025,Leverkusen,Augsburg,C. Dingert,1224245,168,170
+26/04/2025,Wolfsburg,Freiburg,S. Jablonski,1224251,161,160
+26/04/2025,Ein Frankfurt,RB Leipzig,M. Jöllenbeck,1224248,169,173
+27/04/2025,Bochum,Union Berlin,D. Aytekin,1224252,176,182
+27/04/2025,Werder Bremen,St Pauli,T. Reichel,1224250,162,186
+02/05/2025,Heidenheim,Bochum,S. Stegemann,1224256,180,176
+03/05/2025,M'gladbach,Hoffenheim,F. Willenborg,1224260,163,167
+03/05/2025,RB Leipzig,Bayern Munich,F. Zwayer,1224254,173,157
+03/05/2025,St Pauli,Stuttgart,F. Exner,1224262,186,172
+03/05/2025,Union Berlin,Werder Bremen,S. Storks,1224261,182,162
+03/05/2025,Dortmund,Wolfsburg,F. Brych,1224255,165,161
+04/05/2025,Augsburg,Holstein Kiel,H. Osmers,1224258,170,191
+04/05/2025,Freiburg,Leverkusen,D. Siebert,1224257,160,168
+04/05/2025,Mainz,Ein Frankfurt,M. Petersen,1224259,164,169
+09/05/2025,Wolfsburg,Hoffenheim,M. Jöllenbeck,1224268,161,167
+10/05/2025,Bochum,Mainz,T. Stieler,1224270,176,164
+10/05/2025,Holstein Kiel,Freiburg,R. Schröder,1224271,191,160
+10/05/2025,Union Berlin,Heidenheim,F. Badstübner,1224269,182,180
+10/05/2025,Werder Bremen,RB Leipzig,B. Dankert,1224267,162,173
+10/05/2025,Bayern Munich,M'gladbach,S. Jablonski,1224265,157,163
+11/05/2025,Leverkusen,Dortmund,D. Aytekin,1224263,168,165
+11/05/2025,Ein Frankfurt,St Pauli,C. Dingert,1224266,169,186
+11/05/2025,Stuttgart,Augsburg,T. Gerach,1224264,172,170
+17/05/2025,Augsburg,Union Berlin,F. Brych,1224277,170,182
+17/05/2025,Dortmund,Holstein Kiel,H. Osmers,1224273,165,191
+17/05/2025,Freiburg,Ein Frankfurt,B. Brand,1224276,160,169
+17/05/2025,Heidenheim,Werder Bremen,T. Welz,1224275,180,162
+17/05/2025,Hoffenheim,Bayern Munich,D. Schlager,1224274,167,157
+17/05/2025,Mainz,Leverkusen,T. Reichel,1224278,164,168
+17/05/2025,M'gladbach,Wolfsburg,S. Stegemann,1224279,163,161
+17/05/2025,RB Leipzig,Stuttgart,D. Siebert,1224272,173,172
+17/05/2025,St Pauli,Bochum,F. Zwayer,1224280,186,176

@@ -1,0 +1,3428 @@
+{
+  "league": 203,
+  "season": 2024,
+  "code": "T1",
+  "fetched_utc": "2026-12-18T06:25:01.068050+00:00",
+  "fixtures": [
+    {
+      "id": 1237855,
+      "date": "2024-08-09T21:00:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Hatayspor",
+      "hid": 645,
+      "aid": 3575
+    },
+    {
+      "id": 1237849,
+      "date": "2024-08-10T19:15:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Konyaspor",
+      "hid": 1004,
+      "aid": 607
+    },
+    {
+      "id": 1237853,
+      "date": "2024-08-10T21:45:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Adana Demirspor",
+      "hid": 611,
+      "aid": 3563
+    },
+    {
+      "id": 1237851,
+      "date": "2024-08-10T21:45:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Göztepe",
+      "hid": 1005,
+      "aid": 994
+    },
+    {
+      "id": 1237852,
+      "date": "2024-08-11T19:15:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Trabzonspor",
+      "hid": 1002,
+      "aid": 998
+    },
+    {
+      "id": 1237850,
+      "date": "2024-08-11T21:45:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Eyüpspor",
+      "hid": 996,
+      "aid": 3588
+    },
+    {
+      "id": 1237854,
+      "date": "2024-08-11T21:45:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Beşiktaş",
+      "hid": 3603,
+      "aid": 549
+    },
+    {
+      "id": 1237856,
+      "date": "2024-08-12T21:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Başakşehir",
+      "hid": 1007,
+      "aid": 564
+    },
+    {
+      "id": 1237857,
+      "date": "2024-08-12T21:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Gaziantep FK",
+      "hid": 3583,
+      "aid": 3573
+    },
+    {
+      "id": 1237862,
+      "date": "2024-08-16T21:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Galatasaray",
+      "hid": 607,
+      "aid": 645
+    },
+    {
+      "id": 1237866,
+      "date": "2024-08-17T19:15:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Sivasspor",
+      "hid": 1001,
+      "aid": 1002
+    },
+    {
+      "id": 1237858,
+      "date": "2024-08-17T21:45:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Fenerbahçe",
+      "hid": 994,
+      "aid": 611
+    },
+    {
+      "id": 1237863,
+      "date": "2024-08-17T21:45:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Rizespor",
+      "hid": 3563,
+      "aid": 1007
+    },
+    {
+      "id": 1237860,
+      "date": "2024-08-18T19:15:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Alanyaspor",
+      "hid": 564,
+      "aid": 996
+    },
+    {
+      "id": 1237865,
+      "date": "2024-08-18T21:45:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Antalyaspor",
+      "hid": 549,
+      "aid": 1005
+    },
+    {
+      "id": 1237859,
+      "date": "2024-08-18T21:45:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Samsunspor",
+      "hid": 3573,
+      "aid": 3603
+    },
+    {
+      "id": 1237864,
+      "date": "2024-08-19T21:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Kasımpaşa",
+      "hid": 3575,
+      "aid": 1004
+    },
+    {
+      "id": 1237861,
+      "date": "2024-08-19T21:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Bodrum FK",
+      "hid": 3588,
+      "aid": 3583
+    },
+    {
+      "id": 1237869,
+      "date": "2024-08-23T21:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Göztepe",
+      "hid": 996,
+      "aid": 994
+    },
+    {
+      "id": 1237870,
+      "date": "2024-08-24T19:15:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Eyüpspor",
+      "hid": 1002,
+      "aid": 3588
+    },
+    {
+      "id": 1237875,
+      "date": "2024-08-24T21:45:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Konyaspor",
+      "hid": 3583,
+      "aid": 607
+    },
+    {
+      "id": 1237868,
+      "date": "2024-08-25T19:15:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Adana Demirspor",
+      "hid": 1004,
+      "aid": 3563
+    },
+    {
+      "id": 1237867,
+      "date": "2024-08-25T21:45:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Hatayspor",
+      "hid": 1005,
+      "aid": 3575
+    },
+    {
+      "id": 1237874,
+      "date": "2024-08-25T21:45:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Fenerbahçe",
+      "hid": 1007,
+      "aid": 611
+    },
+    {
+      "id": 1237884,
+      "date": "2024-08-30T21:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Alanyaspor",
+      "hid": 611,
+      "aid": 996
+    },
+    {
+      "id": 1237881,
+      "date": "2024-08-31T19:15:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Kayserispor",
+      "hid": 607,
+      "aid": 1001
+    },
+    {
+      "id": 1237878,
+      "date": "2024-08-31T19:15:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Kasımpaşa",
+      "hid": 1007,
+      "aid": 1004
+    },
+    {
+      "id": 1237876,
+      "date": "2024-08-31T21:45:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Bodrum FK",
+      "hid": 994,
+      "aid": 3583
+    },
+    {
+      "id": 1237880,
+      "date": "2024-08-31T21:45:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Galatasaray",
+      "hid": 3563,
+      "aid": 645
+    },
+    {
+      "id": 1237877,
+      "date": "2024-09-01T19:15:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Antalyaspor",
+      "hid": 564,
+      "aid": 1005
+    },
+    {
+      "id": 1237879,
+      "date": "2024-09-01T19:15:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Trabzonspor",
+      "hid": 3588,
+      "aid": 998
+    },
+    {
+      "id": 1237883,
+      "date": "2024-09-01T21:45:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Sivasspor",
+      "hid": 549,
+      "aid": 1002
+    },
+    {
+      "id": 1237882,
+      "date": "2024-09-01T21:45:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Samsunspor",
+      "hid": 3575,
+      "aid": 3603
+    },
+    {
+      "id": 1237885,
+      "date": "2024-09-14T17:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Gaziantep FK",
+      "hid": 1002,
+      "aid": 3573
+    },
+    {
+      "id": 1237890,
+      "date": "2024-09-14T17:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Konyaspor",
+      "hid": 3603,
+      "aid": 607
+    },
+    {
+      "id": 1237892,
+      "date": "2024-09-14T20:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Rizespor",
+      "hid": 645,
+      "aid": 1007
+    },
+    {
+      "id": 1237893,
+      "date": "2024-09-14T20:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Başakşehir",
+      "hid": 3583,
+      "aid": 564
+    },
+    {
+      "id": 1237889,
+      "date": "2024-09-15T17:00:00+03:00",
+      "ref": "Ö. Güldibi",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Eyüpspor",
+      "hid": 1001,
+      "aid": 3588
+    },
+    {
+      "id": 1237887,
+      "date": "2024-09-15T17:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Fenerbahçe",
+      "hid": 1004,
+      "aid": 611
+    },
+    {
+      "id": 1237886,
+      "date": "2024-09-15T20:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Hatayspor",
+      "hid": 996,
+      "aid": 3575
+    },
+    {
+      "id": 1237891,
+      "date": "2024-09-15T20:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Beşiktaş",
+      "hid": 998,
+      "aid": 549
+    },
+    {
+      "id": 1237888,
+      "date": "2024-09-16T20:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Adana Demirspor",
+      "hid": 1005,
+      "aid": 3563
+    },
+    {
+      "id": 1237873,
+      "date": "2024-09-17T20:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Gaziantep FK",
+      "hid": 645,
+      "aid": 3573
+    },
+    {
+      "id": 1237871,
+      "date": "2024-09-18T20:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Başakşehir",
+      "hid": 3603,
+      "aid": 564
+    },
+    {
+      "id": 1237872,
+      "date": "2024-09-19T20:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Kayserispor",
+      "hid": 998,
+      "aid": 1001
+    },
+    {
+      "id": 1237901,
+      "date": "2024-09-20T20:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Bodrum FK",
+      "hid": 3575,
+      "aid": 3583
+    },
+    {
+      "id": 1237898,
+      "date": "2024-09-21T17:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Sivasspor",
+      "hid": 607,
+      "aid": 1002
+    },
+    {
+      "id": 1237897,
+      "date": "2024-09-21T20:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Galatasaray",
+      "hid": 611,
+      "aid": 645
+    },
+    {
+      "id": 1237900,
+      "date": "2024-09-22T17:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Antalyaspor",
+      "hid": 1004,
+      "aid": 1005
+    },
+    {
+      "id": 1237896,
+      "date": "2024-09-22T17:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Samsunspor",
+      "hid": 1007,
+      "aid": 3603
+    },
+    {
+      "id": 1237902,
+      "date": "2024-09-22T20:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Eyüpspor",
+      "hid": 549,
+      "aid": 3588
+    },
+    {
+      "id": 1237899,
+      "date": "2024-09-22T20:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Alanyaspor",
+      "hid": 3563,
+      "aid": 996
+    },
+    {
+      "id": 1237895,
+      "date": "2024-09-23T20:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Kayserispor",
+      "hid": 994,
+      "aid": 1001
+    },
+    {
+      "id": 1237894,
+      "date": "2024-09-23T20:00:00+03:00",
+      "ref": "V. Bayarslan",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Trabzonspor",
+      "hid": 3573,
+      "aid": 998
+    },
+    {
+      "id": 1237903,
+      "date": "2024-09-27T20:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Başakşehir",
+      "hid": 1002,
+      "aid": 564
+    },
+    {
+      "id": 1237907,
+      "date": "2024-09-28T16:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Göztepe",
+      "hid": 3603,
+      "aid": 994
+    },
+    {
+      "id": 1237909,
+      "date": "2024-09-28T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Kasımpaşa",
+      "hid": 645,
+      "aid": 1004
+    },
+    {
+      "id": 1237904,
+      "date": "2024-09-28T19:00:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Rizespor",
+      "hid": 996,
+      "aid": 1007
+    },
+    {
+      "id": 1237908,
+      "date": "2024-09-29T16:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Konyaspor",
+      "hid": 998,
+      "aid": 607
+    },
+    {
+      "id": 1237910,
+      "date": "2024-09-29T16:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Gaziantep FK",
+      "hid": 3588,
+      "aid": 3573
+    },
+    {
+      "id": 1237906,
+      "date": "2024-09-29T19:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Fenerbahçe",
+      "hid": 1005,
+      "aid": 611
+    },
+    {
+      "id": 1237911,
+      "date": "2024-09-29T19:00:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Adana Demirspor",
+      "hid": 3583,
+      "aid": 3563
+    },
+    {
+      "id": 1237905,
+      "date": "2024-09-30T20:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Beşiktaş",
+      "hid": 1001,
+      "aid": 549
+    },
+    {
+      "id": 1237916,
+      "date": "2024-10-04T20:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Antalyaspor",
+      "hid": 1007,
+      "aid": 1005
+    },
+    {
+      "id": 1237919,
+      "date": "2024-10-05T13:30:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Bodrum FK",
+      "hid": 1004,
+      "aid": 3583
+    },
+    {
+      "id": 1237912,
+      "date": "2024-10-05T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Sivasspor",
+      "hid": 994,
+      "aid": 1002
+    },
+    {
+      "id": 1237915,
+      "date": "2024-10-05T19:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Kayserispor",
+      "hid": 564,
+      "aid": 1001
+    },
+    {
+      "id": 1237920,
+      "date": "2024-10-05T19:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Trabzonspor",
+      "hid": 3575,
+      "aid": 998
+    },
+    {
+      "id": 1237918,
+      "date": "2024-10-06T13:30:00+03:00",
+      "ref": "E. Özdamar",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Eyüpspor",
+      "hid": 607,
+      "aid": 3588
+    },
+    {
+      "id": 1237917,
+      "date": "2024-10-06T16:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Samsunspor",
+      "hid": 3563,
+      "aid": 3603
+    },
+    {
+      "id": 1237914,
+      "date": "2024-10-06T19:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Alanyaspor",
+      "hid": 645,
+      "aid": 996
+    },
+    {
+      "id": 1237913,
+      "date": "2024-10-06T19:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Beşiktaş",
+      "hid": 3573,
+      "aid": 549
+    },
+    {
+      "id": 1237925,
+      "date": "2024-10-19T13:30:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Gaziantep FK",
+      "hid": 1001,
+      "aid": 3573
+    },
+    {
+      "id": 1237927,
+      "date": "2024-10-19T16:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Başakşehir",
+      "hid": 998,
+      "aid": 564
+    },
+    {
+      "id": 1237924,
+      "date": "2024-10-19T19:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Galatasaray",
+      "hid": 1005,
+      "aid": 645
+    },
+    {
+      "id": 1237928,
+      "date": "2024-10-19T19:00:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Göztepe",
+      "hid": 3588,
+      "aid": 994
+    },
+    {
+      "id": 1237922,
+      "date": "2024-10-20T13:30:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Hatayspor",
+      "hid": 1002,
+      "aid": 3575
+    },
+    {
+      "id": 1237921,
+      "date": "2024-10-20T16:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Konyaspor",
+      "hid": 549,
+      "aid": 607
+    },
+    {
+      "id": 1237923,
+      "date": "2024-10-20T19:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Kasımpaşa",
+      "hid": 996,
+      "aid": 1004
+    },
+    {
+      "id": 1237926,
+      "date": "2024-10-20T19:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Fenerbahçe",
+      "hid": 3603,
+      "aid": 611
+    },
+    {
+      "id": 1237929,
+      "date": "2024-10-21T20:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Rizespor",
+      "hid": 3583,
+      "aid": 1007
+    },
+    {
+      "id": 1237934,
+      "date": "2024-10-25T20:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Sivasspor",
+      "hid": 3563,
+      "aid": 1002
+    },
+    {
+      "id": 1237937,
+      "date": "2024-10-26T13:30:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Kayserispor",
+      "hid": 3575,
+      "aid": 1001
+    },
+    {
+      "id": 1237936,
+      "date": "2024-10-26T16:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Samsunspor",
+      "hid": 1004,
+      "aid": 3603
+    },
+    {
+      "id": 1237930,
+      "date": "2024-10-26T19:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Trabzonspor",
+      "hid": 994,
+      "aid": 998
+    },
+    {
+      "id": 1237931,
+      "date": "2024-10-27T12:30:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Konyaspor",
+      "hid": 3573,
+      "aid": 607
+    },
+    {
+      "id": 1237935,
+      "date": "2024-10-27T15:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Antalyaspor",
+      "hid": 996,
+      "aid": 1005
+    },
+    {
+      "id": 1237938,
+      "date": "2024-10-27T18:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Bodrum FK",
+      "hid": 611,
+      "aid": 3583
+    },
+    {
+      "id": 1237933,
+      "date": "2024-10-28T17:00:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Eyüpspor",
+      "hid": 564,
+      "aid": 3588
+    },
+    {
+      "id": 1237932,
+      "date": "2024-10-28T20:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Beşiktaş",
+      "hid": 645,
+      "aid": 549
+    },
+    {
+      "id": 1237946,
+      "date": "2024-11-01T20:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Göztepe",
+      "hid": 3573,
+      "aid": 994
+    },
+    {
+      "id": 1237940,
+      "date": "2024-11-02T13:30:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Rizespor",
+      "hid": 1002,
+      "aid": 1007
+    },
+    {
+      "id": 1237941,
+      "date": "2024-11-02T16:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Adana Demirspor",
+      "hid": 1001,
+      "aid": 3563
+    },
+    {
+      "id": 1237939,
+      "date": "2024-11-02T19:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Kasımpaşa",
+      "hid": 549,
+      "aid": 1004
+    },
+    {
+      "id": 1237942,
+      "date": "2024-11-03T13:30:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Başakşehir",
+      "hid": 607,
+      "aid": 564
+    },
+    {
+      "id": 1237947,
+      "date": "2024-11-03T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Alanyaspor",
+      "hid": 3583,
+      "aid": 996
+    },
+    {
+      "id": 1237945,
+      "date": "2024-11-03T16:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Hatayspor",
+      "hid": 3588,
+      "aid": 3575
+    },
+    {
+      "id": 1237943,
+      "date": "2024-11-03T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Fenerbahçe",
+      "hid": 998,
+      "aid": 611
+    },
+    {
+      "id": 1237944,
+      "date": "2024-11-04T20:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Antalyaspor",
+      "hid": 3603,
+      "aid": 1005
+    },
+    {
+      "id": 1237954,
+      "date": "2024-11-08T20:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Kayserispor",
+      "hid": 1004,
+      "aid": 1001
+    },
+    {
+      "id": 1237953,
+      "date": "2024-11-09T13:30:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Bodrum FK",
+      "hid": 1005,
+      "aid": 3583
+    },
+    {
+      "id": 1237955,
+      "date": "2024-11-09T16:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Gaziantep FK",
+      "hid": 3575,
+      "aid": 3573
+    },
+    {
+      "id": 1237951,
+      "date": "2024-11-09T19:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Trabzonspor",
+      "hid": 1007,
+      "aid": 998
+    },
+    {
+      "id": 1237952,
+      "date": "2024-11-09T19:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Eyüpspor",
+      "hid": 3563,
+      "aid": 3588
+    },
+    {
+      "id": 1237948,
+      "date": "2024-11-10T13:30:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Konyaspor",
+      "hid": 994,
+      "aid": 607
+    },
+    {
+      "id": 1237949,
+      "date": "2024-11-10T16:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Samsunspor",
+      "hid": 645,
+      "aid": 3603
+    },
+    {
+      "id": 1237950,
+      "date": "2024-11-10T19:00:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Beşiktaş",
+      "hid": 564,
+      "aid": 549
+    },
+    {
+      "id": 1237956,
+      "date": "2024-11-10T19:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Sivasspor",
+      "hid": 611,
+      "aid": 1002
+    },
+    {
+      "id": 1237963,
+      "date": "2024-11-23T13:30:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Rizespor",
+      "hid": 3588,
+      "aid": 1007
+    },
+    {
+      "id": 1237959,
+      "date": "2024-11-23T16:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Fenerbahçe",
+      "hid": 1001,
+      "aid": 611
+    },
+    {
+      "id": 1237965,
+      "date": "2024-11-23T16:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Başakşehir",
+      "hid": 3573,
+      "aid": 564
+    },
+    {
+      "id": 1237964,
+      "date": "2024-11-23T19:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Galatasaray",
+      "hid": 3583,
+      "aid": 645
+    },
+    {
+      "id": 1237958,
+      "date": "2024-11-24T13:30:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Kasımpaşa",
+      "hid": 1002,
+      "aid": 1004
+    },
+    {
+      "id": 1237960,
+      "date": "2024-11-24T16:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Hatayspor",
+      "hid": 607,
+      "aid": 3575
+    },
+    {
+      "id": 1237961,
+      "date": "2024-11-24T16:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Alanyaspor",
+      "hid": 3603,
+      "aid": 996
+    },
+    {
+      "id": 1237957,
+      "date": "2024-11-24T19:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Göztepe",
+      "hid": 549,
+      "aid": 994
+    },
+    {
+      "id": 1237962,
+      "date": "2024-11-25T20:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Adana Demirspor",
+      "hid": 998,
+      "aid": 3563
+    },
+    {
+      "id": 1237971,
+      "date": "2024-11-29T20:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Sivasspor",
+      "hid": 1005,
+      "aid": 1002
+    },
+    {
+      "id": 1237969,
+      "date": "2024-11-30T13:30:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Bodrum FK",
+      "hid": 3603,
+      "aid": 3583
+    },
+    {
+      "id": 1237970,
+      "date": "2024-11-30T16:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Konyaspor",
+      "hid": 3563,
+      "aid": 607
+    },
+    {
+      "id": 1237967,
+      "date": "2024-11-30T19:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Göztepe",
+      "hid": 564,
+      "aid": 994
+    },
+    {
+      "id": 1237972,
+      "date": "2024-11-30T19:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Trabzonspor",
+      "hid": 996,
+      "aid": 998
+    },
+    {
+      "id": 1237968,
+      "date": "2024-12-01T16:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Kayserispor",
+      "hid": 1007,
+      "aid": 1001
+    },
+    {
+      "id": 1237966,
+      "date": "2024-12-01T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Eyüpspor",
+      "hid": 645,
+      "aid": 3588
+    },
+    {
+      "id": 1237974,
+      "date": "2024-12-02T20:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Gaziantep FK",
+      "hid": 611,
+      "aid": 3573
+    },
+    {
+      "id": 1237973,
+      "date": "2024-12-02T20:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Beşiktaş",
+      "hid": 3575,
+      "aid": 549
+    },
+    {
+      "id": 1237979,
+      "date": "2024-12-06T20:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Kasımpaşa",
+      "hid": 998,
+      "aid": 1004
+    },
+    {
+      "id": 1237978,
+      "date": "2024-12-07T13:30:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Antalyaspor",
+      "hid": 607,
+      "aid": 1005
+    },
+    {
+      "id": 1237983,
+      "date": "2024-12-07T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Adana Demirspor",
+      "hid": 994,
+      "aid": 3563
+    },
+    {
+      "id": 1237975,
+      "date": "2024-12-07T19:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Fenerbahçe",
+      "hid": 549,
+      "aid": 611
+    },
+    {
+      "id": 1237980,
+      "date": "2024-12-08T13:30:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Samsunspor",
+      "hid": 3588,
+      "aid": 3603
+    },
+    {
+      "id": 1237977,
+      "date": "2024-12-08T16:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Alanyaspor",
+      "hid": 1001,
+      "aid": 996
+    },
+    {
+      "id": 1237976,
+      "date": "2024-12-08T16:00:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Galatasaray",
+      "hid": 1002,
+      "aid": 645
+    },
+    {
+      "id": 1237981,
+      "date": "2024-12-08T19:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Hatayspor",
+      "hid": 564,
+      "aid": 3575
+    },
+    {
+      "id": 1237982,
+      "date": "2024-12-09T20:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Rizespor",
+      "hid": 3573,
+      "aid": 1007
+    },
+    {
+      "id": 1237990,
+      "date": "2024-12-13T20:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Eyüpspor",
+      "hid": 1004,
+      "aid": 3588
+    },
+    {
+      "id": 1237984,
+      "date": "2024-12-13T20:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Sivasspor",
+      "hid": 3583,
+      "aid": 1002
+    },
+    {
+      "id": 1237985,
+      "date": "2024-12-14T16:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Konyaspor",
+      "hid": 1007,
+      "aid": 607
+    },
+    {
+      "id": 1237989,
+      "date": "2024-12-14T19:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Gaziantep FK",
+      "hid": 996,
+      "aid": 3573
+    },
+    {
+      "id": 1237991,
+      "date": "2024-12-15T13:30:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Göztepe",
+      "hid": 3575,
+      "aid": 994
+    },
+    {
+      "id": 1237988,
+      "date": "2024-12-15T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Kayserispor",
+      "hid": 1005,
+      "aid": 1001
+    },
+    {
+      "id": 1237992,
+      "date": "2024-12-15T19:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Başakşehir",
+      "hid": 611,
+      "aid": 564
+    },
+    {
+      "id": 1237987,
+      "date": "2024-12-16T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Beşiktaş",
+      "hid": 3563,
+      "aid": 549
+    },
+    {
+      "id": 1237986,
+      "date": "2024-12-16T21:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Trabzonspor",
+      "hid": 645,
+      "aid": 998
+    },
+    {
+      "id": 1237998,
+      "date": "2024-12-20T20:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Fenerbahçe",
+      "hid": 3588,
+      "aid": 611
+    },
+    {
+      "id": 1237995,
+      "date": "2024-12-21T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Samsunspor",
+      "hid": 1002,
+      "aid": 3603
+    },
+    {
+      "id": 1237993,
+      "date": "2024-12-21T19:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Alanyaspor",
+      "hid": 549,
+      "aid": 996
+    },
+    {
+      "id": 1238000,
+      "date": "2024-12-22T13:30:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Antalyaspor",
+      "hid": 3573,
+      "aid": 1005
+    },
+    {
+      "id": 1238001,
+      "date": "2024-12-22T16:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Rizespor",
+      "hid": 994,
+      "aid": 1007
+    },
+    {
+      "id": 1237996,
+      "date": "2024-12-22T16:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Galatasaray",
+      "hid": 1001,
+      "aid": 645
+    },
+    {
+      "id": 1237997,
+      "date": "2024-12-22T19:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Bodrum FK",
+      "hid": 998,
+      "aid": 3583
+    },
+    {
+      "id": 1237999,
+      "date": "2024-12-23T20:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Kasımpaşa",
+      "hid": 564,
+      "aid": 1004
+    },
+    {
+      "id": 1237994,
+      "date": "2024-12-23T20:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Adana Demirspor",
+      "hid": 3575,
+      "aid": 3563
+    },
+    {
+      "id": 1238009,
+      "date": "2025-01-03T20:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Konyaspor",
+      "hid": 996,
+      "aid": 607
+    },
+    {
+      "id": 1238004,
+      "date": "2025-01-03T20:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Beşiktaş",
+      "hid": 1007,
+      "aid": 549
+    },
+    {
+      "id": 1238006,
+      "date": "2025-01-04T13:30:00+03:00",
+      "ref": "E. Özdamar",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Başakşehir",
+      "hid": 3563,
+      "aid": 564
+    },
+    {
+      "id": 1238007,
+      "date": "2025-01-04T16:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Eyüpspor",
+      "hid": 1005,
+      "aid": 3588
+    },
+    {
+      "id": 1238003,
+      "date": "2025-01-04T19:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Göztepe",
+      "hid": 645,
+      "aid": 994
+    },
+    {
+      "id": 1238005,
+      "date": "2025-01-04T20:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Trabzonspor",
+      "hid": 3603,
+      "aid": 998
+    },
+    {
+      "id": 1238008,
+      "date": "2025-01-05T13:30:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Gaziantep FK",
+      "hid": 1004,
+      "aid": 3573
+    },
+    {
+      "id": 1238002,
+      "date": "2025-01-05T16:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Kayserispor",
+      "hid": 3583,
+      "aid": 1001
+    },
+    {
+      "id": 1238010,
+      "date": "2025-01-05T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Hatayspor",
+      "hid": 611,
+      "aid": 3575
+    },
+    {
+      "id": 1238014,
+      "date": "2025-01-11T13:30:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Samsunspor",
+      "hid": 1001,
+      "aid": 3603
+    },
+    {
+      "id": 1238013,
+      "date": "2025-01-11T16:00:00+03:00",
+      "ref": "E. Özdamar",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Rizespor",
+      "hid": 3575,
+      "aid": 1007
+    },
+    {
+      "id": 1238011,
+      "date": "2025-01-11T19:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Bodrum FK",
+      "hid": 549,
+      "aid": 3583
+    },
+    {
+      "id": 1238012,
+      "date": "2025-01-12T13:30:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Alanyaspor",
+      "hid": 1002,
+      "aid": 996
+    },
+    {
+      "id": 1238016,
+      "date": "2025-01-12T16:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Antalyaspor",
+      "hid": 998,
+      "aid": 1005
+    },
+    {
+      "id": 1238017,
+      "date": "2025-01-12T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Galatasaray",
+      "hid": 564,
+      "aid": 645
+    },
+    {
+      "id": 1238018,
+      "date": "2025-01-12T19:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Adana Demirspor",
+      "hid": 3573,
+      "aid": 3563
+    },
+    {
+      "id": 1238015,
+      "date": "2025-01-13T20:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Fenerbahçe",
+      "hid": 607,
+      "aid": 611
+    },
+    {
+      "id": 1238019,
+      "date": "2025-01-13T20:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Kasımpaşa",
+      "hid": 994,
+      "aid": 1004
+    },
+    {
+      "id": 1238027,
+      "date": "2025-01-17T20:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Galatasaray",
+      "hid": 3575,
+      "aid": 645
+    },
+    {
+      "id": 1238022,
+      "date": "2025-01-18T13:30:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Rizespor",
+      "hid": 564,
+      "aid": 1007
+    },
+    {
+      "id": 1238021,
+      "date": "2025-01-18T16:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Bodrum FK",
+      "hid": 3573,
+      "aid": 3583
+    },
+    {
+      "id": 1238028,
+      "date": "2025-01-18T19:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Samsunspor",
+      "hid": 549,
+      "aid": 3603
+    },
+    {
+      "id": 1238020,
+      "date": "2025-01-19T13:30:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Antalyaspor",
+      "hid": 994,
+      "aid": 1005
+    },
+    {
+      "id": 1238025,
+      "date": "2025-01-19T16:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Kasımpaşa",
+      "hid": 607,
+      "aid": 1004
+    },
+    {
+      "id": 1238026,
+      "date": "2025-01-19T19:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Fenerbahçe",
+      "hid": 3563,
+      "aid": 611
+    },
+    {
+      "id": 1238023,
+      "date": "2025-01-19T19:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Alanyaspor",
+      "hid": 3588,
+      "aid": 996
+    },
+    {
+      "id": 1238024,
+      "date": "2025-01-20T20:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Sivasspor",
+      "hid": 998,
+      "aid": 1002
+    },
+    {
+      "id": 1238034,
+      "date": "2025-01-24T20:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Gaziantep FK",
+      "hid": 3603,
+      "aid": 3573
+    },
+    {
+      "id": 1238030,
+      "date": "2025-01-25T13:30:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Kayserispor",
+      "hid": 1002,
+      "aid": 1001
+    },
+    {
+      "id": 1238032,
+      "date": "2025-01-25T16:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Başakşehir",
+      "hid": 996,
+      "aid": 564
+    },
+    {
+      "id": 1238035,
+      "date": "2025-01-25T19:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Konyaspor",
+      "hid": 645,
+      "aid": 607
+    },
+    {
+      "id": 1238036,
+      "date": "2025-01-26T13:30:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Adana Demirspor",
+      "hid": 1007,
+      "aid": 3563
+    },
+    {
+      "id": 1238031,
+      "date": "2025-01-26T16:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Beşiktaş",
+      "hid": 1005,
+      "aid": 549
+    },
+    {
+      "id": 1238037,
+      "date": "2025-01-26T16:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Eyüpspor",
+      "hid": 3583,
+      "aid": 3588
+    },
+    {
+      "id": 1238029,
+      "date": "2025-01-26T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Göztepe",
+      "hid": 611,
+      "aid": 994
+    },
+    {
+      "id": 1238033,
+      "date": "2025-01-27T20:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Hatayspor",
+      "hid": 1004,
+      "aid": 3575
+    },
+    {
+      "id": 1238043,
+      "date": "2025-01-31T20:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Bodrum FK",
+      "hid": 607,
+      "aid": 3583
+    },
+    {
+      "id": 1238041,
+      "date": "2025-01-31T20:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Sivasspor",
+      "hid": 3588,
+      "aid": 1002
+    },
+    {
+      "id": 1238045,
+      "date": "2025-02-01T13:30:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Antalyaspor",
+      "hid": 3575,
+      "aid": 1005
+    },
+    {
+      "id": 1238044,
+      "date": "2025-02-01T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Trabzonspor",
+      "hid": 1001,
+      "aid": 998
+    },
+    {
+      "id": 1238039,
+      "date": "2025-02-01T19:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Samsunspor",
+      "hid": 564,
+      "aid": 3603
+    },
+    {
+      "id": 1238042,
+      "date": "2025-02-02T13:30:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Kasımpaşa",
+      "hid": 3563,
+      "aid": 1004
+    },
+    {
+      "id": 1238040,
+      "date": "2025-02-02T16:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Alanyaspor",
+      "hid": 994,
+      "aid": 996
+    },
+    {
+      "id": 1238046,
+      "date": "2025-02-02T19:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Rizespor",
+      "hid": 611,
+      "aid": 1007
+    },
+    {
+      "id": 1238038,
+      "date": "2025-02-03T20:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Galatasaray",
+      "hid": 3573,
+      "aid": 645
+    },
+    {
+      "id": 1238052,
+      "date": "2025-02-07T20:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Hatayspor",
+      "hid": 3603,
+      "aid": 3575
+    },
+    {
+      "id": 1238048,
+      "date": "2025-02-08T16:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Konyaspor",
+      "hid": 1001,
+      "aid": 607
+    },
+    {
+      "id": 1238047,
+      "date": "2025-02-08T19:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Beşiktaş",
+      "hid": 1002,
+      "aid": 549
+    },
+    {
+      "id": 1238051,
+      "date": "2025-02-09T13:30:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Rizespor",
+      "hid": 1004,
+      "aid": 1007
+    },
+    {
+      "id": 1238049,
+      "date": "2025-02-09T16:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Fenerbahçe",
+      "hid": 996,
+      "aid": 611
+    },
+    {
+      "id": 1238054,
+      "date": "2025-02-09T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Adana Demirspor",
+      "hid": 645,
+      "aid": 3563
+    },
+    {
+      "id": 1238050,
+      "date": "2025-02-09T19:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Başakşehir",
+      "hid": 1005,
+      "aid": 564
+    },
+    {
+      "id": 1238053,
+      "date": "2025-02-10T20:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Eyüpspor",
+      "hid": 998,
+      "aid": 3588
+    },
+    {
+      "id": 1238055,
+      "date": "2025-02-10T20:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Göztepe",
+      "hid": 3583,
+      "aid": 994
+    },
+    {
+      "id": 1238061,
+      "date": "2025-02-14T20:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Antalyaspor",
+      "hid": 3563,
+      "aid": 1005
+    },
+    {
+      "id": 1238056,
+      "date": "2025-02-15T13:30:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Sivasspor",
+      "hid": 3573,
+      "aid": 1002
+    },
+    {
+      "id": 1238058,
+      "date": "2025-02-15T16:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Bodrum FK",
+      "hid": 564,
+      "aid": 3583
+    },
+    {
+      "id": 1238064,
+      "date": "2025-02-15T19:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Trabzonspor",
+      "hid": 549,
+      "aid": 998
+    },
+    {
+      "id": 1238062,
+      "date": "2025-02-16T13:30:00+03:00",
+      "ref": "A. Kayatepe",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Alanyaspor",
+      "hid": 3575,
+      "aid": 996
+    },
+    {
+      "id": 1238060,
+      "date": "2025-02-16T16:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Samsunspor",
+      "hid": 607,
+      "aid": 3603
+    },
+    {
+      "id": 1238057,
+      "date": "2025-02-16T16:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Kayserispor",
+      "hid": 3588,
+      "aid": 1001
+    },
+    {
+      "id": 1238063,
+      "date": "2025-02-16T19:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Kasımpaşa",
+      "hid": 611,
+      "aid": 1004
+    },
+    {
+      "id": 1238059,
+      "date": "2025-02-17T20:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Galatasaray",
+      "hid": 1007,
+      "aid": 645
+    },
+    {
+      "id": 1238073,
+      "date": "2025-02-21T20:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Hatayspor",
+      "hid": 3583,
+      "aid": 3575
+    },
+    {
+      "id": 1238072,
+      "date": "2025-02-21T20:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Beşiktaş",
+      "hid": 3588,
+      "aid": 549
+    },
+    {
+      "id": 1238065,
+      "date": "2025-02-22T13:30:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Konyaspor",
+      "hid": 1002,
+      "aid": 607
+    },
+    {
+      "id": 1238067,
+      "date": "2025-02-22T16:00:00+03:00",
+      "ref": "A. Kayatepe",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Kasımpaşa",
+      "hid": 1005,
+      "aid": 1004
+    },
+    {
+      "id": 1238069,
+      "date": "2025-02-22T19:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Rizespor",
+      "hid": 3603,
+      "aid": 1007
+    },
+    {
+      "id": 1238068,
+      "date": "2025-02-23T13:30:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Göztepe",
+      "hid": 1001,
+      "aid": 994
+    },
+    {
+      "id": 1238066,
+      "date": "2025-02-23T16:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Adana Demirspor",
+      "hid": 996,
+      "aid": 3563
+    },
+    {
+      "id": 1238070,
+      "date": "2025-02-23T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Gaziantep FK",
+      "hid": 998,
+      "aid": 3573
+    },
+    {
+      "id": 1238071,
+      "date": "2025-02-24T20:00:00+03:00",
+      "ref": "S. Vinčić",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Fenerbahçe",
+      "hid": 645,
+      "aid": 611
+    },
+    {
+      "id": 1238076,
+      "date": "2025-03-01T16:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Bodrum FK",
+      "hid": 3563,
+      "aid": 3583
+    },
+    {
+      "id": 1238081,
+      "date": "2025-03-01T20:30:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Kayserispor",
+      "hid": 549,
+      "aid": 1001
+    },
+    {
+      "id": 1238077,
+      "date": "2025-03-02T13:30:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Alanyaspor",
+      "hid": 1007,
+      "aid": 996
+    },
+    {
+      "id": 1238080,
+      "date": "2025-03-02T16:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Galatasaray",
+      "hid": 1004,
+      "aid": 645
+    },
+    {
+      "id": 1238082,
+      "date": "2025-03-02T20:30:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Antalyaspor",
+      "hid": 611,
+      "aid": 1005
+    },
+    {
+      "id": 1238079,
+      "date": "2025-03-03T16:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Trabzonspor",
+      "hid": 607,
+      "aid": 998
+    },
+    {
+      "id": 1238075,
+      "date": "2025-03-03T16:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Eyüpspor",
+      "hid": 3573,
+      "aid": 3588
+    },
+    {
+      "id": 1238078,
+      "date": "2025-03-03T20:30:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Sivasspor",
+      "hid": 564,
+      "aid": 1002
+    },
+    {
+      "id": 1238074,
+      "date": "2025-03-03T20:30:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Samsunspor",
+      "hid": 994,
+      "aid": 3603
+    },
+    {
+      "id": 1238091,
+      "date": "2025-03-07T20:30:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Kasımpaşa",
+      "hid": 3583,
+      "aid": 1004
+    },
+    {
+      "id": 1238085,
+      "date": "2025-03-08T13:30:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Başakşehir",
+      "hid": 1001,
+      "aid": 564
+    },
+    {
+      "id": 1238087,
+      "date": "2025-03-08T16:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Rizespor",
+      "hid": 1005,
+      "aid": 1007
+    },
+    {
+      "id": 1238089,
+      "date": "2025-03-08T20:30:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Hatayspor",
+      "hid": 998,
+      "aid": 3575
+    },
+    {
+      "id": 1238084,
+      "date": "2025-03-09T13:30:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Göztepe",
+      "hid": 1002,
+      "aid": 994
+    },
+    {
+      "id": 1238090,
+      "date": "2025-03-09T16:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Konyaspor",
+      "hid": 3588,
+      "aid": 607
+    },
+    {
+      "id": 1238088,
+      "date": "2025-03-09T16:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Adana Demirspor",
+      "hid": 3603,
+      "aid": 3563
+    },
+    {
+      "id": 1238086,
+      "date": "2025-03-09T20:30:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Galatasaray",
+      "hid": 996,
+      "aid": 645
+    },
+    {
+      "id": 1238083,
+      "date": "2025-03-10T20:30:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Gaziantep FK",
+      "hid": 549,
+      "aid": 3573
+    },
+    {
+      "id": 1238096,
+      "date": "2025-03-14T20:30:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Antalyaspor",
+      "hid": 645,
+      "aid": 1005
+    },
+    {
+      "id": 1238092,
+      "date": "2025-03-15T13:30:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Kayserispor",
+      "hid": 3573,
+      "aid": 1001
+    },
+    {
+      "id": 1238099,
+      "date": "2025-03-15T16:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Alanyaspor",
+      "hid": 1004,
+      "aid": 996
+    },
+    {
+      "id": 1238093,
+      "date": "2025-03-15T20:30:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Trabzonspor",
+      "hid": 564,
+      "aid": 998
+    },
+    {
+      "id": 1238098,
+      "date": "2025-03-15T20:30:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Beşiktaş",
+      "hid": 607,
+      "aid": 549
+    },
+    {
+      "id": 1238095,
+      "date": "2025-03-16T13:30:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Bodrum FK",
+      "hid": 1007,
+      "aid": 3583
+    },
+    {
+      "id": 1238094,
+      "date": "2025-03-16T16:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Eyüpspor",
+      "hid": 994,
+      "aid": 3588
+    },
+    {
+      "id": 1238100,
+      "date": "2025-03-16T16:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Sivasspor",
+      "hid": 3575,
+      "aid": 1002
+    },
+    {
+      "id": 1238097,
+      "date": "2025-03-16T20:30:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Samsunspor",
+      "hid": 611,
+      "aid": 3603
+    },
+    {
+      "id": 1238104,
+      "date": "2025-03-28T16:00:00+03:00",
+      "ref": "B. Kolak",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Hatayspor",
+      "hid": 1001,
+      "aid": 3575
+    },
+    {
+      "id": 1238103,
+      "date": "2025-03-28T16:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Alanyaspor",
+      "hid": 1005,
+      "aid": 996
+    },
+    {
+      "id": 1238105,
+      "date": "2025-03-28T20:30:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Gaziantep FK",
+      "hid": 607,
+      "aid": 3573
+    },
+    {
+      "id": 1238109,
+      "date": "2025-03-28T20:30:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Fenerbahçe",
+      "hid": 3583,
+      "aid": 611
+    },
+    {
+      "id": 1238101,
+      "date": "2025-03-29T13:30:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Adana Demirspor",
+      "hid": 1002,
+      "aid": 3563
+    },
+    {
+      "id": 1238106,
+      "date": "2025-03-29T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Göztepe",
+      "hid": 998,
+      "aid": 994
+    },
+    {
+      "id": 1238107,
+      "date": "2025-03-29T16:00:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Kasımpaşa",
+      "hid": 3603,
+      "aid": 1004
+    },
+    {
+      "id": 1238102,
+      "date": "2025-03-29T20:30:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Galatasaray",
+      "hid": 549,
+      "aid": 645
+    },
+    {
+      "id": 1238108,
+      "date": "2025-03-31T20:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Başakşehir",
+      "hid": 3588,
+      "aid": 564
+    },
+    {
+      "id": 1238114,
+      "date": "2025-04-04T20:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Kayserispor",
+      "hid": 3563,
+      "aid": 1001
+    },
+    {
+      "id": 1238112,
+      "date": "2025-04-05T13:30:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Sivasspor",
+      "hid": 1007,
+      "aid": 1002
+    },
+    {
+      "id": 1238111,
+      "date": "2025-04-05T16:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Konyaspor",
+      "hid": 564,
+      "aid": 607
+    },
+    {
+      "id": 1238115,
+      "date": "2025-04-05T19:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Samsunspor",
+      "hid": 1005,
+      "aid": 3603
+    },
+    {
+      "id": 1238116,
+      "date": "2025-04-06T13:30:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Bodrum FK",
+      "hid": 996,
+      "aid": 3583
+    },
+    {
+      "id": 1238118,
+      "date": "2025-04-06T16:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Eyüpspor",
+      "hid": 3575,
+      "aid": 3588
+    },
+    {
+      "id": 1238113,
+      "date": "2025-04-06T19:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Trabzonspor",
+      "hid": 611,
+      "aid": 998
+    },
+    {
+      "id": 1238110,
+      "date": "2025-04-07T20:00:00+03:00",
+      "ref": "A. Kayatepe",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Gaziantep FK",
+      "hid": 994,
+      "aid": 3573
+    },
+    {
+      "id": 1238117,
+      "date": "2025-04-07T20:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Beşiktaş",
+      "hid": 1004,
+      "aid": 549
+    },
+    {
+      "id": 1238123,
+      "date": "2025-04-11T20:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Galatasaray",
+      "hid": 3603,
+      "aid": 645
+    },
+    {
+      "id": 1238122,
+      "date": "2025-04-12T16:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Göztepe",
+      "hid": 607,
+      "aid": 994
+    },
+    {
+      "id": 1238120,
+      "date": "2025-04-12T19:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Başakşehir",
+      "hid": 549,
+      "aid": 564
+    },
+    {
+      "id": 1238127,
+      "date": "2025-04-12T19:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Antalyaspor",
+      "hid": 3583,
+      "aid": 1005
+    },
+    {
+      "id": 1238121,
+      "date": "2025-04-13T16:00:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Kasımpaşa",
+      "hid": 1001,
+      "aid": 1004
+    },
+    {
+      "id": 1238126,
+      "date": "2025-04-13T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Hatayspor",
+      "hid": 3573,
+      "aid": 3575
+    },
+    {
+      "id": 1238124,
+      "date": "2025-04-13T19:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Rizespor",
+      "hid": 998,
+      "aid": 1007
+    },
+    {
+      "id": 1238119,
+      "date": "2025-04-13T19:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Fenerbahçe",
+      "hid": 1002,
+      "aid": 611
+    },
+    {
+      "id": 1238125,
+      "date": "2025-04-14T20:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Adana Demirspor",
+      "hid": 3588,
+      "aid": 3563
+    },
+    {
+      "id": 1238131,
+      "date": "2025-04-18T20:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Bodrum FK",
+      "hid": 645,
+      "aid": 3583
+    },
+    {
+      "id": 1238136,
+      "date": "2025-04-18T20:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Konyaspor",
+      "hid": 3575,
+      "aid": 607
+    },
+    {
+      "id": 1238133,
+      "date": "2025-04-19T13:30:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Sivasspor",
+      "hid": 1004,
+      "aid": 1002
+    },
+    {
+      "id": 1238132,
+      "date": "2025-04-19T16:00:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Trabzonspor",
+      "hid": 3563,
+      "aid": 998
+    },
+    {
+      "id": 1238128,
+      "date": "2025-04-19T19:00:00+03:00",
+      "ref": "Ozan Ergun",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Beşiktaş",
+      "hid": 994,
+      "aid": 549
+    },
+    {
+      "id": 1238130,
+      "date": "2025-04-20T13:30:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Gaziantep FK",
+      "hid": 564,
+      "aid": 3573
+    },
+    {
+      "id": 1238129,
+      "date": "2025-04-20T16:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Eyüpspor",
+      "hid": 1007,
+      "aid": 3588
+    },
+    {
+      "id": 1238135,
+      "date": "2025-04-20T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Kayserispor",
+      "hid": 611,
+      "aid": 1001
+    },
+    {
+      "id": 1238134,
+      "date": "2025-04-21T20:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Samsunspor",
+      "hid": 996,
+      "aid": 3603
+    },
+    {
+      "id": 1238138,
+      "date": "2025-04-25T20:00:00+03:00",
+      "ref": "A. Kayatepe",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Hatayspor",
+      "hid": 549,
+      "aid": 3575
+    },
+    {
+      "id": 1238137,
+      "date": "2025-04-26T16:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Antalyaspor",
+      "hid": 1002,
+      "aid": 1005
+    },
+    {
+      "id": 1238145,
+      "date": "2025-04-26T19:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Fenerbahçe",
+      "hid": 3573,
+      "aid": 611
+    },
+    {
+      "id": 1238143,
+      "date": "2025-04-26T19:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Samsunspor",
+      "hid": 3583,
+      "aid": 3603
+    },
+    {
+      "id": 1238140,
+      "date": "2025-04-27T16:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Adana Demirspor",
+      "hid": 607,
+      "aid": 3563
+    },
+    {
+      "id": 1238141,
+      "date": "2025-04-27T16:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Alanyaspor",
+      "hid": 998,
+      "aid": 996
+    },
+    {
+      "id": 1238139,
+      "date": "2025-04-27T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Rizespor",
+      "hid": 1001,
+      "aid": 1007
+    },
+    {
+      "id": 1238142,
+      "date": "2025-04-27T19:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Galatasaray",
+      "hid": 3588,
+      "aid": 645
+    },
+    {
+      "id": 1238144,
+      "date": "2025-04-28T20:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Başakşehir",
+      "hid": 994,
+      "aid": 564
+    },
+    {
+      "id": 1238150,
+      "date": "2025-05-02T20:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Konyaspor",
+      "hid": 1005,
+      "aid": 607
+    },
+    {
+      "id": 1238152,
+      "date": "2025-05-03T16:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Kayserispor",
+      "hid": 996,
+      "aid": 1001
+    },
+    {
+      "id": 1238147,
+      "date": "2025-05-03T16:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Gaziantep FK",
+      "hid": 1007,
+      "aid": 3573
+    },
+    {
+      "id": 1238146,
+      "date": "2025-05-03T19:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Sivasspor",
+      "hid": 645,
+      "aid": 1002
+    },
+    {
+      "id": 1238154,
+      "date": "2025-05-03T19:00:00+03:00",
+      "ref": "A. Yılmaz",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Başakşehir",
+      "hid": 3575,
+      "aid": 564
+    },
+    {
+      "id": 1238148,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Eyüpspor",
+      "hid": 3603,
+      "aid": 3588
+    },
+    {
+      "id": 1238153,
+      "date": "2025-05-04T19:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Beşiktaş",
+      "hid": 611,
+      "aid": 549
+    },
+    {
+      "id": 1238149,
+      "date": "2025-05-04T19:00:00+03:00",
+      "ref": "B. Kolak",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Göztepe",
+      "hid": 3563,
+      "aid": 994
+    },
+    {
+      "id": 1238151,
+      "date": "2025-05-05T20:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Trabzonspor",
+      "hid": 1004,
+      "aid": 998
+    },
+    {
+      "id": 1238160,
+      "date": "2025-05-09T20:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Fenerbahçe",
+      "hid": 564,
+      "aid": 611
+    },
+    {
+      "id": 1238163,
+      "date": "2025-05-09T20:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Alanyaspor",
+      "hid": 3573,
+      "aid": 996
+    },
+    {
+      "id": 1238158,
+      "date": "2025-05-10T16:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Rizespor",
+      "hid": 607,
+      "aid": 1007
+    },
+    {
+      "id": 1238161,
+      "date": "2025-05-10T16:00:00+03:00",
+      "ref": "A. Kayatepe",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Kasımpaşa",
+      "hid": 3588,
+      "aid": 1004
+    },
+    {
+      "id": 1238159,
+      "date": "2025-05-10T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Galatasaray",
+      "hid": 998,
+      "aid": 645
+    },
+    {
+      "id": 1238155,
+      "date": "2025-05-11T16:00:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Bodrum FK",
+      "hid": 1002,
+      "aid": 3583
+    },
+    {
+      "id": 1238156,
+      "date": "2025-05-11T19:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Adana Demirspor",
+      "hid": 549,
+      "aid": 3563
+    },
+    {
+      "id": 1238162,
+      "date": "2025-05-11T19:00:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Hatayspor",
+      "hid": 994,
+      "aid": 3575
+    },
+    {
+      "id": 1238157,
+      "date": "2025-05-12T20:00:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Antalyaspor",
+      "hid": 1001,
+      "aid": 1005
+    },
+    {
+      "id": 1238168,
+      "date": "2025-05-17T19:00:00+03:00",
+      "ref": "Ö. Turtay",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Hatayspor",
+      "hid": 3563,
+      "aid": 3575
+    },
+    {
+      "id": 1238172,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Eyüpspor",
+      "hid": 611,
+      "aid": 3588
+    },
+    {
+      "id": 1238165,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Kayserispor",
+      "hid": 645,
+      "aid": 1001
+    },
+    {
+      "id": 1238171,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Beşiktaş",
+      "hid": 996,
+      "aid": 549
+    },
+    {
+      "id": 1238170,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Başakşehir",
+      "hid": 1004,
+      "aid": 564
+    },
+    {
+      "id": 1238169,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Gaziantep FK",
+      "hid": 1005,
+      "aid": 3573
+    },
+    {
+      "id": 1238166,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Göztepe",
+      "hid": 1007,
+      "aid": 994
+    },
+    {
+      "id": 1238164,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Trabzonspor",
+      "hid": 3583,
+      "aid": 998
+    },
+    {
+      "id": 1238167,
+      "date": "2025-05-18T19:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Sivasspor",
+      "hid": 3603,
+      "aid": 1002
+    },
+    {
+      "id": 1238178,
+      "date": "2025-05-24T16:00:00+03:00",
+      "ref": "O. Aksu",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Antalyaspor",
+      "hid": 3588,
+      "aid": 1005
+    },
+    {
+      "id": 1238181,
+      "date": "2025-05-24T19:00:00+03:00",
+      "ref": "B. Kolak",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "Galatasaray",
+      "hid": 994,
+      "aid": 645
+    },
+    {
+      "id": 1238180,
+      "date": "2025-05-24T19:00:00+03:00",
+      "ref": "F. Tokail",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Kasımpaşa",
+      "hid": 3573,
+      "aid": 1004
+    },
+    {
+      "id": 1238173,
+      "date": "2025-05-25T19:00:00+03:00",
+      "ref": "H. Meler",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Rizespor",
+      "hid": 549,
+      "aid": 1007
+    },
+    {
+      "id": 1238179,
+      "date": "2025-05-25T19:00:00+03:00",
+      "ref": "G. Hasova",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Adana Demirspor",
+      "hid": 564,
+      "aid": 3563
+    },
+    {
+      "id": 1238176,
+      "date": "2025-05-25T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Alanyaspor",
+      "hid": 607,
+      "aid": 996
+    },
+    {
+      "id": 1238177,
+      "date": "2025-05-25T19:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Samsunspor",
+      "hid": 998,
+      "aid": 3603
+    },
+    {
+      "id": 1238175,
+      "date": "2025-05-25T19:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Bodrum FK",
+      "hid": 1001,
+      "aid": 3583
+    },
+    {
+      "id": 1238174,
+      "date": "2025-05-26T20:00:00+03:00",
+      "ref": "Y. Arslan",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Fenerbahçe",
+      "hid": 3575,
+      "aid": 611
+    },
+    {
+      "id": 1238183,
+      "date": "2025-05-30T20:00:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Başakşehir",
+      "hid": 645,
+      "aid": 564
+    },
+    {
+      "id": 1238189,
+      "date": "2025-05-30T20:00:00+03:00",
+      "ref": "S. Saka",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Göztepe",
+      "hid": 1004,
+      "aid": 994
+    },
+    {
+      "id": 1238188,
+      "date": "2025-05-30T20:00:00+03:00",
+      "ref": "A. Yılmaz",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Trabzonspor",
+      "hid": 1005,
+      "aid": 998
+    },
+    {
+      "id": 1238185,
+      "date": "2025-05-31T16:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Konyaspor",
+      "hid": 611,
+      "aid": 607
+    },
+    {
+      "id": 1238184,
+      "date": "2025-05-31T16:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Hatayspor",
+      "hid": 1007,
+      "aid": 3575
+    },
+    {
+      "id": 1238190,
+      "date": "2025-05-31T19:00:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Sivasspor",
+      "hid": 996,
+      "aid": 1002
+    },
+    {
+      "id": 1238187,
+      "date": "2025-05-31T19:00:00+03:00",
+      "ref": "A. Şen",
+      "st": "FT",
+      "h": "Adana Demirspor",
+      "a": "Gaziantep FK",
+      "hid": 3563,
+      "aid": 3573
+    },
+    {
+      "id": 1238182,
+      "date": "2025-06-01T19:00:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Beşiktaş",
+      "hid": 3583,
+      "aid": 549
+    },
+    {
+      "id": 1238186,
+      "date": "2025-06-01T19:00:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Kayserispor",
+      "hid": 3603,
+      "aid": 1001
+    }
+  ]
+}

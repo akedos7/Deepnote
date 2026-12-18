@@ -1,0 +1,3088 @@
+{
+  "league": 61,
+  "season": 2024,
+  "code": "F1",
+  "fetched_utc": "2026-12-18T06:25:01.068050+00:00",
+  "fixtures": [
+    {
+      "id": 1213754,
+      "date": "2024-08-16T21:45:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Paris Saint Germain",
+      "hid": 111,
+      "aid": 85
+    },
+    {
+      "id": 1213747,
+      "date": "2024-08-17T18:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Marseille",
+      "hid": 106,
+      "aid": 81
+    },
+    {
+      "id": 1213752,
+      "date": "2024-08-17T20:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Lille",
+      "hid": 93,
+      "aid": 79
+    },
+    {
+      "id": 1213751,
+      "date": "2024-08-17T22:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Saint Etienne",
+      "hid": 91,
+      "aid": 1063
+    },
+    {
+      "id": 1213753,
+      "date": "2024-08-18T16:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Nice",
+      "hid": 108,
+      "aid": 84
+    },
+    {
+      "id": 1213750,
+      "date": "2024-08-18T18:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Lens",
+      "hid": 77,
+      "aid": 116
+    },
+    {
+      "id": 1213748,
+      "date": "2024-08-18T18:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Strasbourg",
+      "hid": 82,
+      "aid": 95
+    },
+    {
+      "id": 1213749,
+      "date": "2024-08-18T18:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Nantes",
+      "hid": 96,
+      "aid": 83
+    },
+    {
+      "id": 1213755,
+      "date": "2024-08-18T21:45:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Lyon",
+      "hid": 94,
+      "aid": 80
+    },
+    {
+      "id": 1213756,
+      "date": "2024-08-23T21:45:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Montpellier",
+      "hid": 85,
+      "aid": 82
+    },
+    {
+      "id": 1213763,
+      "date": "2024-08-24T18:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Monaco",
+      "hid": 80,
+      "aid": 91
+    },
+    {
+      "id": 1213760,
+      "date": "2024-08-24T20:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Angers",
+      "hid": 79,
+      "aid": 77
+    },
+    {
+      "id": 1213759,
+      "date": "2024-08-24T22:00:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Le Havre",
+      "hid": 1063,
+      "aid": 111
+    },
+    {
+      "id": 1213762,
+      "date": "2024-08-25T16:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Stade Brestois 29",
+      "hid": 116,
+      "aid": 106
+    },
+    {
+      "id": 1213758,
+      "date": "2024-08-25T18:00:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Auxerre",
+      "hid": 83,
+      "aid": 108
+    },
+    {
+      "id": 1213761,
+      "date": "2024-08-25T18:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Toulouse",
+      "hid": 84,
+      "aid": 96
+    },
+    {
+      "id": 1213757,
+      "date": "2024-08-25T18:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Rennes",
+      "hid": 95,
+      "aid": 94
+    },
+    {
+      "id": 1213764,
+      "date": "2024-08-25T21:45:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Reims",
+      "hid": 81,
+      "aid": 93
+    },
+    {
+      "id": 1213766,
+      "date": "2024-08-30T21:45:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Strasbourg",
+      "hid": 80,
+      "aid": 95
+    },
+    {
+      "id": 1213767,
+      "date": "2024-08-31T18:00:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Saint Etienne",
+      "hid": 106,
+      "aid": 1063
+    },
+    {
+      "id": 1213768,
+      "date": "2024-08-31T20:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Nantes",
+      "hid": 82,
+      "aid": 83
+    },
+    {
+      "id": 1213773,
+      "date": "2024-08-31T22:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Marseille",
+      "hid": 96,
+      "aid": 81
+    },
+    {
+      "id": 1213770,
+      "date": "2024-09-01T16:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Lens",
+      "hid": 91,
+      "aid": 116
+    },
+    {
+      "id": 1213769,
+      "date": "2024-09-01T18:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Nice",
+      "hid": 77,
+      "aid": 84
+    },
+    {
+      "id": 1213772,
+      "date": "2024-09-01T18:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Rennes",
+      "hid": 93,
+      "aid": 94
+    },
+    {
+      "id": 1213771,
+      "date": "2024-09-01T18:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Auxerre",
+      "hid": 111,
+      "aid": 108
+    },
+    {
+      "id": 1213765,
+      "date": "2024-09-01T21:45:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Paris Saint Germain",
+      "hid": 79,
+      "aid": 85
+    },
+    {
+      "id": 1213780,
+      "date": "2024-09-13T21:45:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Lille",
+      "hid": 1063,
+      "aid": 79
+    },
+    {
+      "id": 1213781,
+      "date": "2024-09-14T18:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Nice",
+      "hid": 81,
+      "aid": 84
+    },
+    {
+      "id": 1213774,
+      "date": "2024-09-14T20:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Monaco",
+      "hid": 108,
+      "aid": 91
+    },
+    {
+      "id": 1213782,
+      "date": "2024-09-14T22:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Stade Brestois 29",
+      "hid": 85,
+      "aid": 106
+    },
+    {
+      "id": 1213775,
+      "date": "2024-09-15T16:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Montpellier",
+      "hid": 94,
+      "aid": 82
+    },
+    {
+      "id": 1213777,
+      "date": "2024-09-15T18:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Reims",
+      "hid": 83,
+      "aid": 93
+    },
+    {
+      "id": 1213779,
+      "date": "2024-09-15T18:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Angers",
+      "hid": 95,
+      "aid": 77
+    },
+    {
+      "id": 1213778,
+      "date": "2024-09-15T18:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Le Havre",
+      "hid": 96,
+      "aid": 111
+    },
+    {
+      "id": 1213776,
+      "date": "2024-09-15T21:45:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Lyon",
+      "hid": 116,
+      "aid": 80
+    },
+    {
+      "id": 1213784,
+      "date": "2024-09-20T21:45:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Saint Etienne",
+      "hid": 84,
+      "aid": 1063
+    },
+    {
+      "id": 1213789,
+      "date": "2024-09-21T18:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Strasbourg",
+      "hid": 79,
+      "aid": 95
+    },
+    {
+      "id": 1213790,
+      "date": "2024-09-21T20:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Lens",
+      "hid": 94,
+      "aid": 116
+    },
+    {
+      "id": 1213785,
+      "date": "2024-09-21T22:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Paris Saint Germain",
+      "hid": 93,
+      "aid": 85
+    },
+    {
+      "id": 1213791,
+      "date": "2024-09-22T16:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Le Havre",
+      "hid": 91,
+      "aid": 111
+    },
+    {
+      "id": 1213787,
+      "date": "2024-09-22T18:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Nantes",
+      "hid": 77,
+      "aid": 83
+    },
+    {
+      "id": 1213788,
+      "date": "2024-09-22T18:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Auxerre",
+      "hid": 82,
+      "aid": 108
+    },
+    {
+      "id": 1213786,
+      "date": "2024-09-22T18:00:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Toulouse",
+      "hid": 106,
+      "aid": 96
+    },
+    {
+      "id": 1213783,
+      "date": "2024-09-22T21:45:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Marseille",
+      "hid": 80,
+      "aid": 81
+    },
+    {
+      "id": 1213794,
+      "date": "2024-09-27T20:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Stade Brestois 29",
+      "hid": 108,
+      "aid": 106
+    },
+    {
+      "id": 1213793,
+      "date": "2024-09-27T22:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Rennes",
+      "hid": 85,
+      "aid": 94
+    },
+    {
+      "id": 1213795,
+      "date": "2024-09-28T18:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Nice",
+      "hid": 116,
+      "aid": 84
+    },
+    {
+      "id": 1213797,
+      "date": "2024-09-28T20:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Lille",
+      "hid": 111,
+      "aid": 79
+    },
+    {
+      "id": 1213799,
+      "date": "2024-09-28T22:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Montpellier",
+      "hid": 91,
+      "aid": 82
+    },
+    {
+      "id": 1213798,
+      "date": "2024-09-29T16:00:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Lyon",
+      "hid": 96,
+      "aid": 80
+    },
+    {
+      "id": 1213800,
+      "date": "2024-09-29T18:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Reims",
+      "hid": 77,
+      "aid": 93
+    },
+    {
+      "id": 1213796,
+      "date": "2024-09-29T18:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Saint Etienne",
+      "hid": 83,
+      "aid": 1063
+    },
+    {
+      "id": 1213792,
+      "date": "2024-09-29T21:45:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Marseille",
+      "hid": 95,
+      "aid": 81
+    },
+    {
+      "id": 1213806,
+      "date": "2024-10-04T21:45:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Angers",
+      "hid": 81,
+      "aid": 77
+    },
+    {
+      "id": 1213804,
+      "date": "2024-10-05T18:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Auxerre",
+      "hid": 1063,
+      "aid": 108
+    },
+    {
+      "id": 1213803,
+      "date": "2024-10-05T20:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Toulouse",
+      "hid": 79,
+      "aid": 96
+    },
+    {
+      "id": 1213807,
+      "date": "2024-10-05T22:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Monaco",
+      "hid": 94,
+      "aid": 91
+    },
+    {
+      "id": 1213801,
+      "date": "2024-10-06T16:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Nantes",
+      "hid": 80,
+      "aid": 83
+    },
+    {
+      "id": 1213809,
+      "date": "2024-10-06T18:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Montpellier",
+      "hid": 93,
+      "aid": 82
+    },
+    {
+      "id": 1213808,
+      "date": "2024-10-06T18:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Lens",
+      "hid": 95,
+      "aid": 116
+    },
+    {
+      "id": 1213805,
+      "date": "2024-10-06T18:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Le Havre",
+      "hid": 106,
+      "aid": 111
+    },
+    {
+      "id": 1213802,
+      "date": "2024-10-06T21:45:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Paris Saint Germain",
+      "hid": 84,
+      "aid": 85
+    },
+    {
+      "id": 1213815,
+      "date": "2024-10-18T21:45:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Lille",
+      "hid": 91,
+      "aid": 79
+    },
+    {
+      "id": 1213817,
+      "date": "2024-10-19T18:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Rennes",
+      "hid": 106,
+      "aid": 94
+    },
+    {
+      "id": 1213816,
+      "date": "2024-10-19T20:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Lens",
+      "hid": 1063,
+      "aid": 116
+    },
+    {
+      "id": 1213818,
+      "date": "2024-10-19T22:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Strasbourg",
+      "hid": 85,
+      "aid": 95
+    },
+    {
+      "id": 1213812,
+      "date": "2024-10-20T16:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Lyon",
+      "hid": 111,
+      "aid": 80
+    },
+    {
+      "id": 1213813,
+      "date": "2024-10-20T18:00:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Nice",
+      "hid": 83,
+      "aid": 84
+    },
+    {
+      "id": 1213811,
+      "date": "2024-10-20T18:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Angers",
+      "hid": 96,
+      "aid": 77
+    },
+    {
+      "id": 1213810,
+      "date": "2024-10-20T18:00:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Reims",
+      "hid": 108,
+      "aid": 93
+    },
+    {
+      "id": 1213814,
+      "date": "2024-10-20T21:45:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Marseille",
+      "hid": 82,
+      "aid": 81
+    },
+    {
+      "id": 1213825,
+      "date": "2024-10-25T21:45:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Le Havre",
+      "hid": 94,
+      "aid": 111
+    },
+    {
+      "id": 1213826,
+      "date": "2024-10-26T18:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Saint Etienne",
+      "hid": 77,
+      "aid": 1063
+    },
+    {
+      "id": 1213827,
+      "date": "2024-10-26T20:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Stade Brestois 29",
+      "hid": 93,
+      "aid": 106
+    },
+    {
+      "id": 1213820,
+      "date": "2024-10-26T22:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Lille",
+      "hid": 116,
+      "aid": 79
+    },
+    {
+      "id": 1213822,
+      "date": "2024-10-27T16:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Auxerre",
+      "hid": 80,
+      "aid": 108
+    },
+    {
+      "id": 1213823,
+      "date": "2024-10-27T18:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Toulouse",
+      "hid": 82,
+      "aid": 96
+    },
+    {
+      "id": 1213819,
+      "date": "2024-10-27T18:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Monaco",
+      "hid": 84,
+      "aid": 91
+    },
+    {
+      "id": 1213824,
+      "date": "2024-10-27T18:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Nantes",
+      "hid": 95,
+      "aid": 83
+    },
+    {
+      "id": 1213821,
+      "date": "2024-10-27T22:45:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Paris Saint Germain",
+      "hid": 81,
+      "aid": 85
+    },
+    {
+      "id": 1213830,
+      "date": "2024-11-01T21:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Angers",
+      "hid": 91,
+      "aid": 77
+    },
+    {
+      "id": 1213833,
+      "date": "2024-11-01T23:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Lyon",
+      "hid": 79,
+      "aid": 80
+    },
+    {
+      "id": 1213836,
+      "date": "2024-11-02T19:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Lens",
+      "hid": 85,
+      "aid": 116
+    },
+    {
+      "id": 1213835,
+      "date": "2024-11-02T21:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Nice",
+      "hid": 106,
+      "aid": 84
+    },
+    {
+      "id": 1213834,
+      "date": "2024-11-02T23:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Strasbourg",
+      "hid": 1063,
+      "aid": 95
+    },
+    {
+      "id": 1213829,
+      "date": "2024-11-03T17:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Reims",
+      "hid": 96,
+      "aid": 93
+    },
+    {
+      "id": 1213828,
+      "date": "2024-11-03T19:00:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Rennes",
+      "hid": 108,
+      "aid": 94
+    },
+    {
+      "id": 1213831,
+      "date": "2024-11-03T19:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Montpellier",
+      "hid": 111,
+      "aid": 82
+    },
+    {
+      "id": 1213832,
+      "date": "2024-11-03T22:45:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Marseille",
+      "hid": 83,
+      "aid": 81
+    },
+    {
+      "id": 1213837,
+      "date": "2024-11-08T22:45:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Auxerre",
+      "hid": 81,
+      "aid": 108
+    },
+    {
+      "id": 1213841,
+      "date": "2024-11-09T19:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Monaco",
+      "hid": 95,
+      "aid": 91
+    },
+    {
+      "id": 1213842,
+      "date": "2024-11-09T21:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Nantes",
+      "hid": 116,
+      "aid": 83
+    },
+    {
+      "id": 1213845,
+      "date": "2024-11-09T23:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Paris Saint Germain",
+      "hid": 77,
+      "aid": 85
+    },
+    {
+      "id": 1213844,
+      "date": "2024-11-10T17:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Lille",
+      "hid": 84,
+      "aid": 79
+    },
+    {
+      "id": 1213839,
+      "date": "2024-11-10T19:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Stade Brestois 29",
+      "hid": 82,
+      "aid": 106
+    },
+    {
+      "id": 1213843,
+      "date": "2024-11-10T19:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Toulouse",
+      "hid": 94,
+      "aid": 96
+    },
+    {
+      "id": 1213840,
+      "date": "2024-11-10T19:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Reims",
+      "hid": 111,
+      "aid": 93
+    },
+    {
+      "id": 1213838,
+      "date": "2024-11-10T22:45:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Saint Etienne",
+      "hid": 80,
+      "aid": 1063
+    },
+    {
+      "id": 1213852,
+      "date": "2024-11-22T21:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Stade Brestois 29",
+      "hid": 91,
+      "aid": 106
+    },
+    {
+      "id": 1213846,
+      "date": "2024-11-22T23:00:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Toulouse",
+      "hid": 85,
+      "aid": 96
+    },
+    {
+      "id": 1213847,
+      "date": "2024-11-23T19:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Marseille",
+      "hid": 116,
+      "aid": 81
+    },
+    {
+      "id": 1213849,
+      "date": "2024-11-23T21:00:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Montpellier",
+      "hid": 1063,
+      "aid": 82
+    },
+    {
+      "id": 1213854,
+      "date": "2024-11-23T23:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Lyon",
+      "hid": 93,
+      "aid": 80
+    },
+    {
+      "id": 1213850,
+      "date": "2024-11-24T17:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Rennes",
+      "hid": 79,
+      "aid": 94
+    },
+    {
+      "id": 1213851,
+      "date": "2024-11-24T19:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Le Havre",
+      "hid": 83,
+      "aid": 111
+    },
+    {
+      "id": 1213853,
+      "date": "2024-11-24T19:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Angers",
+      "hid": 108,
+      "aid": 77
+    },
+    {
+      "id": 1213848,
+      "date": "2024-11-24T22:45:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Strasbourg",
+      "hid": 84,
+      "aid": 95
+    },
+    {
+      "id": 1213855,
+      "date": "2024-11-29T22:45:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Lens",
+      "hid": 93,
+      "aid": 116
+    },
+    {
+      "id": 1213856,
+      "date": "2024-11-30T19:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Saint Etienne",
+      "hid": 94,
+      "aid": 1063
+    },
+    {
+      "id": 1213859,
+      "date": "2024-11-30T21:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Strasbourg",
+      "hid": 106,
+      "aid": 95
+    },
+    {
+      "id": 1213861,
+      "date": "2024-11-30T23:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Nantes",
+      "hid": 85,
+      "aid": 83
+    },
+    {
+      "id": 1213860,
+      "date": "2024-12-01T17:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Lille",
+      "hid": 82,
+      "aid": 79
+    },
+    {
+      "id": 1213863,
+      "date": "2024-12-01T19:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Nice",
+      "hid": 80,
+      "aid": 84
+    },
+    {
+      "id": 1213858,
+      "date": "2024-12-01T19:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Auxerre",
+      "hid": 96,
+      "aid": 108
+    },
+    {
+      "id": 1213857,
+      "date": "2024-12-01T19:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Angers",
+      "hid": 111,
+      "aid": 77
+    },
+    {
+      "id": 1213862,
+      "date": "2024-12-01T22:45:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Monaco",
+      "hid": 81,
+      "aid": 91
+    },
+    {
+      "id": 1213868,
+      "date": "2024-12-06T21:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Stade Brestois 29",
+      "hid": 79,
+      "aid": 106
+    },
+    {
+      "id": 1213865,
+      "date": "2024-12-06T23:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Paris Saint Germain",
+      "hid": 108,
+      "aid": 85
+    },
+    {
+      "id": 1213872,
+      "date": "2024-12-07T19:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Toulouse",
+      "hid": 91,
+      "aid": 96
+    },
+    {
+      "id": 1213864,
+      "date": "2024-12-07T21:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Le Havre",
+      "hid": 84,
+      "aid": 111
+    },
+    {
+      "id": 1213867,
+      "date": "2024-12-07T23:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Lyon",
+      "hid": 77,
+      "aid": 80
+    },
+    {
+      "id": 1213869,
+      "date": "2024-12-08T17:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Montpellier",
+      "hid": 116,
+      "aid": 82
+    },
+    {
+      "id": 1213871,
+      "date": "2024-12-08T19:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Rennes",
+      "hid": 83,
+      "aid": 94
+    },
+    {
+      "id": 1213870,
+      "date": "2024-12-08T19:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Reims",
+      "hid": 95,
+      "aid": 93
+    },
+    {
+      "id": 1213866,
+      "date": "2024-12-08T22:45:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Marseille",
+      "hid": 1063,
+      "aid": 81
+    },
+    {
+      "id": 1213877,
+      "date": "2024-12-13T22:45:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Saint Etienne",
+      "hid": 96,
+      "aid": 1063
+    },
+    {
+      "id": 1213880,
+      "date": "2024-12-14T19:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Lille",
+      "hid": 81,
+      "aid": 79
+    },
+    {
+      "id": 1213876,
+      "date": "2024-12-14T21:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Lens",
+      "hid": 108,
+      "aid": 116
+    },
+    {
+      "id": 1213875,
+      "date": "2024-12-14T23:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Monaco",
+      "hid": 93,
+      "aid": 91
+    },
+    {
+      "id": 1213878,
+      "date": "2024-12-15T17:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Nice",
+      "hid": 82,
+      "aid": 84
+    },
+    {
+      "id": 1213873,
+      "date": "2024-12-15T19:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Angers",
+      "hid": 94,
+      "aid": 77
+    },
+    {
+      "id": 1213879,
+      "date": "2024-12-15T19:00:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Nantes",
+      "hid": 106,
+      "aid": 83
+    },
+    {
+      "id": 1213874,
+      "date": "2024-12-15T19:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Strasbourg",
+      "hid": 111,
+      "aid": 95
+    },
+    {
+      "id": 1213881,
+      "date": "2024-12-15T22:45:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Lyon",
+      "hid": 85,
+      "aid": 80
+    },
+    {
+      "id": 1213882,
+      "date": "2024-12-18T23:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Paris Saint Germain",
+      "hid": 91,
+      "aid": 85
+    },
+    {
+      "id": 1213890,
+      "date": "2025-01-03T23:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Rennes",
+      "hid": 84,
+      "aid": 94
+    },
+    {
+      "id": 1213885,
+      "date": "2025-01-04T19:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Reims",
+      "hid": 1063,
+      "aid": 93
+    },
+    {
+      "id": 1213887,
+      "date": "2025-01-04T21:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Nantes",
+      "hid": 79,
+      "aid": 83
+    },
+    {
+      "id": 1213883,
+      "date": "2025-01-04T23:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Montpellier",
+      "hid": 80,
+      "aid": 82
+    },
+    {
+      "id": 1213886,
+      "date": "2025-01-05T17:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Stade Brestois 29",
+      "hid": 77,
+      "aid": 106
+    },
+    {
+      "id": 1213889,
+      "date": "2025-01-05T17:00:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Auxerre",
+      "hid": 95,
+      "aid": 108
+    },
+    {
+      "id": 1213884,
+      "date": "2025-01-05T17:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Toulouse",
+      "hid": 116,
+      "aid": 96
+    },
+    {
+      "id": 1213888,
+      "date": "2025-01-05T22:45:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Le Havre",
+      "hid": 81,
+      "aid": 111
+    },
+    {
+      "id": 1213892,
+      "date": "2025-01-10T21:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Monaco",
+      "hid": 83,
+      "aid": 91
+    },
+    {
+      "id": 1213893,
+      "date": "2025-01-10T23:05:00+03:00",
+      "ref": "G. Angoula",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Lille",
+      "hid": 108,
+      "aid": 79
+    },
+    {
+      "id": 1213897,
+      "date": "2025-01-11T19:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Lyon",
+      "hid": 106,
+      "aid": 80
+    },
+    {
+      "id": 1213894,
+      "date": "2025-01-11T21:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Nice",
+      "hid": 93,
+      "aid": 84
+    },
+    {
+      "id": 1213899,
+      "date": "2025-01-11T23:05:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Marseille",
+      "hid": 94,
+      "aid": 81
+    },
+    {
+      "id": 1213895,
+      "date": "2025-01-12T17:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Lens",
+      "hid": 111,
+      "aid": 116
+    },
+    {
+      "id": 1213896,
+      "date": "2025-01-12T19:15:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Angers",
+      "hid": 82,
+      "aid": 77
+    },
+    {
+      "id": 1213891,
+      "date": "2025-01-12T19:15:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Strasbourg",
+      "hid": 96,
+      "aid": 95
+    },
+    {
+      "id": 1213898,
+      "date": "2025-01-12T22:45:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Saint Etienne",
+      "hid": 85,
+      "aid": 1063
+    },
+    {
+      "id": 1213905,
+      "date": "2025-01-17T21:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Monaco",
+      "hid": 82,
+      "aid": 91
+    },
+    {
+      "id": 1213902,
+      "date": "2025-01-17T23:05:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Nice",
+      "hid": 79,
+      "aid": 84
+    },
+    {
+      "id": 1213901,
+      "date": "2025-01-18T19:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Paris Saint Germain",
+      "hid": 116,
+      "aid": 85
+    },
+    {
+      "id": 1213908,
+      "date": "2025-01-18T21:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Stade Brestois 29",
+      "hid": 94,
+      "aid": 106
+    },
+    {
+      "id": 1213903,
+      "date": "2025-01-18T23:05:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Toulouse",
+      "hid": 80,
+      "aid": 96
+    },
+    {
+      "id": 1213904,
+      "date": "2025-01-19T17:00:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Nantes",
+      "hid": 1063,
+      "aid": 83
+    },
+    {
+      "id": 1213907,
+      "date": "2025-01-19T19:15:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Auxerre",
+      "hid": 77,
+      "aid": 108
+    },
+    {
+      "id": 1213906,
+      "date": "2025-01-19T19:15:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Le Havre",
+      "hid": 93,
+      "aid": 111
+    },
+    {
+      "id": 1213900,
+      "date": "2025-01-19T22:45:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Strasbourg",
+      "hid": 81,
+      "aid": 95
+    },
+    {
+      "id": 1213914,
+      "date": "2025-01-24T22:45:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Saint Etienne",
+      "hid": 108,
+      "aid": 1063
+    },
+    {
+      "id": 1213911,
+      "date": "2025-01-25T19:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Rennes",
+      "hid": 91,
+      "aid": 94
+    },
+    {
+      "id": 1213909,
+      "date": "2025-01-25T21:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Lille",
+      "hid": 95,
+      "aid": 79
+    },
+    {
+      "id": 1213916,
+      "date": "2025-01-25T23:05:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Reims",
+      "hid": 85,
+      "aid": 93
+    },
+    {
+      "id": 1213913,
+      "date": "2025-01-26T17:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Stade Brestois 29",
+      "hid": 111,
+      "aid": 106
+    },
+    {
+      "id": 1213910,
+      "date": "2025-01-26T19:15:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Lyon",
+      "hid": 83,
+      "aid": 80
+    },
+    {
+      "id": 1213912,
+      "date": "2025-01-26T19:15:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Montpellier",
+      "hid": 96,
+      "aid": 82
+    },
+    {
+      "id": 1213915,
+      "date": "2025-01-26T19:15:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Angers",
+      "hid": 116,
+      "aid": 77
+    },
+    {
+      "id": 1213917,
+      "date": "2025-01-26T22:45:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Marseille",
+      "hid": 84,
+      "aid": 81
+    },
+    {
+      "id": 1213920,
+      "date": "2025-01-31T22:45:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Lens",
+      "hid": 82,
+      "aid": 116
+    },
+    {
+      "id": 1213919,
+      "date": "2025-02-01T19:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Paris Saint Germain",
+      "hid": 106,
+      "aid": 85
+    },
+    {
+      "id": 1213926,
+      "date": "2025-02-01T21:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Auxerre",
+      "hid": 91,
+      "aid": 108
+    },
+    {
+      "id": 1213921,
+      "date": "2025-02-01T23:05:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Saint Etienne",
+      "hid": 79,
+      "aid": 1063
+    },
+    {
+      "id": 1213924,
+      "date": "2025-02-02T17:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Nice",
+      "hid": 96,
+      "aid": 84
+    },
+    {
+      "id": 1213923,
+      "date": "2025-02-02T19:15:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Le Havre",
+      "hid": 77,
+      "aid": 111
+    },
+    {
+      "id": 1213922,
+      "date": "2025-02-02T19:15:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Nantes",
+      "hid": 93,
+      "aid": 83
+    },
+    {
+      "id": 1213925,
+      "date": "2025-02-02T19:15:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Strasbourg",
+      "hid": 94,
+      "aid": 95
+    },
+    {
+      "id": 1213918,
+      "date": "2025-02-02T22:45:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Lyon",
+      "hid": 81,
+      "aid": 80
+    },
+    {
+      "id": 1213928,
+      "date": "2025-02-07T21:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Stade Brestois 29",
+      "hid": 83,
+      "aid": 106
+    },
+    {
+      "id": 1213932,
+      "date": "2025-02-07T23:05:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Monaco",
+      "hid": 85,
+      "aid": 91
+    },
+    {
+      "id": 1213935,
+      "date": "2025-02-08T19:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Lens",
+      "hid": 84,
+      "aid": 116
+    },
+    {
+      "id": 1213930,
+      "date": "2025-02-08T21:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Le Havre",
+      "hid": 79,
+      "aid": 111
+    },
+    {
+      "id": 1213931,
+      "date": "2025-02-08T23:05:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Rennes",
+      "hid": 1063,
+      "aid": 94
+    },
+    {
+      "id": 1213933,
+      "date": "2025-02-09T17:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Reims",
+      "hid": 80,
+      "aid": 93
+    },
+    {
+      "id": 1213929,
+      "date": "2025-02-09T19:15:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Montpellier",
+      "hid": 95,
+      "aid": 82
+    },
+    {
+      "id": 1213927,
+      "date": "2025-02-09T19:15:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Toulouse",
+      "hid": 108,
+      "aid": 96
+    },
+    {
+      "id": 1213934,
+      "date": "2025-02-09T22:45:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Marseille",
+      "hid": 77,
+      "aid": 81
+    },
+    {
+      "id": 1213940,
+      "date": "2025-02-14T22:45:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Auxerre",
+      "hid": 106,
+      "aid": 108
+    },
+    {
+      "id": 1213937,
+      "date": "2025-02-15T19:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Saint Etienne",
+      "hid": 81,
+      "aid": 1063
+    },
+    {
+      "id": 1213944,
+      "date": "2025-02-15T21:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Nantes",
+      "hid": 91,
+      "aid": 83
+    },
+    {
+      "id": 1213936,
+      "date": "2025-02-15T23:05:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Paris Saint Germain",
+      "hid": 96,
+      "aid": 85
+    },
+    {
+      "id": 1213938,
+      "date": "2025-02-16T17:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Lyon",
+      "hid": 82,
+      "aid": 80
+    },
+    {
+      "id": 1213942,
+      "date": "2025-02-16T19:15:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Angers",
+      "hid": 93,
+      "aid": 77
+    },
+    {
+      "id": 1213943,
+      "date": "2025-02-16T19:15:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Nice",
+      "hid": 111,
+      "aid": 84
+    },
+    {
+      "id": 1213939,
+      "date": "2025-02-16T19:15:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Strasbourg",
+      "hid": 116,
+      "aid": 95
+    },
+    {
+      "id": 1213941,
+      "date": "2025-02-16T22:45:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Lille",
+      "hid": 94,
+      "aid": 79
+    },
+    {
+      "id": 1213945,
+      "date": "2025-02-21T22:45:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Reims",
+      "hid": 94,
+      "aid": 93
+    },
+    {
+      "id": 1213947,
+      "date": "2025-02-22T19:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Monaco",
+      "hid": 79,
+      "aid": 91
+    },
+    {
+      "id": 1213950,
+      "date": "2025-02-22T21:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Angers",
+      "hid": 1063,
+      "aid": 77
+    },
+    {
+      "id": 1213951,
+      "date": "2025-02-22T23:05:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Marseille",
+      "hid": 108,
+      "aid": 81
+    },
+    {
+      "id": 1213949,
+      "date": "2025-02-23T17:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Lens",
+      "hid": 83,
+      "aid": 116
+    },
+    {
+      "id": 1213952,
+      "date": "2025-02-23T19:15:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Montpellier",
+      "hid": 84,
+      "aid": 82
+    },
+    {
+      "id": 1213948,
+      "date": "2025-02-23T19:15:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Stade Brestois 29",
+      "hid": 95,
+      "aid": 106
+    },
+    {
+      "id": 1213946,
+      "date": "2025-02-23T19:15:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Toulouse",
+      "hid": 111,
+      "aid": 96
+    },
+    {
+      "id": 1213953,
+      "date": "2025-02-23T22:45:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Paris Saint Germain",
+      "hid": 80,
+      "aid": 85
+    },
+    {
+      "id": 1213961,
+      "date": "2025-02-28T22:45:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Reims",
+      "hid": 91,
+      "aid": 93
+    },
+    {
+      "id": 1213958,
+      "date": "2025-03-01T19:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Nice",
+      "hid": 1063,
+      "aid": 84
+    },
+    {
+      "id": 1213959,
+      "date": "2025-03-01T21:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Le Havre",
+      "hid": 116,
+      "aid": 111
+    },
+    {
+      "id": 1213954,
+      "date": "2025-03-01T23:05:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Lille",
+      "hid": 85,
+      "aid": 79
+    },
+    {
+      "id": 1213956,
+      "date": "2025-03-02T17:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Stade Brestois 29",
+      "hid": 80,
+      "aid": 106
+    },
+    {
+      "id": 1213962,
+      "date": "2025-03-02T19:15:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Toulouse",
+      "hid": 77,
+      "aid": 96
+    },
+    {
+      "id": 1213957,
+      "date": "2025-03-02T19:15:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Rennes",
+      "hid": 82,
+      "aid": 94
+    },
+    {
+      "id": 1213960,
+      "date": "2025-03-02T19:15:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Strasbourg",
+      "hid": 108,
+      "aid": 95
+    },
+    {
+      "id": 1213955,
+      "date": "2025-03-02T22:45:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Nantes",
+      "hid": 81,
+      "aid": 83
+    },
+    {
+      "id": 1213966,
+      "date": "2025-03-07T22:45:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Monaco",
+      "hid": 96,
+      "aid": 91
+    },
+    {
+      "id": 1213970,
+      "date": "2025-03-08T19:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Paris Saint Germain",
+      "hid": 94,
+      "aid": 85
+    },
+    {
+      "id": 1213969,
+      "date": "2025-03-08T21:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Montpellier",
+      "hid": 79,
+      "aid": 82
+    },
+    {
+      "id": 1213971,
+      "date": "2025-03-08T23:05:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Lens",
+      "hid": 81,
+      "aid": 116
+    },
+    {
+      "id": 1213968,
+      "date": "2025-03-09T17:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Angers",
+      "hid": 106,
+      "aid": 77
+    },
+    {
+      "id": 1213965,
+      "date": "2025-03-09T19:15:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Strasbourg",
+      "hid": 83,
+      "aid": 95
+    },
+    {
+      "id": 1213964,
+      "date": "2025-03-09T19:15:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Auxerre",
+      "hid": 93,
+      "aid": 108
+    },
+    {
+      "id": 1213963,
+      "date": "2025-03-09T19:15:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Saint Etienne",
+      "hid": 111,
+      "aid": 1063
+    },
+    {
+      "id": 1213967,
+      "date": "2025-03-09T22:45:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Lyon",
+      "hid": 84,
+      "aid": 80
+    },
+    {
+      "id": 1213973,
+      "date": "2025-03-14T22:45:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Auxerre",
+      "hid": 84,
+      "aid": 108
+    },
+    {
+      "id": 1213979,
+      "date": "2025-03-15T19:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Lille",
+      "hid": 83,
+      "aid": 79
+    },
+    {
+      "id": 1213980,
+      "date": "2025-03-15T21:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Monaco",
+      "hid": 77,
+      "aid": 91
+    },
+    {
+      "id": 1213977,
+      "date": "2025-03-15T23:05:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Rennes",
+      "hid": 116,
+      "aid": 94
+    },
+    {
+      "id": 1213976,
+      "date": "2025-03-16T17:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Le Havre",
+      "hid": 80,
+      "aid": 111
+    },
+    {
+      "id": 1213974,
+      "date": "2025-03-16T19:15:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Saint Etienne",
+      "hid": 82,
+      "aid": 1063
+    },
+    {
+      "id": 1213978,
+      "date": "2025-03-16T19:15:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Toulouse",
+      "hid": 95,
+      "aid": 96
+    },
+    {
+      "id": 1213975,
+      "date": "2025-03-16T19:15:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Reims",
+      "hid": 106,
+      "aid": 93
+    },
+    {
+      "id": 1213972,
+      "date": "2025-03-16T22:45:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Marseille",
+      "hid": 85,
+      "aid": 81
+    },
+    {
+      "id": 1213984,
+      "date": "2025-03-28T22:45:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Lyon",
+      "hid": 95,
+      "aid": 80
+    },
+    {
+      "id": 1213987,
+      "date": "2025-03-29T19:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Marseille",
+      "hid": 93,
+      "aid": 81
+    },
+    {
+      "id": 1213986,
+      "date": "2025-03-29T21:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Paris Saint Germain",
+      "hid": 1063,
+      "aid": 85
+    },
+    {
+      "id": 1213989,
+      "date": "2025-03-29T23:05:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Nice",
+      "hid": 91,
+      "aid": 84
+    },
+    {
+      "id": 1213985,
+      "date": "2025-03-30T16:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Stade Brestois 29",
+      "hid": 96,
+      "aid": 106
+    },
+    {
+      "id": 1213981,
+      "date": "2025-03-30T18:15:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Rennes",
+      "hid": 77,
+      "aid": 94
+    },
+    {
+      "id": 1213982,
+      "date": "2025-03-30T18:15:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Montpellier",
+      "hid": 108,
+      "aid": 82
+    },
+    {
+      "id": 1213983,
+      "date": "2025-03-30T18:15:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Nantes",
+      "hid": 111,
+      "aid": 83
+    },
+    {
+      "id": 1213988,
+      "date": "2025-03-30T21:45:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Lens",
+      "hid": 79,
+      "aid": 116
+    },
+    {
+      "id": 1213991,
+      "date": "2025-04-04T21:45:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Nantes",
+      "hid": 84,
+      "aid": 83
+    },
+    {
+      "id": 1213996,
+      "date": "2025-04-05T18:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Angers",
+      "hid": 85,
+      "aid": 77
+    },
+    {
+      "id": 1213992,
+      "date": "2025-04-05T20:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Monaco",
+      "hid": 106,
+      "aid": 91
+    },
+    {
+      "id": 1213994,
+      "date": "2025-04-05T22:05:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Lille",
+      "hid": 80,
+      "aid": 79
+    },
+    {
+      "id": 1213995,
+      "date": "2025-04-06T16:00:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Saint Etienne",
+      "hid": 116,
+      "aid": 1063
+    },
+    {
+      "id": 1213993,
+      "date": "2025-04-06T18:15:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Le Havre",
+      "hid": 82,
+      "aid": 111
+    },
+    {
+      "id": 1213997,
+      "date": "2025-04-06T18:15:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Strasbourg",
+      "hid": 93,
+      "aid": 95
+    },
+    {
+      "id": 1213998,
+      "date": "2025-04-06T18:15:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Auxerre",
+      "hid": 94,
+      "aid": 108
+    },
+    {
+      "id": 1213990,
+      "date": "2025-04-06T21:45:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Toulouse",
+      "hid": 81,
+      "aid": 96
+    },
+    {
+      "id": 1214006,
+      "date": "2025-04-11T21:45:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Reims",
+      "hid": 116,
+      "aid": 93
+    },
+    {
+      "id": 1214007,
+      "date": "2025-04-12T18:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Marseille",
+      "hid": 91,
+      "aid": 81
+    },
+    {
+      "id": 1213999,
+      "date": "2025-04-12T20:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Lille",
+      "hid": 96,
+      "aid": 79
+    },
+    {
+      "id": 1214003,
+      "date": "2025-04-12T22:05:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Nice",
+      "hid": 95,
+      "aid": 84
+    },
+    {
+      "id": 1214004,
+      "date": "2025-04-13T16:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Stade Brestois 29",
+      "hid": 1063,
+      "aid": 106
+    },
+    {
+      "id": 1214005,
+      "date": "2025-04-13T18:15:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Montpellier",
+      "hid": 77,
+      "aid": 82
+    },
+    {
+      "id": 1214000,
+      "date": "2025-04-13T18:15:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Rennes",
+      "hid": 111,
+      "aid": 94
+    },
+    {
+      "id": 1214001,
+      "date": "2025-04-13T21:45:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Lyon",
+      "hid": 108,
+      "aid": 80
+    },
+    {
+      "id": 1214016,
+      "date": "2025-04-18T21:45:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Nantes",
+      "hid": 94,
+      "aid": 83
+    },
+    {
+      "id": 1214012,
+      "date": "2025-04-19T18:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Le Havre",
+      "hid": 85,
+      "aid": 111
+    },
+    {
+      "id": 1214015,
+      "date": "2025-04-19T20:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Strasbourg",
+      "hid": 91,
+      "aid": 95
+    },
+    {
+      "id": 1214013,
+      "date": "2025-04-19T22:05:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Montpellier",
+      "hid": 81,
+      "aid": 82
+    },
+    {
+      "id": 1214011,
+      "date": "2025-04-20T16:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Auxerre",
+      "hid": 79,
+      "aid": 108
+    },
+    {
+      "id": 1214009,
+      "date": "2025-04-20T18:15:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Angers",
+      "hid": 84,
+      "aid": 77
+    },
+    {
+      "id": 1214014,
+      "date": "2025-04-20T18:15:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Toulouse",
+      "hid": 93,
+      "aid": 96
+    },
+    {
+      "id": 1214010,
+      "date": "2025-04-20T18:15:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Lens",
+      "hid": 106,
+      "aid": 116
+    },
+    {
+      "id": 1214008,
+      "date": "2025-04-20T21:45:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Lyon",
+      "hid": 1063,
+      "aid": 80
+    },
+    {
+      "id": 1214002,
+      "date": "2025-04-22T21:45:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Paris Saint Germain",
+      "hid": 83,
+      "aid": 85
+    },
+    {
+      "id": 1214023,
+      "date": "2025-04-25T21:45:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Nice",
+      "hid": 85,
+      "aid": 84
+    },
+    {
+      "id": 1214018,
+      "date": "2025-04-26T18:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Saint Etienne",
+      "hid": 95,
+      "aid": 1063
+    },
+    {
+      "id": 1214017,
+      "date": "2025-04-26T20:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Monaco",
+      "hid": 111,
+      "aid": 91
+    },
+    {
+      "id": 1214025,
+      "date": "2025-04-26T22:05:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Rennes",
+      "hid": 80,
+      "aid": 94
+    },
+    {
+      "id": 1214022,
+      "date": "2025-04-27T16:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Lille",
+      "hid": 77,
+      "aid": 79
+    },
+    {
+      "id": 1214020,
+      "date": "2025-04-27T18:15:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Reims",
+      "hid": 82,
+      "aid": 93
+    },
+    {
+      "id": 1214019,
+      "date": "2025-04-27T18:15:00+03:00",
+      "ref": "F. Batta",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Toulouse",
+      "hid": 83,
+      "aid": 96
+    },
+    {
+      "id": 1214021,
+      "date": "2025-04-27T18:15:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Auxerre",
+      "hid": 116,
+      "aid": 108
+    },
+    {
+      "id": 1214024,
+      "date": "2025-04-27T21:45:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Stade Brestois 29",
+      "hid": 81,
+      "aid": 106
+    },
+    {
+      "id": 1214028,
+      "date": "2025-05-02T21:45:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Reims",
+      "hid": 84,
+      "aid": 93
+    },
+    {
+      "id": 1214033,
+      "date": "2025-05-03T18:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Paris Saint Germain",
+      "hid": 95,
+      "aid": 85
+    },
+    {
+      "id": 1214032,
+      "date": "2025-05-03T20:00:00+03:00",
+      "ref": "B. Millot",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Rennes",
+      "hid": 96,
+      "aid": 94
+    },
+    {
+      "id": 1214030,
+      "date": "2025-05-03T22:05:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Monaco",
+      "hid": 1063,
+      "aid": 91
+    },
+    {
+      "id": 1214031,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Angers",
+      "hid": 83,
+      "aid": 77
+    },
+    {
+      "id": 1214026,
+      "date": "2025-05-04T18:15:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Lens",
+      "hid": 80,
+      "aid": 116
+    },
+    {
+      "id": 1214029,
+      "date": "2025-05-04T18:15:00+03:00",
+      "ref": "R. Lissorgue",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Montpellier",
+      "hid": 106,
+      "aid": 82
+    },
+    {
+      "id": 1214034,
+      "date": "2025-05-04T18:15:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Le Havre",
+      "hid": 108,
+      "aid": 111
+    },
+    {
+      "id": 1214027,
+      "date": "2025-05-04T21:45:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Marseille",
+      "hid": 79,
+      "aid": 81
+    },
+    {
+      "id": 1214037,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Angers",
+      "a": "Strasbourg",
+      "hid": 77,
+      "aid": 95
+    },
+    {
+      "id": 1214040,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "M. Vernice",
+      "st": "FT",
+      "h": "Montpellier",
+      "a": "Paris Saint Germain",
+      "hid": 82,
+      "aid": 85
+    },
+    {
+      "id": 1214043,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "B. Bastien",
+      "st": "FT",
+      "h": "Monaco",
+      "a": "Lyon",
+      "hid": 91,
+      "aid": 80
+    },
+    {
+      "id": 1214035,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "FT",
+      "h": "Reims",
+      "a": "Saint Etienne",
+      "hid": 93,
+      "aid": 1063
+    },
+    {
+      "id": 1214039,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "J. Stinat",
+      "st": "FT",
+      "h": "Rennes",
+      "a": "Nice",
+      "hid": 94,
+      "aid": 84
+    },
+    {
+      "id": 1214041,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "B. Dechepy",
+      "st": "FT",
+      "h": "Toulouse",
+      "a": "Lens",
+      "hid": 96,
+      "aid": 116
+    },
+    {
+      "id": 1214042,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Stade Brestois 29",
+      "a": "Lille",
+      "hid": 106,
+      "aid": 79
+    },
+    {
+      "id": 1214036,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "M. Bollengier",
+      "st": "FT",
+      "h": "Auxerre",
+      "a": "Nantes",
+      "hid": 108,
+      "aid": 83
+    },
+    {
+      "id": 1214038,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Le Havre",
+      "a": "Marseille",
+      "hid": 111,
+      "aid": 81
+    },
+    {
+      "id": 1214048,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "W. Delajod",
+      "st": "FT",
+      "h": "Lille",
+      "a": "Reims",
+      "hid": 79,
+      "aid": 93
+    },
+    {
+      "id": 1214045,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "S. Frappart",
+      "st": "FT",
+      "h": "Lyon",
+      "a": "Angers",
+      "hid": 80,
+      "aid": 77
+    },
+    {
+      "id": 1214044,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "J. Pignard",
+      "st": "FT",
+      "h": "Marseille",
+      "a": "Rennes",
+      "hid": 81,
+      "aid": 94
+    },
+    {
+      "id": 1214050,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "C. Turpin",
+      "st": "FT",
+      "h": "Nantes",
+      "a": "Montpellier",
+      "hid": 83,
+      "aid": 82
+    },
+    {
+      "id": 1214046,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Nice",
+      "a": "Stade Brestois 29",
+      "hid": 84,
+      "aid": 106
+    },
+    {
+      "id": 1214052,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "A. Kherradji",
+      "st": "FT",
+      "h": "Paris Saint Germain",
+      "a": "Auxerre",
+      "hid": 85,
+      "aid": 108
+    },
+    {
+      "id": 1214049,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "J. Brisard",
+      "st": "FT",
+      "h": "Strasbourg",
+      "a": "Le Havre",
+      "hid": 95,
+      "aid": 111
+    },
+    {
+      "id": 1214051,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "F. Letexier",
+      "st": "FT",
+      "h": "Lens",
+      "a": "Monaco",
+      "hid": 116,
+      "aid": 91
+    },
+    {
+      "id": 1214047,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "T. Léonard",
+      "st": "FT",
+      "h": "Saint Etienne",
+      "a": "Toulouse",
+      "hid": 1063,
+      "aid": 96
+    },
+    {
+      "id": 1375858,
+      "date": "2025-05-21T21:00:00+03:00",
+      "ref": "H. Ben El Hadj",
+      "st": "FT",
+      "h": "Metz",
+      "a": "Reims",
+      "hid": 112,
+      "aid": 93
+    },
+    {
+      "id": 1375859,
+      "date": "2025-05-29T21:30:00+03:00",
+      "ref": "E. Wattellier",
+      "st": "AET",
+      "h": "Reims",
+      "a": "Metz",
+      "hid": 93,
+      "aid": 112
+    }
+  ]
+}

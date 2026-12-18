@@ -1,0 +1,3088 @@
+{
+  "league": 78,
+  "season": 2024,
+  "code": "D1",
+  "fetched_utc": "2026-12-18T06:25:01.068050+00:00",
+  "fixtures": [
+    {
+      "id": 1223975,
+      "date": "2024-08-23T21:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "Bayer Leverkusen",
+      "hid": 163,
+      "aid": 168
+    },
+    {
+      "id": 1223979,
+      "date": "2024-08-24T16:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "VfB Stuttgart",
+      "hid": 160,
+      "aid": 172
+    },
+    {
+      "id": 1223982,
+      "date": "2024-08-24T16:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Union Berlin",
+      "hid": 164,
+      "aid": 182
+    },
+    {
+      "id": 1223978,
+      "date": "2024-08-24T16:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Holstein Kiel",
+      "hid": 167,
+      "aid": 191
+    },
+    {
+      "id": 1223980,
+      "date": "2024-08-24T16:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Werder Bremen",
+      "hid": 170,
+      "aid": 162
+    },
+    {
+      "id": 1223976,
+      "date": "2024-08-24T16:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "VfL Bochum",
+      "hid": 173,
+      "aid": 176
+    },
+    {
+      "id": 1223977,
+      "date": "2024-08-24T19:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "Eintracht Frankfurt",
+      "hid": 165,
+      "aid": 169
+    },
+    {
+      "id": 1223981,
+      "date": "2024-08-25T16:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Bayern München",
+      "hid": 161,
+      "aid": 157
+    },
+    {
+      "id": 1223983,
+      "date": "2024-08-25T18:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "1. FC Heidenheim",
+      "hid": 186,
+      "aid": 180
+    },
+    {
+      "id": 1223990,
+      "date": "2024-08-30T21:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "FC St. Pauli",
+      "hid": 182,
+      "aid": 186
+    },
+    {
+      "id": 1223989,
+      "date": "2024-08-31T16:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "Borussia Dortmund",
+      "hid": 162,
+      "aid": 165
+    },
+    {
+      "id": 1223987,
+      "date": "2024-08-31T16:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "1899 Hoffenheim",
+      "hid": 169,
+      "aid": 167
+    },
+    {
+      "id": 1223985,
+      "date": "2024-08-31T16:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "FSV Mainz 05",
+      "hid": 172,
+      "aid": 164
+    },
+    {
+      "id": 1223991,
+      "date": "2024-08-31T16:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Borussia Mönchengladbach",
+      "hid": 176,
+      "aid": 163
+    },
+    {
+      "id": 1223992,
+      "date": "2024-08-31T16:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "VfL Wolfsburg",
+      "hid": 191,
+      "aid": 161
+    },
+    {
+      "id": 1223984,
+      "date": "2024-08-31T19:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "RB Leipzig",
+      "hid": 168,
+      "aid": 173
+    },
+    {
+      "id": 1223988,
+      "date": "2024-09-01T16:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "FC Augsburg",
+      "hid": 180,
+      "aid": 170
+    },
+    {
+      "id": 1223986,
+      "date": "2024-09-01T18:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "SC Freiburg",
+      "hid": 157,
+      "aid": 160
+    },
+    {
+      "id": 1223994,
+      "date": "2024-09-13T21:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "1. FC Heidenheim",
+      "hid": 165,
+      "aid": 180
+    },
+    {
+      "id": 1223996,
+      "date": "2024-09-14T16:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "VfL Bochum",
+      "hid": 160,
+      "aid": 176
+    },
+    {
+      "id": 1223998,
+      "date": "2024-09-14T16:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Eintracht Frankfurt",
+      "hid": 161,
+      "aid": 169
+    },
+    {
+      "id": 1224000,
+      "date": "2024-09-14T16:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "VfB Stuttgart",
+      "hid": 163,
+      "aid": 172
+    },
+    {
+      "id": 1223995,
+      "date": "2024-09-14T16:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Bayer Leverkusen",
+      "hid": 167,
+      "aid": 168
+    },
+    {
+      "id": 1223993,
+      "date": "2024-09-14T16:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Union Berlin",
+      "hid": 173,
+      "aid": 182
+    },
+    {
+      "id": 1224001,
+      "date": "2024-09-14T19:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "Bayern München",
+      "hid": 191,
+      "aid": 157
+    },
+    {
+      "id": 1223997,
+      "date": "2024-09-15T16:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "FC St. Pauli",
+      "hid": 170,
+      "aid": 186
+    },
+    {
+      "id": 1223999,
+      "date": "2024-09-15T18:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Werder Bremen",
+      "hid": 164,
+      "aid": 162
+    },
+    {
+      "id": 1224007,
+      "date": "2024-09-20T21:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "FSV Mainz 05",
+      "hid": 170,
+      "aid": 164
+    },
+    {
+      "id": 1224006,
+      "date": "2024-09-21T16:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "Bayern München",
+      "hid": 162,
+      "aid": 157
+    },
+    {
+      "id": 1224009,
+      "date": "2024-09-21T16:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Holstein Kiel",
+      "hid": 176,
+      "aid": 191
+    },
+    {
+      "id": 1224005,
+      "date": "2024-09-21T16:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "SC Freiburg",
+      "hid": 180,
+      "aid": 160
+    },
+    {
+      "id": 1224008,
+      "date": "2024-09-21T16:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "1899 Hoffenheim",
+      "hid": 182,
+      "aid": 167
+    },
+    {
+      "id": 1224004,
+      "date": "2024-09-21T19:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Borussia Mönchengladbach",
+      "hid": 169,
+      "aid": 163
+    },
+    {
+      "id": 1224002,
+      "date": "2024-09-22T16:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "VfL Wolfsburg",
+      "hid": 168,
+      "aid": 161
+    },
+    {
+      "id": 1224003,
+      "date": "2024-09-22T18:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Borussia Dortmund",
+      "hid": 172,
+      "aid": 165
+    },
+    {
+      "id": 1224010,
+      "date": "2024-09-22T20:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "RB Leipzig",
+      "hid": 186,
+      "aid": 173
+    },
+    {
+      "id": 1224013,
+      "date": "2024-09-27T21:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "VfL Bochum",
+      "hid": 165,
+      "aid": 176
+    },
+    {
+      "id": 1224015,
+      "date": "2024-09-28T16:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "FC St. Pauli",
+      "hid": 160,
+      "aid": 186
+    },
+    {
+      "id": 1224016,
+      "date": "2024-09-28T16:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "VfB Stuttgart",
+      "hid": 161,
+      "aid": 172
+    },
+    {
+      "id": 1224018,
+      "date": "2024-09-28T16:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "Union Berlin",
+      "hid": 163,
+      "aid": 182
+    },
+    {
+      "id": 1224017,
+      "date": "2024-09-28T16:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "1. FC Heidenheim",
+      "hid": 164,
+      "aid": 180
+    },
+    {
+      "id": 1224012,
+      "date": "2024-09-28T16:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "FC Augsburg",
+      "hid": 173,
+      "aid": 170
+    },
+    {
+      "id": 1224011,
+      "date": "2024-09-28T19:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "Bayer Leverkusen",
+      "hid": 157,
+      "aid": 168
+    },
+    {
+      "id": 1224019,
+      "date": "2024-09-29T16:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "Eintracht Frankfurt",
+      "hid": 191,
+      "aid": 169
+    },
+    {
+      "id": 1224014,
+      "date": "2024-09-29T18:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Werder Bremen",
+      "hid": 167,
+      "aid": 162
+    },
+    {
+      "id": 1224025,
+      "date": "2024-10-04T21:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Borussia Mönchengladbach",
+      "hid": 170,
+      "aid": 163
+    },
+    {
+      "id": 1224024,
+      "date": "2024-10-05T16:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "SC Freiburg",
+      "hid": 162,
+      "aid": 160
+    },
+    {
+      "id": 1224020,
+      "date": "2024-10-05T16:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "Holstein Kiel",
+      "hid": 168,
+      "aid": 191
+    },
+    {
+      "id": 1224027,
+      "date": "2024-10-05T16:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "VfL Wolfsburg",
+      "hid": 176,
+      "aid": 161
+    },
+    {
+      "id": 1224026,
+      "date": "2024-10-05T16:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "Borussia Dortmund",
+      "hid": 182,
+      "aid": 165
+    },
+    {
+      "id": 1224028,
+      "date": "2024-10-05T19:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "FSV Mainz 05",
+      "hid": 186,
+      "aid": 164
+    },
+    {
+      "id": 1224023,
+      "date": "2024-10-06T16:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "RB Leipzig",
+      "hid": 180,
+      "aid": 173
+    },
+    {
+      "id": 1224022,
+      "date": "2024-10-06T18:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Bayern München",
+      "hid": 169,
+      "aid": 157
+    },
+    {
+      "id": 1224021,
+      "date": "2024-10-06T20:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "1899 Hoffenheim",
+      "hid": 172,
+      "aid": 167
+    },
+    {
+      "id": 1224031,
+      "date": "2024-10-18T21:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "FC St. Pauli",
+      "hid": 165,
+      "aid": 186
+    },
+    {
+      "id": 1224033,
+      "date": "2024-10-19T16:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "FC Augsburg",
+      "hid": 160,
+      "aid": 170
+    },
+    {
+      "id": 1224036,
+      "date": "2024-10-19T16:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "1. FC Heidenheim",
+      "hid": 163,
+      "aid": 180
+    },
+    {
+      "id": 1224035,
+      "date": "2024-10-19T16:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "RB Leipzig",
+      "hid": 164,
+      "aid": 173
+    },
+    {
+      "id": 1224032,
+      "date": "2024-10-19T16:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "VfL Bochum",
+      "hid": 167,
+      "aid": 176
+    },
+    {
+      "id": 1224029,
+      "date": "2024-10-19T16:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "Eintracht Frankfurt",
+      "hid": 168,
+      "aid": 169
+    },
+    {
+      "id": 1224030,
+      "date": "2024-10-19T19:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "VfB Stuttgart",
+      "hid": 157,
+      "aid": 172
+    },
+    {
+      "id": 1224037,
+      "date": "2024-10-20T16:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "Union Berlin",
+      "hid": 191,
+      "aid": 182
+    },
+    {
+      "id": 1224034,
+      "date": "2024-10-20T18:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Werder Bremen",
+      "hid": 161,
+      "aid": 162
+    },
+    {
+      "id": 1224043,
+      "date": "2024-10-25T21:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Borussia Mönchengladbach",
+      "hid": 164,
+      "aid": 163
+    },
+    {
+      "id": 1224042,
+      "date": "2024-10-26T16:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Borussia Dortmund",
+      "hid": 170,
+      "aid": 165
+    },
+    {
+      "id": 1224038,
+      "date": "2024-10-26T16:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Holstein Kiel",
+      "hid": 172,
+      "aid": 191
+    },
+    {
+      "id": 1224039,
+      "date": "2024-10-26T16:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "SC Freiburg",
+      "hid": 173,
+      "aid": 160
+    },
+    {
+      "id": 1224046,
+      "date": "2024-10-26T16:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "VfL Wolfsburg",
+      "hid": 186,
+      "aid": 161
+    },
+    {
+      "id": 1224041,
+      "date": "2024-10-26T19:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "Bayer Leverkusen",
+      "hid": 162,
+      "aid": 168
+    },
+    {
+      "id": 1224045,
+      "date": "2024-10-27T17:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Bayern München",
+      "hid": 176,
+      "aid": 157
+    },
+    {
+      "id": 1224044,
+      "date": "2024-10-27T19:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "Eintracht Frankfurt",
+      "hid": 182,
+      "aid": 169
+    },
+    {
+      "id": 1224040,
+      "date": "2024-10-27T21:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "1899 Hoffenheim",
+      "hid": 180,
+      "aid": 167
+    },
+    {
+      "id": 1224047,
+      "date": "2024-11-01T22:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "VfB Stuttgart",
+      "hid": 168,
+      "aid": 172
+    },
+    {
+      "id": 1224048,
+      "date": "2024-11-02T17:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "Union Berlin",
+      "hid": 157,
+      "aid": 182
+    },
+    {
+      "id": 1224053,
+      "date": "2024-11-02T17:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "FC Augsburg",
+      "hid": 161,
+      "aid": 170
+    },
+    {
+      "id": 1224051,
+      "date": "2024-11-02T17:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "FC St. Pauli",
+      "hid": 167,
+      "aid": 186
+    },
+    {
+      "id": 1224050,
+      "date": "2024-11-02T17:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "VfL Bochum",
+      "hid": 169,
+      "aid": 176
+    },
+    {
+      "id": 1224055,
+      "date": "2024-11-02T17:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "1. FC Heidenheim",
+      "hid": 191,
+      "aid": 180
+    },
+    {
+      "id": 1224049,
+      "date": "2024-11-02T20:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "RB Leipzig",
+      "hid": 165,
+      "aid": 173
+    },
+    {
+      "id": 1224052,
+      "date": "2024-11-03T17:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "FSV Mainz 05",
+      "hid": 160,
+      "aid": 164
+    },
+    {
+      "id": 1224054,
+      "date": "2024-11-03T19:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "Werder Bremen",
+      "hid": 163,
+      "aid": 162
+    },
+    {
+      "id": 1224062,
+      "date": "2024-11-08T22:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "SC Freiburg",
+      "hid": 182,
+      "aid": 160
+    },
+    {
+      "id": 1224059,
+      "date": "2024-11-09T17:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "Holstein Kiel",
+      "hid": 162,
+      "aid": 191
+    },
+    {
+      "id": 1224061,
+      "date": "2024-11-09T17:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Borussia Dortmund",
+      "hid": 164,
+      "aid": 165
+    },
+    {
+      "id": 1224063,
+      "date": "2024-11-09T17:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Bayer Leverkusen",
+      "hid": 176,
+      "aid": 168
+    },
+    {
+      "id": 1224064,
+      "date": "2024-11-09T17:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Bayern München",
+      "hid": 186,
+      "aid": 157
+    },
+    {
+      "id": 1224057,
+      "date": "2024-11-09T20:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Borussia Mönchengladbach",
+      "hid": 173,
+      "aid": 163
+    },
+    {
+      "id": 1224060,
+      "date": "2024-11-10T17:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "1899 Hoffenheim",
+      "hid": 170,
+      "aid": 167
+    },
+    {
+      "id": 1224056,
+      "date": "2024-11-10T19:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Eintracht Frankfurt",
+      "hid": 172,
+      "aid": 169
+    },
+    {
+      "id": 1224058,
+      "date": "2024-11-10T21:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "VfL Wolfsburg",
+      "hid": 180,
+      "aid": 161
+    },
+    {
+      "id": 1224067,
+      "date": "2024-11-22T22:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "FC Augsburg",
+      "hid": 157,
+      "aid": 170
+    },
+    {
+      "id": 1224071,
+      "date": "2024-11-23T17:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Union Berlin",
+      "hid": 161,
+      "aid": 182
+    },
+    {
+      "id": 1224068,
+      "date": "2024-11-23T17:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "SC Freiburg",
+      "hid": 165,
+      "aid": 160
+    },
+    {
+      "id": 1224070,
+      "date": "2024-11-23T17:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "RB Leipzig",
+      "hid": 167,
+      "aid": 173
+    },
+    {
+      "id": 1224065,
+      "date": "2024-11-23T17:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "1. FC Heidenheim",
+      "hid": 168,
+      "aid": 180
+    },
+    {
+      "id": 1224066,
+      "date": "2024-11-23T17:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "VfL Bochum",
+      "hid": 172,
+      "aid": 176
+    },
+    {
+      "id": 1224069,
+      "date": "2024-11-23T20:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Werder Bremen",
+      "hid": 169,
+      "aid": 162
+    },
+    {
+      "id": 1224073,
+      "date": "2024-11-24T17:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "FSV Mainz 05",
+      "hid": 191,
+      "aid": 164
+    },
+    {
+      "id": 1224072,
+      "date": "2024-11-24T19:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "FC St. Pauli",
+      "hid": 163,
+      "aid": 186
+    },
+    {
+      "id": 1224082,
+      "date": "2024-11-29T22:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Holstein Kiel",
+      "hid": 186,
+      "aid": 191
+    },
+    {
+      "id": 1224078,
+      "date": "2024-11-30T17:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Borussia Mönchengladbach",
+      "hid": 160,
+      "aid": 163
+    },
+    {
+      "id": 1224077,
+      "date": "2024-11-30T17:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "VfB Stuttgart",
+      "hid": 162,
+      "aid": 172
+    },
+    {
+      "id": 1224079,
+      "date": "2024-11-30T17:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "VfL Bochum",
+      "hid": 170,
+      "aid": 176
+    },
+    {
+      "id": 1224074,
+      "date": "2024-11-30T17:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "VfL Wolfsburg",
+      "hid": 173,
+      "aid": 161
+    },
+    {
+      "id": 1224081,
+      "date": "2024-11-30T17:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "Bayer Leverkusen",
+      "hid": 182,
+      "aid": 168
+    },
+    {
+      "id": 1224075,
+      "date": "2024-11-30T20:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "Bayern München",
+      "hid": 165,
+      "aid": 157
+    },
+    {
+      "id": 1224080,
+      "date": "2024-12-01T17:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "1899 Hoffenheim",
+      "hid": 164,
+      "aid": 167
+    },
+    {
+      "id": 1224076,
+      "date": "2024-12-01T19:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Eintracht Frankfurt",
+      "hid": 180,
+      "aid": 169
+    },
+    {
+      "id": 1224084,
+      "date": "2024-12-06T22:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Union Berlin",
+      "hid": 172,
+      "aid": 182
+    },
+    {
+      "id": 1224085,
+      "date": "2024-12-07T17:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "1. FC Heidenheim",
+      "hid": 157,
+      "aid": 180
+    },
+    {
+      "id": 1224083,
+      "date": "2024-12-07T17:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "FC St. Pauli",
+      "hid": 168,
+      "aid": 186
+    },
+    {
+      "id": 1224086,
+      "date": "2024-12-07T17:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "FC Augsburg",
+      "hid": 169,
+      "aid": 170
+    },
+    {
+      "id": 1224090,
+      "date": "2024-12-07T17:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Werder Bremen",
+      "hid": 176,
+      "aid": 162
+    },
+    {
+      "id": 1224091,
+      "date": "2024-12-07T17:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "RB Leipzig",
+      "hid": 191,
+      "aid": 173
+    },
+    {
+      "id": 1224089,
+      "date": "2024-12-07T20:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "Borussia Dortmund",
+      "hid": 163,
+      "aid": 165
+    },
+    {
+      "id": 1224088,
+      "date": "2024-12-08T17:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "FSV Mainz 05",
+      "hid": 161,
+      "aid": 164
+    },
+    {
+      "id": 1224087,
+      "date": "2024-12-08T19:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "SC Freiburg",
+      "hid": 167,
+      "aid": 160
+    },
+    {
+      "id": 1224095,
+      "date": "2024-12-13T22:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "VfL Wolfsburg",
+      "hid": 160,
+      "aid": 161
+    },
+    {
+      "id": 1224098,
+      "date": "2024-12-14T17:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "Holstein Kiel",
+      "hid": 163,
+      "aid": 191
+    },
+    {
+      "id": 1224097,
+      "date": "2024-12-14T17:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Bayern München",
+      "hid": 164,
+      "aid": 157
+    },
+    {
+      "id": 1224096,
+      "date": "2024-12-14T17:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Bayer Leverkusen",
+      "hid": 170,
+      "aid": 168
+    },
+    {
+      "id": 1224099,
+      "date": "2024-12-14T17:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "VfL Bochum",
+      "hid": 182,
+      "aid": 176
+    },
+    {
+      "id": 1224100,
+      "date": "2024-12-14T20:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Werder Bremen",
+      "hid": 186,
+      "aid": 162
+    },
+    {
+      "id": 1224094,
+      "date": "2024-12-15T17:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "VfB Stuttgart",
+      "hid": 180,
+      "aid": 172
+    },
+    {
+      "id": 1224093,
+      "date": "2024-12-15T19:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "1899 Hoffenheim",
+      "hid": 165,
+      "aid": 167
+    },
+    {
+      "id": 1224092,
+      "date": "2024-12-15T21:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Eintracht Frankfurt",
+      "hid": 173,
+      "aid": 169
+    },
+    {
+      "id": 1224103,
+      "date": "2024-12-20T22:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "RB Leipzig",
+      "hid": 157,
+      "aid": 173
+    },
+    {
+      "id": 1224106,
+      "date": "2024-12-21T17:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "Union Berlin",
+      "hid": 162,
+      "aid": 182
+    },
+    {
+      "id": 1224105,
+      "date": "2024-12-21T17:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Borussia Mönchengladbach",
+      "hid": 167,
+      "aid": 163
+    },
+    {
+      "id": 1224104,
+      "date": "2024-12-21T17:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "FSV Mainz 05",
+      "hid": 169,
+      "aid": 164
+    },
+    {
+      "id": 1224102,
+      "date": "2024-12-21T17:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "FC St. Pauli",
+      "hid": 172,
+      "aid": 186
+    },
+    {
+      "id": 1224109,
+      "date": "2024-12-21T17:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "FC Augsburg",
+      "hid": 191,
+      "aid": 170
+    },
+    {
+      "id": 1224101,
+      "date": "2024-12-21T20:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "SC Freiburg",
+      "hid": 168,
+      "aid": 160
+    },
+    {
+      "id": 1224108,
+      "date": "2024-12-22T17:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "1. FC Heidenheim",
+      "hid": 176,
+      "aid": 180
+    },
+    {
+      "id": 1224107,
+      "date": "2024-12-22T19:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Borussia Dortmund",
+      "hid": 161,
+      "aid": 165
+    },
+    {
+      "id": 1224111,
+      "date": "2025-01-10T22:45:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "Bayer Leverkusen",
+      "hid": 165,
+      "aid": 168
+    },
+    {
+      "id": 1224114,
+      "date": "2025-01-11T17:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Holstein Kiel",
+      "hid": 160,
+      "aid": 191
+    },
+    {
+      "id": 1224116,
+      "date": "2025-01-11T17:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "VfL Bochum",
+      "hid": 164,
+      "aid": 176
+    },
+    {
+      "id": 1224112,
+      "date": "2025-01-11T17:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "VfL Wolfsburg",
+      "hid": 167,
+      "aid": 161
+    },
+    {
+      "id": 1224113,
+      "date": "2025-01-11T17:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Union Berlin",
+      "hid": 180,
+      "aid": 182
+    },
+    {
+      "id": 1224118,
+      "date": "2025-01-11T17:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Eintracht Frankfurt",
+      "hid": 186,
+      "aid": 169
+    },
+    {
+      "id": 1224117,
+      "date": "2025-01-11T20:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "Bayern München",
+      "hid": 163,
+      "aid": 157
+    },
+    {
+      "id": 1224110,
+      "date": "2025-01-12T17:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Werder Bremen",
+      "hid": 173,
+      "aid": 162
+    },
+    {
+      "id": 1224115,
+      "date": "2025-01-12T19:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "VfB Stuttgart",
+      "hid": 170,
+      "aid": 172
+    },
+    {
+      "id": 1224127,
+      "date": "2025-01-14T20:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "Borussia Dortmund",
+      "hid": 191,
+      "aid": 165
+    },
+    {
+      "id": 1224124,
+      "date": "2025-01-14T22:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Borussia Mönchengladbach",
+      "hid": 161,
+      "aid": 163
+    },
+    {
+      "id": 1224119,
+      "date": "2025-01-14T22:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "FSV Mainz 05",
+      "hid": 168,
+      "aid": 164
+    },
+    {
+      "id": 1224122,
+      "date": "2025-01-14T22:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "SC Freiburg",
+      "hid": 169,
+      "aid": 160
+    },
+    {
+      "id": 1224126,
+      "date": "2025-01-15T20:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "FC St. Pauli",
+      "hid": 176,
+      "aid": 186
+    },
+    {
+      "id": 1224121,
+      "date": "2025-01-15T22:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "1899 Hoffenheim",
+      "hid": 157,
+      "aid": 167
+    },
+    {
+      "id": 1224123,
+      "date": "2025-01-15T22:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "1. FC Heidenheim",
+      "hid": 162,
+      "aid": 180
+    },
+    {
+      "id": 1224120,
+      "date": "2025-01-15T22:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "RB Leipzig",
+      "hid": 172,
+      "aid": 173
+    },
+    {
+      "id": 1224125,
+      "date": "2025-01-15T22:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "FC Augsburg",
+      "hid": 182,
+      "aid": 170
+    },
+    {
+      "id": 1224131,
+      "date": "2025-01-17T22:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Borussia Dortmund",
+      "hid": 169,
+      "aid": 165
+    },
+    {
+      "id": 1224130,
+      "date": "2025-01-18T17:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "VfL Wolfsburg",
+      "hid": 157,
+      "aid": 161
+    },
+    {
+      "id": 1224129,
+      "date": "2025-01-18T17:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "SC Freiburg",
+      "hid": 172,
+      "aid": 160
+    },
+    {
+      "id": 1224135,
+      "date": "2025-01-18T17:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "RB Leipzig",
+      "hid": 176,
+      "aid": 173
+    },
+    {
+      "id": 1224132,
+      "date": "2025-01-18T17:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "FC St. Pauli",
+      "hid": 180,
+      "aid": 186
+    },
+    {
+      "id": 1224136,
+      "date": "2025-01-18T17:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "1899 Hoffenheim",
+      "hid": 191,
+      "aid": 167
+    },
+    {
+      "id": 1224128,
+      "date": "2025-01-18T20:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "Borussia Mönchengladbach",
+      "hid": 168,
+      "aid": 163
+    },
+    {
+      "id": 1224134,
+      "date": "2025-01-19T17:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "FSV Mainz 05",
+      "hid": 182,
+      "aid": 164
+    },
+    {
+      "id": 1224133,
+      "date": "2025-01-19T19:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "FC Augsburg",
+      "hid": 162,
+      "aid": 170
+    },
+    {
+      "id": 1224142,
+      "date": "2025-01-24T22:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Holstein Kiel",
+      "hid": 161,
+      "aid": 191
+    },
+    {
+      "id": 1224140,
+      "date": "2025-01-25T17:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Bayern München",
+      "hid": 160,
+      "aid": 157
+    },
+    {
+      "id": 1224143,
+      "date": "2025-01-25T17:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "VfB Stuttgart",
+      "hid": 164,
+      "aid": 172
+    },
+    {
+      "id": 1224138,
+      "date": "2025-01-25T17:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "Werder Bremen",
+      "hid": 165,
+      "aid": 162
+    },
+    {
+      "id": 1224141,
+      "date": "2025-01-25T17:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "1. FC Heidenheim",
+      "hid": 170,
+      "aid": 180
+    },
+    {
+      "id": 1224137,
+      "date": "2025-01-25T17:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Bayer Leverkusen",
+      "hid": 173,
+      "aid": 168
+    },
+    {
+      "id": 1224144,
+      "date": "2025-01-25T20:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "VfL Bochum",
+      "hid": 163,
+      "aid": 176
+    },
+    {
+      "id": 1224139,
+      "date": "2025-01-26T17:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Eintracht Frankfurt",
+      "hid": 167,
+      "aid": 169
+    },
+    {
+      "id": 1224145,
+      "date": "2025-01-26T19:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Union Berlin",
+      "hid": 186,
+      "aid": 182
+    },
+    {
+      "id": 1224151,
+      "date": "2025-01-31T22:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "FSV Mainz 05",
+      "hid": 162,
+      "aid": 164
+    },
+    {
+      "id": 1224148,
+      "date": "2025-02-01T17:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "Holstein Kiel",
+      "hid": 157,
+      "aid": 191
+    },
+    {
+      "id": 1224147,
+      "date": "2025-02-01T17:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Borussia Mönchengladbach",
+      "hid": 172,
+      "aid": 163
+    },
+    {
+      "id": 1224153,
+      "date": "2025-02-01T17:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "SC Freiburg",
+      "hid": 176,
+      "aid": 160
+    },
+    {
+      "id": 1224150,
+      "date": "2025-02-01T17:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Borussia Dortmund",
+      "hid": 180,
+      "aid": 165
+    },
+    {
+      "id": 1224154,
+      "date": "2025-02-01T17:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "FC Augsburg",
+      "hid": 186,
+      "aid": 170
+    },
+    {
+      "id": 1224152,
+      "date": "2025-02-01T20:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "RB Leipzig",
+      "hid": 182,
+      "aid": 173
+    },
+    {
+      "id": 1224149,
+      "date": "2025-02-02T17:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "VfL Wolfsburg",
+      "hid": 169,
+      "aid": 161
+    },
+    {
+      "id": 1224146,
+      "date": "2025-02-02T19:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "1899 Hoffenheim",
+      "hid": 168,
+      "aid": 167
+    },
+    {
+      "id": 1224155,
+      "date": "2025-02-07T22:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "Werder Bremen",
+      "hid": 157,
+      "aid": 162
+    },
+    {
+      "id": 1224159,
+      "date": "2025-02-08T17:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "1. FC Heidenheim",
+      "hid": 160,
+      "aid": 180
+    },
+    {
+      "id": 1224160,
+      "date": "2025-02-08T17:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "Bayer Leverkusen",
+      "hid": 161,
+      "aid": 168
+    },
+    {
+      "id": 1224161,
+      "date": "2025-02-08T17:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "FC Augsburg",
+      "hid": 164,
+      "aid": 170
+    },
+    {
+      "id": 1224157,
+      "date": "2025-02-08T17:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "VfB Stuttgart",
+      "hid": 165,
+      "aid": 172
+    },
+    {
+      "id": 1224158,
+      "date": "2025-02-08T17:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Union Berlin",
+      "hid": 167,
+      "aid": 182
+    },
+    {
+      "id": 1224162,
+      "date": "2025-02-08T20:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "Eintracht Frankfurt",
+      "hid": 163,
+      "aid": 169
+    },
+    {
+      "id": 1224163,
+      "date": "2025-02-09T17:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "VfL Bochum",
+      "hid": 191,
+      "aid": 176
+    },
+    {
+      "id": 1224156,
+      "date": "2025-02-09T19:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "FC St. Pauli",
+      "hid": 173,
+      "aid": 186
+    },
+    {
+      "id": 1224169,
+      "date": "2025-02-14T22:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "RB Leipzig",
+      "hid": 170,
+      "aid": 173
+    },
+    {
+      "id": 1224165,
+      "date": "2025-02-15T17:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "VfL Wolfsburg",
+      "hid": 172,
+      "aid": 161
+    },
+    {
+      "id": 1224171,
+      "date": "2025-02-15T17:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Borussia Dortmund",
+      "hid": 176,
+      "aid": 165
+    },
+    {
+      "id": 1224170,
+      "date": "2025-02-15T17:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "Borussia Mönchengladbach",
+      "hid": 182,
+      "aid": 163
+    },
+    {
+      "id": 1224172,
+      "date": "2025-02-15T17:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "SC Freiburg",
+      "hid": 186,
+      "aid": 160
+    },
+    {
+      "id": 1224164,
+      "date": "2025-02-15T20:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "Bayern München",
+      "hid": 168,
+      "aid": 157
+    },
+    {
+      "id": 1224168,
+      "date": "2025-02-16T17:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "1899 Hoffenheim",
+      "hid": 162,
+      "aid": 167
+    },
+    {
+      "id": 1224166,
+      "date": "2025-02-16T19:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Holstein Kiel",
+      "hid": 169,
+      "aid": 191
+    },
+    {
+      "id": 1224167,
+      "date": "2025-02-16T21:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "FSV Mainz 05",
+      "hid": 180,
+      "aid": 164
+    },
+    {
+      "id": 1224177,
+      "date": "2025-02-21T22:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Werder Bremen",
+      "hid": 160,
+      "aid": 162
+    },
+    {
+      "id": 1224178,
+      "date": "2025-02-22T17:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "VfL Bochum",
+      "hid": 161,
+      "aid": 176
+    },
+    {
+      "id": 1224180,
+      "date": "2025-02-22T17:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "FC Augsburg",
+      "hid": 163,
+      "aid": 170
+    },
+    {
+      "id": 1224179,
+      "date": "2025-02-22T17:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "FC St. Pauli",
+      "hid": 164,
+      "aid": 186
+    },
+    {
+      "id": 1224181,
+      "date": "2025-02-22T17:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "Bayer Leverkusen",
+      "hid": 191,
+      "aid": 168
+    },
+    {
+      "id": 1224175,
+      "date": "2025-02-22T20:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "Union Berlin",
+      "hid": 165,
+      "aid": 182
+    },
+    {
+      "id": 1224174,
+      "date": "2025-02-23T17:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "1. FC Heidenheim",
+      "hid": 173,
+      "aid": 180
+    },
+    {
+      "id": 1224173,
+      "date": "2025-02-23T19:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "Eintracht Frankfurt",
+      "hid": 157,
+      "aid": 169
+    },
+    {
+      "id": 1224176,
+      "date": "2025-02-23T21:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "VfB Stuttgart",
+      "hid": 167,
+      "aid": 172
+    },
+    {
+      "id": 1224182,
+      "date": "2025-02-28T22:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Bayern München",
+      "hid": 172,
+      "aid": 157
+    },
+    {
+      "id": 1224186,
+      "date": "2025-03-01T17:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "VfL Wolfsburg",
+      "hid": 162,
+      "aid": 161
+    },
+    {
+      "id": 1224183,
+      "date": "2025-03-01T17:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "FSV Mainz 05",
+      "hid": 173,
+      "aid": 164
+    },
+    {
+      "id": 1224189,
+      "date": "2025-03-01T17:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "1899 Hoffenheim",
+      "hid": 176,
+      "aid": 167
+    },
+    {
+      "id": 1224185,
+      "date": "2025-03-01T17:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Borussia Mönchengladbach",
+      "hid": 180,
+      "aid": 163
+    },
+    {
+      "id": 1224190,
+      "date": "2025-03-01T17:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Borussia Dortmund",
+      "hid": 186,
+      "aid": 165
+    },
+    {
+      "id": 1224184,
+      "date": "2025-03-01T20:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Bayer Leverkusen",
+      "hid": 169,
+      "aid": 168
+    },
+    {
+      "id": 1224188,
+      "date": "2025-03-02T17:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "Holstein Kiel",
+      "hid": 182,
+      "aid": 191
+    },
+    {
+      "id": 1224187,
+      "date": "2025-03-02T19:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "SC Freiburg",
+      "hid": 170,
+      "aid": 160
+    },
+    {
+      "id": 1224198,
+      "date": "2025-03-07T22:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "FSV Mainz 05",
+      "hid": 163,
+      "aid": 164
+    },
+    {
+      "id": 1224192,
+      "date": "2025-03-08T17:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "VfL Bochum",
+      "hid": 157,
+      "aid": 176
+    },
+    {
+      "id": 1224197,
+      "date": "2025-03-08T17:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "FC St. Pauli",
+      "hid": 161,
+      "aid": 186
+    },
+    {
+      "id": 1224193,
+      "date": "2025-03-08T17:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "FC Augsburg",
+      "hid": 165,
+      "aid": 170
+    },
+    {
+      "id": 1224191,
+      "date": "2025-03-08T17:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "Werder Bremen",
+      "hid": 168,
+      "aid": 162
+    },
+    {
+      "id": 1224199,
+      "date": "2025-03-08T17:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "VfB Stuttgart",
+      "hid": 191,
+      "aid": 172
+    },
+    {
+      "id": 1224196,
+      "date": "2025-03-08T20:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "RB Leipzig",
+      "hid": 160,
+      "aid": 173
+    },
+    {
+      "id": 1224194,
+      "date": "2025-03-09T17:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "Union Berlin",
+      "hid": 169,
+      "aid": 182
+    },
+    {
+      "id": 1224195,
+      "date": "2025-03-09T19:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "1. FC Heidenheim",
+      "hid": 167,
+      "aid": 180
+    },
+    {
+      "id": 1224208,
+      "date": "2025-03-14T22:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "1899 Hoffenheim",
+      "hid": 186,
+      "aid": 167
+    },
+    {
+      "id": 1224203,
+      "date": "2025-03-15T17:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "Borussia Mönchengladbach",
+      "hid": 162,
+      "aid": 163
+    },
+    {
+      "id": 1224205,
+      "date": "2025-03-15T17:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "SC Freiburg",
+      "hid": 164,
+      "aid": 160
+    },
+    {
+      "id": 1224204,
+      "date": "2025-03-15T17:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "VfL Wolfsburg",
+      "hid": 170,
+      "aid": 161
+    },
+    {
+      "id": 1224206,
+      "date": "2025-03-15T17:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "Bayern München",
+      "hid": 182,
+      "aid": 157
+    },
+    {
+      "id": 1224201,
+      "date": "2025-03-15T20:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Borussia Dortmund",
+      "hid": 173,
+      "aid": 165
+    },
+    {
+      "id": 1224207,
+      "date": "2025-03-16T18:20:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Eintracht Frankfurt",
+      "hid": 176,
+      "aid": 169
+    },
+    {
+      "id": 1224202,
+      "date": "2025-03-16T19:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Holstein Kiel",
+      "hid": 180,
+      "aid": 191
+    },
+    {
+      "id": 1224200,
+      "date": "2025-03-16T21:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Bayer Leverkusen",
+      "hid": 172,
+      "aid": 168
+    },
+    {
+      "id": 1224209,
+      "date": "2025-03-28T22:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "VfL Bochum",
+      "hid": 168,
+      "aid": 176
+    },
+    {
+      "id": 1224210,
+      "date": "2025-03-29T17:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "FC St. Pauli",
+      "hid": 157,
+      "aid": 186
+    },
+    {
+      "id": 1224215,
+      "date": "2025-03-29T17:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "1. FC Heidenheim",
+      "hid": 161,
+      "aid": 180
+    },
+    {
+      "id": 1224216,
+      "date": "2025-03-29T17:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "RB Leipzig",
+      "hid": 163,
+      "aid": 173
+    },
+    {
+      "id": 1224213,
+      "date": "2025-03-29T17:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "FC Augsburg",
+      "hid": 167,
+      "aid": 170
+    },
+    {
+      "id": 1224217,
+      "date": "2025-03-29T17:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "Werder Bremen",
+      "hid": 191,
+      "aid": 162
+    },
+    {
+      "id": 1224212,
+      "date": "2025-03-29T20:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "VfB Stuttgart",
+      "hid": 169,
+      "aid": 172
+    },
+    {
+      "id": 1224214,
+      "date": "2025-03-30T16:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Union Berlin",
+      "hid": 160,
+      "aid": 182
+    },
+    {
+      "id": 1224211,
+      "date": "2025-03-30T18:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "FSV Mainz 05",
+      "hid": 165,
+      "aid": 164
+    },
+    {
+      "id": 1224222,
+      "date": "2025-04-04T21:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Bayern München",
+      "hid": 170,
+      "aid": 157
+    },
+    {
+      "id": 1224221,
+      "date": "2025-04-05T16:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Borussia Dortmund",
+      "hid": 160,
+      "aid": 165
+    },
+    {
+      "id": 1224223,
+      "date": "2025-04-05T16:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Holstein Kiel",
+      "hid": 164,
+      "aid": 191
+    },
+    {
+      "id": 1224218,
+      "date": "2025-04-05T16:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "1899 Hoffenheim",
+      "hid": 173,
+      "aid": 167
+    },
+    {
+      "id": 1224225,
+      "date": "2025-04-05T16:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "VfB Stuttgart",
+      "hid": 176,
+      "aid": 172
+    },
+    {
+      "id": 1224219,
+      "date": "2025-04-05T16:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Bayer Leverkusen",
+      "hid": 180,
+      "aid": 168
+    },
+    {
+      "id": 1224220,
+      "date": "2025-04-05T19:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "Eintracht Frankfurt",
+      "hid": 162,
+      "aid": 169
+    },
+    {
+      "id": 1224226,
+      "date": "2025-04-06T16:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Borussia Mönchengladbach",
+      "hid": 186,
+      "aid": 163
+    },
+    {
+      "id": 1224224,
+      "date": "2025-04-06T18:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "VfL Wolfsburg",
+      "hid": 182,
+      "aid": 161
+    },
+    {
+      "id": 1224232,
+      "date": "2025-04-11T21:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "RB Leipzig",
+      "hid": 161,
+      "aid": 173
+    },
+    {
+      "id": 1224233,
+      "date": "2025-04-12T16:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "SC Freiburg",
+      "hid": 163,
+      "aid": 160
+    },
+    {
+      "id": 1224231,
+      "date": "2025-04-12T16:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "FSV Mainz 05",
+      "hid": 167,
+      "aid": 164
+    },
+    {
+      "id": 1224227,
+      "date": "2025-04-12T16:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "Union Berlin",
+      "hid": 168,
+      "aid": 182
+    },
+    {
+      "id": 1224234,
+      "date": "2025-04-12T16:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "FC Augsburg",
+      "hid": 176,
+      "aid": 170
+    },
+    {
+      "id": 1224235,
+      "date": "2025-04-12T16:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "FC St. Pauli",
+      "hid": 191,
+      "aid": 186
+    },
+    {
+      "id": 1224229,
+      "date": "2025-04-12T19:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "Borussia Dortmund",
+      "hid": 157,
+      "aid": 165
+    },
+    {
+      "id": 1224228,
+      "date": "2025-04-13T16:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "Werder Bremen",
+      "hid": 172,
+      "aid": 162
+    },
+    {
+      "id": 1224230,
+      "date": "2025-04-13T18:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "1. FC Heidenheim",
+      "hid": 169,
+      "aid": 180
+    },
+    {
+      "id": 1224240,
+      "date": "2025-04-19T16:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "1899 Hoffenheim",
+      "hid": 160,
+      "aid": 167
+    },
+    {
+      "id": 1224239,
+      "date": "2025-04-19T16:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "VfL Bochum",
+      "hid": 162,
+      "aid": 176
+    },
+    {
+      "id": 1224242,
+      "date": "2025-04-19T16:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "VfL Wolfsburg",
+      "hid": 164,
+      "aid": 161
+    },
+    {
+      "id": 1224236,
+      "date": "2025-04-19T16:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Holstein Kiel",
+      "hid": 173,
+      "aid": 191
+    },
+    {
+      "id": 1224238,
+      "date": "2025-04-19T16:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Bayern München",
+      "hid": 180,
+      "aid": 157
+    },
+    {
+      "id": 1224243,
+      "date": "2025-04-19T19:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "VfB Stuttgart",
+      "hid": 182,
+      "aid": 172
+    },
+    {
+      "id": 1224241,
+      "date": "2025-04-20T16:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Eintracht Frankfurt",
+      "hid": 170,
+      "aid": 169
+    },
+    {
+      "id": 1224237,
+      "date": "2025-04-20T18:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "Borussia Mönchengladbach",
+      "hid": 165,
+      "aid": 163
+    },
+    {
+      "id": 1224244,
+      "date": "2025-04-20T20:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "Bayer Leverkusen",
+      "hid": 186,
+      "aid": 168
+    },
+    {
+      "id": 1224246,
+      "date": "2025-04-25T21:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "1. FC Heidenheim",
+      "hid": 172,
+      "aid": 180
+    },
+    {
+      "id": 1224247,
+      "date": "2025-04-26T16:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "FSV Mainz 05",
+      "hid": 157,
+      "aid": 164
+    },
+    {
+      "id": 1224251,
+      "date": "2025-04-26T16:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "SC Freiburg",
+      "hid": 161,
+      "aid": 160
+    },
+    {
+      "id": 1224249,
+      "date": "2025-04-26T16:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Borussia Dortmund",
+      "hid": 167,
+      "aid": 165
+    },
+    {
+      "id": 1224245,
+      "date": "2025-04-26T16:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "FC Augsburg",
+      "hid": 168,
+      "aid": 170
+    },
+    {
+      "id": 1224253,
+      "date": "2025-04-26T16:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "Borussia Mönchengladbach",
+      "hid": 191,
+      "aid": 163
+    },
+    {
+      "id": 1224248,
+      "date": "2025-04-26T19:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "RB Leipzig",
+      "hid": 169,
+      "aid": 173
+    },
+    {
+      "id": 1224252,
+      "date": "2025-04-27T16:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "Union Berlin",
+      "hid": 176,
+      "aid": 182
+    },
+    {
+      "id": 1224250,
+      "date": "2025-04-27T18:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "FC St. Pauli",
+      "hid": 162,
+      "aid": 186
+    },
+    {
+      "id": 1224256,
+      "date": "2025-05-02T21:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "VfL Bochum",
+      "hid": 180,
+      "aid": 176
+    },
+    {
+      "id": 1224260,
+      "date": "2025-05-03T16:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "1899 Hoffenheim",
+      "hid": 163,
+      "aid": 167
+    },
+    {
+      "id": 1224254,
+      "date": "2025-05-03T16:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "Bayern München",
+      "hid": 173,
+      "aid": 157
+    },
+    {
+      "id": 1224261,
+      "date": "2025-05-03T16:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "Werder Bremen",
+      "hid": 182,
+      "aid": 162
+    },
+    {
+      "id": 1224262,
+      "date": "2025-05-03T16:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "VfB Stuttgart",
+      "hid": 186,
+      "aid": 172
+    },
+    {
+      "id": 1224255,
+      "date": "2025-05-03T19:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "VfL Wolfsburg",
+      "hid": 165,
+      "aid": 161
+    },
+    {
+      "id": 1224258,
+      "date": "2025-05-04T16:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Holstein Kiel",
+      "hid": 170,
+      "aid": 191
+    },
+    {
+      "id": 1224257,
+      "date": "2025-05-04T18:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Bayer Leverkusen",
+      "hid": 160,
+      "aid": 168
+    },
+    {
+      "id": 1224259,
+      "date": "2025-05-04T20:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Eintracht Frankfurt",
+      "hid": 164,
+      "aid": 169
+    },
+    {
+      "id": 1224268,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "VfL Wolfsburg",
+      "a": "1899 Hoffenheim",
+      "hid": 161,
+      "aid": 167
+    },
+    {
+      "id": 1224267,
+      "date": "2025-05-10T16:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "Werder Bremen",
+      "a": "RB Leipzig",
+      "hid": 162,
+      "aid": 173
+    },
+    {
+      "id": 1224270,
+      "date": "2025-05-10T16:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "VfL Bochum",
+      "a": "FSV Mainz 05",
+      "hid": 176,
+      "aid": 164
+    },
+    {
+      "id": 1224269,
+      "date": "2025-05-10T16:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Union Berlin",
+      "a": "1. FC Heidenheim",
+      "hid": 182,
+      "aid": 180
+    },
+    {
+      "id": 1224271,
+      "date": "2025-05-10T16:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "Holstein Kiel",
+      "a": "SC Freiburg",
+      "hid": 191,
+      "aid": 160
+    },
+    {
+      "id": 1224265,
+      "date": "2025-05-10T19:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Bayern München",
+      "a": "Borussia Mönchengladbach",
+      "hid": 157,
+      "aid": 163
+    },
+    {
+      "id": 1224263,
+      "date": "2025-05-11T16:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "Bayer Leverkusen",
+      "a": "Borussia Dortmund",
+      "hid": 168,
+      "aid": 165
+    },
+    {
+      "id": 1224266,
+      "date": "2025-05-11T18:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Eintracht Frankfurt",
+      "a": "FC St. Pauli",
+      "hid": 169,
+      "aid": 186
+    },
+    {
+      "id": 1224264,
+      "date": "2025-05-11T20:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "VfB Stuttgart",
+      "a": "FC Augsburg",
+      "hid": 172,
+      "aid": 170
+    },
+    {
+      "id": 1224276,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "SC Freiburg",
+      "a": "Eintracht Frankfurt",
+      "hid": 160,
+      "aid": 169
+    },
+    {
+      "id": 1224279,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Borussia Mönchengladbach",
+      "a": "VfL Wolfsburg",
+      "hid": 163,
+      "aid": 161
+    },
+    {
+      "id": 1224278,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "FSV Mainz 05",
+      "a": "Bayer Leverkusen",
+      "hid": 164,
+      "aid": 168
+    },
+    {
+      "id": 1224273,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Borussia Dortmund",
+      "a": "Holstein Kiel",
+      "hid": 165,
+      "aid": 191
+    },
+    {
+      "id": 1224274,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "1899 Hoffenheim",
+      "a": "Bayern München",
+      "hid": 167,
+      "aid": 157
+    },
+    {
+      "id": 1224277,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "FC Augsburg",
+      "a": "Union Berlin",
+      "hid": 170,
+      "aid": 182
+    },
+    {
+      "id": 1224272,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "RB Leipzig",
+      "a": "VfB Stuttgart",
+      "hid": 173,
+      "aid": 172
+    },
+    {
+      "id": 1224275,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "Werder Bremen",
+      "hid": 180,
+      "aid": 162
+    },
+    {
+      "id": 1224280,
+      "date": "2025-05-17T16:30:00+03:00",
+      "ref": "F. Zwayer",
+      "st": "FT",
+      "h": "FC St. Pauli",
+      "a": "VfL Bochum",
+      "hid": 186,
+      "aid": 176
+    },
+    {
+      "id": 1375862,
+      "date": "2025-05-22T21:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "1. FC Heidenheim",
+      "a": "SV Elversberg",
+      "hid": 180,
+      "aid": 1660
+    },
+    {
+      "id": 1375863,
+      "date": "2025-05-26T21:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "1. FC Heidenheim",
+      "hid": 1660,
+      "aid": 180
+    }
+  ]
+}
