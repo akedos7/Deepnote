@@ -408,6 +408,51 @@ def parse_fixture_result(f):
     return out
 
 
+KEY_BETS = ("match winner", "goals over/under", "both teams score", "double chance", "corner", "card",
+            "first half", "handicap", "exact score")
+
+
+def odds_check(af, matches, now, path):
+    """API-Football /odds: bahis sirketleri, pazar turleri ve bugunku bir macin gercek oranlari.
+    Sonuc history/af_odds_check.json (anahtar icermez). Bir kez calisir; dosya silinirse tekrar."""
+    out = {"checked_at": now.isoformat(), "errors": []}
+    n0 = len(af.errors)
+    b = af.get("odds/bookmakers")
+    out["bookmakers"] = [x.get("name") for x in (b or {}).get("response") or []]
+    b = af.get("odds/bets")
+    out["bet_types"] = [x.get("name") for x in (b or {}).get("response") or []]
+    cands = sorted([m for m in matches if m.get("af") and parse_utc(m["kickoff_utc"]) > now],
+                   key=lambda m: (prio(m.get("sport_key", "")), m["kickoff_utc"]))
+    out["fixtures_tried"] = []
+    for m in cands[:2]:
+        body = af.get("odds", fixture=m["af"]["fixture_id"])
+        resp = (body or {}).get("response") or []
+        rec = {"match": f"{m['home_team']} - {m['away_team']}", "competition": m.get("competition"),
+               "fixture_id": m["af"]["fixture_id"], "has_odds": bool(resp)}
+        if resp:
+            bms = resp[0].get("bookmakers") or []
+            rec["bookmakers"] = {}
+            for bm in bms:
+                bets = bm.get("bets") or []
+                rec["bookmakers"][bm.get("name")] = {
+                    "n_bets": len(bets),
+                    "bets": [x.get("name") for x in bets],
+                    "sample": {x.get("name"): [(v.get("value"), v.get("odd")) for v in (x.get("values") or [])[:6]]
+                               for x in bets if any(k in (x.get("name") or "").lower() for k in KEY_BETS)}}
+        out["fixtures_tried"].append(rec)
+        if resp:
+            break
+    out["errors"] = af.errors[n0:]
+    write_json_atomic(path, out)
+    got = next((f for f in out["fixtures_tried"] if f.get("has_odds")), None)
+    if got:
+        names = sorted({x for v in got["bookmakers"].values() for x in v["bets"]})
+        kc = [x for x in names if any(k in x.lower() for k in ("corner", "card"))]
+        return (f"Oran kontrolu: {len(out['bookmakers'])} bahis sirketi, {len(out['bet_types'])} pazar turu; "
+                f"{got['match']} icin {len(got['bookmakers'])} sirket, korner/kart pazari: {', '.join(kc) or 'yok'}")
+    return f"Oran kontrolu: mac orani donmedi (hatalar: {out['errors'][:2]}) -> {path.name}"
+
+
 def update_links(links, matches, now):
     for m in matches:
         if m.get("af") and m["match_id"] not in links:
@@ -469,6 +514,11 @@ def main():
         hit = map_fixtures(af, matches, today_trt, state)
         log.append(f"Eslestirme: {hit}/{len(matches)} mac API-Football'a baglandi, "
                    f"hakemi belli: {sum(1 for m in matches if m.get('referee'))}")
+
+    # 1b) tek seferlik oran kontrolu: API-Football ucretsiz planda hangi oran pazarlarini veriyor? (3-4 istek)
+    chk = HIST / "af_odds_check.json"
+    if not chk.exists() and af.left() > 25:
+        log.append(odds_check(af, matches, now, chk))
 
     # 2) ilk 11
     window = []
