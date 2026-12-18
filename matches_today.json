@@ -1325,7 +1325,7 @@
       "date_trt": "2026-12-18",
       "home_team": "CA Pontarlier",
       "away_team": "Saint Etienne",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 7.71,
         "draw": 4.43,
@@ -1388,7 +1388,7 @@
       "date_trt": "2026-12-18",
       "home_team": "West Bromwich Albion",
       "away_team": "Sheffield United",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.03,
         "draw": 3.42,
@@ -1440,5 +1440,5 @@
       "af_odds_last": "2026-12-18T19:37:40.513465+00:00"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T19:52:31.641952Z"
+  "odds_updated_at_utc": "2026-12-18T20:07:39.757159Z"
 }
