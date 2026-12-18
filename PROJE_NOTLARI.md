@@ -141,6 +141,11 @@ Neden iki motor: hangisinin daha iyi olduğunu karne ölçsün; tek motora kör�
 
 PRO yalnız kanıtlanan pazara (şu an gol) uygular (`pro_bridge.style_policy`).
 
+**Yorgunluk / rotasyon (`fatigue_features.py`).** Takımın bütün maçları bir takvimde birleştirilir: lig maçları football-data'dan, Avrupa ve ulusal kupa maçları API-Football listelerinden. Takım eşleşmesi, hakem eşleştirmesinden gelen API-Football takım numarasıyla yapılır.
+- Özellikler: kısa dinlenme (≤3 gün), Avrupa maçından dönüş, 4 gün içinde Avrupa maçı (rotasyon), rakibe göre dinlenme üstünlüğü.
+- Yalnız lig takvimiyle (kupa verisi yokken) etki bulunmadı. Bu beklenen bir sonuç, çünkü midweek Avrupa maçları görünmüyordu.
+- Kupa listeleri `fetch_history.py` ile artan kotadan iniyor (12 turnuva × 5 sezon). Gelince test kendiliğinden yeniden çalışır; kanıtlanırsa PRO uygular (`pro_bridge.fatigue_policy`).
+
 **Temkin notları.** `pro_bridge` her maç için kart/faul/korner güveni üretir (iyi/orta/düşük) ve nedenlerini listeler: hakem yok, hakem geçmişi yok, hakem etkisi kanıtlanmadı, takımın kart geçmişi yok, kupa maçı, ilk 11 yok.
 
 ## 3. Bir döngüde veri akışı

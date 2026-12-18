@@ -172,7 +172,8 @@ def make_row(m, p, q):
               "deg": bool(q.get("degraded")), "lvl": q.get("data_level"),
               "caut": q.get("caution"), "cc": q.get("card_conf"),
               "stand": q.get("standing"), "ctxa": q.get("ctx_applied"),
-              "sty": q.get("style"), "stya": q.get("style_applied")}
+              "sty": q.get("style"), "stya": q.get("style_applied"),
+              "fat": q.get("fatigue"), "fata": q.get("fatigue_applied")}
     ce = p.get("clubelo") or {}
     return {
         "id": m["match_id"], "ko": m.get("kickoff_utc"), "t": m.get("kickoff_time_trt"), "c": m.get("competition"),
@@ -592,6 +593,7 @@ function todayCard(r){const p=prim(r)||{},xg=p.xg||[];const tot=xg[0]!=null?xg[0
   <div class="box"><h4>BAĞLAM & NOTLAR</h4>
    <div class="kv"><span>Hakem</span><b>${esc(r.ref||'açıklanmadı')}${r.refm?` <span class="mu mono">×${f2(r.refm)} kart</span>`:''}</b></div>
    ${r.pro&&r.pro.stand?`<div class="kv"><span>Puan durumu ev</span><b class="sm">${esc(r.pro.stand.home||'–')}</b></div><div class="kv"><span>Puan durumu dep</span><b class="sm">${esc(r.pro.stand.away||'–')}</b></div>${(r.pro.ctxa||[]).length?`<div class="note">Sezon sonu etkisi tahmine katıldı: ${r.pro.ctxa.map(k=>k==='yellow'?'sarı kart':'gol').join(', ')} (geriye dönük testte kanıtlandı)</div>`:''}`:''}
+   ${r.pro&&r.pro.fat?`<div class="kv"><span>Takvim ev</span><b class="sm">${esc(r.pro.fat.home||'–')}</b></div><div class="kv"><span>Takvim dep</span><b class="sm">${esc(r.pro.fat.away||'–')}</b></div>${(r.pro.fata||[]).length?`<div class="note">Yorgunluk tahmine katıldı: ${r.pro.fata.map(k=>({goals:'gol',corners:'korner',yellow:'sarı kart',fouls:'faul'})[k]).join(', ')} (geriye dönük testte kanıtlandı)</div>`:''}`:''}
    ${r.pro&&r.pro.sty?`<div class="kv"><span>Stil ev</span><b class="sm">${esc(r.pro.sty.home||'–')}</b></div><div class="kv"><span>Stil dep</span><b class="sm">${esc(r.pro.sty.away||'–')}</b></div>${(r.pro.stya||[]).length?`<div class="note">Stil eşleşmesi tahmine katıldı: ${r.pro.stya.map(k=>({goals:'gol',corners:'korner',yellow:'sarı kart',fouls:'faul'})[k]).join(', ')} (geriye dönük testte kanıtlandı)</div>`:''}`:''}
    <div class="kv"><span>İlk 11 ev</span><b class="sm">${luTxt(r.lu&&r.lu.home)}</b></div>
    <div class="kv"><span>İlk 11 dep</span><b class="sm">${luTxt(r.lu&&r.lu.away)}</b></div>
@@ -672,6 +674,7 @@ const HELP=`<div class="help" style="margin-top:14px">
 <dt>Oran 1.98 / 3.81 / 3.70 (pinnacle, saat)</dt><dd>Kullanılan oran, kaynağı ve çekildiği an.</dd>
 <dt>PRO / Motor 1 (kart başlığında)</dt><dd>Bütün kartı (çubuk, skorlar, İY/MS, toplamlar, pazarlar) seçilen motora göre gösterir.</dd>
 <dt>Geçmiş isabet (PRO bu aralıkta)</dt><dd>Geriye dönük testte PRO bu yüzde aralığını söylediğinde gerçekte ne oldu. Yeşil: söylediğine yakın; kırmızı: 4 puandan fazla sapmış. Parantezde maç sayısı.</dd>
+<dt>Takvim ev / dep</dt><dd>Önceki maçtan bu yana kaç gün geçtiği, Avrupa/kupa maçından mı geldiği ve 4 gün içinde Avrupa maçı olup olmadığı (rotasyon riski). Tahmine yalnız geriye dönük testte kanıtlanırsa katılır.</dd>
 <dt>Stil ev / dep</dt><dd>Takımın son 20 lig maçındaki şut payı (baskınlık), şut sayısı, isabet oranı, faul, çektiği faul ve korner ortalaması. Stil eşleşmesinin yalnız geriye dönük testte kanıtlanan pazarlara etkisi hesaba katılır; şu an gol.</dd>
 <dt>Puan durumu</dt><dd>Maç öncesi sıra ve sezonun son 10 haftasında yarış durumu (üst sıra, düşme hattı, oynayacak şeyi yok). Yalnız geriye dönük testte tahmini iyileştirdiği kanıtlanan kısım hesaba katılır; şu an sarı kart.</dd>
 <dt>Kart / faul / korner güveni</dt><dd>İyi / orta / düşük. Hakem açıklanmadıysa, hakemin geçmişi yoksa, hakem etkisi testte kanıtlanmadıysa, bir takımın kart geçmişi yoksa ya da kupa maçıysa düşer. Altındaki maddeler nedenini yazar; düşükse kart/faul yüzdelerine temkinli yaklaş.</dd>

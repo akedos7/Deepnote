@@ -67,7 +67,7 @@ def write_json_atomic(path, payload):
     os.replace(tmp, path)
 
 
-BRIDGE_VERSION = 5          # hesap yontemi degisince eski tahminler yeniden hesaplanir
+BRIDGE_VERSION = 6          # hesap yontemi degisince eski tahminler yeniden hesaplanir
 
 
 def signature(m):
@@ -382,6 +382,42 @@ def patch_style(msp, policy, vecs):
     msp.rate_lams, msp.goal_matrix = rate_lams, goal_matrix
 
 
+def fatigue_policy():
+    sm = read_json(BASE_DIR / "history" / "backtest_summary.json", {}).get("fatigue") or {}
+    return {k: v["beta"] for k, v in sm.items() if str(v.get("verdict", "")).startswith("YORGUNLUKLU") and v.get("beta")}
+
+
+def patch_multipliers(msp, policy, vecs, tag):
+    """Genel: policy {pazar: beta}, vecs {(ev, dep): (x_ev, x_dep)} -> gol matrisi / korner-kart-faul beklentisi carpani."""
+    import math
+    orig_rl, orig_gm = msp.rate_lams, msp.goal_matrix
+
+    def mult(kind, home, away):
+        b, v = policy.get(kind), vecs.get((msp.canon(home), msp.canon(away)))
+        if not b or not v:
+            return 1.0, 1.0
+        return (math.exp(sum(bi * xi for bi, xi in zip(b, v[0]))), math.exp(sum(bi * xi for bi, xi in zip(b, v[1]))))
+
+    def rate_lams(stat, code, home, away, ctx_):
+        r = orig_rl(stat, code, home, away, ctx_)
+        if r and stat in ("corners", "yellow", "fouls"):
+            fh, fa = mult(stat, home, away)
+            if (fh, fa) != (1.0, 1.0):
+                r = dict(r, lh=r["lh"] * fh, la=r["la"] * fa)
+        return r
+
+    def goal_matrix(code, home, away, ctx_):
+        M, src = orig_gm(code, home, away, ctx_)
+        fh, fa = mult("goals", home, away)
+        if M is None or (fh, fa) == (1.0, 1.0):
+            return M, src
+        g = np.arange(M.shape[0])
+        lh, la = float((M.sum(axis=1) * g).sum()), float((M.sum(axis=0) * g).sum())
+        return msp.matrix_from_lams(lh * fh, la * fa, rho=-0.05, maxg=M.shape[0] - 1), (src or "") + f" + {tag}"
+
+    msp.rate_lams, msp.goal_matrix = rate_lams, goal_matrix
+
+
 def install_guards(msp, fetcher):
     """Ag kapaliysa pro motorun football-data istekleri beklemeden hata versin."""
     orig = msp.http_get
@@ -619,11 +655,32 @@ def main():
     names = {"goals": "gol", "corners": "korner", "yellow": "sari kart", "fouls": "faul"}
     print("Stil eslesmesi: " + (", ".join(names[k] for k in spol) + " (geriye donuk test kanitladi)" if spol
                                 else "yalniz bilgi (test kanitlamadi)"))
+    import fatigue_features as ff
+    fpol = fatigue_policy()
+    cups, _ = ff.cup_dates()
+    fvecs, fdesc, scheds = {}, {}, {}
+    for m in todo:
+        code = CODE_MAP[m["competition"]]
+        L = ctx.leagues.get(code)
+        if not L:
+            continue
+        hn, an = L.names.find(m["home_team"]), L.names.find(m["away_team"])
+        if not (hn and an):
+            continue
+        if code not in scheds:
+            scheds[code] = ff.Schedule(L.df, code, cups)
+        day = datetime.fromisoformat(m["kickoff_utc"].replace("Z", "+00:00")).astimezone(TRT).date()
+        ih, ia = scheds[code].info(hn, day), scheds[code].info(an, day)
+        fvecs[(msp.canon(m["home_team"]), msp.canon(m["away_team"]))] = (ff.side_x(ih, ia), ff.side_x(ia, ih))
+        fdesc[m["match_id"]] = {"home": ff.describe(ih), "away": ff.describe(ia)}
+    print("Yorgunluk/rotasyon: " + (", ".join(names[k] for k in fpol) + " (geriye donuk test kanitladi)" if fpol
+                                    else "yalniz bilgi (test kanitlamadi)"))
     print("Puan durumu etkisi: " + (", ".join({"goals": "gol", "yellow": "sari kart"}[k] for k in policy) + " (geriye donuk test kanitladi)"
                                     if policy else "yalniz bilgi (test kanitlamadi)"))
     patch_cup_logic(msp, helper)
     patch_context(msp, ctx, policy, feats)
     patch_style(msp, spol, svecs)
+    patch_multipliers(msp, fpol, fvecs, "yorgunluk")
     for m in todo:
         if m.get("referee"):
             ctx.referees[(msp.canon(m["home_team"]), msp.canon(m["away_team"]))] = m["referee"]
@@ -672,6 +729,8 @@ def main():
             "standing": standing.get(m["match_id"]),
             "ctx_applied": [k for k in policy if (standing.get(m["match_id"]) or {}).get("late")],
             "style": sdesc.get(m["match_id"]),
+            "fatigue": fdesc.get(m["match_id"]),
+            "fatigue_applied": [k for k in fpol if (msp.canon(m["home_team"]), msp.canon(m["away_team"])) in fvecs],
             "style_applied": [k for k in spol if svecs.get((msp.canon(m["home_team"]), msp.canon(m["away_team"])), (None, None))[0]],
             "lambdas": {"home": round(S["xg_h"], 3), "away": round(S["xg_a"], 3),
                         "corners_h": _r(S.get("c_h")), "corners_a": _r(S.get("c_a")), "corners_t": _r(S.get("c_t")),

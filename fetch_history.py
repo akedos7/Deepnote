@@ -42,6 +42,10 @@ LEAGUES = {
     "E1": (40, "ELC", 2), "E2": (41, "ENG1", 3), "E3": (42, "ENG2", 3), "SP2": (141, "LL2", 2),
     "D2": (79, "BL2", 2), "I2": (136, "SB", 2), "F2": (62, "FL2", 3),
 }
+# Avrupa ve ulusal kupalar: yalniz mac takvimi icin (yorgunluk / rotasyon). kod -> (API-Football lig no, oncelik)
+CUPS = {"UCL": (2, 1), "UEL": (3, 1), "UECL": (848, 1), "FAC": (45, 2), "EFLC": (48, 2), "CDR": (143, 2),
+        "CI": (137, 2), "DFBP": (81, 2), "CDF": (66, 2), "TFF": (206, 2), "KNVB": (90, 3), "TDP": (96, 3)}
+CUP_SEASONS = 5
 PLAYER_BACKFILL = {"T1", "E0", "SP1", "I1", "D1", "F1", "N1", "P1"}   # kadro gecmisi doldurulan ligler
 CUR_REFRESH_DAYS = 3
 MAX_PER_RUN = 12
@@ -87,6 +91,19 @@ def fetch_seasons(af, st, now, budget):
                 if age < CUR_REFRESH_DAYS:
                     continue
             todo.append((0 if s == y else 1, pr, code, lid, s))
+    for code, (lid, pr) in CUPS.items():
+        for s in range(y, y - CUP_SEASONS, -1):
+            key = f"{lid}_{s}"
+            if key in st.get("forbidden", []):
+                continue
+            f = SEASON_DIR / f"{key}.json"
+            if f.exists():
+                if s < y:
+                    continue
+                age = (now - datetime.fromtimestamp(f.stat().st_mtime, timezone.utc)).days
+                if age < CUR_REFRESH_DAYS:
+                    continue
+            todo.append((0 if s == y else 2, pr, code, lid, s))
     got = 0
     for _, _, code, lid, s in sorted(todo):
         if got >= budget or af.left() <= 0:

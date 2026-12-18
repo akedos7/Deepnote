@@ -43,6 +43,7 @@ sys.path.insert(0, str(BASE_DIR))
 import match_simulator_pro as msp  # noqa: E402
 import context_features as cf  # noqa: E402
 import style_features as sf  # noqa: E402
+import fatigue_features as ff  # noqa: E402
 
 HIST = BASE_DIR / "history"
 LOCAL = BASE_DIR / "local_data"
@@ -142,13 +143,14 @@ def month_starts(first, last):
         m = (m + pd.offsets.MonthBegin(1)).normalize()
 
 
-def run_league(code, df, now):
+def run_league(code, df, now, cups=None):
     recs = []
     cur_season_start = pd.Timestamp(msp.season_start_year(now.date()), 7, 1)
     done = df[df.Date < pd.Timestamp(now.date())]
     first_test = done.Date.min() + pd.Timedelta(days=120)              # model kurulacak kadar veri birikince
     ctxmap = cf.league_context(done)
     stmap = sf.rolling_styles(done)
+    sched = ff.Schedule(df, code, cups if cups is not None else {})
     for ms in month_starts(first_test, done.Date.max()):
         me = (ms + pd.offsets.MonthBegin(1)).normalize()
         train = done[(done.Date < ms) & (done.Date >= ms - pd.Timedelta(days=3 * 365))]
@@ -179,6 +181,8 @@ def run_league(code, df, now):
             rec = {"lg": code, "d": r.Date.strftime("%Y-%m-%d"), "h": r.HomeTeam, "a": r.AwayTeam,
                    "lh0": float((M.sum(axis=1) * g).sum()), "la0": float((M.sum(axis=0) * g).sum()),
                    "xh": cf.side_x(fh_, fa_), "xa": cf.side_x(fa_, fh_),
+                   "th": ff.side_x(sched.info(r.HomeTeam, r.Date.date()), sched.info(r.AwayTeam, r.Date.date())),
+                   "ta": ff.side_x(sched.info(r.AwayTeam, r.Date.date()), sched.info(r.HomeTeam, r.Date.date())),
                    "sh": sf.side_vec(*stmap.get((r.Date.normalize(), r.HomeTeam, r.AwayTeam), (None, None))),
                    "sa": sf.side_vec(*reversed(stmap.get((r.Date.normalize(), r.HomeTeam, r.AwayTeam), (None, None)))),
                    "p": [p1, px, p2], "o25": float(M[tot > 2.5].sum()), "btts": float(M[1:, 1:].sum()),
@@ -459,6 +463,46 @@ def style_section(R, P, min_train=1500):
     return out
 
 
+def fatigue_section(R, P, min_train=1500):
+    out = {}
+    for j, nm in enumerate(ff.NAMES):
+        n = sum(1 for r in R if r.get("th") and r["th"][j]) + sum(1 for r in R if r.get("ta") and r["ta"][j])
+        P(f"   {nm:<32} {n:>6} takım-maç")
+    for kind, (nm, kh, ka, yh, ya, _) in STYLE_KINDS.items():
+        recs = sorted([r for r in R if kh in r and r.get("th")], key=lambda r: r["d"])
+        months = sorted({r["d"][:7] for r in recs})
+        base, adj = [], []
+        for m in months:
+            tr = [r for r in recs if r["d"][:7] < m]
+            te = [r for r in recs if r["d"][:7] == m]
+            if len(tr) < min_train:
+                continue
+            X = [r["th"] for r in tr] + [r["ta"] for r in tr]
+            Y = [r[yh] for r in tr] + [r[ya] for r in tr]
+            O = [math.log(max(r[kh], 1e-3)) for r in tr] + [math.log(max(r[ka], 1e-3)) for r in tr]
+            b, _ = cf.fit_offset_poisson(X, Y, O, ridge=10.0)
+            for r in te:
+                fh, fa = math.exp(float(np.dot(b, r["th"]))), math.exp(float(np.dot(b, r["ta"])))
+                base.append(_style_eval(r, kind, 1.0, 1.0))
+                adj.append(_style_eval(r, kind, fh, fa))
+        if len(base) < 150:
+            P(f" {nm:<18} yetersiz veri ({len(base)})")
+            out[kind] = {"verdict": f"yetersiz veri ({len(base)})"}
+            continue
+        m_, lo, hi = paired(adj, base)
+        v = verdict(m_, lo, hi, "YORGUNLUKLU", "YORGUNLUKSUZ", len(base))
+        X = [r["th"] for r in recs] + [r["ta"] for r in recs]
+        Y = [r[yh] for r in recs] + [r[ya] for r in recs]
+        O = [math.log(max(r[kh], 1e-3)) for r in recs] + [math.log(max(r[ka], 1e-3)) for r in recs]
+        b, se = cf.fit_offset_poisson(X, Y, O, ridge=10.0)
+        P(f" {nm:<18} {len(base):>5} maç | yok {np.mean(base):.4f} | var {np.mean(adj):.4f} | fark {m_:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
+        P("   etki: " + ", ".join(f"{n} ×{math.exp(bb):.2f}" + ("*" if abs(bb) > 2 * ss else "") for n, bb, ss in zip(ff.NAMES, b, se)))
+        out[kind] = {"verdict": v, "beta": [float(x) for x in b]}
+    P(" (* = tek başına anlamlı) 'dinlenme üstünlüğü' etkisi rakipten 4 gün fazla dinlenme içindir.")
+    P(" Kural: 'YORGUNLUKLU DAHA İYİ' çıkmayan pazarda yorgunluk canlı tahmine katılmaz.")
+    return out
+
+
 def calib(pairs, bins):
     out = []
     for lo, hi in zip(bins[:-1], bins[1:]):
@@ -487,7 +531,7 @@ def binary_block(R, key, ykey, name, base_from=None):
     return xs, f" {name:<22} {len(xs):>6} maç | log-loss {ll:.4f} (taban {llb:.4f}, beceri %{skill:+.1f}) | Brier {brier:.4f}"
 
 
-def report(R, now, coverage, lineup_info):
+def report(R, now, coverage, lineup_info, fat_info=""):
     L = []
     P = L.append
     P("=" * 78)
@@ -652,7 +696,11 @@ def report(R, now, coverage, lineup_info):
     P("8) OYUN STİLİ EŞLEŞMESİ (son 20 maçtan şut, isabet, faul, korner profili)")
     summ["style"] = style_section(R, P)
     P("")
-    P("9) İLK 11 ETKİSİ")
+    P("9) YORGUNLUK / ROTASYON (dinlenme günü, Avrupa maçı öncesi/sonrası)")
+    P(f" Takvim: {fat_info}")
+    summ["fatigue"] = fatigue_section(R, P)
+    P("")
+    P("10) İLK 11 ETKİSİ")
     P(f" Geçmiş kadro verisi: {lineup_info}")
     P(" Kadro etkisi ileriye dönük ölçülür (Karne -> İLK 11 ETKİSİ). Gerekli veri dolana kadar")
     P(" kadro bilgisi tahmini DEĞİŞTİRMEZ; kart/faul pazarlarında kadro etkisi hiç kullanılmaz.")
@@ -688,6 +736,8 @@ def main():
             return
     t0 = time.time()
     R, coverage = [], {}
+    cups, n_cup_files = ff.cup_dates()
+    cup_cov = {}
     for code in LEAGUES:
         if not list(LOCAL.glob(f"{code}_*.csv")):
             continue
@@ -695,7 +745,8 @@ def main():
         if df.empty:
             continue
         coverage[code] = (int(df.Referee.notna().sum()), len(df))
-        recs = run_league(code, df, now)
+        recs = run_league(code, df, now, cups)
+        cup_cov[code] = ff.Schedule(df.head(0), code, cups).cup_matched
         R += recs
         print(f"  {code}: {len(recs)} mac test edildi")
     if not R:
@@ -705,7 +756,10 @@ def main():
     hs = json.loads((HIST / "history_state.json").read_text(encoding="utf-8")) if (HIST / "history_state.json").exists() else {}
     lineup_info = (f"{len(db.get('fixtures_done', []))} maçın oyuncu verisi var, "
                    f"doldurulacak {hs.get('players_left', '?')} maç (günlük artan API-Football kotasıyla)")
-    txt, summ = report(R, now, coverage, lineup_info)
+    fat_info = (f"{n_cup_files} kupa/Avrupa sezon listesi, eşleşen kupa maçı: "
+                + ", ".join(f"{NAMES.get(c, c)} {v}" for c, v in sorted(cup_cov.items()) if v)) if n_cup_files else \
+        "Kupa/Avrupa maç listesi henüz yok (fetch_history.py indirecek); yalnız lig takvimi kullanıldı"
+    txt, summ = report(R, now, coverage, lineup_info, fat_info)
     HIST.mkdir(exist_ok=True)
     REPORT.write_text(txt + "\n", encoding="utf-8")
     summ.update(generated_utc=now.isoformat(), n=len(R),
