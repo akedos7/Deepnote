@@ -1,0 +1,938 @@
+{
+  "league": 48,
+  "season": 2022,
+  "code": "EFLC",
+  "fetched_utc": "2026-12-18T10:14:01.550491+00:00",
+  "fixtures": [
+    {
+      "id": 877940,
+      "date": "2022-08-02T21:45:00+03:00",
+      "ref": "C. Breakspear",
+      "st": "FT",
+      "h": "Cambridge United",
+      "a": "Millwall",
+      "hid": 1370,
+      "aid": 58
+    },
+    {
+      "id": 877922,
+      "date": "2022-08-09T21:30:00+03:00",
+      "ref": "C. Pollard",
+      "st": "FT",
+      "h": "Shrewsbury",
+      "a": "Carlisle",
+      "hid": 1352,
+      "aid": 1371
+    },
+    {
+      "id": 877921,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "R. Joyce",
+      "st": "FT",
+      "h": "Huddersfield",
+      "a": "Preston",
+      "hid": 37,
+      "aid": 59
+    },
+    {
+      "id": 877928,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "L. Swabey",
+      "st": "FT",
+      "h": "Cardiff",
+      "a": "Portsmouth",
+      "hid": 43,
+      "aid": 1355
+    },
+    {
+      "id": 877932,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "S. Purkiss",
+      "st": "FT",
+      "h": "Ipswich",
+      "a": "Colchester",
+      "hid": 57,
+      "aid": 1361
+    },
+    {
+      "id": 877909,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "J. Brooks",
+      "st": "FT",
+      "h": "Bolton",
+      "a": "Salford City",
+      "hid": 68,
+      "aid": 1844
+    },
+    {
+      "id": 877925,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "S. Barrott",
+      "st": "PEN",
+      "h": "Norwich",
+      "a": "Birmingham",
+      "hid": 71,
+      "aid": 54
+    },
+    {
+      "id": 877936,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "C. Hicks",
+      "st": "FT",
+      "h": "AFC Wimbledon",
+      "a": "Gillingham",
+      "hid": 1333,
+      "aid": 1347
+    },
+    {
+      "id": 877929,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "S. Attwell",
+      "st": "PEN",
+      "h": "Charlton",
+      "a": "QPR",
+      "hid": 1335,
+      "aid": 72
+    },
+    {
+      "id": 877924,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "M. Salisbury",
+      "st": "FT",
+      "h": "Fleetwood Town",
+      "a": "Wigan",
+      "hid": 1336,
+      "aid": 61
+    },
+    {
+      "id": 877927,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "T. Nield",
+      "st": "FT",
+      "h": "Northampton",
+      "a": "Wycombe",
+      "hid": 1337,
+      "aid": 1358
+    },
+    {
+      "id": 877941,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "T. Bramall",
+      "st": "PEN",
+      "h": "Oxford United",
+      "a": "Swansea",
+      "hid": 1338,
+      "aid": 76
+    },
+    {
+      "id": 877919,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "S. Oldham",
+      "st": "FT",
+      "h": "Rochdale",
+      "a": "Burton Albion",
+      "hid": 1339,
+      "aid": 748
+    },
+    {
+      "id": 877931,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "T. Parsons",
+      "st": "FT",
+      "h": "Walsall",
+      "a": "Swindon Town",
+      "hid": 1342,
+      "aid": 1353
+    },
+    {
+      "id": 877918,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "S. Stockbridge",
+      "st": "FT",
+      "h": "Bradford",
+      "a": "Hull City",
+      "hid": 1343,
+      "aid": 64
+    },
+    {
+      "id": 877938,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "C. Breakspear",
+      "st": "FT",
+      "h": "Milton Keynes Dons",
+      "a": "Sutton Utd",
+      "hid": 1348,
+      "aid": 1835
+    },
+    {
+      "id": 877920,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "A. Backhouse",
+      "st": "FT",
+      "h": "Doncaster",
+      "a": "Lincoln",
+      "hid": 1354,
+      "aid": 1379
+    },
+    {
+      "id": 877911,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "B. Speedie",
+      "st": "PEN",
+      "h": "Blackpool",
+      "a": "Barrow",
+      "hid": 1356,
+      "aid": 1819
+    },
+    {
+      "id": 877933,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "O. Yates",
+      "st": "FT",
+      "h": "Luton",
+      "a": "Newport County",
+      "hid": 1359,
+      "aid": 1367
+    },
+    {
+      "id": 877916,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "R. Lewis",
+      "st": "PEN",
+      "h": "Accrington ST",
+      "a": "Tranmere",
+      "hid": 1360,
+      "aid": 1381
+    },
+    {
+      "id": 877930,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "D. Rock",
+      "st": "FT",
+      "h": "Crawley Town",
+      "a": "Bristol Rovers",
+      "hid": 1362,
+      "aid": 1334
+    },
+    {
+      "id": 877914,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "A. Herczeg",
+      "st": "FT",
+      "h": "Grimsby",
+      "a": "Crewe",
+      "hid": 1365,
+      "aid": 1363
+    },
+    {
+      "id": 877937,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "W. Finnie",
+      "st": "FT",
+      "h": "Cheltenham",
+      "a": "Exeter City",
+      "hid": 1372,
+      "aid": 1364
+    },
+    {
+      "id": 877915,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "A. Kitchen",
+      "st": "FT",
+      "h": "Mansfield Town",
+      "a": "Derby",
+      "hid": 1374,
+      "aid": 69
+    },
+    {
+      "id": 877910,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "A. Haines",
+      "st": "PEN",
+      "h": "Morecambe",
+      "a": "Stoke City",
+      "hid": 1375,
+      "aid": 75
+    },
+    {
+      "id": 877939,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "J. Oldham",
+      "st": "FT",
+      "h": "Forest Green",
+      "a": "Leyton Orient",
+      "hid": 1378,
+      "aid": 1373
+    },
+    {
+      "id": 877908,
+      "date": "2022-08-09T21:45:00+03:00",
+      "ref": "T. Kirk",
+      "st": "FT",
+      "h": "Harrogate Town",
+      "a": "Stockport County",
+      "hid": 1842,
+      "aid": 4686
+    },
+    {
+      "id": 877934,
+      "date": "2022-08-09T22:00:00+03:00",
+      "ref": "C. Brook",
+      "st": "FT",
+      "h": "Reading",
+      "a": "Stevenage",
+      "hid": 53,
+      "aid": 1368
+    },
+    {
+      "id": 877907,
+      "date": "2022-08-10T21:45:00+03:00",
+      "ref": "J. Bell",
+      "st": "FT",
+      "h": "Blackburn",
+      "a": "Hartlepool",
+      "hid": 67,
+      "aid": 1366
+    },
+    {
+      "id": 877917,
+      "date": "2022-08-10T21:45:00+03:00",
+      "ref": "B. Toner",
+      "st": "FT",
+      "h": "Middlesbrough",
+      "a": "Barnsley",
+      "hid": 70,
+      "aid": 747
+    },
+    {
+      "id": 877913,
+      "date": "2022-08-10T21:45:00+03:00",
+      "ref": "T. Reeves",
+      "st": "FT",
+      "h": "Sheffield Wednesday",
+      "a": "Sunderland",
+      "hid": 74,
+      "aid": 746
+    },
+    {
+      "id": 877926,
+      "date": "2022-08-10T21:45:00+03:00",
+      "ref": "P. Wright",
+      "st": "FT",
+      "h": "Coventry",
+      "a": "Bristol City",
+      "hid": 1346,
+      "aid": 56
+    },
+    {
+      "id": 877923,
+      "date": "2022-08-10T21:45:00+03:00",
+      "ref": "B. Madden",
+      "st": "FT",
+      "h": "Port Vale",
+      "a": "Rotherham",
+      "hid": 1351,
+      "aid": 73
+    },
+    {
+      "id": 877935,
+      "date": "2022-08-10T21:45:00+03:00",
+      "ref": "A. Young",
+      "st": "FT",
+      "h": "Plymouth",
+      "a": "Peterborough",
+      "hid": 1357,
+      "aid": 1350
+    },
+    {
+      "id": 877912,
+      "date": "2022-08-11T22:00:00+03:00",
+      "ref": "D. Webb",
+      "st": "FT",
+      "h": "West Brom",
+      "a": "Sheffield Utd",
+      "hid": 60,
+      "aid": 62
+    },
+    {
+      "id": 933638,
+      "date": "2022-08-23T21:00:00+03:00",
+      "ref": "O. Yates",
+      "st": "FT",
+      "h": "Walsall",
+      "a": "Charlton",
+      "hid": 1342,
+      "aid": 1335
+    },
+    {
+      "id": 933623,
+      "date": "2022-08-23T21:30:00+03:00",
+      "ref": "B. Toner",
+      "st": "FT",
+      "h": "Sheffield Wednesday",
+      "a": "Rochdale",
+      "hid": 74,
+      "aid": 1339
+    },
+    {
+      "id": 933630,
+      "date": "2022-08-23T21:30:00+03:00",
+      "ref": "B. Madden",
+      "st": "FT",
+      "h": "Shrewsbury",
+      "a": "Burnley",
+      "hid": 1352,
+      "aid": 44
+    },
+    {
+      "id": 933635,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "A.  Woolmer",
+      "st": "FT",
+      "h": "Watford",
+      "a": "Milton Keynes Dons",
+      "hid": 38,
+      "aid": 1348
+    },
+    {
+      "id": 933620,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "T. Bramall",
+      "st": "FT",
+      "h": "Wolves",
+      "a": "Preston",
+      "hid": 39,
+      "aid": 59
+    },
+    {
+      "id": 933619,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "A. Kitchen",
+      "st": "FT",
+      "h": "Bolton",
+      "a": "Aston Villa",
+      "hid": 68,
+      "aid": 66
+    },
+    {
+      "id": 933930,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "R. Madley",
+      "st": "FT",
+      "h": "Derby",
+      "a": "West Brom",
+      "hid": 69,
+      "aid": 60
+    },
+    {
+      "id": 933632,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "M. Salisbury",
+      "st": "PEN",
+      "h": "Norwich",
+      "a": "Bournemouth",
+      "hid": 71,
+      "aid": 35
+    },
+    {
+      "id": 933625,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "P. Wright",
+      "st": "FT",
+      "h": "Rotherham",
+      "a": "Morecambe",
+      "hid": 73,
+      "aid": 1375
+    },
+    {
+      "id": 933622,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "T. Reeves",
+      "st": "FT",
+      "h": "Fleetwood Town",
+      "a": "Everton",
+      "hid": 1336,
+      "aid": 45
+    },
+    {
+      "id": 933634,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "P. Bankes",
+      "st": "FT",
+      "h": "Oxford United",
+      "a": "Crystal Palace",
+      "hid": 1338,
+      "aid": 52
+    },
+    {
+      "id": 933628,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "R. Joyce",
+      "st": "FT",
+      "h": "Bradford",
+      "a": "Blackburn",
+      "hid": 1343,
+      "aid": 67
+    },
+    {
+      "id": 933641,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "C. Brook",
+      "st": "PEN",
+      "h": "Gillingham",
+      "a": "Exeter City",
+      "hid": 1347,
+      "aid": 1364
+    },
+    {
+      "id": 933636,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "J. Linington",
+      "st": "FT",
+      "h": "Colchester",
+      "a": "Brentford",
+      "hid": 1361,
+      "aid": 55
+    },
+    {
+      "id": 933639,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "L. Swabey",
+      "st": "FT",
+      "h": "Crawley Town",
+      "a": "Fulham",
+      "hid": 1362,
+      "aid": 36
+    },
+    {
+      "id": 933629,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "S. Stockbridge",
+      "st": "FT",
+      "h": "Grimsby",
+      "a": "Nottingham Forest",
+      "hid": 1365,
+      "aid": 65
+    },
+    {
+      "id": 933633,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "J. Busby",
+      "st": "FT",
+      "h": "Newport County",
+      "a": "Portsmouth",
+      "hid": 1367,
+      "aid": 1355
+    },
+    {
+      "id": 933631,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "C. Pollard",
+      "st": "FT",
+      "h": "Stevenage",
+      "a": "Peterborough",
+      "hid": 1368,
+      "aid": 1350
+    },
+    {
+      "id": 933640,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "D. Rock",
+      "st": "FT",
+      "h": "Cambridge United",
+      "a": "Southampton",
+      "hid": 1370,
+      "aid": 41
+    },
+    {
+      "id": 933626,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "S. Mather",
+      "st": "PEN",
+      "h": "Barrow",
+      "a": "Lincoln",
+      "hid": 1819,
+      "aid": 1379
+    },
+    {
+      "id": 933627,
+      "date": "2022-08-23T21:45:00+03:00",
+      "ref": "S. Barrott",
+      "st": "PEN",
+      "h": "Stockport County",
+      "a": "Leicester",
+      "hid": 4686,
+      "aid": 46
+    },
+    {
+      "id": 933621,
+      "date": "2022-08-24T21:45:00+03:00",
+      "ref": "J. Brooks",
+      "st": "FT",
+      "h": "Leeds",
+      "a": "Barnsley",
+      "hid": 63,
+      "aid": 747
+    },
+    {
+      "id": 933637,
+      "date": "2022-08-24T21:45:00+03:00",
+      "ref": "A. Davies",
+      "st": "FT",
+      "h": "Wycombe",
+      "a": "Bristol City",
+      "hid": 1358,
+      "aid": 56
+    },
+    {
+      "id": 933642,
+      "date": "2022-08-24T21:45:00+03:00",
+      "ref": "T. Robinson",
+      "st": "FT",
+      "h": "Forest Green",
+      "a": "Brighton",
+      "hid": 1378,
+      "aid": 51
+    },
+    {
+      "id": 933624,
+      "date": "2022-08-24T21:45:00+03:00",
+      "ref": "A. Backhouse",
+      "st": "FT",
+      "h": "Tranmere",
+      "a": "Newcastle",
+      "hid": 1381,
+      "aid": 34
+    },
+    {
+      "id": 945935,
+      "date": "2022-11-08T22:45:00+03:00",
+      "ref": "D. England",
+      "st": "FT",
+      "h": "Bournemouth",
+      "a": "Everton",
+      "hid": 35,
+      "aid": 45
+    },
+    {
+      "id": 945937,
+      "date": "2022-11-08T22:45:00+03:00",
+      "ref": "S. Barrott",
+      "st": "FT",
+      "h": "Burnley",
+      "a": "Crawley Town",
+      "hid": 44,
+      "aid": 1362
+    },
+    {
+      "id": 945930,
+      "date": "2022-11-08T22:45:00+03:00",
+      "ref": "D. Bond",
+      "st": "FT",
+      "h": "Leicester",
+      "a": "Newport County",
+      "hid": 46,
+      "aid": 1367
+    },
+    {
+      "id": 945945,
+      "date": "2022-11-08T22:45:00+03:00",
+      "ref": "T. Robinson",
+      "st": "PEN",
+      "h": "Brentford",
+      "a": "Gillingham",
+      "hid": 55,
+      "aid": 1347
+    },
+    {
+      "id": 945938,
+      "date": "2022-11-08T22:45:00+03:00",
+      "ref": "S. Allison",
+      "st": "FT",
+      "h": "Bristol City",
+      "a": "Lincoln",
+      "hid": 56,
+      "aid": 1379
+    },
+    {
+      "id": 945941,
+      "date": "2022-11-08T22:45:00+03:00",
+      "ref": "B. Toner",
+      "st": "FT",
+      "h": "Milton Keynes Dons",
+      "a": "Morecambe",
+      "hid": 1348,
+      "aid": 1375
+    },
+    {
+      "id": 945940,
+      "date": "2022-11-08T22:45:00+03:00",
+      "ref": "T. Nield",
+      "st": "PEN",
+      "h": "Stevenage",
+      "a": "Charlton",
+      "hid": 1368,
+      "aid": 1335
+    },
+    {
+      "id": 945942,
+      "date": "2022-11-09T22:45:00+03:00",
+      "ref": "G. Scott",
+      "st": "PEN",
+      "h": "Newcastle",
+      "a": "Crystal Palace",
+      "hid": 34,
+      "aid": 52
+    },
+    {
+      "id": 945932,
+      "date": "2022-11-09T22:45:00+03:00",
+      "ref": "A. Marriner",
+      "st": "FT",
+      "h": "Wolves",
+      "a": "Leeds",
+      "hid": 39,
+      "aid": 63
+    },
+    {
+      "id": 945943,
+      "date": "2022-11-09T22:45:00+03:00",
+      "ref": "J. Brooks",
+      "st": "PEN",
+      "h": "Southampton",
+      "a": "Sheffield Wednesday",
+      "hid": 41,
+      "aid": 74
+    },
+    {
+      "id": 945944,
+      "date": "2022-11-09T22:45:00+03:00",
+      "ref": "J. Gillett",
+      "st": "FT",
+      "h": "Arsenal",
+      "a": "Brighton",
+      "hid": 42,
+      "aid": 51
+    },
+    {
+      "id": 945931,
+      "date": "2022-11-09T22:45:00+03:00",
+      "ref": "T. Bramall",
+      "st": "PEN",
+      "h": "West Ham",
+      "a": "Blackburn",
+      "hid": 48,
+      "aid": 67
+    },
+    {
+      "id": 945933,
+      "date": "2022-11-09T22:45:00+03:00",
+      "ref": "P. Bankes",
+      "st": "FT",
+      "h": "Nottingham Forest",
+      "a": "Tottenham",
+      "hid": 65,
+      "aid": 47
+    },
+    {
+      "id": 945936,
+      "date": "2022-11-09T23:00:00+03:00",
+      "ref": "T. Harrington",
+      "st": "PEN",
+      "h": "Liverpool",
+      "a": "Derby",
+      "hid": 40,
+      "aid": 69
+    },
+    {
+      "id": 945939,
+      "date": "2022-11-09T23:00:00+03:00",
+      "ref": "S. Hooper",
+      "st": "FT",
+      "h": "Manchester City",
+      "a": "Chelsea",
+      "hid": 50,
+      "aid": 49
+    },
+    {
+      "id": 945934,
+      "date": "2022-11-10T23:00:00+03:00",
+      "ref": "D. Coote",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Aston Villa",
+      "hid": 33,
+      "aid": 66
+    },
+    {
+      "id": 972361,
+      "date": "2022-12-20T22:45:00+03:00",
+      "ref": "J. Brooks",
+      "st": "FT",
+      "h": "Newcastle",
+      "a": "Bournemouth",
+      "hid": 34,
+      "aid": 35
+    },
+    {
+      "id": 972358,
+      "date": "2022-12-20T22:45:00+03:00",
+      "ref": "M. Salisbury",
+      "st": "FT",
+      "h": "Wolves",
+      "a": "Gillingham",
+      "hid": 39,
+      "aid": 1347
+    },
+    {
+      "id": 972359,
+      "date": "2022-12-20T22:45:00+03:00",
+      "ref": "J. Gillett",
+      "st": "FT",
+      "h": "Southampton",
+      "a": "Lincoln",
+      "hid": 41,
+      "aid": 1379
+    },
+    {
+      "id": 972364,
+      "date": "2022-12-20T22:45:00+03:00",
+      "ref": "A. Marriner",
+      "st": "FT",
+      "h": "Milton Keynes Dons",
+      "a": "Leicester",
+      "hid": 1348,
+      "aid": 46
+    },
+    {
+      "id": 972360,
+      "date": "2022-12-21T22:45:00+03:00",
+      "ref": "R. Jones",
+      "st": "FT",
+      "h": "Blackburn",
+      "a": "Nottingham Forest",
+      "hid": 67,
+      "aid": 65
+    },
+    {
+      "id": 972365,
+      "date": "2022-12-21T22:45:00+03:00",
+      "ref": "T. Bramall",
+      "st": "PEN",
+      "h": "Charlton",
+      "a": "Brighton",
+      "hid": 1335,
+      "aid": 51
+    },
+    {
+      "id": 972363,
+      "date": "2022-12-21T23:00:00+03:00",
+      "ref": "G. Scott",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Burnley",
+      "hid": 33,
+      "aid": 44
+    },
+    {
+      "id": 972362,
+      "date": "2022-12-22T23:00:00+03:00",
+      "ref": "D. Coote",
+      "st": "FT",
+      "h": "Manchester City",
+      "a": "Liverpool",
+      "hid": 50,
+      "aid": 40
+    },
+    {
+      "id": 981786,
+      "date": "2023-01-10T23:00:00+03:00",
+      "ref": "J. Gillett",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Charlton",
+      "hid": 33,
+      "aid": 1335
+    },
+    {
+      "id": 981789,
+      "date": "2023-01-10T23:00:00+03:00",
+      "ref": "D. England",
+      "st": "FT",
+      "h": "Newcastle",
+      "a": "Leicester",
+      "hid": 34,
+      "aid": 46
+    },
+    {
+      "id": 981788,
+      "date": "2023-01-11T22:45:00+03:00",
+      "ref": "G. Scott",
+      "st": "PEN",
+      "h": "Nottingham Forest",
+      "a": "Wolves",
+      "hid": 65,
+      "aid": 39
+    },
+    {
+      "id": 981787,
+      "date": "2023-01-11T23:00:00+03:00",
+      "ref": "P. Bankes",
+      "st": "FT",
+      "h": "Southampton",
+      "a": "Manchester City",
+      "hid": 41,
+      "aid": 50
+    },
+    {
+      "id": 986793,
+      "date": "2023-01-24T23:00:00+03:00",
+      "ref": "S. Attwell",
+      "st": "FT",
+      "h": "Southampton",
+      "a": "Newcastle",
+      "hid": 41,
+      "aid": 34
+    },
+    {
+      "id": 986795,
+      "date": "2023-01-25T23:00:00+03:00",
+      "ref": "M. Oliver",
+      "st": "FT",
+      "h": "Nottingham Forest",
+      "a": "Manchester United",
+      "hid": 65,
+      "aid": 33
+    },
+    {
+      "id": 986794,
+      "date": "2023-01-31T23:00:00+03:00",
+      "ref": "P. Tierney",
+      "st": "FT",
+      "h": "Newcastle",
+      "a": "Southampton",
+      "hid": 34,
+      "aid": 41
+    },
+    {
+      "id": 986796,
+      "date": "2023-02-01T23:00:00+03:00",
+      "ref": "P. Bankes",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Nottingham Forest",
+      "hid": 33,
+      "aid": 65
+    },
+    {
+      "id": 998280,
+      "date": "2023-02-26T19:30:00+03:00",
+      "ref": "D. Coote",
+      "st": "FT",
+      "h": "Manchester United",
+      "a": "Newcastle",
+      "hid": 33,
+      "aid": 34
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ==============================================================================
-GERİYE DÖNÜK TEST  (18.12.2026 10:44 TRT)
+GERİYE DÖNÜK TEST  (18.12.2026 13:16 TRT)
 ==============================================================================
 Her ay, o aydan ÖNCEKİ verilerle kurulan PRO modeliyle tahmin edildi (geleceği görmeden).
 Piyasa = kapanış oranları, marj çıkarılmış. log-loss / Brier: DÜŞÜK = İYİ.
@@ -158,19 +158,19 @@ Kapsam: 16687 maç, 12 lig, 2023-01-01 - 2026-12-15
  (* = tek başına anlamlı etki) Kural: 'STİLLİ DAHA İYİ' çıkmayan pazarda stil canlı tahmine katılmaz.
 
 9) YORGUNLUK / ROTASYON (dinlenme günü, Avrupa maçı öncesi/sonrası)
- Takvim: Kupa/Avrupa maç listesi henüz yok (fetch_history.py indirecek); yalnız lig takvimi kullanıldı
-   kısa dinlenme (≤3 gün)             3606 takım-maç
-   Avrupa maçından dönüş                 0 takım-maç
-   önünde Avrupa maçı (rotasyon)         0 takım-maç
-   dinlenme üstünlüğü                15498 takım-maç
- Gol (maç sonucu)   15005 maç | yok 1.0059 | var 1.0058 | fark -0.0000 [-0.0002, +0.0002] -> anlamlı fark yok
-   etki: kısa dinlenme (≤3 gün) ×1.00, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×0.98
- Korner 9.5 Üst     15002 maç | yok 0.6853 | var 0.6853 | fark +0.0001 [-0.0000, +0.0002] -> anlamlı fark yok
-   etki: kısa dinlenme (≤3 gün) ×0.99, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×1.00
- Sarı kart 4.5 Üst  15002 maç | yok 0.6468 | var 0.6466 | fark -0.0002 [-0.0007, +0.0003] -> anlamlı fark yok
-   etki: kısa dinlenme (≤3 gün) ×0.94*, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×0.98
- Faul çizgisi       15002 maç | yok 0.6590 | var 0.6591 | fark +0.0001 [-0.0001, +0.0003] -> anlamlı fark yok
-   etki: kısa dinlenme (≤3 gün) ×0.99, Avrupa maçından dönüş ×1.00, önünde Avrupa maçı (rotasyon) ×1.00, dinlenme üstünlüğü ×0.99*
+ Takvim: 27 kupa/Avrupa sezon listesi, eşleşen kupa maçı: Bundesliga 381, 2. Bundesliga 116, Ligue 1 343, Serie A 407, Serie B 98, Eredivisie 168, Portekiz 136, La Liga 460, Süper Lig 156
+   kısa dinlenme (≤3 gün)             4249 takım-maç
+   Avrupa maçından dönüş               798 takım-maç
+   önünde Avrupa maçı (rotasyon)       685 takım-maç
+   dinlenme üstünlüğü                16182 takım-maç
+ Gol (maç sonucu)   15005 maç | yok 1.0059 | var 1.0056 | fark -0.0003 [-0.0006, +0.0001] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×1.00, Avrupa maçından dönüş ×0.95, önünde Avrupa maçı (rotasyon) ×1.04, dinlenme üstünlüğü ×0.97*
+ Korner 9.5 Üst     15002 maç | yok 0.6853 | var 0.6854 | fark +0.0001 [-0.0002, +0.0004] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×0.99, Avrupa maçından dönüş ×1.05*, önünde Avrupa maçı (rotasyon) ×1.06*, dinlenme üstünlüğü ×0.97*
+ Sarı kart 4.5 Üst  15002 maç | yok 0.6468 | var 0.6467 | fark -0.0001 [-0.0006, +0.0004] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×0.95*, Avrupa maçından dönüş ×0.96, önünde Avrupa maçı (rotasyon) ×0.92*, dinlenme üstünlüğü ×1.00
+ Faul çizgisi       15002 maç | yok 0.6590 | var 0.6590 | fark +0.0000 [-0.0005, +0.0005] -> anlamlı fark yok
+   etki: kısa dinlenme (≤3 gün) ×0.99, Avrupa maçından dönüş ×0.96*, önünde Avrupa maçı (rotasyon) ×0.95*, dinlenme üstünlüğü ×0.99
  (* = tek başına anlamlı) 'dinlenme üstünlüğü' etkisi rakipten 4 gün fazla dinlenme içindir.
  Kural: 'YORGUNLUKLU DAHA İYİ' çıkmayan pazarda yorgunluk canlı tahmine katılmaz.
 
