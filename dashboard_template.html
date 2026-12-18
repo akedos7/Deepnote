@@ -144,7 +144,12 @@ pre{white-space:pre-wrap;background:var(--pn);border:1px solid var(--ln);border-
 .cpb button.pri,.kgo{border-color:var(--a2);color:var(--a2)}.cpb button:disabled{opacity:.6}
 .kbar{margin:12px 0}.krow{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin:8px 0}.krow>span{min-width:110px;color:var(--mu);font-size:13px}.cpt .io{width:54px;padding:4px 5px}
 .ksg button{padding:5px 11px;font-size:13px}.io{width:72px;background:var(--pn2);border:1px solid var(--ln);border-radius:8px;color:var(--tx);padding:5px 7px;font-size:13px}
-#ktg{width:150px}.kgo{width:100%;margin-top:10px;padding:10px;border-radius:11px;background:#0c1a26;border:1px solid var(--a2);font-size:15px;font-weight:600;cursor:pointer}
+#ktg{width:150px}.kcol{flex-direction:column;align-items:flex-start}.kchips{display:flex;flex-wrap:wrap;gap:6px}.kchips .fc i{font-style:normal;font-size:11px;opacity:.75;margin-left:3px}
+select.io{width:auto}.lsel{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:2px}.warnc{color:var(--wa)}
+.tt{display:inline-block;border-radius:7px;padding:1px 8px;font-size:12px;font-weight:600;border:1px solid}
+.t-toprak{color:#c9a46a;border-color:#6b5533}.t-su{color:#5ab8e8;border-color:#1e4a63}.t-ruzgar{color:#9fd6c2;border-color:#2c5a4b}
+.t-ates{color:#f0884a;border-color:#6b3a1f}.t-simsek{color:#d7b8ff;border-color:#4b3a70}
+.kchips .fc.on.t-toprak{background:#2a2216}.kchips .fc.on.t-su{background:#0c1f2c}.kchips .fc.on.t-ruzgar{background:#0f2420}.kchips .fc.on.t-ates{background:#2a160c}.kchips .fc.on.t-simsek{background:#1c1530}.kgo{width:100%;margin-top:10px;padding:10px;border-radius:11px;background:#0c1a26;border:1px solid var(--a2);font-size:15px;font-weight:600;cursor:pointer}
 </style></head><body>
 <header><div class="wrap">
  <div class="top"><img src="icon.svg" alt=""><div class="ttl"><h1>Deepnote Match Intelligence</h1><div class="mono" id="meta"></div></div>
@@ -357,111 +362,138 @@ function renderRep(){const E=(D.eng||{})[S.eng]||{n:0},M=(D.eng||{}).mkt||{},bt=
  h+=`<details style="margin-top:16px"><summary>Tam karne ve geriye dönük test raporu (metin)</summary><pre>${esc(D.report)}</pre></details>`;
  return h}
 let HELP_HTML='';
-// ---------- KUPON: Yuzde (oransiz) ve Harman (yuzde + ortalama oran) modlari ----------
+// ---------- KUPON: bes kademe (Toprak, Su, Ruzgar, Ates, Simsek), iki mod (Yuzde / Harman), tum pazar aileleri ----------
 const KS='deepnote_kupon_v1';
-let K={view:'kur',mode:'pct',prof:'all',n:'auto',target:'',start:100,coupons:[],shown:[],exported:null};
-try{Object.assign(K,JSON.parse(localStorage.getItem(KS)||'{}'))}catch(e){}
-const ksave=()=>{try{localStorage.setItem(KS,JSON.stringify(Object.assign({},K,{shown:K.shown.slice(0,9)})))}catch(e){toast('Kayıt yapılamadı: telefon depolaması dolu olabilir')}};
-const KMODE={pct:'Yüzde',mix:'Harman'},KPROF=['Banko','Standart','Sürpriz'];
-const KLAB={MS_1:'MS 1',MS_X:'MS 0',MS_2:'MS 2',CS_1X:'ÇŞ 1-0',CS_12:'ÇŞ 1-2',CS_X2:'ÇŞ 0-2',KG_Y:'KG Var',KG_N:'KG Yok'};
-['1.5','2.5','3.5'].forEach(l=>{KLAB[`OU_${l}_O`]=`${l} Üst`;KLAB[`OU_${l}_U`]=`${l} Alt`});
-['8.5','9.5','10.5'].forEach(l=>{KLAB[`CO_${l}_O`]=`Korner ${l} Üst`;KLAB[`CO_${l}_U`]=`Korner ${l} Alt`});
-['3.5','4.5','5.5'].forEach(l=>{KLAB[`YO_${l}_O`]=`Sarı ${l} Üst`;KLAB[`YO_${l}_U`]=`Sarı ${l} Alt`});
-const KIDS=Object.keys(KLAB);
-// profil kurallari: p = ayak olasiligi, o = ayak orani (Harman), n = ayak sayisi, t = toplam oran (Yuzde'de adil oran)
-const KP={Banko:{pct:{p:[.75,.97],n:[3,4],t:[1,3.34]},mix:{p:[.72,1],o:[1.15,1.5],n:[3,4],t:[2,4]}},
- Standart:{pct:{p:[.55,.75],n:[4,5],t:[5,12.5]},mix:{p:[.52,1],o:[1.45,2.1],n:[4,5],t:[6,15]}},
- 'Sürpriz':{pct:{p:[.30,.55],n:[4,6],t:[25,200]},mix:{p:[.25,1],o:[1.9,4.5],n:[4,6],t:[20,80]}}};
+const TIERS=[{k:'toprak',n:'Toprak',d:'banko',p:[.80,.95],cp:[.35,1]},{k:'su',n:'Su',d:'standart',p:[.65,.80],cp:[.15,.35]},
+ {k:'ruzgar',n:'Rüzgâr',d:'ortalama',p:[.50,.65],cp:[.05,.15]},{k:'ates',n:'Ateş',d:'sürpriz',p:[.35,.50],cp:[.01,.05]},
+ {k:'simsek',n:'Şimşek',d:'uçuk',p:[.15,.35],cp:[0,.01]}];
+const TBY=Object.fromEntries(TIERS.map(t=>[t.k,t]));
+const FAMS=['Taraf','Gol','Kombo','Yarı','Skor','Korner','Kart'];
+const FAMOF={MS:'Taraf',CS:'Taraf',HCP:'Taraf',FG:'Taraf',OU:'Gol',TH:'Gol',TA:'Gol',TG:'Gol',KG:'Gol',TC:'Gol',
+ MSKG:'Kombo',MSOU:'Kombo',KGOU:'Kombo',H1MSKG:'Kombo',H1MSOU:'Kombo',
+ H1:'Yarı',H1KG:'Yarı',H1OU:'Yarı',H1CS:'Yarı',H1TH:'Yarı',H1TA:'Yarı',H2:'Yarı',H2KG:'Yarı',H2OU:'Yarı',HTFT:'Yarı',MORE:'Yarı',
+ SC:'Skor',H1SC:'Skor',CO:'Korner',CR:'Korner',CTC:'Korner',CM:'Korner',CH:'Korner',CA:'Korner',CN1:'Korner',CN3:'Korner',CN5:'Korner',H1CO:'Korner',H1CR:'Korner',
+ YO:'Kart',YH:'Kart',YA:'Kart',YM:'Kart',RED:'Kart'};
+const MEASURED=new Set(['MS','CS','OU','KG','CO','YO']);   // geriye donuk testte olculmus aileler
+let K={view:'kur',mode:'pct',tiers:['toprak','su','ruzgar'],fams:FAMS.slice(),nmin:3,nmax:6,target:'',start:100,coupons:[],shown:[],exported:null};
+try{const o=JSON.parse(localStorage.getItem(KS)||'{}');delete o.prof;delete o.n;Object.assign(K,o)}catch(e){}
+if(!Array.isArray(K.tiers)||!K.tiers.length)K.tiers=['toprak','su','ruzgar'];if(!Array.isArray(K.fams)||!K.fams.length)K.fams=FAMS.slice();
+const ksave=()=>{try{localStorage.setItem(KS,JSON.stringify(Object.assign({},K,{shown:K.shown.slice(0,12)})))}catch(e){toast('Kayıt yapılamadı: telefon depolaması dolu olabilir')}};
+const KMODE={pct:'Yüzde',mix:'Harman'};
+const tierOfP=p=>TIERS.find(t=>p>=t.p[0]&&(p<t.p[1]||(t.k==='toprak'&&p<=t.p[1])))||null;
+const tierOfCp=cp=>TIERS.find(t=>cp>=t.cp[0]&&cp<=t.cp[1])||TIERS.at(-1);
+let CATI=null;function catInfo(id){if(!CATI){CATI={};(D.cat||[]).forEach(c=>CATI[c[0]]=c)}return CATI[id]}
+function kLabel(id){const c=catInfo(id);if(!c)return id;const g=String(c[1]).replace(' (yaklaşık)','');return g===c[2]?g:`${g}: ${c[2]}`}
 function devig(od,ids){if(!od||!ids.every(i=>od[i]>1))return null;const s=ids.reduce((a,i)=>a+1/od[i],0);const o={};ids.forEach(i=>o[i]=1/od[i]/s);return o}
-function proP(v,id){const e=v.e&&v.e.pro;const k=catIdx(id);return e&&k>=0&&e[k]>=0?e[k]/1000:null}
-function kProb(v,id){const k=id.split('_')[0];const od=v.od||{};
- if(k==='MS'||k==='CS'){let m=has(v.mkt)?{MS_1:v.mkt['1'],MS_X:v.mkt['X'],MS_2:v.mkt['2']}:devig(od,['MS_1','MS_X','MS_2']);
-  if(m){const p=k==='MS'?m[id]:id==='CS_1X'?m.MS_1+m.MS_X:id==='CS_12'?m.MS_1+m.MS_2:m.MS_X+m.MS_2;return{p,src:'Piyasa'}}
-  const q=proP(v,id);return q==null?null:{p:q*.85+(k==='MS'?1/3:2/3)*.15,src:'PRO (kalibre)'}}
- if(k==='OU'||k==='KG'){const pair=k==='KG'?['KG_Y','KG_N']:[id.replace(/_[OU]$/,'_O'),id.replace(/_[OU]$/,'_U')];const m=devig(od,pair);
-  if(m)return{p:m[id],src:'Piyasa'};const q=proP(v,id);return q==null?null:{p:q*.85+.5*.15,src:'PRO (kalibre)'}}
- if(k==='CO'){const q=proP(v,id);return q==null?null:{p:q,src:'PRO'}}
- if(k==='YO'){const pr=v.pro||{};if(pr.cc==='düşük'||pr.deg)return null;const q=proP(v,id);return q==null?null:{p:q,src:'PRO'}}
- return null}
-function kLegs(v,mode){const out=[];KIDS.forEach(id=>{const q=kProb(v,id);if(!q||!(q.p>0&&q.p<1))return;const odd=v.od&&v.od[id]>1?v.od[id]:null;
-  if(mode==='mix'&&!odd)return;
-  out.push({mid:v.id,cid:id,sel:KLAB[id],match:`${v.h} - ${v.a}`,t:v.t,ko:v.ko,c:v.c,p:q.p,src:q.src,fair:1/q.p,odd,ev:odd?q.p*odd-1:null,
-   low:lvOf(v)==='l',lu:v.lus==='done'})});return out}
-function kScore(prof,mode,l){if(prof==='Standart'&&mode==='mix')return Math.log(l.p)+.5*l.ev;if(prof==='Sürpriz'&&mode==='mix')return l.ev;return Math.log(l.p)}
-function kGen(prof,mode,avoid){const R=KP[prof][mode];const now=Date.now();
- let [nmin,nmax]=R.n;if(K.n!=='auto'){nmin=nmax=+K.n}
- let [tlo,thi]=R.t;const T=parseFloat(String(K.target).replace(',','.'));if(T>1){tlo=T*.8;thi=T*1.25}
- const pool=[];D.today.map(view).forEach(v=>{if(!v.ko||Date.parse(v.ko)<now+10*60e3)return;
-  const ls=kLegs(v,mode).filter(l=>l.p>=R.p[0]&&l.p<=R.p[1]&&(mode!=='mix'||(l.odd>=R.o[0]&&l.odd<=R.o[1]))&&!(prof==='Banko'&&l.low));
-  if(ls.length)pool.push(ls.map(l=>Object.assign(l,{s:kScore(prof,mode,l)})))});
- if(pool.length<nmin)return{err:`Uygun maç yetersiz: ${pool.length} maçta bu profile uyan seçenek var, en az ${nmin} gerekli.`};
- const pick=(arr,w)=>{let t=w.reduce((a,b)=>a+b,0),x=Math.random()*t;for(let i=0;i<arr.length;i++){x-=w[i];if(x<=0)return i}return arr.length-1};
+function engP(v,id){const k=catIdx(id);for(const e of ['pro','m1']){const vec=v.e&&v.e[e];if(vec&&k>=0&&vec[k]>=0)return{p:vec[k]/1000,eng:e}}return null}
+function groupIds(id){const c=catInfo(id);return c?(D.cat||[]).filter(x=>x[1]===c[1]).map(x=>x[0]):[id]}
+function kProb(v,id){const pre=id.split('_')[0];const od=v.od||{};
+ if(pre==='MS'||pre==='CS'){const m=has(v.mkt)?{MS_1:v.mkt['1'],MS_X:v.mkt['X'],MS_2:v.mkt['2']}:devig(od,['MS_1','MS_X','MS_2']);
+  if(m){const p=pre==='MS'?m[id]:id==='CS_1X'?m.MS_1+m.MS_X:id==='CS_12'?m.MS_1+m.MS_2:m.MS_X+m.MS_2;return{p,src:'Piyasa',olc:true}}}
+ if(pre!=='MS'&&pre!=='CS'&&!['SC','H1SC','YO','YH','YA','YM','RED'].includes(pre)){const g=groupIds(id);if(g.length<=12&&g.every(i=>od[i]>1)){
+  const pairs=/_(O|U)$/.test(id)?[id.replace(/_[OU]$/,'_O'),id.replace(/_[OU]$/,'_U')]:g;const m=devig(od,pairs);if(m&&m[id]!=null)return{p:m[id],src:'Piyasa',olc:true}}}
+ if(pre==='YO'||pre==='YH'||pre==='YA'||pre==='YM'||pre==='RED'){const pr=v.pro||{};if(pr.deg)return null}
+ const q=engP(v,id);if(!q)return null;const src=q.eng==='pro'?'PRO':'Motor 1';
+ if(['MS','CS','OU','KG'].includes(pre)){const base=pre==='MS'?1/3:pre==='CS'?2/3:.5;return{p:q.p*.85+base*.15,src:src+' (kalibre)',olc:true}}
+ return{p:q.p,src,olc:MEASURED.has(pre)&&q.eng==='pro'}}
+function kLegs(v,mode,lo,hi){const out=[];(D.cat||[]).forEach(c=>{const id=c[0],pre=id.split('_')[0],fam=FAMOF[pre];if(!fam||!K.fams.includes(fam))return;
+  const q=kProb(v,id);if(!q||!(q.p>=lo&&q.p<=hi))return;const odd=v.od&&v.od[id]>1?v.od[id]:null;if(mode==='mix'&&!odd)return;
+  const card=['YO','YH','YA','YM','RED'].includes(pre);
+  out.push({mid:v.id,cid:id,sel:kLabel(id),fam,match:`${v.h} - ${v.a}`,t:v.t,ko:v.ko,c:v.c,p:q.p,src:q.src,olc:q.olc,fair:1/q.p,odd,ev:odd?q.p*odd-1:null,
+   low:lvOf(v)==='l',lu:v.lus==='done',noref:card&&(v.pro||{}).cc==='düşük',tier:(tierOfP(q.p)||{}).k})});return out}
+function kGen(mode){const sel=TIERS.filter(t=>K.tiers.includes(t.k));if(!sel.length)return{err:'En az bir kademe seç.'};
+ const lo=Math.min(...sel.map(t=>t.p[0])),hi=Math.max(...sel.map(t=>t.p[1]));
+ let nmin=Math.max(1,+K.nmin||1),nmax=Math.max(nmin,+K.nmax||nmin);
+ let cplo=Math.min(...sel.map(t=>t.cp[0])),cphi=Math.max(...sel.map(t=>t.cp[1]));
+ const T=parseFloat(String(K.target).replace(',','.'));const useT=T>1;
+ const now=Date.now();const pool=[];
+ D.today.map(view).forEach(v=>{if(!v.ko||Date.parse(v.ko)<now+10*60e3)return;
+  const ls=kLegs(v,mode,lo,hi).filter(l=>l.tier&&K.tiers.includes(l.tier)&&!(l.tier==='toprak'&&l.low));
+  if(ls.length)pool.push(ls)});
+ if(pool.length<nmin)return{err:`Uygun maç yetersiz: ${pool.length} maçta seçtiğin kademelere ve pazarlara uyan seçenek var, en az ${nmin} gerekli.`+(mode==='mix'?' Harman modu yalnız oranı gelmiş maçları kullanır.':'')};
+ const rnd=(arr,w)=>{let t=w.reduce((a,b)=>a+b,0),x=Math.random()*t;for(let i=0;i<arr.length;i++){x-=w[i];if(x<=0)return i}return arr.length-1};
+ const ls_s=l=>Math.log(l.p)*.5+(l.olc?.35:0)+(mode==='mix'?.6*l.ev:0)+(l.noref?-.3:0);
  const found=new Map();
- for(let a=0;a<500;a++){const idx=[...pool.keys()],order=[];const best=pool.map(ls=>Math.max(...ls.map(l=>l.s)));
-  while(idx.length){const i=pick(idx,idx.map(j=>Math.exp(4*best[j])));order.push(idx.splice(i,1)[0])}
-  const legs=[];for(const j of order){const ls=pool[j];legs.push(ls[pick(ls,ls.map(l=>Math.exp(4*l.s)))]);if(legs.length>=nmax)break}
-  for(let n=nmin;n<=Math.min(nmax,legs.length);n++){const L=legs.slice(0,n);const tot=L.reduce((x,l)=>x*(mode==='mix'?l.odd:l.fair),1);
-   if(tot<tlo||tot>thi)continue;if(avoid&&L.filter(l=>avoid.has(l.mid)).length>1)continue;
-   const key=L.map(l=>l.mid+l.cid).sort().join('|');if(!found.has(key))found.set(key,{L,sc:L.reduce((x,l)=>x+l.s,0)/n+(prof==='Banko'?0:0)})}}
- if(!found.size)return{err:`Bu ayarlarla kupon kurulamadı (toplam oran ${f2(tlo)}–${f2(thi)}, ${nmin}${nmax>nmin?'–'+nmax:''} maç). Hedef oranı ya da maç sayısını değiştir.`};
+ for(let a=0;a<700;a++){const n=nmin+Math.floor(Math.random()*(Math.min(nmax,pool.length)-nmin+1));
+  const used=new Set(),legs=[],famc={};
+  const need=K.tiers.slice().sort(()=>Math.random()-.5).slice(0,n);
+  const pickFrom=(filter)=>{const cand=[];pool.forEach((ls,j)=>{if(used.has(j))return;ls.forEach(l=>{if(filter(l))cand.push([j,l])})});
+   if(!cand.length)return false;const fs={};cand.forEach(([,l])=>{fs[l.fam]=(fs[l.fam]||0)+Math.exp(2*ls_s(l))});
+   // once aile esit sansla, sonra aile icinde puan agirlikli; kuponda tekrar eden aile daha az secilir
+   const i=rnd(cand,cand.map(([,l])=>Math.exp(2*ls_s(l))/fs[l.fam]/(1+2*(famc[l.fam]||0))));const[j,l]=cand[i];used.add(j);legs.push(l);famc[l.fam]=(famc[l.fam]||0)+1;return true};
+  let ok=true;for(const tk of need){if(!pickFrom(l=>l.tier===tk)){ok=false;break}}if(!ok)continue;
+  while(legs.length<n&&pickFrom(()=>true));if(legs.length<nmin)continue;
+  const cp=legs.reduce((x,l)=>x*l.p,1),tot=legs.reduce((x,l)=>x*(mode==='mix'?l.odd:l.fair),1);
+  if(useT){if(tot<T*.8||tot>T*1.25)continue}else if(cp<cplo*.9||cp>cphi*1.05)continue;
+  const key=legs.map(l=>l.mid+l.cid).sort().join('|');if(!found.has(key))found.set(key,{L:legs,sc:legs.reduce((x,l)=>x+ls_s(l),0)/legs.length})}
+ if(!found.size)return{err:useT?`Hedef orana (${f2(T)}) yakın kupon kurulamadı; maç sayısı aralığını genişlet ya da hedefi değiştir.`:
+  `Bu kademe ve maç sayısıyla kupon kurulamadı (kupon olasılığı ${pct(cplo)}–${pct(cphi)} aranıyor). Maç sayısı aralığını ya da kademeleri değiştir.`};
  let C=[...found.entries()].sort((a,b)=>b[1].sc-a[1].sc);const fresh=C.filter(([k])=>!K.shown.includes(k));if(fresh.length)C=fresh;
- C=C.slice(0,8);const [key,{L}]=C[pick(C,C.map((_,i)=>8-i))];K.shown.unshift(key);
+ C=C.slice(0,10);const[key,{L}]=C[rnd(C,C.map((_,i)=>10-i))];K.shown.unshift(key);
  L.sort((a,b)=>(a.ko||'').localeCompare(b.ko||''));
  const cp=L.reduce((x,l)=>x*l.p,1),tf=L.reduce((x,l)=>x*l.fair,1),to=L.every(l=>l.odd)?L.reduce((x,l)=>x*l.odd,1):null;
- return{id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),created:new Date().toISOString(),mode,prof,
-  legs:L.map(l=>({mid:l.mid,cid:l.cid,sel:l.sel,match:l.match,t:l.t,ko:l.ko,c:l.c,p:+l.p.toFixed(4),fair:+l.fair.toFixed(3),odd:l.odd,src:l.src,low:l.low,lu:l.lu})),
-  cp:+cp.toFixed(5),tot_fair:+tf.toFixed(2),tot_odd:to?+to.toFixed(2):null,ev:to?+(cp*to-1).toFixed(4):null,stake:1,iddaa:[]}}
+ return{id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),created:new Date().toISOString(),mode,prof:tierOfCp(cp).n,mix:K.tiers.map(k=>TBY[k].n),
+  legs:L.map(l=>({mid:l.mid,cid:l.cid,sel:l.sel,fam:l.fam,match:l.match,t:l.t,ko:l.ko,c:l.c,p:+l.p.toFixed(4),fair:+l.fair.toFixed(3),odd:l.odd,src:l.src,olc:l.olc,tier:l.tier,low:l.low,lu:l.lu,noref:l.noref})),
+  cp:+cp.toFixed(6),tot_fair:+tf.toFixed(2),tot_odd:to?+to.toFixed(2):null,ev:to?+(cp*to-1).toFixed(4):null,stake:1,iddaa:[]}}
 let KNEW=[];
-function kMake(){const ps=K.prof==='all'?KPROF:[K.prof];const avoid=new Set();KNEW=ps.map(p=>{const c=kGen(p,K.mode,avoid);if(c.legs)c.legs.forEach(l=>avoid.add(l.mid));return c.legs?c:{prof:p,err:c.err}});ksave();render()}
-function kText(c){return `Deepnote ${c.prof} kuponu (${KMODE[c.mode]}) · ${c.legs.length} maç\n`+c.legs.map(l=>`${l.t||''} ${l.match} → ${l.sel} (%${Math.round(l.p*100)}, adil ${f2(l.fair)}${l.odd?', ort '+f2(l.odd):''})`).join('\n')+
- `\nTutma olasılığı %${(c.cp*100).toFixed(1)} · adil oran ${f2(c.tot_fair)}${c.tot_odd?' · ort. oran '+f2(c.tot_odd):''}`}
+function kMake(){KNEW=[kGen(K.mode)];ksave();render()}
+function kText(c){return `Deepnote ${c.prof} kuponu (${KMODE[c.mode]}${c.mix?' · '+c.mix.join('+'):''}) · ${c.legs.length} maç\n`+c.legs.map(l=>`${l.t||''} ${l.match} → ${l.sel} (%${Math.round(l.p*100)}, adil ${f2(l.fair)}${l.odd?', ort '+f2(l.odd):''})`).join('\n')+
+ `\nTutma olasılığı %${(c.cp*100).toFixed(c.cp<.01?2:1)} · adil oran ${f2(c.tot_fair)}${c.tot_odd?' · ort. oran '+f2(c.tot_odd):''}`}
 function kDay(ko){return new Date(ko).toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})}
 function kRes(l){const d=kDay(l.ko);if(!HD[d]&&(D.days||[]).some(x=>x.d===d))loadDay(d);const r=(HD[d]||[]).find(x=>x.id===l.mid);
- if(!r||!r.r)return -1;const k=catIdx(l.cid);return k<0?-1:r.r[k]}
-function kState(c){const st=c.legs.map(kRes);return{st,lost:st.includes(0),won:st.length&&st.every(x=>x===1)}}
+ if(!r||!r.r)return -1;const k=catIdx(l.cid);const v=k<0?-1:r.r[k];return v===-1&&r.res&&r.res.hg!=null?-2:v}
+function kState(c){const st=c.legs.map(kRes);return{st,lost:st.includes(0),won:st.length&&st.every(x=>x===1),miss:!st.includes(0)&&st.includes(-2)}}
 function kPay(c){const io=c.iddaa||[];if(io.length===c.legs.length&&io.every(x=>x>1))return[io.reduce((a,b)=>a*b,1),'iddaa'];
  return c.tot_odd?[c.tot_odd,'ortalama']:[c.tot_fair,'adil']}
+const tierTag=k=>{const t=TBY[k];return t?`<span class="tt t-${t.k}">${t.n}</span>`:''};
 function kCard(c,arch){const S2=arch?kState(c):null;const tag=c.ev!=null?`<span class="${c.ev>=0?'hit':'miss'}">beklenen ${c.ev>=0?'+':''}${(c.ev*100).toFixed(1)}%</span>`:'';
- const st=S2?(S2.won?'<span class="tag ok">TUTTU</span>':S2.lost?'<span class="tag warn">YATTI</span>':'<span class="tag">sürüyor</span>'):'';
- return `<div class="cpn"><div class="cph"><b>${c.prof}</b><span class="tag">${KMODE[c.mode]}</span><span class="tag">${c.legs.length} maç</span>${st}
+ const st=S2?(S2.won?'<span class="tag ok">TUTTU</span>':S2.lost?'<span class="tag warn">YATTI</span>':S2.miss?'<span class="tag">sonuç verisi eksik</span>':'<span class="tag">sürüyor</span>'):'';
+ const tk=(TIERS.find(t=>t.n===c.prof)||{}).k;
+ return `<div class="cpn"><div class="cph">${tk?tierTag(tk):`<b>${esc(c.prof)}</b>`}<span class="tag">${KMODE[c.mode]}</span><span class="tag">${c.legs.length} maç</span>${c.mix&&c.mix.length>1?`<span class="sm mu">${c.mix.join(' + ')}</span>`:''}${st}
   ${arch?`<span class="sm mu">${trt(c.created)}</span>`:''}</div>
-  <div class="cps"><div><span>Tutma olasılığı</span><b class="mono">%${(c.cp*100).toFixed(1)}</b></div><div><span>Adil oran</span><b class="mono">${f2(c.tot_fair)}</b></div>
+  <div class="cps"><div><span>Tutma olasılığı</span><b class="mono">%${(c.cp*100).toFixed(c.cp<.01?2:1)}</b></div><div><span>Adil oran</span><b class="mono">${f2(c.tot_fair)}</b></div>
   ${c.tot_odd?`<div><span>Ort. oran</span><b class="mono">${f2(c.tot_odd)}</b></div>`:''}<div><span>Önerilen</span><b class="mono">1 birim</b></div></div>
-  <table class="cpt"><tr><th>Saat</th><th>Maç</th><th>Seçim</th><th>Olas.</th><th>Adil</th>${c.mode==='mix'?'<th>Ort.</th>':''}${arch?'<th>iddaa</th><th></th>':''}</tr>
-  ${c.legs.map((l,i)=>`<tr${S2?(S2.st[i]===1?' class="lw"':S2.st[i]===0?' class="ll"':''):''}><td class="mono">${esc(l.t||'')}</td><td>${esc(l.match)}<div class="sm mu">${esc(l.c||'')} · ${esc(l.src)}${l.low?' · <span class="miss">düşük veri</span>':''}${!arch&&!l.lu?' · ilk 11 bekleniyor':''}</div></td>
-   <td><b>${esc(l.sel)}</b></td><td class="mono">%${Math.round(l.p*100)}</td><td class="mono">${f2(l.fair)}</td>${c.mode==='mix'?`<td class="mono">${f2(l.odd)}</td>`:''}
-   ${arch?`<td><input class="io mono" inputmode="decimal" data-c="${c.id}" data-i="${i}" value="${(c.iddaa||[])[i]||''}" placeholder="–"></td><td>${S2.st[i]===1?'<span class="hit">✓</span>':S2.st[i]===0?'<span class="miss">✗</span>':'<span class="mu">•</span>'}</td>`:''}</tr>`).join('')}</table>
+  <table class="cpt"><tr><th>Saat</th><th>Maç · seçim</th><th>Olas.</th><th>Adil</th>${c.mode==='mix'?'<th>Ort.</th>':''}${arch?'<th>iddaa</th><th></th>':''}</tr>
+  ${c.legs.map((l,i)=>`<tr${S2?(S2.st[i]===1?' class="lw"':S2.st[i]===0?' class="ll"':''):''}><td class="mono">${esc(l.t||'')}</td>
+   <td><div class="lsel">${l.tier?tierTag(l.tier):''}<b>${esc(l.sel)}</b></div><div>${esc(l.match)}</div><div class="sm mu">${esc(l.c||'')} · ${esc(l.src)}${l.olc===false?' · <span class="warnc">ölçülmedi</span>':''}${l.low?' · <span class="miss">düşük veri</span>':''}${l.noref?' · hakem yok':''}${!arch&&!l.lu?' · ilk 11 bekleniyor':''}</div></td>
+   <td class="mono">%${l.p<.1?(l.p*100).toFixed(1):Math.round(l.p*100)}</td><td class="mono">${f2(l.fair)}</td>${c.mode==='mix'?`<td class="mono">${f2(l.odd)}</td>`:''}
+   ${arch?`<td><input class="io mono" inputmode="decimal" data-c="${c.id}" data-i="${i}" value="${(c.iddaa||[])[i]||''}" placeholder="–"></td><td>${S2.st[i]===1?'<span class="hit">✓</span>':S2.st[i]===0?'<span class="miss">✗</span>':S2.st[i]===-2?'<span class="mu">?</span>':'<span class="mu">•</span>'}</td>`:''}</tr>`).join('')}</table>
   <div class="sm mu">${tag}${tag?' · ':''}iddaa oranı adil orandan yüksekse ayak değerli.</div>
   <div class="cpb">${arch?`<button data-del="${c.id}">Sil</button>`:`<button class="pri" data-keep="${c.id}">Arşive kaydet</button>`}<button data-cp="${c.id}">Kopyala</button></div></div>`}
-function kStats(){const G={};let net=0;K.coupons.forEach(c=>{const s=kState(c);const k=c.mode+'|'+c.prof;const g=G[k]=G[k]||{n:0,set:0,won:0,pred:0,pay:0,src:{}};g.n++;
+function kStats(){const G={};let net=0;K.coupons.forEach(c=>{const s=kState(c);const k=c.mode+'|'+c.prof;const g=G[k]=G[k]||{n:0,set:0,won:0,pred:0,pay:0};g.n++;
   if(c.created>(c.legs.map(l=>l.ko).sort()[0]||'9'))return;
-  if(s.lost||s.won){g.set++;g.pred+=c.cp;if(s.won){const[p,src]=kPay(c);g.won++;g.pay+=p;g.src[src]=1;net+=p-1}else net-=1}});return{G,net}}
+  if(s.lost||s.won){g.set++;g.pred+=c.cp;if(s.won){const[p]=kPay(c);g.won++;g.pay+=p;net+=p-1}else net-=1}});return{G,net}}
 function renderKupon(){const seg=(k,opts)=>`<div class="seg ksg">${opts.map(([v,n])=>`<button data-k="${k}" data-v="${v}" class="${String(K[k])===String(v)?'on':''}">${n}</button>`).join('')}</div>`;
+ const multi=(k,opts)=>`<div class="kchips">${opts.map(([v,n,cls])=>`<button data-m="${k}" data-v="${v}" class="fc ${cls||''} ${K[k].includes(v)?'on':''}">${n}</button>`).join('')}</div>`;
+ const nsel=(k)=>`<select class="io" data-n="${k}">${Array.from({length:12},(_,i)=>i+1).map(i=>`<option ${+K[k]===i?'selected':''}>${i}</option>`).join('')}</select>`;
  let h=`<div class="kbar">${seg('view',[['kur','Kupon kur'],['arsiv',`Arşiv (${K.coupons.length})`]])}</div>`;
  if(K.view==='kur'){
   h+=`<div class="box kset"><div class="krow"><span>Mod</span>${seg('mode',[['pct','Yüzde'],['mix','Harman']])}</div>
-   <div class="krow"><span>Profil</span>${seg('prof',[['all','Üçü'],['Banko','Banko'],['Standart','Standart'],['Sürpriz','Sürpriz']])}</div>
-   <div class="krow"><span>Maç sayısı</span>${seg('n',[['auto','Oto'],['3','3'],['4','4'],['5','5'],['6','6']])}</div>
-   <div class="krow"><span>Hedef toplam oran</span><input id="ktg" class="io mono" inputmode="decimal" placeholder="boş = profil aralığı" value="${esc(K.target)}"></div>
-   <div class="note">${K.mode==='pct'?'Yüzde modu yalnız olasılıklarla kurar; her ayakta adil oran (1 / olasılık) yazar.':'Harman modu yalnız oranı gelmiş maçları kullanır (API-Football, şirket ortalaması). Oranlar maça ~4 saat kala gelir.'}
-    MS, Çifte Şans, Alt/Üst ve KG için piyasa olasılığı, korner ve kart için PRO kullanılır.</div>
+   <div class="krow kcol"><span>Kademe <i class="sm mu">(birden fazla seçersen karıştırır)</i></span>${multi('tiers',TIERS.map(t=>[t.k,`${t.n} <i>%${Math.round(t.p[0]*100)}–${Math.round(Math.min(1,t.p[1])*100)}</i>`,'t-'+t.k]))}</div>
+   <div class="krow kcol"><span>Pazarlar</span>${multi('fams',FAMS.map(f=>[f,f]))}</div>
+   <div class="krow"><span>Maç sayısı</span>en az ${nsel('nmin')} en çok ${nsel('nmax')}</div>
+   <div class="krow"><span>Hedef toplam oran</span><input id="ktg" class="io mono" inputmode="decimal" placeholder="boş = kademeye göre" value="${esc(K.target)}"></div>
+   <div class="note">Kademe = ayağın tutma olasılığı. ${K.mode==='pct'?'Yüzde modu yalnız olasılıklarla kurar; her ayakta adil oran (1 / olasılık) yazar.':'Harman modu yalnız oranı gelmiş maçları ve pazarları kullanır (API-Football, şirket ortalaması; maça ~4 saat kala gelir).'}
+    Olasılık: oranı olan pazarda piyasa, diğerlerinde PRO (yoksa Motor 1). "Ölçülmedi" etiketli pazarlarda motorun isabeti henüz karneyle doğrulanmadı.</div>
    <button class="kgo" id="kgo">${KNEW.length?'Yeniden üret':'Kupon üret'}</button></div>`;
-  h+=KNEW.map(c=>c.err?`<div class="cpn"><div class="cph"><b>${c.prof}</b></div><div class="sm mu">${esc(c.err)}</div></div>`:kCard(c,false)).join('');
-  if(!KNEW.length)h+=`<div class="empty">Ayarları seç ve "Kupon üret"e bas. Her basışta farklı bir kupon gelir.</div>`;
+  h+=KNEW.map(c=>c.err?`<div class="cpn"><div class="sm mu">${esc(c.err)}</div></div>`:kCard(c,false)).join('');
+  if(!KNEW.length)h+=`<div class="empty">Kademeleri ve pazarları seç, "Kupon üret"e bas. Her basışta farklı bir kupon gelir.</div>`;
  }else{const {G,net}=kStats();const un=K.coupons.filter(c=>!K.exported||c.created>K.exported);const old=un.length&&(Date.now()-Date.parse(un[un.length-1].created))>7*864e5;
   h+=`<div class="box"><h4>ARŞİV KARNESİ <span class="sm mu">(maçtan önce kaydedilen kuponlar · her kupon 1 birim)</span></h4>
-   ${Object.keys(G).length?`<table class="rel"><tr><th>Mod · profil</th><th>Kupon</th><th>Sonuçlanan</th><th>Tahmini</th><th>Gerçek</th><th>Birim getiri</th></tr>${Object.entries(G).map(([k,g])=>{const[m,p]=k.split('|');
-    return `<tr><td>${KMODE[m]} · ${p}</td><td class="mono">${g.n}</td><td class="mono">${g.set}</td><td class="mono">${g.set?pct(g.pred/g.set):'–'}</td><td class="mono">${g.set?pct(g.won/g.set):'–'}</td><td class="mono ${g.pay-g.set>=0?'hit':'miss'}">${g.set?((g.pay-g.set)>=0?'+':'')+(g.pay-g.set).toFixed(2):'–'}</td></tr>`}).join('')}</table>`:'<div class="sm mu">Henüz kayıtlı kupon yok.</div>'}
+   ${Object.keys(G).length?`<table class="rel"><tr><th>Mod · kademe</th><th>Kupon</th><th>Sonuçlanan</th><th>Tahmini</th><th>Gerçek</th><th>Birim getiri</th></tr>${Object.entries(G).map(([k,g])=>{const[m,p]=k.split('|');
+    return `<tr><td>${KMODE[m]} · ${esc(p)}</td><td class="mono">${g.n}</td><td class="mono">${g.set}</td><td class="mono">${g.set?pct(g.pred/g.set):'–'}</td><td class="mono">${g.set?pct(g.won/g.set):'–'}</td><td class="mono ${g.pay-g.set>=0?'hit':'miss'}">${g.set?((g.pay-g.set)>=0?'+':'')+(g.pay-g.set).toFixed(2):'–'}</td></tr>`}).join('')}</table>`:'<div class="sm mu">Henüz kayıtlı kupon yok.</div>'}
    <div class="krow"><span>Sanal kasa</span><b class="mono ${net>=0?'hit':'miss'}">${(K.start+net).toFixed(2)} birim</b><span class="sm mu">başlangıç <input id="kst" class="io mono" inputmode="decimal" value="${K.start}"></span></div>
    <div class="note">Getiri ödemesi: iddaa oranlarını girdiğin kuponlarda iddaa, Harman'da şirket ortalaması, Yüzde'de adil oran. Az kuponla bu sayılar çok oynar.</div>
    ${un.length?`<div class="note ${old?'miss':''}">${un.length} kupon henüz dışa aktarılmadı${old?' — bir haftayı geçti, dışa aktarıp GitHub\'da coupons/ klasörüne yükle':''}.</div>`:''}
    <div class="cpb"><button class="pri" id="kexp">Dışa aktar (.json)</button><label class="kimp">İçe aktar<input type="file" id="kimp" accept=".json,application/json" hidden></label></div></div>`;
   h+=K.coupons.length?K.coupons.map(c=>kCard(c,true)).join(''):'<div class="empty">Kupon kur sekmesinde beğendiğin kuponu "Arşive kaydet" ile buraya al.</div>';
-  if(D.ck&&D.ck.groups)h+=`<div class="box" style="margin-top:12px"><h4>DEFTER <span class="sm mu">(GitHub'a yüklenen ${D.ck.n} kupon, bulutta puanlandı)</span></h4><table class="rel"><tr><th>Mod · profil</th><th>Sonuçlanan</th><th>Tahmini</th><th>Gerçek</th><th>Birim getiri</th></tr>
+  if(D.ck&&D.ck.groups)h+=`<div class="box" style="margin-top:12px"><h4>DEFTER <span class="sm mu">(GitHub'a yüklenen ${D.ck.n} kupon, bulutta puanlandı)</span></h4><table class="rel"><tr><th>Mod · kademe</th><th>Sonuçlanan</th><th>Tahmini</th><th>Gerçek</th><th>Birim getiri</th></tr>
    ${Object.entries(D.ck.groups).map(([k,g])=>{const[m,p]=k.split('|');return `<tr><td>${KMODE[m]||m} · ${esc(p)}</td><td class="mono">${g.settled}</td><td class="mono">${pct(g.pred_hit)}</td><td class="mono">${pct(g.hit)}</td><td class="mono">${g.roi==null?'–':(g.roi>=0?'+':'')+(g.roi*100).toFixed(1)+'%'}</td></tr>`}).join('')}</table></div>`}
  return h}
 function kBind(){const m=$('main');
  m.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{K[b.dataset.k]=b.dataset.v;if(b.dataset.k!=='view')KNEW=[];ksave();render()});
+ m.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const k=b.dataset.m,v=b.dataset.v;const a=K[k];const i=a.indexOf(v);if(i>=0){if(a.length>1)a.splice(i,1)}else a.push(v);KNEW=[];ksave();render()});
+ m.querySelectorAll('[data-n]').forEach(s=>s.onchange=()=>{K[s.dataset.n]=+s.value;if(K.nmin>K.nmax){if(s.dataset.n==='nmin')K.nmax=K.nmin;else K.nmin=K.nmax}ksave();render()});
  const tg=$('ktg');if(tg)tg.onchange=()=>{K.target=tg.value.trim();ksave()};
  const go=$('kgo');if(go)go.onclick=kMake;
  const st=$('kst');if(st)st.onchange=()=>{const v=parseFloat(st.value.replace(',','.'));if(v>0){K.start=v;ksave();render()}};
@@ -472,7 +504,7 @@ function kBind(){const m=$('main');
  m.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{if(!confirmDel(b))return;K.coupons=K.coupons.filter(x=>x.id!==b.dataset.del);ksave();render(true)});
  m.querySelectorAll('input.io[data-c]').forEach(inp=>inp.onchange=()=>{const c=K.coupons.find(x=>x.id===inp.dataset.c);if(!c)return;const v=parseFloat(inp.value.replace(',','.'));
   c.iddaa=c.iddaa||[];c.iddaa[+inp.dataset.i]=v>1?v:null;ksave();render(true)});
- const ex=$('kexp');if(ex)ex.onclick=()=>{const now=new Date().toISOString();const blob=new Blob([JSON.stringify({app:'deepnote',v:1,exported:now,coupons:K.coupons},null,1)],{type:'application/json'});
+ const ex=$('kexp');if(ex)ex.onclick=()=>{const now=new Date().toISOString();const blob=new Blob([JSON.stringify({app:'deepnote',v:2,exported:now,coupons:K.coupons},null,1)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`kuponlar_${kDay(now)}.json`;document.body.appendChild(a);a.click();a.remove();K.exported=now;ksave();toast('Dosya indirildi');setTimeout(()=>render(true),300)};
  const im=$('kimp');if(im)im.onchange=()=>{const f=im.files[0];if(!f)return;f.text().then(t=>{const j=JSON.parse(t);const L=(j.coupons||j||[]).filter(c=>c&&c.id&&c.legs);let n=0;
   L.forEach(c=>{if(!K.coupons.some(x=>x.id===c.id)){K.coupons.push(c);n++}});K.coupons.sort((a,b)=>b.created.localeCompare(a.created));ksave();toast(n+' kupon eklendi');render(true)}).catch(()=>toast('Dosya okunamadı'))}}
@@ -523,7 +555,7 @@ HELP_HTML=`<div class="help">
 <dt>PRO ⇄ Motor 1</dt><dd>Üstteki düğmeyle ya da ekranı sağa-sola kaydırarak motorlar arasında geçilir. Her panel yalnız kendi motorunun tahminini gösterir; açtığın maçın detayları ve bütün pazarlar da o motorundur.</dd>
 <dt>Filtreler</dt><dd>Birden fazlasını aynı anda seçebilirsin; seçilen pazar koşullarının hepsine uyan maçlar kalır. Lig ve veri düzeyi seçimlerinde seçtiklerinden herhangi biri yeter. "Temizle" hepsini kaldırır.</dd>
 <dt>☰ Menü</dt><dd>Karne, Rehber, verileri yenile, açık kartları kapat.</dd>
-<dt>Kupon</dt><dd>İki mod: <b>Yüzde</b> yalnız olasılıklarla kurar ve her ayağa adil oran (1 / olasılık) yazar; <b>Harman</b> oranı gelmiş maçlarda şirketlerin ortalama oranını da kullanır. Üç profil: Banko, Standart, Sürpriz. "Arşive kaydet" kuponu telefonda saklar; maç bitince ✓/✗ alır. Haftada bir "Dışa aktar" ile inen dosyayı GitHub'da coupons/ klasörüne yükle; bulut defterde puanlar. Geriye dönük testte hiçbir profil MS/ÇŞ/2.5 ayaklarıyla kâr etmedi; kupon bir veri toplama aracıdır.</dd>
+<dt>Kupon</dt><dd>Beş kademe, ayağın tutma olasılığına göre: <b>Toprak</b> %80–95 (banko), <b>Su</b> %65–80 (standart), <b>Rüzgâr</b> %50–65 (ortalama), <b>Ateş</b> %35–50 (sürpriz), <b>Şimşek</b> %15–35 (uçuk). Birden fazla kademe seçersen kupon her birinden en az bir ayak içerir. Pazar aileleri (Taraf, Gol, Kombo, Yarı, Skor, Korner, Kart) ve maç sayısı (en az–en çok) serbest. <b>Yüzde</b> modu yalnız olasılıkla kurar ve adil oran (1 / olasılık) yazar; <b>Harman</b> oranı gelmiş pazarlarda şirketlerin ortalama oranını da kullanır. "Ölçülmedi" etiketi: motorun o pazardaki isabeti henüz karneyle doğrulanmadı. Arşive kaydedilen kupon maç bitince ✓/✗ alır; haftada bir "Dışa aktar" dosyasını GitHub'da coupons/ klasörüne yükle. Geriye dönük testte hiçbir profil MS/ÇŞ/2.5 ayaklarıyla kâr etmedi; kupon bir veri toplama aracıdır.</dd>
 <dt>Kaldığın yer</dt><dd>Uygulamadan çıkıp dönünce sekme, motor, filtreler, açık kartlar ve kaydırma yerin korunur; yeni veri varsa sayfa kapanmadan güncellenir.</dd></dl>
 <h3>İki motor</h3>
 <table><tr><th></th><th>Motor 1</th><th>PRO</th></tr>
