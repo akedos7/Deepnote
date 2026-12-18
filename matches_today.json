@@ -764,29 +764,29 @@
       "away_team": "Werder Bremen",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.33,
-        "draw": 6.22,
-        "away": 8.04,
+        "home": 1.29,
+        "draw": 6.54,
+        "away": 9.36,
         "median_h2h": {
-          "home": 1.33,
-          "draw": 5.9,
-          "away": 7.5
+          "home": 1.28,
+          "draw": 6.54,
+          "away": 8.5
         },
         "pinnacle_h2h": {
-          "home": 1.33,
-          "away": 8.04,
-          "draw": 6.22
+          "home": 1.29,
+          "away": 9.36,
+          "draw": 6.54
         },
         "fair_probs": {
-          "home": 0.725,
-          "draw": 0.155,
-          "away": 0.1199
+          "home": 0.749,
+          "draw": 0.1477,
+          "away": 0.1032
         },
-        "overround": 0.037,
+        "overround": 0.0349,
         "bookmaker_count": 23,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T18:37:39.706855Z"
       },
       "clubelo": {
         "home": null,
@@ -797,7 +797,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "456175554e2c0200",
+      "data_hash": "4d98a3e41c82307d",
       "needs_resim": false,
       "af": {
         "fixture_id": 1575257,
@@ -809,7 +809,7 @@
         "away_name": "Werder Bremen"
       },
       "referee": "Timo Gerach",
-      "sim_hash": "a6d97500fec86345",
+      "sim_hash": "a1921e281b59118e",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -827,29 +827,29 @@
       "away_team": "Cremonese",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.94,
-        "draw": 3.5,
-        "away": 4.21,
+        "home": 1.89,
+        "draw": 3.55,
+        "away": 4.48,
         "median_h2h": {
-          "home": 1.9,
-          "draw": 3.4,
-          "away": 3.9
+          "home": 1.82,
+          "draw": 3.5,
+          "away": 4.0
         },
         "pinnacle_h2h": {
-          "away": 4.21,
-          "home": 1.94,
-          "draw": 3.5
+          "away": 4.48,
+          "home": 1.89,
+          "draw": 3.55
         },
         "fair_probs": {
-          "home": 0.4963,
-          "draw": 0.2751,
-          "away": 0.2287
+          "home": 0.5117,
+          "draw": 0.2724,
+          "away": 0.2159
         },
-        "overround": 0.0387,
+        "overround": 0.034,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T18:37:39.706855Z"
       },
       "clubelo": {
         "home": null,
@@ -860,7 +860,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "a873ffa1bd2645da",
+      "data_hash": "d044caee86e3140b",
       "needs_resim": false,
       "af": {
         "fixture_id": 1601672,
@@ -872,7 +872,7 @@
         "away_name": "Cremonese"
       },
       "referee": "Simone Galipo",
-      "sim_hash": "cdfeb22fe5af6db0",
+      "sim_hash": "feff134b6aa9be1e",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -1440,5 +1440,5 @@
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T18:22:59.355329Z"
+  "odds_updated_at_utc": "2026-12-18T18:37:39.706855Z"
 }
