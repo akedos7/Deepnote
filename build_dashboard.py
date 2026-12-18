@@ -365,6 +365,83 @@ def status_info():
 
 
 BT = BASE_DIR / "history" / "backtest_report.txt"
+TEMPLATE_FILE = BASE_DIR / "dashboard_template.html"
+
+
+def engine_summary(now):
+    """Karne (motor bazinda): defterdeki mac oncesi tahminler + sonuclar.
+    Her motor icin: mac sayisi, favori isabeti, 1X2 log-loss / Brier, 2.5 Ust ve KG isabeti,
+    piyasaya gore fark (guven araligi), haftalik kararlilik ve son 14 gun / oncesi."""
+    import math
+    res = rj(BASE_DIR / "history" / "results.json", {})
+    recs = [r for r in logged_records().values() if r.get("match_id") in res and res[r["match_id"]].get("hg") is not None]
+    out = {}
+    eps = 1e-6
+    for key, field in (("pro", "pro"), ("m1", "model"), ("mkt", "market")):
+        rows = []
+        for r in recs:
+            p = r.get(field) or {}
+            if p.get("1") is None:
+                continue
+            x = res[r["match_id"]]
+            y = "1" if x["hg"] > x["ag"] else "X" if x["hg"] == x["ag"] else "2"
+            s3 = sum(p.get(k) or 0 for k in ("1", "X", "2")) or 1
+            ps = {k: (p.get(k) or 0) / s3 for k in ("1", "X", "2")}
+            fav = max(ps, key=ps.get)
+            row = {"d": (r.get("kickoff_utc") or "")[:10], "ll": -math.log(max(ps[y], eps)),
+                   "br": sum((ps[k] - (k == y)) ** 2 for k in ps), "fav": int(fav == y), "pf": ps[fav], "id": r["match_id"]}
+            if p.get("o25") is not None:
+                o = int(x["hg"] + x["ag"] > 2.5)
+                row["o25"] = int((p["o25"] >= 0.5) == bool(o))
+                row["o25ll"] = -math.log(max(p["o25"] if o else 1 - p["o25"], eps))
+            if p.get("btts") is not None:
+                b = int(x["hg"] > 0 and x["ag"] > 0)
+                row["kg"] = int((p["btts"] >= 0.5) == bool(b))
+            rows.append(row)
+        if not rows:
+            out[key] = {"n": 0}
+            continue
+        mean = lambda xs: sum(xs) / len(xs) if xs else None
+        weeks = {}
+        for r_ in rows:
+            try:
+                wk = datetime.fromisoformat(r_["d"]).isocalendar()[:2]
+            except ValueError:
+                continue
+            weeks.setdefault(wk, []).append(r_["ll"])
+        wll = [mean(v) for v in weeks.values() if len(v) >= 5]
+        cut = (now - timedelta(days=14)).date().isoformat()
+        rec_, old_ = [r_ for r_ in rows if r_["d"] >= cut], [r_ for r_ in rows if r_["d"] < cut]
+        conf_bins = []
+        for lo, hi in ((0, .45), (.45, .55), (.55, .65), (.65, 1.01)):
+            b = [r_ for r_ in rows if lo <= r_["pf"] < hi]
+            if b:
+                conf_bins.append({"lo": lo, "hi": hi, "n": len(b), "pred": mean([r_["pf"] for r_ in b]), "act": mean([r_["fav"] for r_ in b])})
+        out[key] = {"n": len(rows), "fav": mean([r_["fav"] for r_ in rows]), "ll": mean([r_["ll"] for r_ in rows]),
+                    "br": mean([r_["br"] for r_ in rows]),
+                    "o25": mean([r_["o25"] for r_ in rows if "o25" in r_]), "kg": mean([r_["kg"] for r_ in rows if "kg" in r_]),
+                    "weeks": len(wll), "wstd": (sum((w - mean(wll)) ** 2 for w in wll) / (len(wll) - 1)) ** .5 if len(wll) >= 2 else None,
+                    "ll_recent": mean([r_["ll"] for r_ in rec_]), "n_recent": len(rec_), "ll_old": mean([r_["ll"] for r_ in old_]),
+                    "bins": conf_bins, "_rows": {r_["id"]: r_["ll"] for r_ in rows}}
+    mk = out.get("mkt", {}).get("_rows") or {}
+    for key in ("pro", "m1"):
+        mine = out.get(key, {}).get("_rows") or {}
+        common = [i for i in mine if i in mk]
+        if len(common) >= 2:
+            d = [mine[i] - mk[i] for i in common]
+            m = sum(d) / len(d)
+            se = (sum((v - m) ** 2 for v in d) / (len(d) - 1)) ** .5 / len(d) ** .5
+            out[key]["vs_mkt"] = {"n": len(d), "diff": m, "lo": m - 1.96 * se, "hi": m + 1.96 * se}
+    for v in out.values():
+        v.pop("_rows", None)
+    bt = rj(BASE_DIR / "history" / "backtest_summary.json", {})
+    out["bt"] = {"n": bt.get("n"), "learned": bt.get("learned"), "referee": bt.get("referee"),
+                 "context": {k: (v or {}).get("verdict") for k, v in (bt.get("context") or {}).items()},
+                 "style": {k: (v or {}).get("verdict") for k, v in (bt.get("style") or {}).items()},
+                 "fatigue": {k: (v or {}).get("verdict") for k, v in (bt.get("fatigue") or {}).items()},
+                 "understat": {k: (v or {}).get("verdict") for k, v in (bt.get("understat") or {}).items()},
+                 "leagues": bt.get("leagues")} if bt else None
+    return out
 
 
 def write_if_changed(path, text):
@@ -390,7 +467,7 @@ def main():
         L = hist[d]
         write_if_changed(ddir / f"{d}.json", json.dumps({"day": d, "rows": L}, ensure_ascii=False, separators=(",", ":")))
         days.append({"d": d, "n": len(L), "done": sum(1 for r in L if r.get("res") and r["res"].get("hg") is not None)})
-    keep = {f"{x['d']}.json" for x in days}
+    keep = {f"{x['d']}.json" for x in days} | {"latest.json"}
     for f in ddir.glob("*.json"):
         if f.name not in keep:
             f.unlink()
@@ -401,9 +478,11 @@ def main():
             "report": (rep.read_text(encoding="utf-8") if rep.exists() else "Henüz karne yok.")
             + ("\n\n" + BT.read_text(encoding="utf-8") if BT.exists() else ""),
             "cal": (rj(BASE_DIR / "history" / "backtest_summary.json", {}).get("calibration") or {}),
-            "status": status_info()}
+            "eng": engine_summary(now), "status": status_info()}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = TEMPLATE.replace("__DATA__", blob)
+    template = TEMPLATE_FILE.read_text(encoding="utf-8") if TEMPLATE_FILE.exists() else TEMPLATE
+    html = template.replace("__DATA__", blob)
+    write_if_changed(ddir / "latest.json", json.dumps(data, ensure_ascii=False, separators=(",", ":")))   # uygulama yerinde yenilenir
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     tmp = OUT_DIR / "dashboard.html.tmp"
     tmp.write_text(html, encoding="utf-8")
@@ -419,7 +498,7 @@ MANIFEST = json.dumps({"name": "Deepnote Match Intelligence", "short_name": "Dee
                        "display": "standalone", "background_color": "#0b0f14", "theme_color": "#0b0f14",
                        "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False)
 SW = """// Once agdan (taze veri), ag yoksa son kopya.
-const C='deepnote-v3';
+const C='deepnote-v4';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>self.clients.claim());
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
