@@ -1,0 +1,3908 @@
+{
+  "league": 136,
+  "season": 2024,
+  "code": "I2",
+  "fetched_utc": "2026-12-18T07:42:11.588685+00:00",
+  "fixtures": [
+    {
+      "id": 1234631,
+      "date": "2024-08-16T21:30:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Palermo",
+      "hid": 518,
+      "aid": 522
+    },
+    {
+      "id": 1234630,
+      "date": "2024-08-17T21:30:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Juve Stabia",
+      "hid": 508,
+      "aid": 863
+    },
+    {
+      "id": 1234638,
+      "date": "2024-08-17T21:30:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Cittadella",
+      "hid": 514,
+      "aid": 510
+    },
+    {
+      "id": 1234636,
+      "date": "2024-08-17T21:30:00+03:00",
+      "ref": "G. Manganiello",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Spezia",
+      "hid": 801,
+      "aid": 515
+    },
+    {
+      "id": 1234639,
+      "date": "2024-08-17T21:30:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Modena",
+      "hid": 1578,
+      "aid": 899
+    },
+    {
+      "id": 1234633,
+      "date": "2024-08-18T21:30:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Carrarese",
+      "hid": 509,
+      "aid": 1581
+    },
+    {
+      "id": 1234635,
+      "date": "2024-08-18T21:30:00+03:00",
+      "ref": "R. Abisso",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Sampdoria",
+      "hid": 512,
+      "aid": 498
+    },
+    {
+      "id": 1234637,
+      "date": "2024-08-18T21:30:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Mantova",
+      "hid": 880,
+      "aid": 1693
+    },
+    {
+      "id": 1234632,
+      "date": "2024-08-18T21:30:00+03:00",
+      "ref": "M. Piccinini",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Sassuolo",
+      "hid": 1687,
+      "aid": 488
+    },
+    {
+      "id": 1234634,
+      "date": "2024-08-18T21:30:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Cremonese",
+      "hid": 10137,
+      "aid": 520
+    },
+    {
+      "id": 1234644,
+      "date": "2024-08-23T21:30:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Bari",
+      "hid": 899,
+      "aid": 508
+    },
+    {
+      "id": 1234649,
+      "date": "2024-08-24T20:30:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Salernitana",
+      "hid": 1578,
+      "aid": 514
+    },
+    {
+      "id": 1234647,
+      "date": "2024-08-24T21:30:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Cesena",
+      "hid": 488,
+      "aid": 509
+    },
+    {
+      "id": 1234646,
+      "date": "2024-08-24T21:30:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Reggiana",
+      "hid": 498,
+      "aid": 880
+    },
+    {
+      "id": 1234648,
+      "date": "2024-08-24T21:30:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Frosinone",
+      "hid": 515,
+      "aid": 512
+    },
+    {
+      "id": 1234640,
+      "date": "2024-08-24T21:30:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Cittadella",
+      "hid": 518,
+      "aid": 510
+    },
+    {
+      "id": 1234642,
+      "date": "2024-08-24T21:30:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Carrarese",
+      "hid": 520,
+      "aid": 1581
+    },
+    {
+      "id": 1234645,
+      "date": "2024-08-24T21:30:00+03:00",
+      "ref": "A. Colombo",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Palermo",
+      "hid": 801,
+      "aid": 522
+    },
+    {
+      "id": 1234641,
+      "date": "2024-08-25T21:30:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Juve Stabia",
+      "hid": 1687,
+      "aid": 863
+    },
+    {
+      "id": 1234643,
+      "date": "2024-08-25T21:30:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Cosenza",
+      "hid": 1693,
+      "aid": 10137
+    },
+    {
+      "id": 1234650,
+      "date": "2024-08-27T21:30:00+03:00",
+      "ref": "F. La Penna",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Sassuolo",
+      "hid": 508,
+      "aid": 488
+    },
+    {
+      "id": 1234653,
+      "date": "2024-08-27T21:30:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Pisa",
+      "hid": 510,
+      "aid": 801
+    },
+    {
+      "id": 1234656,
+      "date": "2024-08-27T21:30:00+03:00",
+      "ref": "M. Piccinini",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Modena",
+      "hid": 512,
+      "aid": 899
+    },
+    {
+      "id": 1234659,
+      "date": "2024-08-27T21:30:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Sampdoria",
+      "hid": 514,
+      "aid": 498
+    },
+    {
+      "id": 1234655,
+      "date": "2024-08-27T21:30:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Palermo",
+      "hid": 520,
+      "aid": 522
+    },
+    {
+      "id": 1234658,
+      "date": "2024-08-27T21:30:00+03:00",
+      "ref": "J. Sacchi",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Brescia",
+      "hid": 880,
+      "aid": 518
+    },
+    {
+      "id": 1234651,
+      "date": "2024-08-27T21:30:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Sudtirol",
+      "hid": 1581,
+      "aid": 1578
+    },
+    {
+      "id": 1234652,
+      "date": "2024-08-28T21:30:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Catanzaro",
+      "hid": 509,
+      "aid": 1687
+    },
+    {
+      "id": 1234657,
+      "date": "2024-08-28T21:30:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Mantova",
+      "hid": 863,
+      "aid": 1693
+    },
+    {
+      "id": 1234654,
+      "date": "2024-08-28T21:30:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Spezia",
+      "hid": 10137,
+      "aid": 515
+    },
+    {
+      "id": 1234666,
+      "date": "2024-08-31T19:00:00+03:00",
+      "ref": "F. Maresca",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Bari",
+      "hid": 498,
+      "aid": 508
+    },
+    {
+      "id": 1234667,
+      "date": "2024-08-31T21:30:00+03:00",
+      "ref": "G. Manganiello",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Cremonese",
+      "hid": 488,
+      "aid": 520
+    },
+    {
+      "id": 1234665,
+      "date": "2024-08-31T21:30:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Reggiana",
+      "hid": 801,
+      "aid": 880
+    },
+    {
+      "id": 1234663,
+      "date": "2024-08-31T21:30:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Cittadella",
+      "hid": 899,
+      "aid": 510
+    },
+    {
+      "id": 1234669,
+      "date": "2024-08-31T21:30:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Brescia",
+      "hid": 1578,
+      "aid": 518
+    },
+    {
+      "id": 1234661,
+      "date": "2024-09-01T21:30:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Juve Stabia",
+      "hid": 512,
+      "aid": 863
+    },
+    {
+      "id": 1234668,
+      "date": "2024-09-01T21:30:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Cesena",
+      "hid": 515,
+      "aid": 509
+    },
+    {
+      "id": 1234664,
+      "date": "2024-09-01T21:30:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Cosenza",
+      "hid": 522,
+      "aid": 10137
+    },
+    {
+      "id": 1234660,
+      "date": "2024-09-01T21:30:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Carrarese",
+      "hid": 1687,
+      "aid": 1581
+    },
+    {
+      "id": 1234662,
+      "date": "2024-09-01T21:30:00+03:00",
+      "ref": "R. Abisso",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Salernitana",
+      "hid": 1693,
+      "aid": 514
+    },
+    {
+      "id": 1234673,
+      "date": "2024-09-13T21:30:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Modena",
+      "hid": 509,
+      "aid": 899
+    },
+    {
+      "id": 1234670,
+      "date": "2024-09-14T16:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Mantova",
+      "hid": 508,
+      "aid": 1693
+    },
+    {
+      "id": 1234674,
+      "date": "2024-09-14T16:00:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Catanzaro",
+      "hid": 510,
+      "aid": 1687
+    },
+    {
+      "id": 1234671,
+      "date": "2024-09-14T16:00:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Frosinone",
+      "hid": 518,
+      "aid": 512
+    },
+    {
+      "id": 1234676,
+      "date": "2024-09-14T16:00:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Spezia",
+      "hid": 520,
+      "aid": 515
+    },
+    {
+      "id": 1234677,
+      "date": "2024-09-14T16:00:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Palermo",
+      "hid": 863,
+      "aid": 522
+    },
+    {
+      "id": 1234679,
+      "date": "2024-09-15T16:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Pisa",
+      "hid": 514,
+      "aid": 801
+    },
+    {
+      "id": 1234678,
+      "date": "2024-09-15T16:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Sudtirol",
+      "hid": 880,
+      "aid": 1578
+    },
+    {
+      "id": 1234672,
+      "date": "2024-09-15T16:00:00+03:00",
+      "ref": "M. Mariani",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Sassuolo",
+      "hid": 1581,
+      "aid": 488
+    },
+    {
+      "id": 1234675,
+      "date": "2024-09-15T16:00:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Sampdoria",
+      "hid": 10137,
+      "aid": 498
+    },
+    {
+      "id": 1234680,
+      "date": "2024-09-20T21:30:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Cremonese",
+      "hid": 1687,
+      "aid": 520
+    },
+    {
+      "id": 1234688,
+      "date": "2024-09-21T16:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Sudtirol",
+      "hid": 498,
+      "aid": 1578
+    },
+    {
+      "id": 1234685,
+      "date": "2024-09-21T16:00:00+03:00",
+      "ref": "G. Manganiello",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Cesena",
+      "hid": 522,
+      "aid": 509
+    },
+    {
+      "id": 1234686,
+      "date": "2024-09-21T16:00:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Brescia",
+      "hid": 801,
+      "aid": 518
+    },
+    {
+      "id": 1234687,
+      "date": "2024-09-21T16:00:00+03:00",
+      "ref": "L. Zufferli",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Salernitana",
+      "hid": 880,
+      "aid": 514
+    },
+    {
+      "id": 1234681,
+      "date": "2024-09-21T16:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Sassuolo",
+      "hid": 10137,
+      "aid": 488
+    },
+    {
+      "id": 1234684,
+      "date": "2024-09-21T19:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Juve Stabia",
+      "hid": 899,
+      "aid": 863
+    },
+    {
+      "id": 1234682,
+      "date": "2024-09-22T16:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Bari",
+      "hid": 512,
+      "aid": 508
+    },
+    {
+      "id": 1234689,
+      "date": "2024-09-22T16:00:00+03:00",
+      "ref": "A. Rapuano",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Carrarese",
+      "hid": 515,
+      "aid": 1581
+    },
+    {
+      "id": 1234683,
+      "date": "2024-09-22T16:00:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Cittadella",
+      "hid": 1693,
+      "aid": 510
+    },
+    {
+      "id": 1234694,
+      "date": "2024-09-27T21:30:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Frosinone",
+      "hid": 510,
+      "aid": 512
+    },
+    {
+      "id": 1234698,
+      "date": "2024-09-28T16:00:00+03:00",
+      "ref": "M. Piccinini",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Spezia",
+      "hid": 488,
+      "aid": 515
+    },
+    {
+      "id": 1234690,
+      "date": "2024-09-28T16:00:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Cosenza",
+      "hid": 508,
+      "aid": 10137
+    },
+    {
+      "id": 1234692,
+      "date": "2024-09-28T16:00:00+03:00",
+      "ref": "M. Marcenaro",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Reggiana",
+      "hid": 1581,
+      "aid": 880
+    },
+    {
+      "id": 1234693,
+      "date": "2024-09-29T16:00:00+03:00",
+      "ref": "D. Chiffi",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Mantova",
+      "hid": 509,
+      "aid": 1693
+    },
+    {
+      "id": 1234697,
+      "date": "2024-09-29T16:00:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Catanzaro",
+      "hid": 514,
+      "aid": 1687
+    },
+    {
+      "id": 1234695,
+      "date": "2024-09-29T16:00:00+03:00",
+      "ref": "D. Doveri",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Pisa",
+      "hid": 863,
+      "aid": 801
+    },
+    {
+      "id": 1234696,
+      "date": "2024-09-29T16:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Sampdoria",
+      "hid": 899,
+      "aid": 498
+    },
+    {
+      "id": 1234699,
+      "date": "2024-09-30T20:30:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Palermo",
+      "hid": 1578,
+      "aid": 522
+    },
+    {
+      "id": 1234691,
+      "date": "2024-09-30T21:30:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Cremonese",
+      "hid": 518,
+      "aid": 520
+    },
+    {
+      "id": 1234707,
+      "date": "2024-10-04T21:30:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Juve Stabia",
+      "hid": 498,
+      "aid": 863
+    },
+    {
+      "id": 1234708,
+      "date": "2024-10-05T16:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Cittadella",
+      "hid": 488,
+      "aid": 510
+    },
+    {
+      "id": 1234703,
+      "date": "2024-10-05T16:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Carrarese",
+      "hid": 512,
+      "aid": 1581
+    },
+    {
+      "id": 1234709,
+      "date": "2024-10-05T16:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Reggiana",
+      "hid": 515,
+      "aid": 880
+    },
+    {
+      "id": 1234706,
+      "date": "2024-10-05T16:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Cesena",
+      "hid": 801,
+      "aid": 509
+    },
+    {
+      "id": 1234702,
+      "date": "2024-10-06T16:00:00+03:00",
+      "ref": "G. Manganiello",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Bari",
+      "hid": 520,
+      "aid": 508
+    },
+    {
+      "id": 1234705,
+      "date": "2024-10-06T16:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Salernitana",
+      "hid": 522,
+      "aid": 514
+    },
+    {
+      "id": 1234700,
+      "date": "2024-10-06T16:00:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Modena",
+      "hid": 1687,
+      "aid": 899
+    },
+    {
+      "id": 1234704,
+      "date": "2024-10-06T16:00:00+03:00",
+      "ref": "M. Fabbri",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Brescia",
+      "hid": 1693,
+      "aid": 518
+    },
+    {
+      "id": 1234701,
+      "date": "2024-10-06T16:00:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Sudtirol",
+      "hid": 10137,
+      "aid": 1578
+    },
+    {
+      "id": 1234710,
+      "date": "2024-10-18T21:30:00+03:00",
+      "ref": "A. Colombo",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Catanzaro",
+      "hid": 508,
+      "aid": 1687
+    },
+    {
+      "id": 1234714,
+      "date": "2024-10-19T16:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Cosenza",
+      "hid": 510,
+      "aid": 10137
+    },
+    {
+      "id": 1234718,
+      "date": "2024-10-19T16:00:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Spezia",
+      "hid": 514,
+      "aid": 515
+    },
+    {
+      "id": 1234716,
+      "date": "2024-10-19T16:00:00+03:00",
+      "ref": "A. Rapuano",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Palermo",
+      "hid": 899,
+      "aid": 522
+    },
+    {
+      "id": 1234719,
+      "date": "2024-10-19T16:00:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Pisa",
+      "hid": 1578,
+      "aid": 801
+    },
+    {
+      "id": 1234711,
+      "date": "2024-10-19T18:15:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Sassuolo",
+      "hid": 518,
+      "aid": 488
+    },
+    {
+      "id": 1234715,
+      "date": "2024-10-20T16:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Cremonese",
+      "hid": 863,
+      "aid": 520
+    },
+    {
+      "id": 1234717,
+      "date": "2024-10-20T16:00:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Frosinone",
+      "hid": 880,
+      "aid": 512
+    },
+    {
+      "id": 1234712,
+      "date": "2024-10-20T16:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Mantova",
+      "hid": 1581,
+      "aid": 1693
+    },
+    {
+      "id": 1234713,
+      "date": "2024-10-20T18:15:00+03:00",
+      "ref": "M. Piccinini",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Sampdoria",
+      "hid": 509,
+      "aid": 498
+    },
+    {
+      "id": 1234729,
+      "date": "2024-10-25T21:30:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Bari",
+      "hid": 515,
+      "aid": 508
+    },
+    {
+      "id": 1234722,
+      "date": "2024-10-26T16:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Brescia",
+      "hid": 509,
+      "aid": 518
+    },
+    {
+      "id": 1234724,
+      "date": "2024-10-26T16:00:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Salernitana",
+      "hid": 520,
+      "aid": 514
+    },
+    {
+      "id": 1234726,
+      "date": "2024-10-26T16:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Reggiana",
+      "hid": 522,
+      "aid": 880
+    },
+    {
+      "id": 1234723,
+      "date": "2024-10-26T16:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Juve Stabia",
+      "hid": 10137,
+      "aid": 863
+    },
+    {
+      "id": 1234728,
+      "date": "2024-10-26T18:15:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Modena",
+      "hid": 488,
+      "aid": 899
+    },
+    {
+      "id": 1234720,
+      "date": "2024-10-26T18:15:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Cittadella",
+      "hid": 1581,
+      "aid": 510
+    },
+    {
+      "id": 1234727,
+      "date": "2024-10-27T17:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Mantova",
+      "hid": 498,
+      "aid": 1693
+    },
+    {
+      "id": 1234725,
+      "date": "2024-10-27T17:00:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Pisa",
+      "hid": 512,
+      "aid": 801
+    },
+    {
+      "id": 1234721,
+      "date": "2024-10-27T17:00:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Sudtirol",
+      "hid": 1687,
+      "aid": 1578
+    },
+    {
+      "id": 1234730,
+      "date": "2024-10-29T22:30:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Carrarese",
+      "hid": 508,
+      "aid": 1581
+    },
+    {
+      "id": 1234738,
+      "date": "2024-10-29T22:30:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Cesena",
+      "hid": 514,
+      "aid": 509
+    },
+    {
+      "id": 1234731,
+      "date": "2024-10-29T22:30:00+03:00",
+      "ref": "G. Manganiello",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Spezia",
+      "hid": 518,
+      "aid": 515
+    },
+    {
+      "id": 1234733,
+      "date": "2024-10-29T22:30:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Sassuolo",
+      "hid": 863,
+      "aid": 488
+    },
+    {
+      "id": 1234737,
+      "date": "2024-10-29T22:30:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Cosenza",
+      "hid": 880,
+      "aid": 10137
+    },
+    {
+      "id": 1234735,
+      "date": "2024-10-29T22:30:00+03:00",
+      "ref": "M. Marcenaro",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Cremonese",
+      "hid": 899,
+      "aid": 520
+    },
+    {
+      "id": 1234739,
+      "date": "2024-10-30T21:30:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Frosinone",
+      "hid": 1578,
+      "aid": 512
+    },
+    {
+      "id": 1234732,
+      "date": "2024-10-30T22:30:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Sampdoria",
+      "hid": 510,
+      "aid": 498
+    },
+    {
+      "id": 1234736,
+      "date": "2024-10-30T22:30:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Catanzaro",
+      "hid": 801,
+      "aid": 1687
+    },
+    {
+      "id": 1234734,
+      "date": "2024-10-30T22:30:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Palermo",
+      "hid": 1693,
+      "aid": 522
+    },
+    {
+      "id": 1234740,
+      "date": "2024-11-02T17:00:00+03:00",
+      "ref": "J. Sacchi",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Reggiana",
+      "hid": 508,
+      "aid": 880
+    },
+    {
+      "id": 1234749,
+      "date": "2024-11-02T17:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Modena",
+      "hid": 515,
+      "aid": 899
+    },
+    {
+      "id": 1234741,
+      "date": "2024-11-02T17:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Juve Stabia",
+      "hid": 1581,
+      "aid": 863
+    },
+    {
+      "id": 1234743,
+      "date": "2024-11-03T17:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Sudtirol",
+      "hid": 509,
+      "aid": 1578
+    },
+    {
+      "id": 1234745,
+      "date": "2024-11-03T17:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Pisa",
+      "hid": 520,
+      "aid": 801
+    },
+    {
+      "id": 1234746,
+      "date": "2024-11-03T17:00:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Cittadella",
+      "hid": 522,
+      "aid": 510
+    },
+    {
+      "id": 1234742,
+      "date": "2024-11-03T17:00:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Frosinone",
+      "hid": 1687,
+      "aid": 512
+    },
+    {
+      "id": 1234744,
+      "date": "2024-11-03T17:00:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Salernitana",
+      "hid": 10137,
+      "aid": 514
+    },
+    {
+      "id": 1234748,
+      "date": "2024-11-03T19:15:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Mantova",
+      "hid": 488,
+      "aid": 1693
+    },
+    {
+      "id": 1234747,
+      "date": "2024-11-03T19:15:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Brescia",
+      "hid": 498,
+      "aid": 518
+    },
+    {
+      "id": 1234752,
+      "date": "2024-11-08T22:30:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Palermo",
+      "hid": 512,
+      "aid": 522
+    },
+    {
+      "id": 1234750,
+      "date": "2024-11-09T17:00:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Cosenza",
+      "hid": 518,
+      "aid": 10137
+    },
+    {
+      "id": 1234756,
+      "date": "2024-11-09T17:00:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Sampdoria",
+      "hid": 801,
+      "aid": 498
+    },
+    {
+      "id": 1234755,
+      "date": "2024-11-09T17:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Carrarese",
+      "hid": 899,
+      "aid": 1581
+    },
+    {
+      "id": 1234759,
+      "date": "2024-11-09T17:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Sassuolo",
+      "hid": 1578,
+      "aid": 488
+    },
+    {
+      "id": 1234754,
+      "date": "2024-11-09T19:15:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Cremonese",
+      "hid": 1693,
+      "aid": 520
+    },
+    {
+      "id": 1234751,
+      "date": "2024-11-10T17:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Cesena",
+      "hid": 510,
+      "aid": 509
+    },
+    {
+      "id": 1234753,
+      "date": "2024-11-10T17:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Spezia",
+      "hid": 863,
+      "aid": 515
+    },
+    {
+      "id": 1234757,
+      "date": "2024-11-10T17:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Catanzaro",
+      "hid": 880,
+      "aid": 1687
+    },
+    {
+      "id": 1234758,
+      "date": "2024-11-10T19:15:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Bari",
+      "hid": 514,
+      "aid": 508
+    },
+    {
+      "id": 1234764,
+      "date": "2024-11-22T22:30:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Modena",
+      "hid": 10137,
+      "aid": 899
+    },
+    {
+      "id": 1234768,
+      "date": "2024-11-23T17:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Salernitana",
+      "hid": 488,
+      "aid": 514
+    },
+    {
+      "id": 1234766,
+      "date": "2024-11-23T17:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Brescia",
+      "hid": 863,
+      "aid": 518
+    },
+    {
+      "id": 1234761,
+      "date": "2024-11-23T17:00:00+03:00",
+      "ref": "M. Guida",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Pisa",
+      "hid": 1581,
+      "aid": 801
+    },
+    {
+      "id": 1234762,
+      "date": "2024-11-23T17:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Mantova",
+      "hid": 1687,
+      "aid": 1693
+    },
+    {
+      "id": 1234763,
+      "date": "2024-11-23T19:15:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Reggiana",
+      "hid": 509,
+      "aid": 880
+    },
+    {
+      "id": 1234760,
+      "date": "2024-11-24T17:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Cittadella",
+      "hid": 508,
+      "aid": 510
+    },
+    {
+      "id": 1234769,
+      "date": "2024-11-24T17:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Sudtirol",
+      "hid": 515,
+      "aid": 1578
+    },
+    {
+      "id": 1234765,
+      "date": "2024-11-24T17:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Frosinone",
+      "hid": 520,
+      "aid": 512
+    },
+    {
+      "id": 1234767,
+      "date": "2024-11-24T19:15:00+03:00",
+      "ref": "D. Doveri",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Sampdoria",
+      "hid": 522,
+      "aid": 498
+    },
+    {
+      "id": 1234776,
+      "date": "2024-11-29T22:30:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Sassuolo",
+      "hid": 880,
+      "aid": 488
+    },
+    {
+      "id": 1234778,
+      "date": "2024-11-30T17:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Catanzaro",
+      "hid": 498,
+      "aid": 1687
+    },
+    {
+      "id": 1234771,
+      "date": "2024-11-30T17:00:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Juve Stabia",
+      "hid": 510,
+      "aid": 863
+    },
+    {
+      "id": 1234770,
+      "date": "2024-11-30T17:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Bari",
+      "hid": 518,
+      "aid": 508
+    },
+    {
+      "id": 1234779,
+      "date": "2024-11-30T17:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Cremonese",
+      "hid": 1578,
+      "aid": 520
+    },
+    {
+      "id": 1234773,
+      "date": "2024-11-30T19:15:00+03:00",
+      "ref": "M. Piccinini",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Modena",
+      "hid": 1693,
+      "aid": 899
+    },
+    {
+      "id": 1234772,
+      "date": "2024-12-01T17:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Cesena",
+      "hid": 512,
+      "aid": 509
+    },
+    {
+      "id": 1234774,
+      "date": "2024-12-01T17:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Spezia",
+      "hid": 522,
+      "aid": 515
+    },
+    {
+      "id": 1234775,
+      "date": "2024-12-01T17:00:00+03:00",
+      "ref": "M. Di Bello",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Cosenza",
+      "hid": 801,
+      "aid": 10137
+    },
+    {
+      "id": 1234777,
+      "date": "2024-12-01T19:15:00+03:00",
+      "ref": "F. La Penna",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Carrarese",
+      "hid": 514,
+      "aid": 1581
+    },
+    {
+      "id": 1234785,
+      "date": "2024-12-06T22:30:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Sudtirol",
+      "hid": 863,
+      "aid": 1578
+    },
+    {
+      "id": 1234780,
+      "date": "2024-12-07T17:00:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Cesena",
+      "hid": 508,
+      "aid": 509
+    },
+    {
+      "id": 1234787,
+      "date": "2024-12-07T17:00:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Salernitana",
+      "hid": 899,
+      "aid": 514
+    },
+    {
+      "id": 1234781,
+      "date": "2024-12-07T17:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Palermo",
+      "hid": 1581,
+      "aid": 522
+    },
+    {
+      "id": 1234786,
+      "date": "2024-12-07T17:00:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Pisa",
+      "hid": 1693,
+      "aid": 801
+    },
+    {
+      "id": 1234783,
+      "date": "2024-12-07T19:15:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Frosinone",
+      "hid": 10137,
+      "aid": 512
+    },
+    {
+      "id": 1234789,
+      "date": "2024-12-08T17:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Cittadella",
+      "hid": 515,
+      "aid": 510
+    },
+    {
+      "id": 1234784,
+      "date": "2024-12-08T17:00:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Reggiana",
+      "hid": 520,
+      "aid": 880
+    },
+    {
+      "id": 1234782,
+      "date": "2024-12-08T17:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Brescia",
+      "hid": 1687,
+      "aid": 518
+    },
+    {
+      "id": 1234788,
+      "date": "2024-12-08T19:15:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Sampdoria",
+      "hid": 488,
+      "aid": 498
+    },
+    {
+      "id": 1234795,
+      "date": "2024-12-13T22:30:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Bari",
+      "hid": 801,
+      "aid": 508
+    },
+    {
+      "id": 1234791,
+      "date": "2024-12-14T17:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Cosenza",
+      "hid": 509,
+      "aid": 10137
+    },
+    {
+      "id": 1234793,
+      "date": "2024-12-14T17:00:00+03:00",
+      "ref": "D. Massa",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Sassuolo",
+      "hid": 512,
+      "aid": 488
+    },
+    {
+      "id": 1234796,
+      "date": "2024-12-14T17:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Modena",
+      "hid": 880,
+      "aid": 899
+    },
+    {
+      "id": 1234799,
+      "date": "2024-12-14T17:00:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Mantova",
+      "hid": 1578,
+      "aid": 1693
+    },
+    {
+      "id": 1234798,
+      "date": "2024-12-14T19:15:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Spezia",
+      "hid": 498,
+      "aid": 515
+    },
+    {
+      "id": 1234792,
+      "date": "2024-12-15T17:00:00+03:00",
+      "ref": "M. Marcenaro",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Cremonese",
+      "hid": 510,
+      "aid": 520
+    },
+    {
+      "id": 1234790,
+      "date": "2024-12-15T17:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Carrarese",
+      "hid": 518,
+      "aid": 1581
+    },
+    {
+      "id": 1234794,
+      "date": "2024-12-15T17:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Catanzaro",
+      "hid": 522,
+      "aid": 1687
+    },
+    {
+      "id": 1234797,
+      "date": "2024-12-15T19:15:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Juve Stabia",
+      "hid": 514,
+      "aid": 863
+    },
+    {
+      "id": 1234808,
+      "date": "2024-12-20T22:30:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Brescia",
+      "hid": 514,
+      "aid": 518
+    },
+    {
+      "id": 1234809,
+      "date": "2024-12-21T17:00:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Palermo",
+      "hid": 488,
+      "aid": 522
+    },
+    {
+      "id": 1234800,
+      "date": "2024-12-21T17:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Sudtirol",
+      "hid": 508,
+      "aid": 1578
+    },
+    {
+      "id": 1234801,
+      "date": "2024-12-21T17:00:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Cosenza",
+      "hid": 1581,
+      "aid": 10137
+    },
+    {
+      "id": 1234806,
+      "date": "2024-12-21T17:00:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Frosinone",
+      "hid": 1693,
+      "aid": 512
+    },
+    {
+      "id": 1234803,
+      "date": "2024-12-21T19:15:00+03:00",
+      "ref": "A. Colombo",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Reggiana",
+      "hid": 510,
+      "aid": 880
+    },
+    {
+      "id": 1234807,
+      "date": "2024-12-21T19:15:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Pisa",
+      "hid": 899,
+      "aid": 801
+    },
+    {
+      "id": 1234802,
+      "date": "2024-12-21T19:15:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Spezia",
+      "hid": 1687,
+      "aid": 515
+    },
+    {
+      "id": 1234805,
+      "date": "2024-12-22T17:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Cesena",
+      "hid": 863,
+      "aid": 509
+    },
+    {
+      "id": 1234804,
+      "date": "2024-12-22T19:15:00+03:00",
+      "ref": "M. Mariani",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Sampdoria",
+      "hid": 520,
+      "aid": 498
+    },
+    {
+      "id": 1234815,
+      "date": "2024-12-26T14:30:00+03:00",
+      "ref": "R. Abisso",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Sassuolo",
+      "hid": 801,
+      "aid": 488
+    },
+    {
+      "id": 1234811,
+      "date": "2024-12-26T17:00:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Cremonese",
+      "hid": 509,
+      "aid": 520
+    },
+    {
+      "id": 1234813,
+      "date": "2024-12-26T17:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Salernitana",
+      "hid": 512,
+      "aid": 514
+    },
+    {
+      "id": 1234818,
+      "date": "2024-12-26T17:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Mantova",
+      "hid": 515,
+      "aid": 1693
+    },
+    {
+      "id": 1234810,
+      "date": "2024-12-26T17:00:00+03:00",
+      "ref": "L. Zufferli",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Modena",
+      "hid": 518,
+      "aid": 899
+    },
+    {
+      "id": 1234816,
+      "date": "2024-12-26T17:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Juve Stabia",
+      "hid": 880,
+      "aid": 863
+    },
+    {
+      "id": 1234819,
+      "date": "2024-12-26T17:00:00+03:00",
+      "ref": "D. Chiffi",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Cittadella",
+      "hid": 1578,
+      "aid": 510
+    },
+    {
+      "id": 1234812,
+      "date": "2024-12-26T17:00:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Catanzaro",
+      "hid": 10137,
+      "aid": 1687
+    },
+    {
+      "id": 1234814,
+      "date": "2024-12-26T20:00:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Bari",
+      "hid": 522,
+      "aid": 508
+    },
+    {
+      "id": 1234817,
+      "date": "2024-12-26T22:30:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Carrarese",
+      "hid": 498,
+      "aid": 1581
+    },
+    {
+      "id": 1234824,
+      "date": "2024-12-29T14:30:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Brescia",
+      "hid": 520,
+      "aid": 518
+    },
+    {
+      "id": 1234829,
+      "date": "2024-12-29T17:00:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Cosenza",
+      "hid": 488,
+      "aid": 10137
+    },
+    {
+      "id": 1234820,
+      "date": "2024-12-29T17:00:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Spezia",
+      "hid": 508,
+      "aid": 515
+    },
+    {
+      "id": 1234827,
+      "date": "2024-12-29T17:00:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Sudtirol",
+      "hid": 899,
+      "aid": 1578
+    },
+    {
+      "id": 1234821,
+      "date": "2024-12-29T17:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Cesena",
+      "hid": 1581,
+      "aid": 509
+    },
+    {
+      "id": 1234826,
+      "date": "2024-12-29T17:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Reggiana",
+      "hid": 1693,
+      "aid": 880
+    },
+    {
+      "id": 1234823,
+      "date": "2024-12-29T19:15:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Palermo",
+      "hid": 510,
+      "aid": 522
+    },
+    {
+      "id": 1234825,
+      "date": "2024-12-29T19:15:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Frosinone",
+      "hid": 863,
+      "aid": 512
+    },
+    {
+      "id": 1234822,
+      "date": "2024-12-29T19:15:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Salernitana",
+      "hid": 1687,
+      "aid": 514
+    },
+    {
+      "id": 1234828,
+      "date": "2024-12-29T21:30:00+03:00",
+      "ref": "J. Sacchi",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Pisa",
+      "hid": 498,
+      "aid": 801
+    },
+    {
+      "id": 1234837,
+      "date": "2025-01-12T14:30:00+03:00",
+      "ref": "A. Rapuano",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Sassuolo",
+      "hid": 514,
+      "aid": 488
+    },
+    {
+      "id": 1234833,
+      "date": "2025-01-12T17:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Cremonese",
+      "hid": 512,
+      "aid": 520
+    },
+    {
+      "id": 1234838,
+      "date": "2025-01-12T17:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Juve Stabia",
+      "hid": 515,
+      "aid": 863
+    },
+    {
+      "id": 1234834,
+      "date": "2025-01-12T17:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Modena",
+      "hid": 522,
+      "aid": 899
+    },
+    {
+      "id": 1234836,
+      "date": "2025-01-12T17:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Bari",
+      "hid": 880,
+      "aid": 508
+    },
+    {
+      "id": 1234839,
+      "date": "2025-01-12T17:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Catanzaro",
+      "hid": 1578,
+      "aid": 1687
+    },
+    {
+      "id": 1234832,
+      "date": "2025-01-12T17:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Mantova",
+      "hid": 10137,
+      "aid": 1693
+    },
+    {
+      "id": 1234831,
+      "date": "2025-01-12T19:15:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Cittadella",
+      "hid": 509,
+      "aid": 510
+    },
+    {
+      "id": 1234830,
+      "date": "2025-01-12T21:30:00+03:00",
+      "ref": "D. Massa",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Sampdoria",
+      "hid": 518,
+      "aid": 498
+    },
+    {
+      "id": 1234835,
+      "date": "2025-01-13T22:30:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Carrarese",
+      "hid": 801,
+      "aid": 1581
+    },
+    {
+      "id": 1234848,
+      "date": "2025-01-17T22:30:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Cesena",
+      "hid": 498,
+      "aid": 509
+    },
+    {
+      "id": 1234843,
+      "date": "2025-01-18T17:00:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Mantova",
+      "hid": 510,
+      "aid": 1693
+    },
+    {
+      "id": 1234847,
+      "date": "2025-01-18T17:00:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Reggiana",
+      "hid": 514,
+      "aid": 880
+    },
+    {
+      "id": 1234844,
+      "date": "2025-01-18T17:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Cosenza",
+      "hid": 520,
+      "aid": 10137
+    },
+    {
+      "id": 1234845,
+      "date": "2025-01-18T17:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Frosinone",
+      "hid": 899,
+      "aid": 512
+    },
+    {
+      "id": 1234840,
+      "date": "2025-01-18T19:15:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Brescia",
+      "hid": 508,
+      "aid": 518
+    },
+    {
+      "id": 1234849,
+      "date": "2025-01-19T17:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Sudtirol",
+      "hid": 488,
+      "aid": 1578
+    },
+    {
+      "id": 1234846,
+      "date": "2025-01-19T17:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Juve Stabia",
+      "hid": 522,
+      "aid": 863
+    },
+    {
+      "id": 1234842,
+      "date": "2025-01-19T17:00:00+03:00",
+      "ref": "F. La Penna",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Pisa",
+      "hid": 1687,
+      "aid": 801
+    },
+    {
+      "id": 1234841,
+      "date": "2025-01-19T19:15:00+03:00",
+      "ref": "S. Sozza",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Spezia",
+      "hid": 1581,
+      "aid": 515
+    },
+    {
+      "id": 1234859,
+      "date": "2025-01-24T22:30:00+03:00",
+      "ref": "M. Piccinini",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Sassuolo",
+      "hid": 515,
+      "aid": 488
+    },
+    {
+      "id": 1234851,
+      "date": "2025-01-25T17:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Bari",
+      "hid": 509,
+      "aid": 508
+    },
+    {
+      "id": 1234854,
+      "date": "2025-01-25T17:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Sudtirol",
+      "hid": 512,
+      "aid": 1578
+    },
+    {
+      "id": 1234855,
+      "date": "2025-01-25T17:00:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Carrarese",
+      "hid": 863,
+      "aid": 1581
+    },
+    {
+      "id": 1234852,
+      "date": "2025-01-25T17:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Cittadella",
+      "hid": 10137,
+      "aid": 510
+    },
+    {
+      "id": 1234856,
+      "date": "2025-01-25T19:15:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Sampdoria",
+      "hid": 1693,
+      "aid": 498
+    },
+    {
+      "id": 1234850,
+      "date": "2025-01-26T17:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Catanzaro",
+      "hid": 518,
+      "aid": 1687
+    },
+    {
+      "id": 1234857,
+      "date": "2025-01-26T17:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Salernitana",
+      "hid": 801,
+      "aid": 514
+    },
+    {
+      "id": 1234858,
+      "date": "2025-01-26T17:00:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Palermo",
+      "hid": 880,
+      "aid": 522
+    },
+    {
+      "id": 1234853,
+      "date": "2025-01-26T19:15:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Modena",
+      "hid": 520,
+      "aid": 899
+    },
+    {
+      "id": 1234865,
+      "date": "2025-01-31T22:30:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Pisa",
+      "hid": 522,
+      "aid": 801
+    },
+    {
+      "id": 1234868,
+      "date": "2025-02-01T17:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Juve Stabia",
+      "hid": 488,
+      "aid": 863
+    },
+    {
+      "id": 1234867,
+      "date": "2025-02-01T17:00:00+03:00",
+      "ref": "M. Di Bello",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Cosenza",
+      "hid": 498,
+      "aid": 10137
+    },
+    {
+      "id": 1234863,
+      "date": "2025-02-01T17:00:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Spezia",
+      "hid": 510,
+      "aid": 515
+    },
+    {
+      "id": 1234862,
+      "date": "2025-02-01T17:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Cesena",
+      "hid": 1687,
+      "aid": 509
+    },
+    {
+      "id": 1234864,
+      "date": "2025-02-01T19:15:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Mantova",
+      "hid": 899,
+      "aid": 1693
+    },
+    {
+      "id": 1234866,
+      "date": "2025-02-02T17:00:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Cremonese",
+      "hid": 514,
+      "aid": 520
+    },
+    {
+      "id": 1234869,
+      "date": "2025-02-02T17:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Reggiana",
+      "hid": 1578,
+      "aid": 880
+    },
+    {
+      "id": 1234861,
+      "date": "2025-02-02T17:00:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Brescia",
+      "hid": 1581,
+      "aid": 518
+    },
+    {
+      "id": 1234860,
+      "date": "2025-02-02T19:15:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Frosinone",
+      "hid": 508,
+      "aid": 512
+    },
+    {
+      "id": 1234870,
+      "date": "2025-02-07T22:30:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Salernitana",
+      "hid": 518,
+      "aid": 514
+    },
+    {
+      "id": 1234873,
+      "date": "2025-02-08T17:00:00+03:00",
+      "ref": "F. Maresca",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Catanzaro",
+      "hid": 512,
+      "aid": 1687
+    },
+    {
+      "id": 1234876,
+      "date": "2025-02-08T17:00:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Cittadella",
+      "hid": 801,
+      "aid": 510
+    },
+    {
+      "id": 1234875,
+      "date": "2025-02-08T17:00:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Sassuolo",
+      "hid": 1693,
+      "aid": 488
+    },
+    {
+      "id": 1234871,
+      "date": "2025-02-08T17:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Carrarese",
+      "hid": 10137,
+      "aid": 1581
+    },
+    {
+      "id": 1234878,
+      "date": "2025-02-08T19:15:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Modena",
+      "hid": 498,
+      "aid": 899
+    },
+    {
+      "id": 1234879,
+      "date": "2025-02-09T17:00:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Palermo",
+      "hid": 515,
+      "aid": 522
+    },
+    {
+      "id": 1234872,
+      "date": "2025-02-09T17:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Sudtirol",
+      "hid": 520,
+      "aid": 1578
+    },
+    {
+      "id": 1234877,
+      "date": "2025-02-09T17:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Cesena",
+      "hid": 880,
+      "aid": 509
+    },
+    {
+      "id": 1234874,
+      "date": "2025-02-09T19:15:00+03:00",
+      "ref": "G. Sacchi",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Bari",
+      "hid": 863,
+      "aid": 508
+    },
+    {
+      "id": 1234882,
+      "date": "2025-02-14T22:30:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Cittadella",
+      "hid": 1687,
+      "aid": 510
+    },
+    {
+      "id": 1234888,
+      "date": "2025-02-15T17:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Brescia",
+      "hid": 488,
+      "aid": 518
+    },
+    {
+      "id": 1234886,
+      "date": "2025-02-15T17:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Spezia",
+      "hid": 899,
+      "aid": 515
+    },
+    {
+      "id": 1234889,
+      "date": "2025-02-15T17:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Sampdoria",
+      "hid": 1578,
+      "aid": 498
+    },
+    {
+      "id": 1234881,
+      "date": "2025-02-15T17:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Salernitana",
+      "hid": 1581,
+      "aid": 514
+    },
+    {
+      "id": 1234880,
+      "date": "2025-02-15T19:15:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Cremonese",
+      "hid": 508,
+      "aid": 520
+    },
+    {
+      "id": 1234884,
+      "date": "2025-02-16T17:00:00+03:00",
+      "ref": "A. Rapuano",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Reggiana",
+      "hid": 512,
+      "aid": 880
+    },
+    {
+      "id": 1234887,
+      "date": "2025-02-16T17:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Mantova",
+      "hid": 522,
+      "aid": 1693
+    },
+    {
+      "id": 1234885,
+      "date": "2025-02-16T17:00:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Cosenza",
+      "hid": 863,
+      "aid": 10137
+    },
+    {
+      "id": 1234883,
+      "date": "2025-02-16T19:15:00+03:00",
+      "ref": "F. Maresca",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Pisa",
+      "hid": 509,
+      "aid": 801
+    },
+    {
+      "id": 1234898,
+      "date": "2025-02-21T22:30:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Sassuolo",
+      "hid": 498,
+      "aid": 488
+    },
+    {
+      "id": 1234891,
+      "date": "2025-02-22T17:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Modena",
+      "hid": 510,
+      "aid": 899
+    },
+    {
+      "id": 1234895,
+      "date": "2025-02-22T17:00:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Juve Stabia",
+      "hid": 801,
+      "aid": 863
+    },
+    {
+      "id": 1234896,
+      "date": "2025-02-22T17:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Carrarese",
+      "hid": 880,
+      "aid": 1581
+    },
+    {
+      "id": 1234894,
+      "date": "2025-02-22T17:00:00+03:00",
+      "ref": "G. Scatena",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Bari",
+      "hid": 1693,
+      "aid": 508
+    },
+    {
+      "id": 1234893,
+      "date": "2025-02-22T19:15:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Cesena",
+      "hid": 520,
+      "aid": 509
+    },
+    {
+      "id": 1234899,
+      "date": "2025-02-23T17:00:00+03:00",
+      "ref": "F. La Penna",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Catanzaro",
+      "hid": 515,
+      "aid": 1687
+    },
+    {
+      "id": 1234890,
+      "date": "2025-02-23T17:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Sudtirol",
+      "hid": 518,
+      "aid": 1578
+    },
+    {
+      "id": 1234892,
+      "date": "2025-02-23T17:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Palermo",
+      "hid": 10137,
+      "aid": 522
+    },
+    {
+      "id": 1234897,
+      "date": "2025-02-23T19:15:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Frosinone",
+      "hid": 514,
+      "aid": 512
+    },
+    {
+      "id": 1234909,
+      "date": "2025-02-28T21:30:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Spezia",
+      "hid": 1578,
+      "aid": 515
+    },
+    {
+      "id": 1234903,
+      "date": "2025-03-01T17:00:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Salernitana",
+      "hid": 509,
+      "aid": 514
+    },
+    {
+      "id": 1234904,
+      "date": "2025-03-01T17:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Mantova",
+      "hid": 512,
+      "aid": 1693
+    },
+    {
+      "id": 1234905,
+      "date": "2025-03-01T17:00:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Cittadella",
+      "hid": 863,
+      "aid": 510
+    },
+    {
+      "id": 1234901,
+      "date": "2025-03-01T17:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Cremonese",
+      "hid": 1581,
+      "aid": 520
+    },
+    {
+      "id": 1234908,
+      "date": "2025-03-01T19:15:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Pisa",
+      "hid": 488,
+      "aid": 801
+    },
+    {
+      "id": 1234907,
+      "date": "2025-03-02T17:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Brescia",
+      "hid": 522,
+      "aid": 518
+    },
+    {
+      "id": 1234906,
+      "date": "2025-03-02T17:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Cosenza",
+      "hid": 899,
+      "aid": 10137
+    },
+    {
+      "id": 1234902,
+      "date": "2025-03-02T17:00:00+03:00",
+      "ref": "J. Sacchi",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Reggiana",
+      "hid": 1687,
+      "aid": 880
+    },
+    {
+      "id": 1234900,
+      "date": "2025-03-02T19:15:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Sampdoria",
+      "hid": 508,
+      "aid": 498
+    },
+    {
+      "id": 1234913,
+      "date": "2025-03-07T22:30:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Reggiana",
+      "hid": 10137,
+      "aid": 880
+    },
+    {
+      "id": 1234916,
+      "date": "2025-03-08T17:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Modena",
+      "hid": 514,
+      "aid": 899
+    },
+    {
+      "id": 1234914,
+      "date": "2025-03-08T17:00:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Catanzaro",
+      "hid": 520,
+      "aid": 1687
+    },
+    {
+      "id": 1234911,
+      "date": "2025-03-08T17:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Frosinone",
+      "hid": 1581,
+      "aid": 512
+    },
+    {
+      "id": 1234915,
+      "date": "2025-03-08T17:00:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Juve Stabia",
+      "hid": 1693,
+      "aid": 863
+    },
+    {
+      "id": 1234917,
+      "date": "2025-03-08T19:15:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Palermo",
+      "hid": 498,
+      "aid": 522
+    },
+    {
+      "id": 1234910,
+      "date": "2025-03-08T21:30:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Cesena",
+      "hid": 518,
+      "aid": 509
+    },
+    {
+      "id": 1234918,
+      "date": "2025-03-09T17:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Bari",
+      "hid": 488,
+      "aid": 508
+    },
+    {
+      "id": 1234919,
+      "date": "2025-03-09T17:00:00+03:00",
+      "ref": "M. Mariani",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Pisa",
+      "hid": 515,
+      "aid": 801
+    },
+    {
+      "id": 1234912,
+      "date": "2025-03-09T19:15:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Sudtirol",
+      "hid": 510,
+      "aid": 1578
+    },
+    {
+      "id": 1234926,
+      "date": "2025-03-14T22:30:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Cremonese",
+      "hid": 522,
+      "aid": 520
+    },
+    {
+      "id": 1234922,
+      "date": "2025-03-15T17:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Spezia",
+      "hid": 509,
+      "aid": 515
+    },
+    {
+      "id": 1234923,
+      "date": "2025-03-15T17:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Sassuolo",
+      "hid": 510,
+      "aid": 488
+    },
+    {
+      "id": 1234924,
+      "date": "2025-03-15T17:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Brescia",
+      "hid": 512,
+      "aid": 518
+    },
+    {
+      "id": 1234925,
+      "date": "2025-03-15T17:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Modena",
+      "hid": 863,
+      "aid": 899
+    },
+    {
+      "id": 1234920,
+      "date": "2025-03-15T21:30:00+03:00",
+      "ref": "J. Sacchi",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Salernitana",
+      "hid": 508,
+      "aid": 514
+    },
+    {
+      "id": 1234927,
+      "date": "2025-03-16T17:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Mantova",
+      "hid": 801,
+      "aid": 1693
+    },
+    {
+      "id": 1234928,
+      "date": "2025-03-16T17:00:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Sampdoria",
+      "hid": 880,
+      "aid": 498
+    },
+    {
+      "id": 1234929,
+      "date": "2025-03-16T17:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Carrarese",
+      "hid": 1578,
+      "aid": 1581
+    },
+    {
+      "id": 1234921,
+      "date": "2025-03-16T19:15:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Cosenza",
+      "hid": 1687,
+      "aid": 10137
+    },
+    {
+      "id": 1234939,
+      "date": "2025-03-28T22:30:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Brescia",
+      "hid": 515,
+      "aid": 518
+    },
+    {
+      "id": 1234937,
+      "date": "2025-03-29T17:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Frosinone",
+      "hid": 498,
+      "aid": 512
+    },
+    {
+      "id": 1234935,
+      "date": "2025-03-29T17:00:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Catanzaro",
+      "hid": 899,
+      "aid": 1687
+    },
+    {
+      "id": 1234934,
+      "date": "2025-03-29T17:00:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Sudtirol",
+      "hid": 1693,
+      "aid": 1578
+    },
+    {
+      "id": 1234932,
+      "date": "2025-03-29T17:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Pisa",
+      "hid": 10137,
+      "aid": 801
+    },
+    {
+      "id": 1234933,
+      "date": "2025-03-29T19:15:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Cittadella",
+      "hid": 520,
+      "aid": 510
+    },
+    {
+      "id": 1234938,
+      "date": "2025-03-29T21:30:00+03:00",
+      "ref": "F. La Penna",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Reggiana",
+      "hid": 488,
+      "aid": 880
+    },
+    {
+      "id": 1234931,
+      "date": "2025-03-30T16:00:00+03:00",
+      "ref": "M. Marcenaro",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Juve Stabia",
+      "hid": 509,
+      "aid": 863
+    },
+    {
+      "id": 1234930,
+      "date": "2025-03-30T16:00:00+03:00",
+      "ref": "R. Abisso",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Bari",
+      "hid": 1581,
+      "aid": 508
+    },
+    {
+      "id": 1234936,
+      "date": "2025-03-30T18:15:00+03:00",
+      "ref": "A. Arena",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Palermo",
+      "hid": 514,
+      "aid": 522
+    },
+    {
+      "id": 1234947,
+      "date": "2025-04-04T21:30:00+03:00",
+      "ref": "M. Marcenaro",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Cremonese",
+      "hid": 880,
+      "aid": 520
+    },
+    {
+      "id": 1234942,
+      "date": "2025-04-05T16:00:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Carrarese",
+      "hid": 510,
+      "aid": 1581
+    },
+    {
+      "id": 1234943,
+      "date": "2025-04-05T16:00:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Cosenza",
+      "hid": 512,
+      "aid": 10137
+    },
+    {
+      "id": 1234940,
+      "date": "2025-04-05T16:00:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Mantova",
+      "hid": 518,
+      "aid": 1693
+    },
+    {
+      "id": 1234949,
+      "date": "2025-04-05T16:00:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Cesena",
+      "hid": 1578,
+      "aid": 509
+    },
+    {
+      "id": 1234946,
+      "date": "2025-04-05T18:15:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Modena",
+      "hid": 801,
+      "aid": 899
+    },
+    {
+      "id": 1234944,
+      "date": "2025-04-05T20:30:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Salernitana",
+      "hid": 863,
+      "aid": 514
+    },
+    {
+      "id": 1234945,
+      "date": "2025-04-06T16:00:00+03:00",
+      "ref": "F. Maresca",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Sassuolo",
+      "hid": 522,
+      "aid": 488
+    },
+    {
+      "id": 1234941,
+      "date": "2025-04-06T16:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Bari",
+      "hid": 1687,
+      "aid": 508
+    },
+    {
+      "id": 1234948,
+      "date": "2025-04-06T18:15:00+03:00",
+      "ref": "A. Rapuano",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Sampdoria",
+      "hid": 515,
+      "aid": 498
+    },
+    {
+      "id": 1234950,
+      "date": "2025-04-11T21:30:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Palermo",
+      "hid": 508,
+      "aid": 522
+    },
+    {
+      "id": 1234958,
+      "date": "2025-04-12T16:00:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Sudtirol",
+      "hid": 514,
+      "aid": 1578
+    },
+    {
+      "id": 1234957,
+      "date": "2025-04-12T16:00:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Pisa",
+      "hid": 880,
+      "aid": 801
+    },
+    {
+      "id": 1234951,
+      "date": "2025-04-12T16:00:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Catanzaro",
+      "hid": 1581,
+      "aid": 1687
+    },
+    {
+      "id": 1234953,
+      "date": "2025-04-12T16:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Brescia",
+      "hid": 10137,
+      "aid": 518
+    },
+    {
+      "id": 1234959,
+      "date": "2025-04-12T18:15:00+03:00",
+      "ref": "R. Abisso",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Cittadella",
+      "hid": 498,
+      "aid": 510
+    },
+    {
+      "id": 1234956,
+      "date": "2025-04-12T20:30:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Sassuolo",
+      "hid": 899,
+      "aid": 488
+    },
+    {
+      "id": 1234952,
+      "date": "2025-04-13T16:00:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Frosinone",
+      "hid": 509,
+      "aid": 512
+    },
+    {
+      "id": 1234954,
+      "date": "2025-04-13T16:00:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Juve Stabia",
+      "hid": 520,
+      "aid": 863
+    },
+    {
+      "id": 1234955,
+      "date": "2025-04-13T18:15:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Spezia",
+      "hid": 1693,
+      "aid": 515
+    },
+    {
+      "id": 1234976,
+      "date": "2025-04-25T13:30:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Spezia",
+      "hid": 512,
+      "aid": 515
+    },
+    {
+      "id": 1234970,
+      "date": "2025-04-25T16:00:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Modena",
+      "hid": 508,
+      "aid": 899
+    },
+    {
+      "id": 1234978,
+      "date": "2025-04-25T16:00:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Cosenza",
+      "hid": 514,
+      "aid": 10137
+    },
+    {
+      "id": 1234971,
+      "date": "2025-04-25T16:00:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Pisa",
+      "hid": 518,
+      "aid": 801
+    },
+    {
+      "id": 1234977,
+      "date": "2025-04-25T16:00:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Cittadella",
+      "hid": 880,
+      "aid": 510
+    },
+    {
+      "id": 1234972,
+      "date": "2025-04-25T16:00:00+03:00",
+      "ref": "L. Zufferli",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Sampdoria",
+      "hid": 1581,
+      "aid": 498
+    },
+    {
+      "id": 1234975,
+      "date": "2025-04-25T19:00:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Mantova",
+      "hid": 520,
+      "aid": 1693
+    },
+    {
+      "id": 1234974,
+      "date": "2025-04-25T21:30:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Sassuolo",
+      "hid": 509,
+      "aid": 488
+    },
+    {
+      "id": 1234979,
+      "date": "2025-04-27T16:00:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Juve Stabia",
+      "hid": 1578,
+      "aid": 863
+    },
+    {
+      "id": 1234973,
+      "date": "2025-04-27T16:00:00+03:00",
+      "ref": "E. Feliciani",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Palermo",
+      "hid": 1687,
+      "aid": 522
+    },
+    {
+      "id": 1234982,
+      "date": "2025-05-01T13:30:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Catanzaro",
+      "hid": 863,
+      "aid": 1687
+    },
+    {
+      "id": 1234987,
+      "date": "2025-05-01T16:00:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Cremonese",
+      "hid": 498,
+      "aid": 520
+    },
+    {
+      "id": 1234989,
+      "date": "2025-05-01T16:00:00+03:00",
+      "ref": "F. Fourneau",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Salernitana",
+      "hid": 515,
+      "aid": 514
+    },
+    {
+      "id": 1234985,
+      "date": "2025-05-01T16:00:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Sudtirol",
+      "hid": 522,
+      "aid": 1578
+    },
+    {
+      "id": 1234986,
+      "date": "2025-05-01T16:00:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Frosinone",
+      "hid": 801,
+      "aid": 512
+    },
+    {
+      "id": 1234984,
+      "date": "2025-05-01T16:00:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Reggiana",
+      "hid": 899,
+      "aid": 880
+    },
+    {
+      "id": 1234983,
+      "date": "2025-05-01T16:00:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Cesena",
+      "hid": 1693,
+      "aid": 509
+    },
+    {
+      "id": 1234981,
+      "date": "2025-05-01T16:00:00+03:00",
+      "ref": "V. Crezzini",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Bari",
+      "hid": 10137,
+      "aid": 508
+    },
+    {
+      "id": 1234980,
+      "date": "2025-05-01T18:15:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Brescia",
+      "hid": 510,
+      "aid": 518
+    },
+    {
+      "id": 1234988,
+      "date": "2025-05-01T20:30:00+03:00",
+      "ref": "M. Ferrieri Caputi",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Carrarese",
+      "hid": 488,
+      "aid": 1581
+    },
+    {
+      "id": 1234990,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "M. Marcenaro",
+      "st": "FT",
+      "h": "Bari",
+      "a": "Pisa",
+      "hid": 508,
+      "aid": 801
+    },
+    {
+      "id": 1234994,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Cesena",
+      "a": "Palermo",
+      "hid": 509,
+      "aid": 522
+    },
+    {
+      "id": 1234996,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Frosinone",
+      "a": "Cittadella",
+      "hid": 512,
+      "aid": 510
+    },
+    {
+      "id": 1234998,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Salernitana",
+      "a": "Mantova",
+      "hid": 514,
+      "aid": 1693
+    },
+    {
+      "id": 1234991,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Juve Stabia",
+      "hid": 518,
+      "aid": 863
+    },
+    {
+      "id": 1234997,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "M. Guida",
+      "st": "FT",
+      "h": "Reggiana",
+      "a": "Spezia",
+      "hid": 880,
+      "aid": 515
+    },
+    {
+      "id": 1234999,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "P. Tremolada",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Cosenza",
+      "hid": 1578,
+      "aid": 10137
+    },
+    {
+      "id": 1234992,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Carrarese",
+      "a": "Modena",
+      "hid": 1581,
+      "aid": 899
+    },
+    {
+      "id": 1234993,
+      "date": "2025-05-04T16:00:00+03:00",
+      "ref": "G. Ayroldi",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Sampdoria",
+      "hid": 1687,
+      "aid": 498
+    },
+    {
+      "id": 1234995,
+      "date": "2025-05-04T20:30:00+03:00",
+      "ref": "S. Galipò",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Sassuolo",
+      "hid": 520,
+      "aid": 488
+    },
+    {
+      "id": 1235008,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "D. Perenzoni",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Catanzaro",
+      "hid": 488,
+      "aid": 1687
+    },
+    {
+      "id": 1235007,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "A. Rapuano",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Salernitana",
+      "hid": 498,
+      "aid": 514
+    },
+    {
+      "id": 1235000,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "L. Massimi",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Bari",
+      "hid": 510,
+      "aid": 508
+    },
+    {
+      "id": 1235009,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "D. Rutella",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Cremonese",
+      "hid": 515,
+      "aid": 520
+    },
+    {
+      "id": 1235005,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "F. Dionisi",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Frosinone",
+      "hid": 522,
+      "aid": 512
+    },
+    {
+      "id": 1235006,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "F. Cosso",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Sudtirol",
+      "hid": 801,
+      "aid": 1578
+    },
+    {
+      "id": 1235002,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "L. Zufferli",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Reggiana",
+      "hid": 863,
+      "aid": 880
+    },
+    {
+      "id": 1235004,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "A. Santoro",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Brescia",
+      "hid": 899,
+      "aid": 518
+    },
+    {
+      "id": 1235003,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "M. Monaldi",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Carrarese",
+      "hid": 1693,
+      "aid": 1581
+    },
+    {
+      "id": 1235001,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "A. Prontera",
+      "st": "FT",
+      "h": "Cosenza",
+      "a": "Cesena",
+      "hid": 10137,
+      "aid": 509
+    },
+    {
+      "id": 1234967,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "I. Pezzuto",
+      "st": "FT",
+      "h": "Sassuolo",
+      "a": "Frosinone",
+      "hid": 488,
+      "aid": 512
+    },
+    {
+      "id": 1234961,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Cittadella",
+      "a": "Salernitana",
+      "hid": 510,
+      "aid": 514
+    },
+    {
+      "id": 1234968,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "D. Di Marco",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Cosenza",
+      "hid": 515,
+      "aid": 10137
+    },
+    {
+      "id": 1234960,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "D. Ghersini",
+      "st": "FT",
+      "h": "Brescia",
+      "a": "Reggiana",
+      "hid": 518,
+      "aid": 880
+    },
+    {
+      "id": 1234965,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "M. Perri",
+      "st": "FT",
+      "h": "Palermo",
+      "a": "Carrarese",
+      "hid": 522,
+      "aid": 1581
+    },
+    {
+      "id": 1234966,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "A. Giua",
+      "st": "FT",
+      "h": "Pisa",
+      "a": "Cremonese",
+      "hid": 801,
+      "aid": 520
+    },
+    {
+      "id": 1234962,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "A. Colombo",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Sampdoria",
+      "hid": 863,
+      "aid": 498
+    },
+    {
+      "id": 1234964,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "L. Marinelli",
+      "st": "FT",
+      "h": "Modena",
+      "a": "Cesena",
+      "hid": 899,
+      "aid": 509
+    },
+    {
+      "id": 1234969,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "J. Sacchi",
+      "st": "FT",
+      "h": "Sudtirol",
+      "a": "Bari",
+      "hid": 1578,
+      "aid": 508
+    },
+    {
+      "id": 1234963,
+      "date": "2025-05-13T21:30:00+03:00",
+      "ref": "G. Aureliano",
+      "st": "FT",
+      "h": "Mantova",
+      "a": "Catanzaro",
+      "hid": 1693,
+      "aid": 1687
+    },
+    {
+      "id": 1375443,
+      "date": "2025-05-17T18:15:00+03:00",
+      "ref": "J. Sacchi",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Cesena",
+      "hid": 1687,
+      "aid": 509
+    },
+    {
+      "id": 1375444,
+      "date": "2025-05-17T20:30:00+03:00",
+      "ref": "M. Di Bello",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Palermo",
+      "hid": 863,
+      "aid": 522
+    },
+    {
+      "id": 1375818,
+      "date": "2025-05-21T21:30:00+03:00",
+      "ref": "G. Collu",
+      "st": "FT",
+      "h": "Juve Stabia",
+      "a": "Cremonese",
+      "hid": 863,
+      "aid": 520
+    },
+    {
+      "id": 1375820,
+      "date": "2025-05-21T21:30:00+03:00",
+      "ref": "K. Bonacina",
+      "st": "FT",
+      "h": "Catanzaro",
+      "a": "Spezia",
+      "hid": 1687,
+      "aid": 515
+    },
+    {
+      "id": 1375819,
+      "date": "2025-05-25T18:15:00+03:00",
+      "ref": "G. Manganiello",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Juve Stabia",
+      "hid": 520,
+      "aid": 863
+    },
+    {
+      "id": 1375821,
+      "date": "2025-05-25T20:30:00+03:00",
+      "ref": "M. Marchetti",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Catanzaro",
+      "hid": 515,
+      "aid": 1687
+    },
+    {
+      "id": 1376535,
+      "date": "2025-05-29T21:30:00+03:00",
+      "ref": "L. Pairetto",
+      "st": "FT",
+      "h": "Cremonese",
+      "a": "Spezia",
+      "hid": 520,
+      "aid": 515
+    },
+    {
+      "id": 1376536,
+      "date": "2025-06-01T21:30:00+03:00",
+      "ref": "A. Colombo",
+      "st": "FT",
+      "h": "Spezia",
+      "a": "Cremonese",
+      "hid": 515,
+      "aid": 520
+    },
+    {
+      "id": 1375442,
+      "date": "2025-06-15T21:30:00+03:00",
+      "ref": "Gianluca Aureliano",
+      "st": "FT",
+      "h": "Sampdoria",
+      "a": "Salernitana",
+      "hid": 498,
+      "aid": 514
+    },
+    {
+      "id": 1375441,
+      "date": "2025-06-22T21:30:00+03:00",
+      "ref": "Daniele Doveri",
+      "st": "AWD",
+      "h": "Salernitana",
+      "a": "Sampdoria",
+      "hid": 514,
+      "aid": 498
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ==============================================================================
-GERİYE DÖNÜK TEST  (18.12.2026 09:27 TRT)
+GERİYE DÖNÜK TEST  (18.12.2026 10:44 TRT)
 ==============================================================================
 Her ay, o aydan ÖNCEKİ verilerle kurulan PRO modeliyle tahmin edildi (geleceği görmeden).
 Piyasa = kapanış oranları, marj çıkarılmış. log-loss / Brier: DÜŞÜK = İYİ.
@@ -17,10 +17,10 @@ Kapsam: 16687 maç, 12 lig, 2023-01-01 - 2026-12-15
  2.5 Üst                 16687 maç | log-loss 0.6812 (taban 0.6910, beceri %+1.4) | Brier 0.2440
  KG Var                  16687 maç | log-loss 0.6867 (taban 0.6889, beceri %+0.3) | Brier 0.2467
  Korner 9.5 Üst          16672 maç | log-loss 0.6855 (taban 0.6924, beceri %+1.0) | Brier 0.2462
- Sarı 3.5 Üst            16672 maç | log-loss 0.6582 (taban 0.6807, beceri %+3.3) | Brier 0.2329
- Sarı 4.5 Üst            16672 maç | log-loss 0.6451 (taban 0.6691, beceri %+3.6) | Brier 0.2268
+ Sarı 3.5 Üst            16672 maç | log-loss 0.6579 (taban 0.6807, beceri %+3.4) | Brier 0.2328
+ Sarı 4.5 Üst            16672 maç | log-loss 0.6448 (taban 0.6691, beceri %+3.6) | Brier 0.2266
  Kırmızı kart var        16672 maç | log-loss 0.4345 (taban 0.4385, beceri %+0.9) | Brier 0.1329
- Faul çizgi üstü         16672 maç | log-loss 0.6577 (taban 0.6899, beceri %+4.7) | Brier 0.2328
+ Faul çizgi üstü         16672 maç | log-loss 0.6575 (taban 0.6899, beceri %+4.7) | Brier 0.2327
 
 3) GÜVENİLİRLİK: PRO %X dediğinde gerçekte ne oldu?  (✓ tutarlı, ! sapma var)
  Maç sonucu favorisi:
@@ -74,31 +74,31 @@ Kapsam: 16687 maç, 12 lig, 2023-01-01 - 2026-12-15
    % 60-%65  |   934 maç | model %61.9 -> gerçek %61.5  ✓
    % 65-%70  |   122 maç | model %66.8 -> gerçek %63.9  ✓
  Sarı 4.5 Üst:
-   %  0-%30  |  4025 maç | model %23.2 -> gerçek %24.8  ✓
-   % 30-%40  |  4407 maç | model %35.1 -> gerçek %35.3  ✓
-   % 40-%45  |  2294 maç | model %42.5 -> gerçek %41.4  ✓
-   % 45-%50  |  2134 maç | model %47.4 -> gerçek %45.0  ✓
-   % 50-%55  |  1727 maç | model %52.4 -> gerçek %49.0  !
-   % 55-%60  |  1174 maç | model %57.3 -> gerçek %56.0  ✓
-   % 60-%65  |   599 maç | model %62.3 -> gerçek %57.6  !
-   % 65-%70  |   243 maç | model %67.0 -> gerçek %65.4  ✓
-   % 70-%80  |    67 maç | model %72.3 -> gerçek %64.2  ✓
+   %  0-%30  |  4024 maç | model %23.2 -> gerçek %24.9  ✓
+   % 30-%40  |  4445 maç | model %35.1 -> gerçek %35.2  ✓
+   % 40-%45  |  2315 maç | model %42.5 -> gerçek %41.6  ✓
+   % 45-%50  |  2100 maç | model %47.4 -> gerçek %44.7  ✓
+   % 50-%55  |  1681 maç | model %52.4 -> gerçek %49.4  ✓
+   % 55-%60  |  1155 maç | model %57.3 -> gerçek %55.7  ✓
+   % 60-%65  |   594 maç | model %62.3 -> gerçek %57.9  !
+   % 65-%70  |   270 maç | model %67.0 -> gerçek %65.6  ✓
+   % 70-%80  |    86 maç | model %72.5 -> gerçek %66.3  ✓
 
 4) HAKEM ETKİSİ (aynı maçlar, hakem çarpanlı vs çarpansız tahmin)
- Hakemi bilinen ve geçmişi olan maç: 6225 | bilinmeyen/yeni hakem: 10447
+ Hakemi bilinen ve geçmişi olan maç: 6787 | bilinmeyen/yeni hakem: 9885
  a) Şu anki PRO yöntemi (hakemin ham kart ortalaması / lig ortalaması):
- Sarı 3.5 Üst    6225 maç | hakemli 0.6799 | hakemsiz 0.6821 | fark -0.0023 [-0.0061, +0.0016] -> anlamlı fark yok
- Sarı 4.5 Üst    6225 maç | hakemli 0.6390 | hakemsiz 0.6406 | fark -0.0016 [-0.0055, +0.0022] -> anlamlı fark yok
- Kırmızı kart    6225 maç | hakemli 0.3716 | hakemsiz 0.3721 | fark -0.0005 [-0.0010, -0.0001] -> HAKEMLİ DAHA İYİ
- Faul çizgisi    6225 maç | hakemli 0.6670 | hakemsiz 0.6702 | fark -0.0032 [-0.0075, +0.0012] -> anlamlı fark yok
+ Sarı 3.5 Üst    6787 maç | hakemli 0.6732 | hakemsiz 0.6764 | fark -0.0032 [-0.0069, +0.0005] -> anlamlı fark yok
+ Sarı 4.5 Üst    6787 maç | hakemli 0.6366 | hakemsiz 0.6393 | fark -0.0027 [-0.0064, +0.0010] -> anlamlı fark yok
+ Kırmızı kart    6787 maç | hakemli 0.3806 | hakemsiz 0.3811 | fark -0.0005 [-0.0010, -0.0001] -> HAKEMLİ DAHA İYİ
+ Faul çizgisi    6787 maç | hakemli 0.6654 | hakemsiz 0.6690 | fark -0.0036 [-0.0077, +0.0006] -> anlamlı fark yok
  b) Yeni yöntem (hakemin maçlarında gerçek kart / takımlara göre beklenen kart):
- Sarı 3.5 Üst    6201 maç | hakemli 0.6788 | hakemsiz 0.6822 | fark -0.0034 [-0.0070, +0.0003] -> anlamlı fark yok
- Sarı 4.5 Üst    6201 maç | hakemli 0.6379 | hakemsiz 0.6406 | fark -0.0027 [-0.0063, +0.0009] -> anlamlı fark yok
- Beklenen sarı kart hatası (yeni yöntem): hakemli 1.61 | hakemsiz 1.62 kart
- Beklenen sarı kart hatası (ort. mutlak): hakemli 1.62 | hakemsiz 1.62 kart
- Sarı 4.5 Üst isabeti: hakemi bilinen maçlarda 0.6390, bilinmeyenlerde 0.6486 (düşük = iyi)
+ Sarı 3.5 Üst    6762 maç | hakemli 0.6723 | hakemsiz 0.6764 | fark -0.0041 [-0.0076, -0.0007] -> HAKEMLİ DAHA İYİ
+ Sarı 4.5 Üst    6762 maç | hakemli 0.6355 | hakemsiz 0.6393 | fark -0.0038 [-0.0073, -0.0004] -> HAKEMLİ DAHA İYİ
+ Beklenen sarı kart hatası (yeni yöntem): hakemli 1.62 | hakemsiz 1.63 kart
+ Beklenen sarı kart hatası (ort. mutlak): hakemli 1.62 | hakemsiz 1.63 kart
+ Sarı 4.5 Üst isabeti: hakemi bilinen maçlarda 0.6366, bilinmeyenlerde 0.6499 (düşük = iyi)
  Hakem verisi kapsamı (lig: hakemli maç / toplam):
-   Bundesliga 306/1341, 2. Bundesliga 0/1359, Premier League 1670/1670, Championship 2460/2460, League One 2427/2427, Ligue 1 306/1424, Serie A 380/1670, Serie B 0/1690, Eredivisie 0/1366, Portekiz 0/1349, La Liga 380/1682, Süper Lig 342/1505
+   Bundesliga 306/1341, 2. Bundesliga 272/1359, Premier League 1670/1670, Championship 2460/2460, League One 2427/2427, Ligue 1 306/1424, Serie A 380/1670, Serie B 380/1690, Eredivisie 306/1366, Portekiz 274/1349, La Liga 380/1682, Süper Lig 342/1505
 
 5) LİG BAZINDA
    Lig             maç | 1X2 PRO  piyasa   fark   | piyasa favorisi: söylediği -> gerçek

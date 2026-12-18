@@ -1,0 +1,3088 @@
+{
+  "league": 79,
+  "season": 2024,
+  "code": "D2",
+  "fetched_utc": "2026-12-18T07:42:11.588685+00:00",
+  "fixtures": [
+    {
+      "id": 1226165,
+      "date": "2024-08-02T21:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Hamburger SV",
+      "hid": 192,
+      "aid": 175
+    },
+    {
+      "id": 1226170,
+      "date": "2024-08-03T14:00:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "SC Paderborn 07",
+      "hid": 159,
+      "aid": 185
+    },
+    {
+      "id": 1226168,
+      "date": "2024-08-03T14:00:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "SSV Jahn Regensburg",
+      "hid": 166,
+      "aid": 177
+    },
+    {
+      "id": 1226172,
+      "date": "2024-08-03T14:00:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "SV Elversberg",
+      "hid": 179,
+      "aid": 1660
+    },
+    {
+      "id": 1226167,
+      "date": "2024-08-03T14:00:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "1. FC Nürnberg",
+      "hid": 785,
+      "aid": 171
+    },
+    {
+      "id": 1226171,
+      "date": "2024-08-03T21:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "Eintracht Braunschweig",
+      "hid": 174,
+      "aid": 744
+    },
+    {
+      "id": 1226169,
+      "date": "2024-08-04T14:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "Preußen Münster",
+      "hid": 178,
+      "aid": 1313
+    },
+    {
+      "id": 1226166,
+      "date": "2024-08-04T14:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "Fortuna Düsseldorf",
+      "hid": 181,
+      "aid": 158
+    },
+    {
+      "id": 1226173,
+      "date": "2024-08-04T14:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "1. FC Kaiserslautern",
+      "hid": 1652,
+      "aid": 745
+    },
+    {
+      "id": 1226182,
+      "date": "2024-08-09T19:30:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "SSV Ulm 1846",
+      "hid": 177,
+      "aid": 1652
+    },
+    {
+      "id": 1226179,
+      "date": "2024-08-09T19:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 745,
+      "aid": 178
+    },
+    {
+      "id": 1226174,
+      "date": "2024-08-10T14:00:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "Karlsruher SC",
+      "hid": 158,
+      "aid": 785
+    },
+    {
+      "id": 1226178,
+      "date": "2024-08-10T14:00:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "FC Schalke 04",
+      "hid": 171,
+      "aid": 174
+    },
+    {
+      "id": 1226177,
+      "date": "2024-08-10T14:00:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "1. FC Köln",
+      "hid": 1660,
+      "aid": 192
+    },
+    {
+      "id": 1226175,
+      "date": "2024-08-10T21:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "Hertha BSC",
+      "hid": 175,
+      "aid": 159
+    },
+    {
+      "id": 1226176,
+      "date": "2024-08-11T14:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "SV Darmstadt 98",
+      "hid": 185,
+      "aid": 181
+    },
+    {
+      "id": 1226180,
+      "date": "2024-08-11T14:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "1. FC Magdeburg",
+      "hid": 744,
+      "aid": 179
+    },
+    {
+      "id": 1226181,
+      "date": "2024-08-11T14:30:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "Hannover 96",
+      "hid": 1313,
+      "aid": 166
+    },
+    {
+      "id": 1226186,
+      "date": "2024-08-23T19:30:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "Hamburger SV",
+      "hid": 166,
+      "aid": 175
+    },
+    {
+      "id": 1226185,
+      "date": "2024-08-23T19:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "SV Elversberg",
+      "hid": 785,
+      "aid": 1660
+    },
+    {
+      "id": 1226188,
+      "date": "2024-08-24T14:00:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "SSV Jahn Regensburg",
+      "hid": 159,
+      "aid": 177
+    },
+    {
+      "id": 1226187,
+      "date": "2024-08-24T14:00:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "SC Paderborn 07",
+      "hid": 178,
+      "aid": 185
+    },
+    {
+      "id": 1226191,
+      "date": "2024-08-24T14:00:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "1. FC Kaiserslautern",
+      "hid": 1313,
+      "aid": 745
+    },
+    {
+      "id": 1226183,
+      "date": "2024-08-24T21:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Eintracht Braunschweig",
+      "hid": 192,
+      "aid": 744
+    },
+    {
+      "id": 1226189,
+      "date": "2024-08-25T14:30:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "FC Schalke 04",
+      "hid": 179,
+      "aid": 174
+    },
+    {
+      "id": 1226184,
+      "date": "2024-08-25T14:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "1. FC Nürnberg",
+      "hid": 181,
+      "aid": 171
+    },
+    {
+      "id": 1226190,
+      "date": "2024-08-25T14:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "Fortuna Düsseldorf",
+      "hid": 1652,
+      "aid": 158
+    },
+    {
+      "id": 1226192,
+      "date": "2024-08-30T19:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "Hannover 96",
+      "hid": 158,
+      "aid": 166
+    },
+    {
+      "id": 1226200,
+      "date": "2024-08-30T19:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 177,
+      "aid": 178
+    },
+    {
+      "id": 1226197,
+      "date": "2024-08-31T14:00:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "1. FC Magdeburg",
+      "hid": 171,
+      "aid": 179
+    },
+    {
+      "id": 1226193,
+      "date": "2024-08-31T14:00:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "Preußen Münster",
+      "hid": 175,
+      "aid": 1313
+    },
+    {
+      "id": 1226196,
+      "date": "2024-08-31T14:00:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "SV Darmstadt 98",
+      "hid": 1660,
+      "aid": 181
+    },
+    {
+      "id": 1226198,
+      "date": "2024-08-31T21:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "Hertha BSC",
+      "hid": 745,
+      "aid": 159
+    },
+    {
+      "id": 1226195,
+      "date": "2024-09-01T14:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "1. FC Köln",
+      "hid": 174,
+      "aid": 192
+    },
+    {
+      "id": 1226194,
+      "date": "2024-09-01T14:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "SSV Ulm 1846",
+      "hid": 185,
+      "aid": 1652
+    },
+    {
+      "id": 1226199,
+      "date": "2024-09-01T14:30:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "Karlsruher SC",
+      "hid": 744,
+      "aid": 785
+    },
+    {
+      "id": 1226204,
+      "date": "2024-09-13T19:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "FC Schalke 04",
+      "hid": 785,
+      "aid": 174
+    },
+    {
+      "id": 1226209,
+      "date": "2024-09-13T19:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "SC Paderborn 07",
+      "hid": 1313,
+      "aid": 185
+    },
+    {
+      "id": 1226205,
+      "date": "2024-09-14T14:00:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "1. FC Kaiserslautern",
+      "hid": 166,
+      "aid": 745
+    },
+    {
+      "id": 1226202,
+      "date": "2024-09-14T14:00:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "Eintracht Braunschweig",
+      "hid": 181,
+      "aid": 744
+    },
+    {
+      "id": 1226208,
+      "date": "2024-09-14T14:00:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "1. FC Nürnberg",
+      "hid": 1652,
+      "aid": 171
+    },
+    {
+      "id": 1226201,
+      "date": "2024-09-14T21:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "1. FC Magdeburg",
+      "hid": 192,
+      "aid": 179
+    },
+    {
+      "id": 1226207,
+      "date": "2024-09-15T14:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "Fortuna Düsseldorf",
+      "hid": 159,
+      "aid": 158
+    },
+    {
+      "id": 1226203,
+      "date": "2024-09-15T14:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "SSV Jahn Regensburg",
+      "hid": 175,
+      "aid": 177
+    },
+    {
+      "id": 1226206,
+      "date": "2024-09-15T14:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "SV Elversberg",
+      "hid": 178,
+      "aid": 1660
+    },
+    {
+      "id": 1226212,
+      "date": "2024-09-20T19:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "SV Darmstadt 98",
+      "hid": 174,
+      "aid": 181
+    },
+    {
+      "id": 1226211,
+      "date": "2024-09-20T19:30:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "Hannover 96",
+      "hid": 185,
+      "aid": 166
+    },
+    {
+      "id": 1226210,
+      "date": "2024-09-21T14:00:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "1. FC Köln",
+      "hid": 158,
+      "aid": 192
+    },
+    {
+      "id": 1226214,
+      "date": "2024-09-21T14:00:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "Hertha BSC",
+      "hid": 171,
+      "aid": 159
+    },
+    {
+      "id": 1226217,
+      "date": "2024-09-21T14:00:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 744,
+      "aid": 178
+    },
+    {
+      "id": 1226215,
+      "date": "2024-09-21T21:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "Hamburger SV",
+      "hid": 745,
+      "aid": 175
+    },
+    {
+      "id": 1226218,
+      "date": "2024-09-22T14:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "Preußen Münster",
+      "hid": 177,
+      "aid": 1313
+    },
+    {
+      "id": 1226216,
+      "date": "2024-09-22T14:30:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "Karlsruher SC",
+      "hid": 179,
+      "aid": 785
+    },
+    {
+      "id": 1226213,
+      "date": "2024-09-22T14:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "SSV Ulm 1846",
+      "hid": 1660,
+      "aid": 1652
+    },
+    {
+      "id": 1226223,
+      "date": "2024-09-27T19:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "Fortuna Düsseldorf",
+      "hid": 178,
+      "aid": 158
+    },
+    {
+      "id": 1226225,
+      "date": "2024-09-27T19:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "Eintracht Braunschweig",
+      "hid": 1652,
+      "aid": 744
+    },
+    {
+      "id": 1226221,
+      "date": "2024-09-28T14:00:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "SC Paderborn 07",
+      "hid": 175,
+      "aid": 185
+    },
+    {
+      "id": 1226227,
+      "date": "2024-09-28T14:00:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "1. FC Kaiserslautern",
+      "hid": 177,
+      "aid": 745
+    },
+    {
+      "id": 1226220,
+      "date": "2024-09-28T14:00:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "1. FC Magdeburg",
+      "hid": 181,
+      "aid": 179
+    },
+    {
+      "id": 1226226,
+      "date": "2024-09-28T21:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "FC Schalke 04",
+      "hid": 1313,
+      "aid": 174
+    },
+    {
+      "id": 1226224,
+      "date": "2024-09-29T14:30:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "SV Elversberg",
+      "hid": 159,
+      "aid": 1660
+    },
+    {
+      "id": 1226222,
+      "date": "2024-09-29T14:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "1. FC Nürnberg",
+      "hid": 166,
+      "aid": 171
+    },
+    {
+      "id": 1226219,
+      "date": "2024-09-29T14:30:00+03:00",
+      "ref": "B. Brand",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Karlsruher SC",
+      "hid": 192,
+      "aid": 785
+    },
+    {
+      "id": 1226231,
+      "date": "2024-10-04T19:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "SSV Jahn Regensburg",
+      "hid": 185,
+      "aid": 177
+    },
+    {
+      "id": 1226230,
+      "date": "2024-10-04T19:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "SV Darmstadt 98",
+      "hid": 785,
+      "aid": 181
+    },
+    {
+      "id": 1226234,
+      "date": "2024-10-05T14:00:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "Preußen Münster",
+      "hid": 171,
+      "aid": 1313
+    },
+    {
+      "id": 1226228,
+      "date": "2024-10-05T14:00:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "SSV Ulm 1846",
+      "hid": 192,
+      "aid": 1652
+    },
+    {
+      "id": 1226233,
+      "date": "2024-10-05T14:00:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "1. FC Kaiserslautern",
+      "hid": 1660,
+      "aid": 745
+    },
+    {
+      "id": 1226232,
+      "date": "2024-10-05T21:30:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "Hertha BSC",
+      "hid": 174,
+      "aid": 159
+    },
+    {
+      "id": 1226229,
+      "date": "2024-10-06T14:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "Hamburger SV",
+      "hid": 158,
+      "aid": 175
+    },
+    {
+      "id": 1226235,
+      "date": "2024-10-06T14:30:00+03:00",
+      "ref": "B. Dankert",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 179,
+      "aid": 178
+    },
+    {
+      "id": 1226236,
+      "date": "2024-10-06T14:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "Hannover 96",
+      "hid": 744,
+      "aid": 166
+    },
+    {
+      "id": 1226241,
+      "date": "2024-10-18T19:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "Eintracht Braunschweig",
+      "hid": 159,
+      "aid": 744
+    },
+    {
+      "id": 1226237,
+      "date": "2024-10-18T19:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "1. FC Köln",
+      "hid": 181,
+      "aid": 192
+    },
+    {
+      "id": 1226239,
+      "date": "2024-10-19T14:00:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "FC Schalke 04",
+      "hid": 166,
+      "aid": 174
+    },
+    {
+      "id": 1226245,
+      "date": "2024-10-19T14:00:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "Fortuna Düsseldorf",
+      "hid": 177,
+      "aid": 158
+    },
+    {
+      "id": 1226244,
+      "date": "2024-10-19T14:00:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "SV Elversberg",
+      "hid": 1313,
+      "aid": 1660
+    },
+    {
+      "id": 1226242,
+      "date": "2024-10-19T21:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "SC Paderborn 07",
+      "hid": 745,
+      "aid": 185
+    },
+    {
+      "id": 1226238,
+      "date": "2024-10-20T14:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "1. FC Magdeburg",
+      "hid": 175,
+      "aid": 179
+    },
+    {
+      "id": 1226240,
+      "date": "2024-10-20T14:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "1. FC Nürnberg",
+      "hid": 178,
+      "aid": 171
+    },
+    {
+      "id": 1226243,
+      "date": "2024-10-20T14:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "Karlsruher SC",
+      "hid": 1652,
+      "aid": 785
+    },
+    {
+      "id": 1226252,
+      "date": "2024-10-25T19:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "SSV Jahn Regensburg",
+      "hid": 171,
+      "aid": 177
+    },
+    {
+      "id": 1226246,
+      "date": "2024-10-25T19:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "SC Paderborn 07",
+      "hid": 192,
+      "aid": 185
+    },
+    {
+      "id": 1226250,
+      "date": "2024-10-26T14:00:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 174,
+      "aid": 178
+    },
+    {
+      "id": 1226249,
+      "date": "2024-10-26T14:00:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "Hertha BSC",
+      "hid": 785,
+      "aid": 159
+    },
+    {
+      "id": 1226251,
+      "date": "2024-10-26T14:00:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "Hamburger SV",
+      "hid": 1660,
+      "aid": 175
+    },
+    {
+      "id": 1226248,
+      "date": "2024-10-26T21:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "1. FC Kaiserslautern",
+      "hid": 158,
+      "aid": 745
+    },
+    {
+      "id": 1226253,
+      "date": "2024-10-27T15:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "Hannover 96",
+      "hid": 179,
+      "aid": 166
+    },
+    {
+      "id": 1226247,
+      "date": "2024-10-27T15:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "SSV Ulm 1846",
+      "hid": 181,
+      "aid": 1652
+    },
+    {
+      "id": 1226254,
+      "date": "2024-10-27T15:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "Preußen Münster",
+      "hid": 744,
+      "aid": 1313
+    },
+    {
+      "id": 1226262,
+      "date": "2024-11-01T20:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "Fortuna Düsseldorf",
+      "hid": 1313,
+      "aid": 158
+    },
+    {
+      "id": 1226261,
+      "date": "2024-11-01T20:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "FC Schalke 04",
+      "hid": 1652,
+      "aid": 174
+    },
+    {
+      "id": 1226256,
+      "date": "2024-11-02T15:00:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "Karlsruher SC",
+      "hid": 166,
+      "aid": 785
+    },
+    {
+      "id": 1226263,
+      "date": "2024-11-02T15:00:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "SV Elversberg",
+      "hid": 177,
+      "aid": 1660
+    },
+    {
+      "id": 1226258,
+      "date": "2024-11-02T15:00:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "SV Darmstadt 98",
+      "hid": 178,
+      "aid": 181
+    },
+    {
+      "id": 1226259,
+      "date": "2024-11-02T22:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "1. FC Köln",
+      "hid": 159,
+      "aid": 192
+    },
+    {
+      "id": 1226255,
+      "date": "2024-11-03T15:30:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "1. FC Nürnberg",
+      "hid": 175,
+      "aid": 171
+    },
+    {
+      "id": 1226257,
+      "date": "2024-11-03T15:30:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "Eintracht Braunschweig",
+      "hid": 185,
+      "aid": 744
+    },
+    {
+      "id": 1226260,
+      "date": "2024-11-03T15:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "1. FC Magdeburg",
+      "hid": 745,
+      "aid": 179
+    },
+    {
+      "id": 1226270,
+      "date": "2024-11-08T20:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "1. FC Kaiserslautern",
+      "hid": 171,
+      "aid": 745
+    },
+    {
+      "id": 1226272,
+      "date": "2024-11-08T20:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "Hamburger SV",
+      "hid": 744,
+      "aid": 175
+    },
+    {
+      "id": 1226271,
+      "date": "2024-11-09T15:00:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "SSV Ulm 1846",
+      "hid": 179,
+      "aid": 1652
+    },
+    {
+      "id": 1226265,
+      "date": "2024-11-09T15:00:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "Hertha BSC",
+      "hid": 181,
+      "aid": 159
+    },
+    {
+      "id": 1226264,
+      "date": "2024-11-09T15:00:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 192,
+      "aid": 178
+    },
+    {
+      "id": 1226266,
+      "date": "2024-11-09T22:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "SC Paderborn 07",
+      "hid": 158,
+      "aid": 185
+    },
+    {
+      "id": 1226268,
+      "date": "2024-11-10T15:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "SSV Jahn Regensburg",
+      "hid": 174,
+      "aid": 177
+    },
+    {
+      "id": 1226267,
+      "date": "2024-11-10T15:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "Preußen Münster",
+      "hid": 785,
+      "aid": 1313
+    },
+    {
+      "id": 1226269,
+      "date": "2024-11-10T15:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "Hannover 96",
+      "hid": 1660,
+      "aid": 166
+    },
+    {
+      "id": 1226276,
+      "date": "2024-11-22T20:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "1. FC Nürnberg",
+      "hid": 185,
+      "aid": 171
+    },
+    {
+      "id": 1226280,
+      "date": "2024-11-22T20:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "1. FC Köln",
+      "hid": 1313,
+      "aid": 192
+    },
+    {
+      "id": 1226273,
+      "date": "2024-11-23T15:00:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "SV Elversberg",
+      "hid": 158,
+      "aid": 1660
+    },
+    {
+      "id": 1226278,
+      "date": "2024-11-23T15:00:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "SSV Ulm 1846",
+      "hid": 159,
+      "aid": 1652
+    },
+    {
+      "id": 1226275,
+      "date": "2024-11-23T15:00:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "SV Darmstadt 98",
+      "hid": 166,
+      "aid": 181
+    },
+    {
+      "id": 1226277,
+      "date": "2024-11-23T15:00:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "Karlsruher SC",
+      "hid": 178,
+      "aid": 785
+    },
+    {
+      "id": 1226274,
+      "date": "2024-11-23T22:30:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "FC Schalke 04",
+      "hid": 175,
+      "aid": 174
+    },
+    {
+      "id": 1226281,
+      "date": "2024-11-24T15:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "1. FC Magdeburg",
+      "hid": 177,
+      "aid": 179
+    },
+    {
+      "id": 1226279,
+      "date": "2024-11-24T15:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "Eintracht Braunschweig",
+      "hid": 745,
+      "aid": 744
+    },
+    {
+      "id": 1226285,
+      "date": "2024-11-29T20:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "1. FC Kaiserslautern",
+      "hid": 174,
+      "aid": 745
+    },
+    {
+      "id": 1226288,
+      "date": "2024-11-29T20:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "Hertha BSC",
+      "hid": 179,
+      "aid": 159
+    },
+    {
+      "id": 1226282,
+      "date": "2024-11-30T15:00:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Hannover 96",
+      "hid": 192,
+      "aid": 166
+    },
+    {
+      "id": 1226289,
+      "date": "2024-11-30T15:00:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "SSV Jahn Regensburg",
+      "hid": 744,
+      "aid": 177
+    },
+    {
+      "id": 1226286,
+      "date": "2024-11-30T15:00:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "SC Paderborn 07",
+      "hid": 1660,
+      "aid": 185
+    },
+    {
+      "id": 1226283,
+      "date": "2024-11-30T22:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "Preußen Münster",
+      "hid": 181,
+      "aid": 1313
+    },
+    {
+      "id": 1226287,
+      "date": "2024-12-01T15:30:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "Fortuna Düsseldorf",
+      "hid": 171,
+      "aid": 158
+    },
+    {
+      "id": 1226284,
+      "date": "2024-12-01T15:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "Hamburger SV",
+      "hid": 785,
+      "aid": 175
+    },
+    {
+      "id": 1226290,
+      "date": "2024-12-01T15:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 1652,
+      "aid": 178
+    },
+    {
+      "id": 1226294,
+      "date": "2024-12-06T20:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "FC Schalke 04",
+      "hid": 185,
+      "aid": 174
+    },
+    {
+      "id": 1226296,
+      "date": "2024-12-06T20:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "1. FC Nürnberg",
+      "hid": 1660,
+      "aid": 171
+    },
+    {
+      "id": 1226293,
+      "date": "2024-12-07T15:00:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "SSV Ulm 1846",
+      "hid": 166,
+      "aid": 1652
+    },
+    {
+      "id": 1226295,
+      "date": "2024-12-07T15:00:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "Hertha BSC",
+      "hid": 178,
+      "aid": 159
+    },
+    {
+      "id": 1226297,
+      "date": "2024-12-07T15:00:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "Karlsruher SC",
+      "hid": 745,
+      "aid": 785
+    },
+    {
+      "id": 1226298,
+      "date": "2024-12-07T22:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "1. FC Magdeburg",
+      "hid": 1313,
+      "aid": 179
+    },
+    {
+      "id": 1226291,
+      "date": "2024-12-08T15:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "Eintracht Braunschweig",
+      "hid": 158,
+      "aid": 744
+    },
+    {
+      "id": 1226292,
+      "date": "2024-12-08T15:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "SV Darmstadt 98",
+      "hid": 175,
+      "aid": 181
+    },
+    {
+      "id": 1226299,
+      "date": "2024-12-08T15:30:00+03:00",
+      "ref": "K. Oldhfer",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "1. FC Köln",
+      "hid": 177,
+      "aid": 192
+    },
+    {
+      "id": 1226304,
+      "date": "2024-12-13T20:30:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "Preußen Münster",
+      "hid": 159,
+      "aid": 1313
+    },
+    {
+      "id": 1226302,
+      "date": "2024-12-13T20:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "SSV Jahn Regensburg",
+      "hid": 785,
+      "aid": 177
+    },
+    {
+      "id": 1226305,
+      "date": "2024-12-14T15:00:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "Fortuna Düsseldorf",
+      "hid": 174,
+      "aid": 158
+    },
+    {
+      "id": 1226306,
+      "date": "2024-12-14T15:00:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "SC Paderborn 07",
+      "hid": 179,
+      "aid": 185
+    },
+    {
+      "id": 1226308,
+      "date": "2024-12-14T15:00:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "Hamburger SV",
+      "hid": 1652,
+      "aid": 175
+    },
+    {
+      "id": 1226301,
+      "date": "2024-12-14T22:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "1. FC Kaiserslautern",
+      "hid": 181,
+      "aid": 745
+    },
+    {
+      "id": 1226303,
+      "date": "2024-12-15T15:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "Hannover 96",
+      "hid": 178,
+      "aid": 166
+    },
+    {
+      "id": 1226300,
+      "date": "2024-12-15T15:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "1. FC Nürnberg",
+      "hid": 192,
+      "aid": 171
+    },
+    {
+      "id": 1226307,
+      "date": "2024-12-15T15:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "SV Elversberg",
+      "hid": 744,
+      "aid": 1660
+    },
+    {
+      "id": 1226309,
+      "date": "2024-12-20T20:30:00+03:00",
+      "ref": "S. Stegemann",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "1. FC Magdeburg",
+      "hid": 158,
+      "aid": 179
+    },
+    {
+      "id": 1226313,
+      "date": "2024-12-20T20:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "FC Schalke 04",
+      "hid": 1660,
+      "aid": 174
+    },
+    {
+      "id": 1226310,
+      "date": "2024-12-21T15:00:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 175,
+      "aid": 178
+    },
+    {
+      "id": 1226312,
+      "date": "2024-12-21T15:00:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "Karlsruher SC",
+      "hid": 185,
+      "aid": 785
+    },
+    {
+      "id": 1226316,
+      "date": "2024-12-21T15:00:00+03:00",
+      "ref": "C. Ballweg",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "SSV Ulm 1846",
+      "hid": 1313,
+      "aid": 1652
+    },
+    {
+      "id": 1226314,
+      "date": "2024-12-21T22:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "Eintracht Braunschweig",
+      "hid": 171,
+      "aid": 744
+    },
+    {
+      "id": 1226311,
+      "date": "2024-12-22T15:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "Hertha BSC",
+      "hid": 166,
+      "aid": 159
+    },
+    {
+      "id": 1226317,
+      "date": "2024-12-22T15:30:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "SV Darmstadt 98",
+      "hid": 177,
+      "aid": 181
+    },
+    {
+      "id": 1226315,
+      "date": "2024-12-22T15:30:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "1. FC Köln",
+      "hid": 745,
+      "aid": 192
+    },
+    {
+      "id": 1226318,
+      "date": "2025-01-17T20:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "SV Darmstadt 98",
+      "hid": 158,
+      "aid": 181
+    },
+    {
+      "id": 1226326,
+      "date": "2025-01-17T20:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "Hannover 96",
+      "hid": 177,
+      "aid": 166
+    },
+    {
+      "id": 1226324,
+      "date": "2025-01-18T15:00:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "FC Schalke 04",
+      "hid": 744,
+      "aid": 174
+    },
+    {
+      "id": 1226323,
+      "date": "2025-01-18T15:00:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "SSV Ulm 1846",
+      "hid": 745,
+      "aid": 1652
+    },
+    {
+      "id": 1226325,
+      "date": "2025-01-18T15:00:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 1313,
+      "aid": 178
+    },
+    {
+      "id": 1226319,
+      "date": "2025-01-18T22:30:00+03:00",
+      "ref": "C. Dingert",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "1. FC Köln",
+      "hid": 175,
+      "aid": 192
+    },
+    {
+      "id": 1226322,
+      "date": "2025-01-19T15:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "Karlsruher SC",
+      "hid": 171,
+      "aid": 785
+    },
+    {
+      "id": 1226320,
+      "date": "2025-01-19T15:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "Hertha BSC",
+      "hid": 185,
+      "aid": 159
+    },
+    {
+      "id": 1226321,
+      "date": "2025-01-19T15:30:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "1. FC Magdeburg",
+      "hid": 1660,
+      "aid": 179
+    },
+    {
+      "id": 1226331,
+      "date": "2025-01-24T20:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "1. FC Kaiserslautern",
+      "hid": 178,
+      "aid": 745
+    },
+    {
+      "id": 1226334,
+      "date": "2025-01-24T20:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "Eintracht Braunschweig",
+      "hid": 179,
+      "aid": 744
+    },
+    {
+      "id": 1226333,
+      "date": "2025-01-25T15:00:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "1. FC Nürnberg",
+      "hid": 174,
+      "aid": 171
+    },
+    {
+      "id": 1226327,
+      "date": "2025-01-25T15:00:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "SV Elversberg",
+      "hid": 192,
+      "aid": 1660
+    },
+    {
+      "id": 1226329,
+      "date": "2025-01-25T15:00:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "Fortuna Düsseldorf",
+      "hid": 785,
+      "aid": 158
+    },
+    {
+      "id": 1226332,
+      "date": "2025-01-25T22:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "Hamburger SV",
+      "hid": 159,
+      "aid": 175
+    },
+    {
+      "id": 1226330,
+      "date": "2025-01-26T15:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "Preußen Münster",
+      "hid": 166,
+      "aid": 1313
+    },
+    {
+      "id": 1226328,
+      "date": "2025-01-26T15:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "SC Paderborn 07",
+      "hid": 181,
+      "aid": 185
+    },
+    {
+      "id": 1226335,
+      "date": "2025-01-26T15:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "SSV Jahn Regensburg",
+      "hid": 1652,
+      "aid": 177
+    },
+    {
+      "id": 1226341,
+      "date": "2025-01-31T20:30:00+03:00",
+      "ref": "D. Siebert",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "SV Darmstadt 98",
+      "hid": 171,
+      "aid": 181
+    },
+    {
+      "id": 1226340,
+      "date": "2025-01-31T20:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "Karlsruher SC",
+      "hid": 1660,
+      "aid": 785
+    },
+    {
+      "id": 1226336,
+      "date": "2025-02-01T15:00:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "SSV Ulm 1846",
+      "hid": 158,
+      "aid": 1652
+    },
+    {
+      "id": 1226344,
+      "date": "2025-02-01T15:00:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "Hertha BSC",
+      "hid": 177,
+      "aid": 159
+    },
+    {
+      "id": 1226343,
+      "date": "2025-02-01T15:00:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "1. FC Köln",
+      "hid": 744,
+      "aid": 192
+    },
+    {
+      "id": 1226339,
+      "date": "2025-02-01T22:30:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "1. FC Magdeburg",
+      "hid": 174,
+      "aid": 179
+    },
+    {
+      "id": 1226337,
+      "date": "2025-02-02T15:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "Hannover 96",
+      "hid": 175,
+      "aid": 166
+    },
+    {
+      "id": 1226338,
+      "date": "2025-02-02T15:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 185,
+      "aid": 178
+    },
+    {
+      "id": 1226342,
+      "date": "2025-02-02T15:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "Preußen Münster",
+      "hid": 745,
+      "aid": 1313
+    },
+    {
+      "id": 1226349,
+      "date": "2025-02-07T20:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "SSV Jahn Regensburg",
+      "hid": 178,
+      "aid": 177
+    },
+    {
+      "id": 1226353,
+      "date": "2025-02-07T20:30:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "Hamburger SV",
+      "hid": 1313,
+      "aid": 175
+    },
+    {
+      "id": 1226351,
+      "date": "2025-02-08T15:00:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "1. FC Nürnberg",
+      "hid": 179,
+      "aid": 171
+    },
+    {
+      "id": 1226346,
+      "date": "2025-02-08T15:00:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "SV Elversberg",
+      "hid": 181,
+      "aid": 1660
+    },
+    {
+      "id": 1226352,
+      "date": "2025-02-08T15:00:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "SC Paderborn 07",
+      "hid": 1652,
+      "aid": 185
+    },
+    {
+      "id": 1226350,
+      "date": "2025-02-08T22:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "1. FC Kaiserslautern",
+      "hid": 159,
+      "aid": 745
+    },
+    {
+      "id": 1226348,
+      "date": "2025-02-09T15:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "Fortuna Düsseldorf",
+      "hid": 166,
+      "aid": 158
+    },
+    {
+      "id": 1226345,
+      "date": "2025-02-09T15:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "FC Schalke 04",
+      "hid": 192,
+      "aid": 174
+    },
+    {
+      "id": 1226347,
+      "date": "2025-02-09T15:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "Eintracht Braunschweig",
+      "hid": 785,
+      "aid": 744
+    },
+    {
+      "id": 1226360,
+      "date": "2025-02-14T20:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "1. FC Köln",
+      "hid": 179,
+      "aid": 192
+    },
+    {
+      "id": 1226355,
+      "date": "2025-02-14T20:30:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "Preußen Münster",
+      "hid": 185,
+      "aid": 1313
+    },
+    {
+      "id": 1226361,
+      "date": "2025-02-15T15:00:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "SV Darmstadt 98",
+      "hid": 744,
+      "aid": 181
+    },
+    {
+      "id": 1226359,
+      "date": "2025-02-15T15:00:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "Hannover 96",
+      "hid": 745,
+      "aid": 166
+    },
+    {
+      "id": 1226357,
+      "date": "2025-02-15T15:00:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 1660,
+      "aid": 178
+    },
+    {
+      "id": 1226354,
+      "date": "2025-02-15T22:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "Hertha BSC",
+      "hid": 158,
+      "aid": 159
+    },
+    {
+      "id": 1226358,
+      "date": "2025-02-16T15:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "SSV Ulm 1846",
+      "hid": 171,
+      "aid": 1652
+    },
+    {
+      "id": 1226356,
+      "date": "2025-02-16T15:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "Karlsruher SC",
+      "hid": 174,
+      "aid": 785
+    },
+    {
+      "id": 1226362,
+      "date": "2025-02-16T15:30:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "Hamburger SV",
+      "hid": 177,
+      "aid": 175
+    },
+    {
+      "id": 1226369,
+      "date": "2025-02-21T20:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "1. FC Nürnberg",
+      "hid": 159,
+      "aid": 171
+    },
+    {
+      "id": 1226365,
+      "date": "2025-02-21T20:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "1. FC Kaiserslautern",
+      "hid": 175,
+      "aid": 745
+    },
+    {
+      "id": 1226366,
+      "date": "2025-02-22T15:00:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "1. FC Magdeburg",
+      "hid": 785,
+      "aid": 179
+    },
+    {
+      "id": 1226371,
+      "date": "2025-02-22T15:00:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "SSV Jahn Regensburg",
+      "hid": 1313,
+      "aid": 177
+    },
+    {
+      "id": 1226370,
+      "date": "2025-02-22T15:00:00+03:00",
+      "ref": "T. Gansloweit",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "SV Elversberg",
+      "hid": 1652,
+      "aid": 1660
+    },
+    {
+      "id": 1226367,
+      "date": "2025-02-22T22:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "SC Paderborn 07",
+      "hid": 166,
+      "aid": 185
+    },
+    {
+      "id": 1226368,
+      "date": "2025-02-23T15:30:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "Eintracht Braunschweig",
+      "hid": 178,
+      "aid": 744
+    },
+    {
+      "id": 1226364,
+      "date": "2025-02-23T15:30:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "FC Schalke 04",
+      "hid": 181,
+      "aid": 174
+    },
+    {
+      "id": 1226363,
+      "date": "2025-02-23T15:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Fortuna Düsseldorf",
+      "hid": 192,
+      "aid": 158
+    },
+    {
+      "id": 1226372,
+      "date": "2025-02-28T20:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 158,
+      "aid": 178
+    },
+    {
+      "id": 1226375,
+      "date": "2025-02-28T20:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "Preußen Münster",
+      "hid": 174,
+      "aid": 1313
+    },
+    {
+      "id": 1226377,
+      "date": "2025-03-01T15:00:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "Hannover 96",
+      "hid": 171,
+      "aid": 166
+    },
+    {
+      "id": 1226380,
+      "date": "2025-03-01T15:00:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "SSV Ulm 1846",
+      "hid": 744,
+      "aid": 1652
+    },
+    {
+      "id": 1226378,
+      "date": "2025-03-01T15:00:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "SSV Jahn Regensburg",
+      "hid": 745,
+      "aid": 177
+    },
+    {
+      "id": 1226373,
+      "date": "2025-03-01T22:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "1. FC Köln",
+      "hid": 785,
+      "aid": 192
+    },
+    {
+      "id": 1226379,
+      "date": "2025-03-02T15:30:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "SV Darmstadt 98",
+      "hid": 179,
+      "aid": 181
+    },
+    {
+      "id": 1226374,
+      "date": "2025-03-02T15:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "Hamburger SV",
+      "hid": 185,
+      "aid": 175
+    },
+    {
+      "id": 1226376,
+      "date": "2025-03-02T15:30:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "Hertha BSC",
+      "hid": 1660,
+      "aid": 159
+    },
+    {
+      "id": 1226381,
+      "date": "2025-03-07T20:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "Karlsruher SC",
+      "hid": 181,
+      "aid": 785
+    },
+    {
+      "id": 1226386,
+      "date": "2025-03-07T20:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "SV Elversberg",
+      "hid": 745,
+      "aid": 1660
+    },
+    {
+      "id": 1226385,
+      "date": "2025-03-08T15:00:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "FC Schalke 04",
+      "hid": 159,
+      "aid": 174
+    },
+    {
+      "id": 1226384,
+      "date": "2025-03-08T15:00:00+03:00",
+      "ref": "T. Gansloweit",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "1. FC Magdeburg",
+      "hid": 178,
+      "aid": 179
+    },
+    {
+      "id": 1226387,
+      "date": "2025-03-08T15:00:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "1. FC Köln",
+      "hid": 1652,
+      "aid": 192
+    },
+    {
+      "id": 1226382,
+      "date": "2025-03-08T22:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "Fortuna Düsseldorf",
+      "hid": 175,
+      "aid": 158
+    },
+    {
+      "id": 1226383,
+      "date": "2025-03-09T15:30:00+03:00",
+      "ref": "M. Jöllenbeck",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "Eintracht Braunschweig",
+      "hid": 166,
+      "aid": 744
+    },
+    {
+      "id": 1226389,
+      "date": "2025-03-09T15:30:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "SC Paderborn 07",
+      "hid": 177,
+      "aid": 185
+    },
+    {
+      "id": 1226388,
+      "date": "2025-03-09T15:30:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "1. FC Nürnberg",
+      "hid": 1313,
+      "aid": 171
+    },
+    {
+      "id": 1226394,
+      "date": "2025-03-14T20:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "Hannover 96",
+      "hid": 174,
+      "aid": 166
+    },
+    {
+      "id": 1226397,
+      "date": "2025-03-14T20:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "Hamburger SV",
+      "hid": 179,
+      "aid": 175
+    },
+    {
+      "id": 1226391,
+      "date": "2025-03-15T15:00:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "SSV Jahn Regensburg",
+      "hid": 158,
+      "aid": 177
+    },
+    {
+      "id": 1226393,
+      "date": "2025-03-15T15:00:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "1. FC Kaiserslautern",
+      "hid": 185,
+      "aid": 745
+    },
+    {
+      "id": 1226395,
+      "date": "2025-03-15T15:00:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "Preußen Münster",
+      "hid": 1660,
+      "aid": 1313
+    },
+    {
+      "id": 1226390,
+      "date": "2025-03-15T22:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "SV Darmstadt 98",
+      "hid": 192,
+      "aid": 181
+    },
+    {
+      "id": 1226396,
+      "date": "2025-03-16T15:30:00+03:00",
+      "ref": "T. Reichel",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 171,
+      "aid": 178
+    },
+    {
+      "id": 1226398,
+      "date": "2025-03-16T15:30:00+03:00",
+      "ref": "F. Badstübner",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "Hertha BSC",
+      "hid": 744,
+      "aid": 159
+    },
+    {
+      "id": 1226392,
+      "date": "2025-03-16T15:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "SSV Ulm 1846",
+      "hid": 785,
+      "aid": 1652
+    },
+    {
+      "id": 1226399,
+      "date": "2025-03-28T20:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "SV Elversberg",
+      "hid": 175,
+      "aid": 1660
+    },
+    {
+      "id": 1226405,
+      "date": "2025-03-28T20:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "SV Darmstadt 98",
+      "hid": 1652,
+      "aid": 181
+    },
+    {
+      "id": 1226403,
+      "date": "2025-03-29T15:00:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "Karlsruher SC",
+      "hid": 159,
+      "aid": 785
+    },
+    {
+      "id": 1226400,
+      "date": "2025-03-29T15:00:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "1. FC Magdeburg",
+      "hid": 166,
+      "aid": 179
+    },
+    {
+      "id": 1226401,
+      "date": "2025-03-29T15:00:00+03:00",
+      "ref": "F. Willenborg",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "1. FC Köln",
+      "hid": 185,
+      "aid": 192
+    },
+    {
+      "id": 1226404,
+      "date": "2025-03-29T22:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "Fortuna Düsseldorf",
+      "hid": 745,
+      "aid": 158
+    },
+    {
+      "id": 1226407,
+      "date": "2025-03-30T14:30:00+03:00",
+      "ref": "T. Gansloweit",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "1. FC Nürnberg",
+      "hid": 177,
+      "aid": 171
+    },
+    {
+      "id": 1226402,
+      "date": "2025-03-30T14:30:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "FC Schalke 04",
+      "hid": 178,
+      "aid": 174
+    },
+    {
+      "id": 1226406,
+      "date": "2025-03-30T14:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "Eintracht Braunschweig",
+      "hid": 1313,
+      "aid": 744
+    },
+    {
+      "id": 1226416,
+      "date": "2025-04-04T19:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "SC Paderborn 07",
+      "hid": 744,
+      "aid": 185
+    },
+    {
+      "id": 1226411,
+      "date": "2025-04-04T19:30:00+03:00",
+      "ref": "F. Exner",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "Hannover 96",
+      "hid": 785,
+      "aid": 166
+    },
+    {
+      "id": 1226410,
+      "date": "2025-04-05T14:00:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "Preußen Münster",
+      "hid": 158,
+      "aid": 1313
+    },
+    {
+      "id": 1226414,
+      "date": "2025-04-05T14:00:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "Hamburger SV",
+      "hid": 171,
+      "aid": 175
+    },
+    {
+      "id": 1226409,
+      "date": "2025-04-05T14:00:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 181,
+      "aid": 178
+    },
+    {
+      "id": 1226408,
+      "date": "2025-04-05T21:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Hertha BSC",
+      "hid": 192,
+      "aid": 159
+    },
+    {
+      "id": 1226412,
+      "date": "2025-04-06T14:30:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "SSV Ulm 1846",
+      "hid": 174,
+      "aid": 1652
+    },
+    {
+      "id": 1226415,
+      "date": "2025-04-06T14:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "1. FC Kaiserslautern",
+      "hid": 179,
+      "aid": 745
+    },
+    {
+      "id": 1226413,
+      "date": "2025-04-06T14:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "SSV Jahn Regensburg",
+      "hid": 1660,
+      "aid": 177
+    },
+    {
+      "id": 1226417,
+      "date": "2025-04-11T19:30:00+03:00",
+      "ref": "F. Brych",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "Eintracht Braunschweig",
+      "hid": 175,
+      "aid": 744
+    },
+    {
+      "id": 1226420,
+      "date": "2025-04-11T19:30:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "1. FC Köln",
+      "hid": 178,
+      "aid": 192
+    },
+    {
+      "id": 1226421,
+      "date": "2025-04-12T14:00:00+03:00",
+      "ref": "T. Gansloweit",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "SV Darmstadt 98",
+      "hid": 159,
+      "aid": 181
+    },
+    {
+      "id": 1226418,
+      "date": "2025-04-12T14:00:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "SV Elversberg",
+      "hid": 166,
+      "aid": 1660
+    },
+    {
+      "id": 1226423,
+      "date": "2025-04-12T14:00:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "1. FC Magdeburg",
+      "hid": 1652,
+      "aid": 179
+    },
+    {
+      "id": 1226422,
+      "date": "2025-04-12T21:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "1. FC Nürnberg",
+      "hid": 745,
+      "aid": 171
+    },
+    {
+      "id": 1226425,
+      "date": "2025-04-13T14:30:00+03:00",
+      "ref": "W. Haslberger",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "FC Schalke 04",
+      "hid": 177,
+      "aid": 174
+    },
+    {
+      "id": 1226419,
+      "date": "2025-04-13T14:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "Fortuna Düsseldorf",
+      "hid": 185,
+      "aid": 158
+    },
+    {
+      "id": 1226424,
+      "date": "2025-04-13T14:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "Karlsruher SC",
+      "hid": 1313,
+      "aid": 785
+    },
+    {
+      "id": 1226431,
+      "date": "2025-04-19T14:00:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "SC Paderborn 07",
+      "hid": 171,
+      "aid": 185
+    },
+    {
+      "id": 1226433,
+      "date": "2025-04-19T14:00:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "1. FC Kaiserslautern",
+      "hid": 744,
+      "aid": 745
+    },
+    {
+      "id": 1226430,
+      "date": "2025-04-19T14:00:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "Fortuna Düsseldorf",
+      "hid": 1660,
+      "aid": 158
+    },
+    {
+      "id": 1226429,
+      "date": "2025-04-19T21:30:00+03:00",
+      "ref": "H. Osmers",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "Hamburger SV",
+      "hid": 174,
+      "aid": 175
+    },
+    {
+      "id": 1226432,
+      "date": "2025-04-20T14:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "SSV Jahn Regensburg",
+      "hid": 179,
+      "aid": 177
+    },
+    {
+      "id": 1226427,
+      "date": "2025-04-20T14:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "Hannover 96",
+      "hid": 181,
+      "aid": 166
+    },
+    {
+      "id": 1226426,
+      "date": "2025-04-20T14:30:00+03:00",
+      "ref": "T. Bauer",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "Preußen Münster",
+      "hid": 192,
+      "aid": 1313
+    },
+    {
+      "id": 1226428,
+      "date": "2025-04-20T14:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 785,
+      "aid": 178
+    },
+    {
+      "id": 1226434,
+      "date": "2025-04-20T14:30:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "Hertha BSC",
+      "hid": 1652,
+      "aid": 159
+    },
+    {
+      "id": 1226440,
+      "date": "2025-04-25T19:30:00+03:00",
+      "ref": "P. Schwengers",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "1. FC Magdeburg",
+      "hid": 159,
+      "aid": 179
+    },
+    {
+      "id": 1226439,
+      "date": "2025-04-25T19:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "SSV Ulm 1846",
+      "hid": 178,
+      "aid": 1652
+    },
+    {
+      "id": 1226443,
+      "date": "2025-04-26T14:00:00+03:00",
+      "ref": "L. Erbst",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "Eintracht Braunschweig",
+      "hid": 177,
+      "aid": 744
+    },
+    {
+      "id": 1226438,
+      "date": "2025-04-26T14:00:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "SV Elversberg",
+      "hid": 185,
+      "aid": 1660
+    },
+    {
+      "id": 1226442,
+      "date": "2025-04-26T14:00:00+03:00",
+      "ref": "L. Benen",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "SV Darmstadt 98",
+      "hid": 1313,
+      "aid": 181
+    },
+    {
+      "id": 1226435,
+      "date": "2025-04-26T21:30:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "1. FC Nürnberg",
+      "hid": 158,
+      "aid": 171
+    },
+    {
+      "id": 1226437,
+      "date": "2025-04-27T14:30:00+03:00",
+      "ref": "T. Gansloweit",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "1. FC Köln",
+      "hid": 166,
+      "aid": 192
+    },
+    {
+      "id": 1226436,
+      "date": "2025-04-27T14:30:00+03:00",
+      "ref": "F. Lechner",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "Karlsruher SC",
+      "hid": 175,
+      "aid": 785
+    },
+    {
+      "id": 1226441,
+      "date": "2025-04-27T14:30:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "FC Schalke 04",
+      "hid": 745,
+      "aid": 174
+    },
+    {
+      "id": 1226448,
+      "date": "2025-05-02T19:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "SC Paderborn 07",
+      "hid": 174,
+      "aid": 185
+    },
+    {
+      "id": 1226450,
+      "date": "2025-05-02T19:30:00+03:00",
+      "ref": "F. Prigan",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "Preußen Münster",
+      "hid": 179,
+      "aid": 1313
+    },
+    {
+      "id": 1226445,
+      "date": "2025-05-03T14:00:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "Hamburger SV",
+      "hid": 181,
+      "aid": 175
+    },
+    {
+      "id": 1226451,
+      "date": "2025-05-03T14:00:00+03:00",
+      "ref": "D. Schlager",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "Fortuna Düsseldorf",
+      "hid": 744,
+      "aid": 158
+    },
+    {
+      "id": 1226452,
+      "date": "2025-05-03T14:00:00+03:00",
+      "ref": "T. Gerach",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "Hannover 96",
+      "hid": 1652,
+      "aid": 166
+    },
+    {
+      "id": 1226444,
+      "date": "2025-05-03T21:30:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "SSV Jahn Regensburg",
+      "hid": 192,
+      "aid": 177
+    },
+    {
+      "id": 1226447,
+      "date": "2025-05-04T14:30:00+03:00",
+      "ref": "R. Kampka",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 159,
+      "aid": 178
+    },
+    {
+      "id": 1226449,
+      "date": "2025-05-04T14:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "SV Elversberg",
+      "hid": 171,
+      "aid": 1660
+    },
+    {
+      "id": 1226446,
+      "date": "2025-05-04T14:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "1. FC Kaiserslautern",
+      "hid": 785,
+      "aid": 745
+    },
+    {
+      "id": 1226458,
+      "date": "2025-05-09T19:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "1. FC Nürnberg",
+      "a": "1. FC Köln",
+      "hid": 171,
+      "aid": 192
+    },
+    {
+      "id": 1226460,
+      "date": "2025-05-09T19:30:00+03:00",
+      "ref": "P. Ittrich",
+      "st": "FT",
+      "h": "Preußen Münster",
+      "a": "Hertha BSC",
+      "hid": 1313,
+      "aid": 159
+    },
+    {
+      "id": 1226453,
+      "date": "2025-05-10T14:00:00+03:00",
+      "ref": "M. Bacher",
+      "st": "FT",
+      "h": "Fortuna Düsseldorf",
+      "a": "FC Schalke 04",
+      "hid": 158,
+      "aid": 174
+    },
+    {
+      "id": 1226456,
+      "date": "2025-05-10T14:00:00+03:00",
+      "ref": "M. Petersen",
+      "st": "FT",
+      "h": "SC Paderborn 07",
+      "a": "1. FC Magdeburg",
+      "hid": 185,
+      "aid": 179
+    },
+    {
+      "id": 1226457,
+      "date": "2025-05-10T14:00:00+03:00",
+      "ref": "T. Gansloweit",
+      "st": "FT",
+      "h": "SV Elversberg",
+      "a": "Eintracht Braunschweig",
+      "hid": 1660,
+      "aid": 744
+    },
+    {
+      "id": 1226454,
+      "date": "2025-05-10T21:30:00+03:00",
+      "ref": "M. Burda",
+      "st": "FT",
+      "h": "Hamburger SV",
+      "a": "SSV Ulm 1846",
+      "hid": 175,
+      "aid": 1652
+    },
+    {
+      "id": 1226455,
+      "date": "2025-05-11T14:30:00+03:00",
+      "ref": "R. Hempel",
+      "st": "FT",
+      "h": "Hannover 96",
+      "a": "SpVgg Greuther Fürth",
+      "hid": 166,
+      "aid": 178
+    },
+    {
+      "id": 1226461,
+      "date": "2025-05-11T14:30:00+03:00",
+      "ref": "E. Weisbach",
+      "st": "FT",
+      "h": "SSV Jahn Regensburg",
+      "a": "Karlsruher SC",
+      "hid": 177,
+      "aid": 785
+    },
+    {
+      "id": 1226459,
+      "date": "2025-05-11T14:30:00+03:00",
+      "ref": "R. Braun",
+      "st": "FT",
+      "h": "1. FC Kaiserslautern",
+      "a": "SV Darmstadt 98",
+      "hid": 745,
+      "aid": 181
+    },
+    {
+      "id": 1226466,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "F. Heft",
+      "st": "FT",
+      "h": "Hertha BSC",
+      "a": "Hannover 96",
+      "hid": 159,
+      "aid": 166
+    },
+    {
+      "id": 1226467,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "R. Hartmann",
+      "st": "FT",
+      "h": "FC Schalke 04",
+      "a": "SV Elversberg",
+      "hid": 174,
+      "aid": 1660
+    },
+    {
+      "id": 1226465,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "R. Schröder",
+      "st": "FT",
+      "h": "SpVgg Greuther Fürth",
+      "a": "Hamburger SV",
+      "hid": 178,
+      "aid": 175
+    },
+    {
+      "id": 1226468,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "P. Ittrich",
+      "st": "FT",
+      "h": "1. FC Magdeburg",
+      "a": "Fortuna Düsseldorf",
+      "hid": 179,
+      "aid": 158
+    },
+    {
+      "id": 1226463,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "N. Winter",
+      "st": "FT",
+      "h": "SV Darmstadt 98",
+      "a": "SSV Jahn Regensburg",
+      "hid": 181,
+      "aid": 177
+    },
+    {
+      "id": 1226462,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "S. Storks",
+      "st": "FT",
+      "h": "1. FC Köln",
+      "a": "1. FC Kaiserslautern",
+      "hid": 192,
+      "aid": 745
+    },
+    {
+      "id": 1226469,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "S. Jablonski",
+      "st": "FT",
+      "h": "Eintracht Braunschweig",
+      "a": "1. FC Nürnberg",
+      "hid": 744,
+      "aid": 171
+    },
+    {
+      "id": 1226464,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "D. Aytekin",
+      "st": "FT",
+      "h": "Karlsruher SC",
+      "a": "SC Paderborn 07",
+      "hid": 785,
+      "aid": 185
+    },
+    {
+      "id": 1226470,
+      "date": "2025-05-18T16:30:00+03:00",
+      "ref": "P. Alt",
+      "st": "FT",
+      "h": "SSV Ulm 1846",
+      "a": "Preußen Münster",
+      "hid": 1652,
+      "aid": 1313
+    },
+    {
+      "id": 1375875,
+      "date": "2025-05-23T21:30:00+03:00",
+      "ref": "T. Welz",
+      "st": "FT",
+      "h": "FC Saarbrücken",
+      "a": "Eintracht Braunschweig",
+      "hid": 1639,
+      "aid": 744
+    },
+    {
+      "id": 1375876,
+      "date": "2025-05-27T21:30:00+03:00",
+      "ref": "T. Stieler",
+      "st": "AET",
+      "h": "Eintracht Braunschweig",
+      "a": "FC Saarbrücken",
+      "hid": 744,
+      "aid": 1639
+    }
+  ]
+}

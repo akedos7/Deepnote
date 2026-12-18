@@ -1,0 +1,307 @@
+Date,HomeTeam,AwayTeam,Referee,af_fixture,af_home,af_away
+09/08/2024,Groningen,NAC Breda,M. Nagtegaal,1213441,202,203
+10/08/2024,Feyenoord,Willem II,D. Higler,1213442,209,195
+10/08/2024,Nijmegen,Twente,A. Lindhout,1213443,413,415
+10/08/2024,Almere City,AZ Alkmaar,M. van den Kerkhof,1213444,419,201
+10/08/2024,PSV Eindhoven,Waalwijk,J. Kooij,1213445,197,417
+11/08/2024,Sparta Rotterdam,Heracles,S. van der Eijk,1213446,426,206
+11/08/2024,Go Ahead Eagles,For Sittard,A. Bos,1213448,410,205
+11/08/2024,Utrecht,Zwolle,J. van der Laan,1213447,207,193
+11/08/2024,Ajax,Heerenveen,B. Nijhuis,1213449,194,210
+16/08/2024,For Sittard,Almere City,J. Kooij,1213450,205,419
+17/08/2024,Heerenveen,Utrecht,D. Makkelie,1213451,210,207
+17/08/2024,Twente,Sparta Rotterdam,J. van der Laan,1213452,415,426
+17/08/2024,AZ Alkmaar,Nijmegen,E. van de Graaf,1213453,201,413
+17/08/2024,Waalwijk,Groningen,R. Hensgens,1213454,417,202
+18/08/2024,Heracles,PSV Eindhoven,M. van den Kerkhof,1213455,206,197
+18/08/2024,Willem II,Go Ahead Eagles,I. Oostrom,1213457,195,410
+18/08/2024,Zwolle,Feyenoord,B. Nijhuis,1213456,193,209
+18/08/2024,NAC Breda,Ajax,D. Higler,1213458,203,194
+24/08/2024,Nijmegen,Zwolle,S. van der Eijk,1213459,413,193
+24/08/2024,Almere City,PSV Eindhoven,D. Makkelie,1213460,419,197
+24/08/2024,NAC Breda,Utrecht,I. Oostrom,1213461,203,207
+25/08/2024,Groningen,AZ Alkmaar,J. Manschot,1213464,202,201
+25/08/2024,Heracles,Willem II,E. van de Graaf,1213465,206,195
+25/08/2024,Sparta Rotterdam,Feyenoord,A. Bos,1213466,426,209
+25/08/2024,Go Ahead Eagles,Waalwijk,J. Kooij,1213467,410,417
+30/08/2024,Waalwijk,AZ Alkmaar,R. Dieperink,1213468,417,201
+31/08/2024,Almere City,Groningen,M. Vos,1213469,419,202
+31/08/2024,For Sittard,Nijmegen,J. Manschot,1213470,205,413
+31/08/2024,Heerenveen,NAC Breda,R. Hensgens,1213471,210,203
+31/08/2024,Willem II,Sparta Rotterdam,A. Lindhout,1213472,195,426
+01/09/2024,Utrecht,Twente,D. Higler,1213473,207,415
+01/09/2024,Zwolle,Heracles,S. Gözübüyük,1213475,193,206
+01/09/2024,PSV Eindhoven,Go Ahead Eagles,B. Nijhuis,1213476,197,410
+14/09/2024,PSV Eindhoven,Nijmegen,D. Higler,1213481,197,413
+14/09/2024,Twente,Zwolle,J. Kamphuis,1213477,415,193
+14/09/2024,Groningen,Feyenoord,D. Makkelie,1213478,202,209
+14/09/2024,NAC Breda,For Sittard,J. van der Laan,1213479,203,205
+14/09/2024,AZ Alkmaar,Heerenveen,S. van der Eijk,1213480,201,210
+15/09/2024,Sparta Rotterdam,Go Ahead Eagles,E. van de Graaf,1213482,426,410
+15/09/2024,Willem II,Waalwijk,B. Nijhuis,1213484,195,417
+15/09/2024,Heracles,Almere City,A. Lindhout,1213485,206,419
+17/09/2024,Twente,Heerenveen,S. Gözübüyük,1213462,415,210
+18/09/2024,Ajax,For Sittard,M. van den Kerkhof,1213463,194,205
+20/09/2024,Zwolle,AZ Alkmaar,I. Oostrom,1213486,193,201
+21/09/2024,Utrecht,Willem II,J. Kooij,1213487,207,195
+21/09/2024,Waalwijk,Sparta Rotterdam,J. Manschot,1213488,417,426
+21/09/2024,Go Ahead Eagles,Ajax,M. Nagtegaal,1213489,410,194
+21/09/2024,Nijmegen,Heracles,J. Kamphuis,1213490,413,206
+22/09/2024,Heerenveen,Groningen,D. Higler,1213491,210,202
+22/09/2024,Almere City,Twente,R. Martens,1213492,419,415
+22/09/2024,Feyenoord,NAC Breda,S. van der Eijk,1213493,209,203
+22/09/2024,For Sittard,PSV Eindhoven,A. Lindhout,1213494,205,197
+27/09/2024,Heracles,Heerenveen,E. Blank,1213495,206,210
+28/09/2024,Willem II,PSV Eindhoven,S. Gözübüyük,1213499,195,197
+28/09/2024,Nijmegen,Feyenoord,B. Nijhuis,1213497,413,209
+28/09/2024,Sparta Rotterdam,For Sittard,R. Hensgens,1213498,426,205
+29/09/2024,Zwolle,Almere City,S. van der Eijk,1213500,193,419
+29/09/2024,Groningen,Go Ahead Eagles,R. Dieperink,1213501,202,410
+29/09/2024,Twente,NAC Breda,M. van den Kerkhof,1213496,415,203
+29/09/2024,Waalwijk,Ajax,J. Kamphuis,1213502,417,194
+29/09/2024,AZ Alkmaar,Utrecht,D. Makkelie,1213503,201,207
+04/10/2024,Almere City,Willem II,J. van der Laan,1213504,419,195
+05/10/2024,NAC Breda,Nijmegen,I. Oostrom,1213506,203,413
+05/10/2024,PSV Eindhoven,Sparta Rotterdam,D. Makkelie,1213507,197,426
+05/10/2024,Utrecht,Waalwijk,A. Bos,1213508,207,417
+06/10/2024,Go Ahead Eagles,Heracles,J. Manschot,1213511,410,206
+06/10/2024,Feyenoord,Twente,S. Gözübüyük,1213509,209,415
+06/10/2024,Heerenveen,Zwolle,J. Kooij,1213505,210,193
+06/10/2024,Ajax,Groningen,A. Lindhout,1213510,194,202
+06/10/2024,For Sittard,AZ Alkmaar,J. Kamphuis,1213512,205,201
+19/10/2024,Sparta Rotterdam,Almere City,D. Higler,1213513,426,419
+19/10/2024,AZ Alkmaar,PSV Eindhoven,A. Lindhout,1213514,201,197
+19/10/2024,Nijmegen,Heerenveen,M. Nagtegaal,1213515,413,210
+19/10/2024,Waalwijk,Twente,D. Makkelie,1213516,417,415
+19/10/2024,Go Ahead Eagles,Feyenoord,M. van den Kerkhof,1213517,410,209
+20/10/2024,Willem II,For Sittard,R. Dieperink,1213518,195,205
+20/10/2024,Groningen,Utrecht,S. Gözübüyük,1213519,202,207
+20/10/2024,Heracles,Ajax,E. van de Graaf,1213520,206,194
+20/10/2024,Zwolle,NAC Breda,J. Manschot,1213521,193,203
+25/10/2024,Almere City,Nijmegen,A. Bos,1213522,419,413
+26/10/2024,For Sittard,Groningen,E. Blank,1213523,205,202
+26/10/2024,PSV Eindhoven,Zwolle,R. Dieperink,1213525,197,193
+26/10/2024,NAC Breda,Waalwijk,J. Kooij,1213524,203,417
+26/10/2024,Heerenveen,Sparta Rotterdam,J. van der Laan,1213526,210,426
+27/10/2024,Utrecht,Feyenoord,A. Lindhout,1213527,207,209
+27/10/2024,Twente,Heracles,D. Higler,1213529,415,206
+27/10/2024,Ajax,Willem II,B. Nijhuis,1213530,194,195
+27/10/2024,AZ Alkmaar,Go Ahead Eagles,R. Martens,1213528,201,410
+30/10/2024,Feyenoord,Ajax,D. Makkelie,1213474,209,194
+02/11/2024,Willem II,Twente,I. Oostrom,1213533,195,415
+02/11/2024,Ajax,PSV Eindhoven,S. Gözübüyük,1213534,194,197
+02/11/2024,Heracles,NAC Breda,J. Kamphuis,1213532,206,203
+02/11/2024,Feyenoord,AZ Alkmaar,D. Higler,1213531,209,201
+02/11/2024,For Sittard,Heerenveen,D. Makkelie,1213535,205,210
+03/11/2024,Go Ahead Eagles,Zwolle,B. Nijhuis,1213536,410,193
+03/11/2024,Nijmegen,Groningen,M. Vos,1213537,413,202
+03/11/2024,Sparta Rotterdam,Utrecht,J. Kooij,1213538,426,207
+03/11/2024,Waalwijk,Almere City,J. Manschot,1213539,417,419
+08/11/2024,Utrecht,Heracles,R. Hensgens,1213540,207,206
+09/11/2024,Groningen,Sparta Rotterdam,D. Makkelie,1213541,202,426
+09/11/2024,Zwolle,For Sittard,E. van de Graaf,1213542,193,205
+09/11/2024,NAC Breda,PSV Eindhoven,S. van der Eijk,1213543,203,197
+09/11/2024,Waalwijk,Nijmegen,E. Blank,1213544,417,413
+10/11/2024,Almere City,Feyenoord,M. Nagtegaal,1213545,419,209
+10/11/2024,Heerenveen,Go Ahead Eagles,S. Gözübüyük,1213547,210,410
+10/11/2024,Twente,Ajax,A. Lindhout,1213546,415,194
+10/11/2024,AZ Alkmaar,Willem II,J. Kooij,1213548,201,195
+23/11/2024,Go Ahead Eagles,Almere City,D. Makkelie,1213550,410,419
+23/11/2024,Feyenoord,Heerenveen,J. Manschot,1213551,209,210
+23/11/2024,Heracles,Waalwijk,S. van der Eijk,1213552,206,417
+23/11/2024,For Sittard,Twente,S. Gözübüyük,1213553,205,415
+23/11/2024,PSV Eindhoven,Groningen,J. Kooij,1213549,197,202
+24/11/2024,Nijmegen,Utrecht,B. Nijhuis,1213554,413,207
+24/11/2024,Sparta Rotterdam,AZ Alkmaar,J. van der Laan,1213555,426,201
+24/11/2024,Willem II,NAC Breda,A. Lindhout,1213556,195,203
+24/11/2024,Ajax,Zwolle,A. Bos,1213557,194,193
+29/11/2024,Heerenveen,Waalwijk,E. van de Graaf,1213558,210,417
+30/11/2024,NAC Breda,Almere City,M. van den Kerkhof,1213559,203,419
+30/11/2024,Groningen,Willem II,M. Nagtegaal,1213560,202,195
+30/11/2024,Feyenoord,For Sittard,J. van der Laan,1213561,209,205
+30/11/2024,Zwolle,Sparta Rotterdam,I. Oostrom,1213562,193,426
+01/12/2024,Utrecht,PSV Eindhoven,D. Makkelie,1213563,207,197
+01/12/2024,AZ Alkmaar,Heracles,E. Blank,1213564,201,206
+01/12/2024,Twente,Go Ahead Eagles,J. Manschot,1213565,415,410
+01/12/2024,Nijmegen,Ajax,J. Kooij,1213566,413,194
+04/12/2024,Ajax,Utrecht,S. Gözübüyük,1213483,194,207
+06/12/2024,PSV Eindhoven,Twente,S. van der Eijk,1213572,197,415
+07/12/2024,Go Ahead Eagles,Nijmegen,A. Bos,1213570,410,413
+07/12/2024,Sparta Rotterdam,NAC Breda,S. Gözübüyük,1213574,426,203
+07/12/2024,Waalwijk,Feyenoord,B. Nijhuis,1213573,417,209
+07/12/2024,Heracles,For Sittard,R. Martens,1213571,206,205
+08/12/2024,Groningen,Zwolle,J. Manschot,1213569,202,193
+08/12/2024,AZ Alkmaar,Ajax,M. Nagtegaal,1213568,201,194
+08/12/2024,Willem II,Heerenveen,R. Hensgens,1213575,195,210
+08/12/2024,Almere City,Utrecht,A. Lindhout,1213567,419,207
+13/12/2024,Zwolle,Willem II,J. Kooij,1213583,193,195
+14/12/2024,Heerenveen,PSV Eindhoven,B. Nijhuis,1213584,210,197
+14/12/2024,For Sittard,Waalwijk,M. Nagtegaal,1213580,205,417
+14/12/2024,Feyenoord,Heracles,D. Makkelie,1213579,209,206
+15/12/2024,Utrecht,Go Ahead Eagles,S. van der Eijk,1213578,207,410
+15/12/2024,Nijmegen,Sparta Rotterdam,M. van den Kerkhof,1213581,413,426
+15/12/2024,Twente,Groningen,A. Bos,1213577,415,202
+15/12/2024,Ajax,Almere City,J. Manschot,1213576,194,419
+15/12/2024,NAC Breda,AZ Alkmaar,E. van de Graaf,1213582,203,201
+20/12/2024,Waalwijk,Zwolle,E. van de Graaf,1213591,417,193
+21/12/2024,Go Ahead Eagles,NAC Breda,B. Nijhuis,1213588,410,203
+21/12/2024,Almere City,Heerenveen,M. Vos,1213585,419,210
+21/12/2024,AZ Alkmaar,Twente,J. Kooij,1213586,201,415
+22/12/2024,Sparta Rotterdam,Ajax,A. Lindhout,1213592,426,194
+22/12/2024,PSV Eindhoven,Feyenoord,S. Gözübüyük,1213590,197,209
+22/12/2024,Utrecht,For Sittard,A. Bos,1213587,207,205
+22/12/2024,Willem II,Nijmegen,R. Martens,1213593,195,413
+10/01/2025,For Sittard,Go Ahead Eagles,R. Dieperink,1213598,205,410
+11/01/2025,Heracles,Sparta Rotterdam,S. Gözübüyük,1213599,206,426
+11/01/2025,Ajax,Waalwijk,A. Bos,1213594,194,417
+11/01/2025,Zwolle,Nijmegen,D. Higler,1213601,193,413
+11/01/2025,PSV Eindhoven,AZ Alkmaar,D. Makkelie,1213602,197,201
+12/01/2025,Twente,Willem II,J. Manschot,1213596,415,195
+12/01/2025,Feyenoord,Utrecht,B. Nijhuis,1213597,209,207
+12/01/2025,Groningen,Almere City,E. Blank,1213595,202,419
+12/01/2025,NAC Breda,Heerenveen,S. van der Eijk,1213600,203,210
+18/01/2025,Zwolle,PSV Eindhoven,J. Manschot,1213608,193,197
+18/01/2025,Utrecht,AZ Alkmaar,D. Higler,1213604,207,201
+18/01/2025,Willem II,Feyenoord,D. Makkelie,1213611,195,209
+18/01/2025,Go Ahead Eagles,Groningen,S. Gözübüyük,1213605,410,202
+19/01/2025,NAC Breda,Twente,R. Dieperink,1213607,203,415
+19/01/2025,Almere City,Heracles,I. Oostrom,1213603,419,206
+19/01/2025,Heerenveen,Ajax,J. Kooij,1213609,210,194
+19/01/2025,Nijmegen,For Sittard,M. Nagtegaal,1213606,413,205
+19/01/2025,Sparta Rotterdam,Waalwijk,P. van Boekel,1213610,426,417
+24/01/2025,Heracles,Utrecht,A. Lindhout,1213618,206,207
+25/01/2025,PSV Eindhoven,NAC Breda,D. Higler,1213619,197,203
+25/01/2025,Groningen,Heerenveen,D. Makkelie,1213614,202,210
+26/01/2025,For Sittard,Zwolle,P. van Boekel,1213617,205,193
+26/01/2025,Waalwijk,Willem II,J. Manschot,1213620,417,195
+26/01/2025,AZ Alkmaar,Sparta Rotterdam,R. Dieperink,1213613,201,426
+28/01/2025,Heracles,Groningen,S. van der Eijk,1213589,206,202
+31/01/2025,NAC Breda,Heracles,M. van den Kerkhof,1213625,203,206
+01/02/2025,Zwolle,Utrecht,J. Kooij,1213626,193,207
+01/02/2025,Heerenveen,For Sittard,E. Blank,1213627,210,205
+01/02/2025,Nijmegen,PSV Eindhoven,S. Gözübüyük,1213624,413,197
+02/02/2025,Almere City,Waalwijk,A. Lindhout,1213622,419,417
+02/02/2025,Ajax,Feyenoord,D. Makkelie,1213621,194,209
+02/02/2025,Go Ahead Eagles,Twente,D. Higler,1213623,410,415
+02/02/2025,Sparta Rotterdam,Groningen,A. Bos,1213628,426,202
+02/02/2025,Willem II,AZ Alkmaar,M. Nagtegaal,1213629,195,201
+08/02/2025,Heracles,Go Ahead Eagles,D. Makkelie,1213635,206,410
+08/02/2025,PSV Eindhoven,Willem II,A. Lindhout,1213636,197,195
+08/02/2025,Groningen,Nijmegen,M. van den Kerkhof,1213631,202,413
+08/02/2025,Feyenoord,Sparta Rotterdam,S. Gözübüyük,1213633,209,426
+09/02/2025,Utrecht,Almere City,R. Hensgens,1213632,207,419
+09/02/2025,For Sittard,Ajax,D. Higler,1213634,205,194
+09/02/2025,Waalwijk,NAC Breda,B. Nijhuis,1213637,417,203
+09/02/2025,AZ Alkmaar,Zwolle,S. van der Eijk,1213630,201,193
+09/02/2025,Heerenveen,Twente,J. Manschot,1213638,210,415
+14/02/2025,Go Ahead Eagles,Sparta Rotterdam,A. Lindhout,1213642,410,426
+15/02/2025,PSV Eindhoven,Utrecht,S. Gözübüyük,1213646,197,207
+15/02/2025,NAC Breda,Feyenoord,D. Higler,1213644,203,209
+15/02/2025,Willem II,Groningen,B. Nijhuis,1213647,195,202
+16/02/2025,Nijmegen,Almere City,E. van de Graaf,1213643,413,419
+16/02/2025,Twente,Waalwijk,P. van Boekel,1213641,415,417
+16/02/2025,Zwolle,Heerenveen,I. Oostrom,1213645,193,210
+16/02/2025,Ajax,Heracles,M. Nagtegaal,1213639,194,206
+22/02/2025,Feyenoord,Almere City,J. Manschot,1213616,209,419
+23/02/2025,Ajax,Go Ahead Eagles,J. Kooij,1213612,194,410
+23/02/2025,Twente,Nijmegen,D. Makkelie,1213615,415,413
+23/02/2025,AZ Alkmaar,For Sittard,J. van der Laan,1213640,201,205
+28/02/2025,Waalwijk,For Sittard,M. van den Kerkhof,1213654,417,205
+01/03/2025,Utrecht,NAC Breda,E. Blank,1213650,207,203
+01/03/2025,Go Ahead Eagles,PSV Eindhoven,P. van Boekel,1213652,410,197
+01/03/2025,Groningen,Twente,D. Higler,1213649,202,415
+01/03/2025,Feyenoord,Nijmegen,R. Dieperink,1213651,209,413
+02/03/2025,Heerenveen,AZ Alkmaar,A. Bos,1213655,210,201
+02/03/2025,Almere City,Ajax,S. Gözübüyük,1213648,419,194
+02/03/2025,Heracles,Zwolle,M. Vos,1213653,206,193
+02/03/2025,Sparta Rotterdam,Willem II,D. Makkelie,1213656,426,195
+07/03/2025,NAC Breda,Sparta Rotterdam,S. Gözübüyük,1213662,203,426
+08/03/2025,For Sittard,Heracles,J. Kooij,1213660,205,206
+08/03/2025,PSV Eindhoven,Heerenveen,D. Makkelie,1213664,197,210
+09/03/2025,Willem II,Utrecht,A. Lindhout,1213665,195,207
+09/03/2025,Nijmegen,Go Ahead Eagles,S. van der Eijk,1213661,413,410
+09/03/2025,Zwolle,Ajax,B. Nijhuis,1213663,193,194
+09/03/2025,Twente,Almere City,M. Nagtegaal,1213658,415,419
+14/03/2025,Almere City,NAC Breda,B. Nijhuis,1213667,419,203
+15/03/2025,Utrecht,Nijmegen,M. van den Kerkhof,1213670,207,413
+15/03/2025,Sparta Rotterdam,Zwolle,R. Dieperink,1213674,426,193
+15/03/2025,Waalwijk,PSV Eindhoven,J. Manschot,1213672,417,197
+15/03/2025,Heerenveen,Heracles,E. van de Graaf,1213673,210,206
+16/03/2025,Go Ahead Eagles,Willem II,R. Hensgens,1213671,410,195
+16/03/2025,Groningen,For Sittard,A. Lindhout,1213668,202,205
+16/03/2025,Twente,Feyenoord,S. Gözübüyük,1213669,415,209
+16/03/2025,Ajax,AZ Alkmaar,D. Higler,1213666,194,201
+29/03/2025,NAC Breda,Groningen,A. Bos,1213680,203,202
+29/03/2025,For Sittard,Sparta Rotterdam,I. Oostrom,1213677,205,426
+29/03/2025,Willem II,Almere City,S. van der Eijk,1213683,195,419
+29/03/2025,Nijmegen,AZ Alkmaar,E. Blank,1213679,413,201
+29/03/2025,Zwolle,Waalwijk,D. Makkelie,1213681,193,417
+30/03/2025,Utrecht,Heerenveen,J. van der Laan,1213675,207,210
+30/03/2025,Heracles,Twente,J. Manschot,1213678,206,415
+30/03/2025,PSV Eindhoven,Ajax,S. Gözübüyük,1213682,197,194
+30/03/2025,Feyenoord,Go Ahead Eagles,B. Nijhuis,1213676,209,410
+01/04/2025,AZ Alkmaar,Waalwijk,R. Dieperink,1213657,201,417
+02/04/2025,Feyenoord,Groningen,M. Nagtegaal,1213659,209,202
+04/04/2025,Heerenveen,Willem II,M. van den Kerkhof,1213691,210,195
+05/04/2025,AZ Alkmaar,Feyenoord,J. Manschot,1213686,201,209
+05/04/2025,Twente,For Sittard,J. van der Laan,1213688,415,205
+05/04/2025,Groningen,PSV Eindhoven,B. Nijhuis,1213687,202,197
+05/04/2025,Almere City,Zwolle,J. Kooij,1213685,419,193
+06/04/2025,Waalwijk,Heracles,M. Nagtegaal,1213690,417,206
+06/04/2025,Go Ahead Eagles,Utrecht,S. Gözübüyük,1213689,410,207
+06/04/2025,Sparta Rotterdam,Nijmegen,R. Hensgens,1213692,426,413
+06/04/2025,Ajax,NAC Breda,D. Makkelie,1213684,194,203
+11/04/2025,Nijmegen,Waalwijk,D. Higler,1213696,413,417
+12/04/2025,For Sittard,Feyenoord,A. Bos,1213694,205,209
+12/04/2025,Sparta Rotterdam,Heerenveen,S. van der Eijk,1213700,426,210
+12/04/2025,PSV Eindhoven,Almere City,A. Lindhout,1213699,197,419
+12/04/2025,NAC Breda,Go Ahead Eagles,J. Kooij,1213697,203,410
+13/04/2025,Utrecht,Groningen,E. van de Graaf,1213693,207,202
+13/04/2025,Heracles,AZ Alkmaar,S. Gözübüyük,1213695,206,201
+13/04/2025,Zwolle,Twente,E. Blank,1213698,193,415
+13/04/2025,Willem II,Ajax,M. Nagtegaal,1213701,195,194
+19/04/2025,Heerenveen,Almere City,R. Hensgens,1213712,210,419
+20/04/2025,Utrecht,Ajax,B. Nijhuis,1213711,207,194
+23/04/2025,Groningen,Heracles,I. Oostrom,1213705,202,206
+24/04/2025,AZ Alkmaar,NAC Breda,M. van den Kerkhof,1213704,201,203
+24/04/2025,Twente,PSV Eindhoven,D. Makkelie,1213706,415,197
+25/04/2025,Waalwijk,Utrecht,A. Lindhout,1213709,417,207
+25/04/2025,Feyenoord,Zwolle,D. Higler,1213707,209,193
+27/04/2025,For Sittard,Willem II,S. Gözübüyük,1213708,205,195
+27/04/2025,Ajax,Sparta Rotterdam,R. Dieperink,1213702,194,426
+27/04/2025,Heerenveen,Nijmegen,J. van der Laan,1213710,210,413
+27/04/2025,Almere City,Go Ahead Eagles,J. Manschot,1213703,419,410
+03/05/2025,Nijmegen,Willem II,D. Makkelie,1213719,413,195
+03/05/2025,Heracles,Feyenoord,A. Lindhout,1213715,206,209
+03/05/2025,Groningen,Waalwijk,S. Gözübüyük,1213718,202,417
+03/05/2025,PSV Eindhoven,For Sittard,R. Dieperink,1213716,197,205
+04/05/2025,NAC Breda,Zwolle,M. Nagtegaal,1213717,203,193
+04/05/2025,Go Ahead Eagles,AZ Alkmaar,B. Nijhuis,1213713,410,201
+04/05/2025,Sparta Rotterdam,Twente,J. Kooij,1213714,426,415
+09/05/2025,Willem II,Heracles,J. Manschot,1213728,195,206
+10/05/2025,Waalwijk,Heerenveen,E. van de Graaf,1213727,417,210
+10/05/2025,For Sittard,NAC Breda,D. Higler,1213725,205,203
+10/05/2025,Almere City,Sparta Rotterdam,A. Lindhout,1213721,419,426
+11/05/2025,Zwolle,Go Ahead Eagles,J. Kooij,1213726,193,410
+11/05/2025,Feyenoord,PSV Eindhoven,D. Makkelie,1213724,209,197
+11/05/2025,Twente,Utrecht,M. Nagtegaal,1213723,415,207
+11/05/2025,Ajax,Nijmegen,S. Gözübüyük,1213720,194,413
+11/05/2025,AZ Alkmaar,Groningen,S. van der Eijk,1213722,201,202
+14/05/2025,Almere City,For Sittard,D. Makkelie,1213729,419,205
+14/05/2025,Feyenoord,Waalwijk,M. Nagtegaal,1213733,209,417
+14/05/2025,Go Ahead Eagles,Heerenveen,R. Hensgens,1213734,410,210
+14/05/2025,Groningen,Ajax,J. Manschot,1213730,202,194
+14/05/2025,Nijmegen,NAC Breda,E. Blank,1213735,413,203
+14/05/2025,PSV Eindhoven,Heracles,B. Nijhuis,1213736,197,206
+14/05/2025,Twente,AZ Alkmaar,A. Lindhout,1213731,415,201
+14/05/2025,Utrecht,Sparta Rotterdam,D. Higler,1213732,207,426
+14/05/2025,Willem II,Zwolle,S. Gözübüyük,1213737,195,193
+18/05/2025,Ajax,Twente,D. Makkelie,1213738,194,415
+18/05/2025,AZ Alkmaar,Almere City,I. Oostrom,1213739,201,419
+18/05/2025,For Sittard,Utrecht,M. Vos,1213740,205,207
+18/05/2025,Heerenveen,Feyenoord,J. Manschot,1213745,210,209
+18/05/2025,Heracles,Nijmegen,M. van den Kerkhof,1213741,206,413
+18/05/2025,NAC Breda,Willem II,S. van der Eijk,1213742,203,195
+18/05/2025,Sparta Rotterdam,PSV Eindhoven,S. Gözübüyük,1213746,426,197
+18/05/2025,Waalwijk,Go Ahead Eagles,A. Bos,1213744,417,410
+18/05/2025,Zwolle,Groningen,B. Nijhuis,1213743,193,202

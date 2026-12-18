@@ -1,0 +1,4688 @@
+{
+  "league": 141,
+  "season": 2024,
+  "code": "SP2",
+  "fetched_utc": "2026-12-18T07:42:11.588685+00:00",
+  "fixtures": [
+    {
+      "id": 1217505,
+      "date": "2024-08-15T21:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Albacete",
+      "hid": 715,
+      "aid": 722
+    },
+    {
+      "id": 1217508,
+      "date": "2024-08-16T20:00:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Cordoba",
+      "hid": 799,
+      "aid": 713
+    },
+    {
+      "id": 1217500,
+      "date": "2024-08-16T22:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Zaragoza",
+      "hid": 724,
+      "aid": 732
+    },
+    {
+      "id": 1217507,
+      "date": "2024-08-17T18:00:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Castellón",
+      "hid": 545,
+      "aid": 5254
+    },
+    {
+      "id": 1217504,
+      "date": "2024-08-17T18:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Malaga",
+      "hid": 9409,
+      "aid": 535
+    },
+    {
+      "id": 1217501,
+      "date": "2024-08-17T20:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Oviedo",
+      "hid": 544,
+      "aid": 718
+    },
+    {
+      "id": 1217509,
+      "date": "2024-08-18T18:00:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Levante",
+      "hid": 731,
+      "aid": 539
+    },
+    {
+      "id": 1217506,
+      "date": "2024-08-18T18:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Almeria",
+      "hid": 4665,
+      "aid": 723
+    },
+    {
+      "id": 1217502,
+      "date": "2024-08-18T20:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Huesca",
+      "hid": 797,
+      "aid": 726
+    },
+    {
+      "id": 1217499,
+      "date": "2024-08-18T20:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "FC Cartagena",
+      "hid": 9580,
+      "aid": 5262
+    },
+    {
+      "id": 1217503,
+      "date": "2024-08-19T21:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Tenerife",
+      "hid": 9692,
+      "aid": 719
+    },
+    {
+      "id": 1217519,
+      "date": "2024-08-23T20:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Eibar",
+      "hid": 4665,
+      "aid": 545
+    },
+    {
+      "id": 1217518,
+      "date": "2024-08-23T22:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Deportivo La Coruna",
+      "hid": 726,
+      "aid": 544
+    },
+    {
+      "id": 1217520,
+      "date": "2024-08-24T18:00:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Eldense",
+      "hid": 731,
+      "aid": 9692
+    },
+    {
+      "id": 1217513,
+      "date": "2024-08-24T18:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Granada CF",
+      "hid": 9409,
+      "aid": 715
+    },
+    {
+      "id": 1217517,
+      "date": "2024-08-24T20:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Cadiz",
+      "hid": 539,
+      "aid": 724
+    },
+    {
+      "id": 1217514,
+      "date": "2024-08-24T22:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Mirandes",
+      "hid": 535,
+      "aid": 799
+    },
+    {
+      "id": 1217515,
+      "date": "2024-08-24T22:30:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Almeria",
+      "hid": 719,
+      "aid": 723
+    },
+    {
+      "id": 1217510,
+      "date": "2024-08-25T20:00:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Elche",
+      "hid": 722,
+      "aid": 797
+    },
+    {
+      "id": 1217512,
+      "date": "2024-08-25T22:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Oviedo",
+      "hid": 5254,
+      "aid": 718
+    },
+    {
+      "id": 1217511,
+      "date": "2024-08-26T20:00:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Zaragoza",
+      "hid": 5262,
+      "aid": 732
+    },
+    {
+      "id": 1217516,
+      "date": "2024-08-26T22:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Burgos",
+      "hid": 713,
+      "aid": 9580
+    },
+    {
+      "id": 1217526,
+      "date": "2024-08-30T20:00:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Huesca",
+      "hid": 715,
+      "aid": 726
+    },
+    {
+      "id": 1217528,
+      "date": "2024-08-30T22:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Racing Santander",
+      "hid": 718,
+      "aid": 4665
+    },
+    {
+      "id": 1217523,
+      "date": "2024-08-31T20:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Tenerife",
+      "hid": 724,
+      "aid": 719
+    },
+    {
+      "id": 1217529,
+      "date": "2024-08-31T22:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Albacete",
+      "hid": 535,
+      "aid": 722
+    },
+    {
+      "id": 1217521,
+      "date": "2024-08-31T22:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Sporting Gijon",
+      "hid": 723,
+      "aid": 731
+    },
+    {
+      "id": 1217524,
+      "date": "2024-09-01T18:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Racing Ferrol",
+      "hid": 544,
+      "aid": 9409
+    },
+    {
+      "id": 1217522,
+      "date": "2024-09-01T18:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Castellón",
+      "hid": 9580,
+      "aid": 5254
+    },
+    {
+      "id": 1217527,
+      "date": "2024-09-01T20:00:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Zaragoza",
+      "hid": 799,
+      "aid": 732
+    },
+    {
+      "id": 1217530,
+      "date": "2024-09-01T20:00:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "FC Cartagena",
+      "hid": 9692,
+      "aid": 5262
+    },
+    {
+      "id": 1217525,
+      "date": "2024-09-02T20:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Levante",
+      "hid": 545,
+      "aid": 539
+    },
+    {
+      "id": 1217531,
+      "date": "2024-09-02T22:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Cordoba",
+      "hid": 797,
+      "aid": 713
+    },
+    {
+      "id": 1217542,
+      "date": "2024-09-06T22:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Racing Santander",
+      "hid": 719,
+      "aid": 4665
+    },
+    {
+      "id": 1217539,
+      "date": "2024-09-07T17:15:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Deportivo La Coruna",
+      "hid": 715,
+      "aid": 544
+    },
+    {
+      "id": 1217537,
+      "date": "2024-09-07T19:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Burgos",
+      "hid": 726,
+      "aid": 9580
+    },
+    {
+      "id": 1217541,
+      "date": "2024-09-07T19:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Oviedo",
+      "hid": 731,
+      "aid": 718
+    },
+    {
+      "id": 1217534,
+      "date": "2024-09-07T22:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Malaga",
+      "hid": 713,
+      "aid": 535
+    },
+    {
+      "id": 1217535,
+      "date": "2024-09-08T15:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Mirandes",
+      "hid": 9409,
+      "aid": 799
+    },
+    {
+      "id": 1217533,
+      "date": "2024-09-08T17:15:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Levante",
+      "hid": 5262,
+      "aid": 539
+    },
+    {
+      "id": 1217540,
+      "date": "2024-09-08T19:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Elche",
+      "hid": 732,
+      "aid": 797
+    },
+    {
+      "id": 1217536,
+      "date": "2024-09-08T19:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Almeria",
+      "hid": 9692,
+      "aid": 723
+    },
+    {
+      "id": 1217532,
+      "date": "2024-09-09T22:00:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Eibar",
+      "hid": 722,
+      "aid": 545
+    },
+    {
+      "id": 1217538,
+      "date": "2024-09-09T22:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Cadiz",
+      "hid": 5254,
+      "aid": 724
+    },
+    {
+      "id": 1217546,
+      "date": "2024-09-13T21:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Deportivo La Coruna",
+      "hid": 713,
+      "aid": 544
+    },
+    {
+      "id": 1217552,
+      "date": "2024-09-14T17:15:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Eldense",
+      "hid": 539,
+      "aid": 9692
+    },
+    {
+      "id": 1217547,
+      "date": "2024-09-14T17:15:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Tenerife",
+      "hid": 545,
+      "aid": 719
+    },
+    {
+      "id": 1217553,
+      "date": "2024-09-14T19:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Huesca",
+      "hid": 535,
+      "aid": 726
+    },
+    {
+      "id": 1217549,
+      "date": "2024-09-14T19:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Sporting Gijon",
+      "hid": 4665,
+      "aid": 731
+    },
+    {
+      "id": 1217550,
+      "date": "2024-09-15T15:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Albacete",
+      "hid": 799,
+      "aid": 722
+    },
+    {
+      "id": 1217551,
+      "date": "2024-09-15T17:15:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "FC Cartagena",
+      "hid": 718,
+      "aid": 5262
+    },
+    {
+      "id": 1217545,
+      "date": "2024-09-15T19:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Racing Ferrol",
+      "hid": 724,
+      "aid": 9409
+    },
+    {
+      "id": 1217544,
+      "date": "2024-09-15T19:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Zaragoza",
+      "hid": 9580,
+      "aid": 732
+    },
+    {
+      "id": 1217548,
+      "date": "2024-09-15T22:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Granada CF",
+      "hid": 797,
+      "aid": 715
+    },
+    {
+      "id": 1217543,
+      "date": "2024-09-16T21:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Castellón",
+      "hid": 723,
+      "aid": 5254
+    },
+    {
+      "id": 1217558,
+      "date": "2024-09-20T21:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Malaga",
+      "hid": 715,
+      "aid": 535
+    },
+    {
+      "id": 1217559,
+      "date": "2024-09-21T17:15:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Albacete",
+      "hid": 9409,
+      "aid": 722
+    },
+    {
+      "id": 1217560,
+      "date": "2024-09-21T19:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Burgos",
+      "hid": 544,
+      "aid": 9580
+    },
+    {
+      "id": 1217557,
+      "date": "2024-09-21T19:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Oviedo",
+      "hid": 9692,
+      "aid": 718
+    },
+    {
+      "id": 1217563,
+      "date": "2024-09-21T22:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Levante",
+      "hid": 732,
+      "aid": 539
+    },
+    {
+      "id": 1217564,
+      "date": "2024-09-22T15:00:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Sporting Gijon",
+      "hid": 719,
+      "aid": 731
+    },
+    {
+      "id": 1217555,
+      "date": "2024-09-22T17:15:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Racing Santander",
+      "hid": 5254,
+      "aid": 4665
+    },
+    {
+      "id": 1217561,
+      "date": "2024-09-22T17:15:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Cadiz",
+      "hid": 5262,
+      "aid": 724
+    },
+    {
+      "id": 1217556,
+      "date": "2024-09-22T19:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Mirandes",
+      "hid": 797,
+      "aid": 799
+    },
+    {
+      "id": 1217554,
+      "date": "2024-09-22T22:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Eibar",
+      "hid": 723,
+      "aid": 545
+    },
+    {
+      "id": 1217562,
+      "date": "2024-09-23T21:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Cordoba",
+      "hid": 726,
+      "aid": 713
+    },
+    {
+      "id": 1217565,
+      "date": "2024-09-27T21:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Deportivo La Coruna",
+      "hid": 722,
+      "aid": 544
+    },
+    {
+      "id": 1217567,
+      "date": "2024-09-28T17:15:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Eldense",
+      "hid": 724,
+      "aid": 9692
+    },
+    {
+      "id": 1217575,
+      "date": "2024-09-28T17:15:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Huesca",
+      "hid": 799,
+      "aid": 726
+    },
+    {
+      "id": 1217570,
+      "date": "2024-09-28T19:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Zaragoza",
+      "hid": 731,
+      "aid": 732
+    },
+    {
+      "id": 1217574,
+      "date": "2024-09-28T22:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Elche",
+      "hid": 535,
+      "aid": 797
+    },
+    {
+      "id": 1217571,
+      "date": "2024-09-29T15:00:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Almeria",
+      "hid": 539,
+      "aid": 723
+    },
+    {
+      "id": 1217568,
+      "date": "2024-09-29T17:15:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Tenerife",
+      "hid": 5254,
+      "aid": 719
+    },
+    {
+      "id": 1217566,
+      "date": "2024-09-29T17:15:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Granada CF",
+      "hid": 9580,
+      "aid": 715
+    },
+    {
+      "id": 1217569,
+      "date": "2024-09-29T19:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Racing Ferrol",
+      "hid": 713,
+      "aid": 9409
+    },
+    {
+      "id": 1217573,
+      "date": "2024-09-29T19:30:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Eibar",
+      "hid": 718,
+      "aid": 545
+    },
+    {
+      "id": 1217572,
+      "date": "2024-09-30T21:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "FC Cartagena",
+      "hid": 4665,
+      "aid": 5262
+    },
+    {
+      "id": 1217581,
+      "date": "2024-10-04T21:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Cadiz",
+      "hid": 726,
+      "aid": 724
+    },
+    {
+      "id": 1217584,
+      "date": "2024-10-05T15:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Elche",
+      "hid": 9409,
+      "aid": 797
+    },
+    {
+      "id": 1217579,
+      "date": "2024-10-05T17:15:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Sporting Gijon",
+      "hid": 545,
+      "aid": 731
+    },
+    {
+      "id": 1217585,
+      "date": "2024-10-05T17:15:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Granada CF",
+      "hid": 799,
+      "aid": 715
+    },
+    {
+      "id": 1217577,
+      "date": "2024-10-05T19:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Burgos",
+      "hid": 723,
+      "aid": 9580
+    },
+    {
+      "id": 1217586,
+      "date": "2024-10-05T19:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Racing Santander",
+      "hid": 732,
+      "aid": 4665
+    },
+    {
+      "id": 1217582,
+      "date": "2024-10-05T22:00:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "FC Cartagena",
+      "hid": 719,
+      "aid": 5262
+    },
+    {
+      "id": 1217578,
+      "date": "2024-10-06T15:00:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Malaga",
+      "hid": 544,
+      "aid": 535
+    },
+    {
+      "id": 1217583,
+      "date": "2024-10-06T17:15:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Castellón",
+      "hid": 9692,
+      "aid": 5254
+    },
+    {
+      "id": 1217580,
+      "date": "2024-10-06T19:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Oviedo",
+      "hid": 539,
+      "aid": 718
+    },
+    {
+      "id": 1217576,
+      "date": "2024-10-06T22:00:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Cordoba",
+      "hid": 722,
+      "aid": 713
+    },
+    {
+      "id": 1217591,
+      "date": "2024-10-11T21:30:00+03:00",
+      "ref": "José Lax",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Zaragoza",
+      "hid": 719,
+      "aid": 732
+    },
+    {
+      "id": 1217589,
+      "date": "2024-10-12T17:15:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Racing Ferrol",
+      "hid": 5262,
+      "aid": 9409
+    },
+    {
+      "id": 1217590,
+      "date": "2024-10-12T19:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Eldense",
+      "hid": 545,
+      "aid": 9692
+    },
+    {
+      "id": 1217588,
+      "date": "2024-10-12T19:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Malaga",
+      "hid": 724,
+      "aid": 535
+    },
+    {
+      "id": 1217592,
+      "date": "2024-10-13T15:00:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Albacete",
+      "hid": 726,
+      "aid": 722
+    },
+    {
+      "id": 1217593,
+      "date": "2024-10-13T17:15:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Almeria",
+      "hid": 718,
+      "aid": 723
+    },
+    {
+      "id": 1217597,
+      "date": "2024-10-13T17:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Levante",
+      "hid": 4665,
+      "aid": 539
+    },
+    {
+      "id": 1217595,
+      "date": "2024-10-13T19:30:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Cordoba",
+      "hid": 715,
+      "aid": 713
+    },
+    {
+      "id": 1217587,
+      "date": "2024-10-13T19:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Mirandes",
+      "hid": 9580,
+      "aid": 799
+    },
+    {
+      "id": 1217596,
+      "date": "2024-10-13T22:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Deportivo La Coruna",
+      "hid": 797,
+      "aid": 544
+    },
+    {
+      "id": 1217594,
+      "date": "2024-10-14T21:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Castellón",
+      "hid": 731,
+      "aid": 5254
+    },
+    {
+      "id": 1217607,
+      "date": "2024-10-18T21:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "FC Cartagena",
+      "hid": 713,
+      "aid": 5262
+    },
+    {
+      "id": 1217605,
+      "date": "2024-10-19T17:15:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Oviedo",
+      "hid": 535,
+      "aid": 718
+    },
+    {
+      "id": 1217601,
+      "date": "2024-10-19T17:15:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Eldense",
+      "hid": 544,
+      "aid": 9692
+    },
+    {
+      "id": 1217604,
+      "date": "2024-10-19T19:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Tenerife",
+      "hid": 715,
+      "aid": 719
+    },
+    {
+      "id": 1217600,
+      "date": "2024-10-19T19:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Levante",
+      "hid": 5254,
+      "aid": 539
+    },
+    {
+      "id": 1217608,
+      "date": "2024-10-19T22:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Eibar",
+      "hid": 799,
+      "aid": 545
+    },
+    {
+      "id": 1217599,
+      "date": "2024-10-20T15:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Racing Santander",
+      "hid": 724,
+      "aid": 4665
+    },
+    {
+      "id": 1217603,
+      "date": "2024-10-20T17:15:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Huesca",
+      "hid": 9409,
+      "aid": 726
+    },
+    {
+      "id": 1217606,
+      "date": "2024-10-20T19:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Almeria",
+      "hid": 732,
+      "aid": 723
+    },
+    {
+      "id": 1217602,
+      "date": "2024-10-20T19:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Sporting Gijon",
+      "hid": 797,
+      "aid": 731
+    },
+    {
+      "id": 1217598,
+      "date": "2024-10-21T21:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Burgos",
+      "hid": 722,
+      "aid": 9580
+    },
+    {
+      "id": 1217619,
+      "date": "2024-10-22T20:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Mirandes",
+      "hid": 718,
+      "aid": 799
+    },
+    {
+      "id": 1217611,
+      "date": "2024-10-22T22:00:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Granada CF",
+      "hid": 5254,
+      "aid": 715
+    },
+    {
+      "id": 1217614,
+      "date": "2024-10-23T20:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Cadiz",
+      "hid": 545,
+      "aid": 724
+    },
+    {
+      "id": 1217612,
+      "date": "2024-10-23T20:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Zaragoza",
+      "hid": 9692,
+      "aid": 732
+    },
+    {
+      "id": 1217615,
+      "date": "2024-10-23T22:00:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Cordoba",
+      "hid": 4665,
+      "aid": 713
+    },
+    {
+      "id": 1217610,
+      "date": "2024-10-23T22:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Elche",
+      "hid": 5262,
+      "aid": 797
+    },
+    {
+      "id": 1217616,
+      "date": "2024-10-24T20:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Deportivo La Coruna",
+      "hid": 539,
+      "aid": 544
+    },
+    {
+      "id": 1217613,
+      "date": "2024-10-24T20:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Albacete",
+      "hid": 723,
+      "aid": 722
+    },
+    {
+      "id": 1217618,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Malaga",
+      "hid": 719,
+      "aid": 535
+    },
+    {
+      "id": 1217617,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Huesca",
+      "hid": 731,
+      "aid": 726
+    },
+    {
+      "id": 1217609,
+      "date": "2024-10-24T22:00:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Racing Ferrol",
+      "hid": 9580,
+      "aid": 9409
+    },
+    {
+      "id": 1217621,
+      "date": "2024-10-26T17:15:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Oviedo",
+      "hid": 724,
+      "aid": 718
+    },
+    {
+      "id": 1217628,
+      "date": "2024-10-26T17:15:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "FC Cartagena",
+      "hid": 799,
+      "aid": 5262
+    },
+    {
+      "id": 1217622,
+      "date": "2024-10-26T19:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Eldense",
+      "hid": 713,
+      "aid": 9692
+    },
+    {
+      "id": 1217629,
+      "date": "2024-10-26T19:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Castellón",
+      "hid": 732,
+      "aid": 5254
+    },
+    {
+      "id": 1217630,
+      "date": "2024-10-27T16:00:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Eibar",
+      "hid": 535,
+      "aid": 545
+    },
+    {
+      "id": 1217623,
+      "date": "2024-10-27T18:15:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Racing Santander",
+      "hid": 544,
+      "aid": 4665
+    },
+    {
+      "id": 1217627,
+      "date": "2024-10-27T18:15:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Burgos",
+      "hid": 797,
+      "aid": 9580
+    },
+    {
+      "id": 1217620,
+      "date": "2024-10-27T20:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Sporting Gijon",
+      "hid": 722,
+      "aid": 731
+    },
+    {
+      "id": 1217626,
+      "date": "2024-10-27T20:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Almeria",
+      "hid": 726,
+      "aid": 723
+    },
+    {
+      "id": 1217625,
+      "date": "2024-10-27T23:00:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Levante",
+      "hid": 715,
+      "aid": 539
+    },
+    {
+      "id": 1217624,
+      "date": "2024-10-28T22:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Tenerife",
+      "hid": 9409,
+      "aid": 719
+    },
+    {
+      "id": 1217634,
+      "date": "2024-11-02T16:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Elche",
+      "hid": 545,
+      "aid": 797
+    },
+    {
+      "id": 1217639,
+      "date": "2024-11-02T18:15:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Cadiz",
+      "hid": 731,
+      "aid": 724
+    },
+    {
+      "id": 1217632,
+      "date": "2024-11-02T18:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Deportivo La Coruna",
+      "hid": 5262,
+      "aid": 544
+    },
+    {
+      "id": 1217640,
+      "date": "2024-11-02T20:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Granada CF",
+      "hid": 732,
+      "aid": 715
+    },
+    {
+      "id": 1217637,
+      "date": "2024-11-02T20:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Albacete",
+      "hid": 4665,
+      "aid": 722
+    },
+    {
+      "id": 1217638,
+      "date": "2024-11-03T16:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Burgos",
+      "hid": 718,
+      "aid": 9580
+    },
+    {
+      "id": 1217641,
+      "date": "2024-11-03T20:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Mirandes",
+      "hid": 719,
+      "aid": 799
+    },
+    {
+      "id": 1217647,
+      "date": "2024-11-08T22:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Almeria",
+      "hid": 797,
+      "aid": 723
+    },
+    {
+      "id": 1217648,
+      "date": "2024-11-09T18:15:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Cadiz",
+      "hid": 799,
+      "aid": 724
+    },
+    {
+      "id": 1217651,
+      "date": "2024-11-09T20:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Eldense",
+      "hid": 715,
+      "aid": 9692
+    },
+    {
+      "id": 1217646,
+      "date": "2024-11-09T20:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Zaragoza",
+      "hid": 726,
+      "aid": 732
+    },
+    {
+      "id": 1217649,
+      "date": "2024-11-09T23:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "FC Cartagena",
+      "hid": 535,
+      "aid": 5262
+    },
+    {
+      "id": 1217650,
+      "date": "2024-11-10T16:00:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Castellón",
+      "hid": 713,
+      "aid": 5254
+    },
+    {
+      "id": 1217645,
+      "date": "2024-11-10T18:15:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Racing Santander",
+      "hid": 9409,
+      "aid": 4665
+    },
+    {
+      "id": 1217643,
+      "date": "2024-11-10T18:15:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Sporting Gijon",
+      "hid": 9580,
+      "aid": 731
+    },
+    {
+      "id": 1217642,
+      "date": "2024-11-10T20:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Oviedo",
+      "hid": 722,
+      "aid": 718
+    },
+    {
+      "id": 1217644,
+      "date": "2024-11-11T22:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Eibar",
+      "hid": 544,
+      "aid": 545
+    },
+    {
+      "id": 1217657,
+      "date": "2024-11-16T16:00:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Racing Ferrol",
+      "hid": 545,
+      "aid": 9409
+    },
+    {
+      "id": 1217656,
+      "date": "2024-11-16T18:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Mirandes",
+      "hid": 5254,
+      "aid": 799
+    },
+    {
+      "id": 1217659,
+      "date": "2024-11-16T18:15:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Albacete",
+      "hid": 9692,
+      "aid": 722
+    },
+    {
+      "id": 1217661,
+      "date": "2024-11-16T20:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Elche",
+      "hid": 539,
+      "aid": 797
+    },
+    {
+      "id": 1217660,
+      "date": "2024-11-16T20:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Burgos",
+      "hid": 4665,
+      "aid": 9580
+    },
+    {
+      "id": 1217662,
+      "date": "2024-11-16T23:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Granada CF",
+      "hid": 731,
+      "aid": 715
+    },
+    {
+      "id": 1217658,
+      "date": "2024-11-17T18:15:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Tenerife",
+      "hid": 718,
+      "aid": 719
+    },
+    {
+      "id": 1217654,
+      "date": "2024-11-17T18:15:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Cordoba",
+      "hid": 724,
+      "aid": 713
+    },
+    {
+      "id": 1217653,
+      "date": "2024-11-17T20:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Deportivo La Coruna",
+      "hid": 723,
+      "aid": 544
+    },
+    {
+      "id": 1217655,
+      "date": "2024-11-17T20:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Huesca",
+      "hid": 5262,
+      "aid": 726
+    },
+    {
+      "id": 1217663,
+      "date": "2024-11-17T23:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Malaga",
+      "hid": 732,
+      "aid": 535
+    },
+    {
+      "id": 1217635,
+      "date": "2024-11-20T22:00:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Huesca",
+      "hid": 9692,
+      "aid": 726
+    },
+    {
+      "id": 1217669,
+      "date": "2024-11-22T22:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Levante",
+      "hid": 9409,
+      "aid": 539
+    },
+    {
+      "id": 1217671,
+      "date": "2024-11-23T16:00:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Almeria",
+      "hid": 5262,
+      "aid": 723
+    },
+    {
+      "id": 1217672,
+      "date": "2024-11-23T18:15:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Cadiz",
+      "hid": 715,
+      "aid": 724
+    },
+    {
+      "id": 1217666,
+      "date": "2024-11-23T20:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Zaragoza",
+      "hid": 713,
+      "aid": 732
+    },
+    {
+      "id": 1217665,
+      "date": "2024-11-23T20:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Eibar",
+      "hid": 9580,
+      "aid": 545
+    },
+    {
+      "id": 1217670,
+      "date": "2024-11-23T23:00:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Racing Santander",
+      "hid": 535,
+      "aid": 4665
+    },
+    {
+      "id": 1217664,
+      "date": "2024-11-24T16:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Tenerife",
+      "hid": 722,
+      "aid": 719
+    },
+    {
+      "id": 1217667,
+      "date": "2024-11-24T18:15:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Sporting Gijon",
+      "hid": 544,
+      "aid": 731
+    },
+    {
+      "id": 1217674,
+      "date": "2024-11-24T18:15:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Eldense",
+      "hid": 799,
+      "aid": 9692
+    },
+    {
+      "id": 1217673,
+      "date": "2024-11-24T20:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Castellón",
+      "hid": 726,
+      "aid": 5254
+    },
+    {
+      "id": 1217668,
+      "date": "2024-11-24T23:00:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Oviedo",
+      "hid": 797,
+      "aid": 718
+    },
+    {
+      "id": 1217631,
+      "date": "2024-11-26T22:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Cordoba",
+      "hid": 723,
+      "aid": 713
+    },
+    {
+      "id": 1217636,
+      "date": "2024-11-27T21:00:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Malaga",
+      "hid": 539,
+      "aid": 535
+    },
+    {
+      "id": 1217633,
+      "date": "2024-11-27T21:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Racing Ferrol",
+      "hid": 5254,
+      "aid": 9409
+    },
+    {
+      "id": 1217684,
+      "date": "2024-11-29T22:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Huesca",
+      "hid": 718,
+      "aid": 726
+    },
+    {
+      "id": 1217675,
+      "date": "2024-11-30T18:15:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Granada CF",
+      "hid": 723,
+      "aid": 715
+    },
+    {
+      "id": 1217679,
+      "date": "2024-11-30T18:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Albacete",
+      "hid": 732,
+      "aid": 722
+    },
+    {
+      "id": 1217676,
+      "date": "2024-11-30T20:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Deportivo La Coruna",
+      "hid": 724,
+      "aid": 544
+    },
+    {
+      "id": 1217685,
+      "date": "2024-11-30T20:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Mirandes",
+      "hid": 4665,
+      "aid": 799
+    },
+    {
+      "id": 1217683,
+      "date": "2024-11-30T23:00:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Elche",
+      "hid": 719,
+      "aid": 797
+    },
+    {
+      "id": 1217677,
+      "date": "2024-12-01T16:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Malaga",
+      "hid": 5254,
+      "aid": 535
+    },
+    {
+      "id": 1217680,
+      "date": "2024-12-01T20:30:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Burgos",
+      "hid": 539,
+      "aid": 9580
+    },
+    {
+      "id": 1217678,
+      "date": "2024-12-01T20:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Racing Ferrol",
+      "hid": 9692,
+      "aid": 9409
+    },
+    {
+      "id": 1217682,
+      "date": "2024-12-01T23:00:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Cordoba",
+      "hid": 731,
+      "aid": 713
+    },
+    {
+      "id": 1217681,
+      "date": "2024-12-02T22:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "FC Cartagena",
+      "hid": 545,
+      "aid": 5262
+    },
+    {
+      "id": 1217696,
+      "date": "2024-12-06T22:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Levante",
+      "hid": 799,
+      "aid": 539
+    },
+    {
+      "id": 1217694,
+      "date": "2024-12-07T16:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Cadiz",
+      "hid": 797,
+      "aid": 724
+    },
+    {
+      "id": 1217692,
+      "date": "2024-12-07T18:15:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Racing Santander",
+      "hid": 715,
+      "aid": 4665
+    },
+    {
+      "id": 1217690,
+      "date": "2024-12-07T20:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Zaragoza",
+      "hid": 544,
+      "aid": 732
+    },
+    {
+      "id": 1217695,
+      "date": "2024-12-07T23:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Eibar",
+      "hid": 726,
+      "aid": 545
+    },
+    {
+      "id": 1217691,
+      "date": "2024-12-08T16:00:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Oviedo",
+      "hid": 9409,
+      "aid": 718
+    },
+    {
+      "id": 1217693,
+      "date": "2024-12-08T18:15:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Almeria",
+      "hid": 535,
+      "aid": 723
+    },
+    {
+      "id": 1217686,
+      "date": "2024-12-08T20:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Castellón",
+      "hid": 722,
+      "aid": 5254
+    },
+    {
+      "id": 1217687,
+      "date": "2024-12-08T20:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Eldense",
+      "hid": 9580,
+      "aid": 9692
+    },
+    {
+      "id": 1217689,
+      "date": "2024-12-08T23:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Tenerife",
+      "hid": 713,
+      "aid": 719
+    },
+    {
+      "id": 1217688,
+      "date": "2024-12-09T22:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Sporting Gijon",
+      "hid": 5262,
+      "aid": 731
+    },
+    {
+      "id": 1217697,
+      "date": "2024-12-13T22:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Mirandes",
+      "hid": 723,
+      "aid": 799
+    },
+    {
+      "id": 1217702,
+      "date": "2024-12-14T16:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Cordoba",
+      "hid": 539,
+      "aid": 713
+    },
+    {
+      "id": 1217700,
+      "date": "2024-12-14T18:15:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Albacete",
+      "hid": 724,
+      "aid": 722
+    },
+    {
+      "id": 1217701,
+      "date": "2024-12-14T18:15:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "FC Cartagena",
+      "hid": 5254,
+      "aid": 5262
+    },
+    {
+      "id": 1217699,
+      "date": "2024-12-14T20:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Zaragoza",
+      "hid": 545,
+      "aid": 732
+    },
+    {
+      "id": 1217704,
+      "date": "2024-12-14T20:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Elche",
+      "hid": 9692,
+      "aid": 797
+    },
+    {
+      "id": 1217706,
+      "date": "2024-12-14T23:00:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Granada CF",
+      "hid": 718,
+      "aid": 715
+    },
+    {
+      "id": 1217705,
+      "date": "2024-12-15T16:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Racing Ferrol",
+      "hid": 731,
+      "aid": 9409
+    },
+    {
+      "id": 1217698,
+      "date": "2024-12-15T18:15:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Malaga",
+      "hid": 9580,
+      "aid": 535
+    },
+    {
+      "id": 1217707,
+      "date": "2024-12-15T20:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Huesca",
+      "hid": 4665,
+      "aid": 726
+    },
+    {
+      "id": 1217715,
+      "date": "2024-12-17T21:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "FC Cartagena",
+      "hid": 715,
+      "aid": 5262
+    },
+    {
+      "id": 1217708,
+      "date": "2024-12-17T21:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Levante",
+      "hid": 722,
+      "aid": 539
+    },
+    {
+      "id": 1217709,
+      "date": "2024-12-17T23:15:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Eibar",
+      "hid": 713,
+      "aid": 545
+    },
+    {
+      "id": 1217718,
+      "date": "2024-12-17T23:15:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Oviedo",
+      "hid": 732,
+      "aid": 718
+    },
+    {
+      "id": 1217713,
+      "date": "2024-12-18T21:00:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Almeria",
+      "hid": 9409,
+      "aid": 723
+    },
+    {
+      "id": 1217717,
+      "date": "2024-12-18T23:15:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Eldense",
+      "hid": 535,
+      "aid": 9692
+    },
+    {
+      "id": 1217712,
+      "date": "2024-12-18T23:15:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Sporting Gijon",
+      "hid": 799,
+      "aid": 731
+    },
+    {
+      "id": 1217714,
+      "date": "2024-12-19T21:00:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Burgos",
+      "hid": 724,
+      "aid": 9580
+    },
+    {
+      "id": 1217710,
+      "date": "2024-12-19T21:00:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Racing Santander",
+      "hid": 797,
+      "aid": 4665
+    },
+    {
+      "id": 1217716,
+      "date": "2024-12-19T23:15:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Castellón",
+      "hid": 544,
+      "aid": 5254
+    },
+    {
+      "id": 1217711,
+      "date": "2024-12-19T23:15:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Tenerife",
+      "hid": 726,
+      "aid": 719
+    },
+    {
+      "id": 1217724,
+      "date": "2024-12-20T22:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Albacete",
+      "hid": 5262,
+      "aid": 722
+    },
+    {
+      "id": 1217723,
+      "date": "2024-12-21T16:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Granada CF",
+      "hid": 545,
+      "aid": 715
+    },
+    {
+      "id": 1217725,
+      "date": "2024-12-21T18:15:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Cordoba",
+      "hid": 718,
+      "aid": 713
+    },
+    {
+      "id": 1217729,
+      "date": "2024-12-21T20:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Malaga",
+      "hid": 731,
+      "aid": 535
+    },
+    {
+      "id": 1217727,
+      "date": "2024-12-21T20:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Racing Ferrol",
+      "hid": 732,
+      "aid": 9409
+    },
+    {
+      "id": 1217720,
+      "date": "2024-12-22T16:00:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Tenerife",
+      "hid": 9580,
+      "aid": 719
+    },
+    {
+      "id": 1217721,
+      "date": "2024-12-22T18:15:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Elche",
+      "hid": 5254,
+      "aid": 797
+    },
+    {
+      "id": 1217719,
+      "date": "2024-12-22T20:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Cadiz",
+      "hid": 723,
+      "aid": 724
+    },
+    {
+      "id": 1217726,
+      "date": "2024-12-22T20:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Eldense",
+      "hid": 4665,
+      "aid": 9692
+    },
+    {
+      "id": 1217728,
+      "date": "2024-12-22T23:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Huesca",
+      "hid": 539,
+      "aid": 726
+    },
+    {
+      "id": 1217722,
+      "date": "2024-12-22T23:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Mirandes",
+      "hid": 544,
+      "aid": 799
+    },
+    {
+      "id": 1217652,
+      "date": "2025-01-07T23:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Levante",
+      "hid": 719,
+      "aid": 539
+    },
+    {
+      "id": 1217736,
+      "date": "2025-01-10T22:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Burgos",
+      "hid": 715,
+      "aid": 9580
+    },
+    {
+      "id": 1217737,
+      "date": "2025-01-11T16:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "FC Cartagena",
+      "hid": 9409,
+      "aid": 5262
+    },
+    {
+      "id": 1217730,
+      "date": "2025-01-11T18:15:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Racing Santander",
+      "hid": 722,
+      "aid": 4665
+    },
+    {
+      "id": 1217733,
+      "date": "2025-01-11T18:15:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Mirandes",
+      "hid": 726,
+      "aid": 799
+    },
+    {
+      "id": 1217739,
+      "date": "2025-01-11T20:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Deportivo La Coruna",
+      "hid": 535,
+      "aid": 544
+    },
+    {
+      "id": 1217738,
+      "date": "2025-01-11T20:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Castellón",
+      "hid": 719,
+      "aid": 5254
+    },
+    {
+      "id": 1217734,
+      "date": "2025-01-11T23:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Sporting Gijon",
+      "hid": 718,
+      "aid": 731
+    },
+    {
+      "id": 1217735,
+      "date": "2025-01-12T16:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Almeria",
+      "hid": 713,
+      "aid": 723
+    },
+    {
+      "id": 1217731,
+      "date": "2025-01-12T18:15:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Levante",
+      "hid": 724,
+      "aid": 539
+    },
+    {
+      "id": 1217732,
+      "date": "2025-01-12T18:15:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Zaragoza",
+      "hid": 797,
+      "aid": 732
+    },
+    {
+      "id": 1217740,
+      "date": "2025-01-13T22:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Eibar",
+      "hid": 9692,
+      "aid": 545
+    },
+    {
+      "id": 1217743,
+      "date": "2025-01-17T22:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Oviedo",
+      "hid": 5262,
+      "aid": 718
+    },
+    {
+      "id": 1217746,
+      "date": "2025-01-18T18:15:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Cadiz",
+      "hid": 9692,
+      "aid": 724
+    },
+    {
+      "id": 1217745,
+      "date": "2025-01-18T20:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Albacete",
+      "hid": 545,
+      "aid": 722
+    },
+    {
+      "id": 1217747,
+      "date": "2025-01-18T20:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Elche",
+      "hid": 731,
+      "aid": 797
+    },
+    {
+      "id": 1217749,
+      "date": "2025-01-18T23:00:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Granada CF",
+      "hid": 539,
+      "aid": 715
+    },
+    {
+      "id": 1217742,
+      "date": "2025-01-19T16:00:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Deportivo La Coruna",
+      "hid": 9580,
+      "aid": 544
+    },
+    {
+      "id": 1217748,
+      "date": "2025-01-19T18:15:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Racing Ferrol",
+      "hid": 4665,
+      "aid": 9409
+    },
+    {
+      "id": 1217751,
+      "date": "2025-01-19T20:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Tenerife",
+      "hid": 732,
+      "aid": 719
+    },
+    {
+      "id": 1217744,
+      "date": "2025-01-19T20:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Cordoba",
+      "hid": 5254,
+      "aid": 713
+    },
+    {
+      "id": 1217741,
+      "date": "2025-01-19T23:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Huesca",
+      "hid": 723,
+      "aid": 726
+    },
+    {
+      "id": 1217750,
+      "date": "2025-01-20T22:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Malaga",
+      "hid": 799,
+      "aid": 535
+    },
+    {
+      "id": 1217761,
+      "date": "2025-01-24T22:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Eibar",
+      "hid": 797,
+      "aid": 545
+    },
+    {
+      "id": 1217754,
+      "date": "2025-01-25T18:15:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Racing Santander",
+      "hid": 713,
+      "aid": 4665
+    },
+    {
+      "id": 1217755,
+      "date": "2025-01-25T20:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Levante",
+      "hid": 544,
+      "aid": 539
+    },
+    {
+      "id": 1217759,
+      "date": "2025-01-25T20:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "FC Cartagena",
+      "hid": 726,
+      "aid": 5262
+    },
+    {
+      "id": 1217762,
+      "date": "2025-01-25T23:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Eldense",
+      "hid": 719,
+      "aid": 9692
+    },
+    {
+      "id": 1217756,
+      "date": "2025-01-26T16:00:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Sporting Gijon",
+      "hid": 715,
+      "aid": 731
+    },
+    {
+      "id": 1217760,
+      "date": "2025-01-26T18:15:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Castellón",
+      "hid": 718,
+      "aid": 5254
+    },
+    {
+      "id": 1217752,
+      "date": "2025-01-26T18:15:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Almeria",
+      "hid": 722,
+      "aid": 723
+    },
+    {
+      "id": 1217757,
+      "date": "2025-01-26T20:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Zaragoza",
+      "hid": 535,
+      "aid": 732
+    },
+    {
+      "id": 1217753,
+      "date": "2025-01-27T22:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Mirandes",
+      "hid": 724,
+      "aid": 799
+    },
+    {
+      "id": 1217703,
+      "date": "2025-01-29T23:00:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Deportivo La Coruna",
+      "hid": 719,
+      "aid": 544
+    },
+    {
+      "id": 1217766,
+      "date": "2025-01-31T22:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Granada CF",
+      "hid": 9692,
+      "aid": 715
+    },
+    {
+      "id": 1217771,
+      "date": "2025-02-01T16:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Elche",
+      "hid": 799,
+      "aid": 797
+    },
+    {
+      "id": 1217768,
+      "date": "2025-02-01T18:15:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Burgos",
+      "hid": 731,
+      "aid": 9580
+    },
+    {
+      "id": 1217763,
+      "date": "2025-02-01T20:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Oviedo",
+      "hid": 723,
+      "aid": 718
+    },
+    {
+      "id": 1217773,
+      "date": "2025-02-01T23:00:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Malaga",
+      "hid": 4665,
+      "aid": 535
+    },
+    {
+      "id": 1217765,
+      "date": "2025-02-02T16:00:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Huesca",
+      "hid": 5254,
+      "aid": 726
+    },
+    {
+      "id": 1217770,
+      "date": "2025-02-02T18:15:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Deportivo La Coruna",
+      "hid": 545,
+      "aid": 544
+    },
+    {
+      "id": 1217769,
+      "date": "2025-02-02T20:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Cadiz",
+      "hid": 732,
+      "aid": 724
+    },
+    {
+      "id": 1217764,
+      "date": "2025-02-02T20:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Cordoba",
+      "hid": 5262,
+      "aid": 713
+    },
+    {
+      "id": 1217767,
+      "date": "2025-02-02T23:00:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Albacete",
+      "hid": 719,
+      "aid": 722
+    },
+    {
+      "id": 1217772,
+      "date": "2025-02-03T22:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Racing Ferrol",
+      "hid": 539,
+      "aid": 9409
+    },
+    {
+      "id": 1217774,
+      "date": "2025-02-07T22:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Zaragoza",
+      "hid": 722,
+      "aid": 732
+    },
+    {
+      "id": 1217781,
+      "date": "2025-02-08T16:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Castellón",
+      "hid": 9409,
+      "aid": 5254
+    },
+    {
+      "id": 1217779,
+      "date": "2025-02-08T18:15:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Mirandes",
+      "hid": 715,
+      "aid": 799
+    },
+    {
+      "id": 1217784,
+      "date": "2025-02-08T20:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Levante",
+      "hid": 535,
+      "aid": 539
+    },
+    {
+      "id": 1217782,
+      "date": "2025-02-08T20:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Eibar",
+      "hid": 731,
+      "aid": 545
+    },
+    {
+      "id": 1217778,
+      "date": "2025-02-09T16:00:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Tenerife",
+      "hid": 797,
+      "aid": 719
+    },
+    {
+      "id": 1217777,
+      "date": "2025-02-09T18:15:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Huesca",
+      "hid": 713,
+      "aid": 726
+    },
+    {
+      "id": 1217775,
+      "date": "2025-02-09T18:15:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Racing Santander",
+      "hid": 9580,
+      "aid": 4665
+    },
+    {
+      "id": 1217780,
+      "date": "2025-02-09T20:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Almeria",
+      "hid": 544,
+      "aid": 723
+    },
+    {
+      "id": 1217776,
+      "date": "2025-02-09T20:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "FC Cartagena",
+      "hid": 724,
+      "aid": 5262
+    },
+    {
+      "id": 1217783,
+      "date": "2025-02-10T22:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Eldense",
+      "hid": 718,
+      "aid": 9692
+    },
+    {
+      "id": 1217794,
+      "date": "2025-02-14T22:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Racing Ferrol",
+      "hid": 799,
+      "aid": 9409
+    },
+    {
+      "id": 1217787,
+      "date": "2025-02-15T16:00:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Eibar",
+      "hid": 5254,
+      "aid": 545
+    },
+    {
+      "id": 1217786,
+      "date": "2025-02-15T18:15:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Malaga",
+      "hid": 5262,
+      "aid": 535
+    },
+    {
+      "id": 1217791,
+      "date": "2025-02-15T20:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Cadiz",
+      "hid": 4665,
+      "aid": 724
+    },
+    {
+      "id": 1217792,
+      "date": "2025-02-15T23:00:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Cordoba",
+      "hid": 719,
+      "aid": 713
+    },
+    {
+      "id": 1217788,
+      "date": "2025-02-16T16:00:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Sporting Gijon",
+      "hid": 539,
+      "aid": 731
+    },
+    {
+      "id": 1217795,
+      "date": "2025-02-16T18:15:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Granada CF",
+      "hid": 726,
+      "aid": 715
+    },
+    {
+      "id": 1217793,
+      "date": "2025-02-16T18:15:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Deportivo La Coruna",
+      "hid": 9692,
+      "aid": 544
+    },
+    {
+      "id": 1217790,
+      "date": "2025-02-16T20:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Burgos",
+      "hid": 732,
+      "aid": 9580
+    },
+    {
+      "id": 1217789,
+      "date": "2025-02-16T23:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Albacete",
+      "hid": 718,
+      "aid": 722
+    },
+    {
+      "id": 1217785,
+      "date": "2025-02-17T22:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Elche",
+      "hid": 723,
+      "aid": 797
+    },
+    {
+      "id": 1217803,
+      "date": "2025-02-21T22:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Tenerife",
+      "hid": 535,
+      "aid": 719
+    },
+    {
+      "id": 1217806,
+      "date": "2025-02-22T16:00:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Cordoba",
+      "hid": 9409,
+      "aid": 713
+    },
+    {
+      "id": 1217800,
+      "date": "2025-02-22T18:15:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Racing Santander",
+      "hid": 545,
+      "aid": 4665
+    },
+    {
+      "id": 1217797,
+      "date": "2025-02-22T18:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Oviedo",
+      "hid": 9580,
+      "aid": 718
+    },
+    {
+      "id": 1217801,
+      "date": "2025-02-22T20:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Zaragoza",
+      "hid": 715,
+      "aid": 732
+    },
+    {
+      "id": 1217804,
+      "date": "2025-02-22T23:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Almeria",
+      "hid": 731,
+      "aid": 723
+    },
+    {
+      "id": 1217799,
+      "date": "2025-02-23T16:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Huesca",
+      "hid": 544,
+      "aid": 726
+    },
+    {
+      "id": 1217805,
+      "date": "2025-02-23T18:15:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Elche",
+      "a": "FC Cartagena",
+      "hid": 797,
+      "aid": 5262
+    },
+    {
+      "id": 1217802,
+      "date": "2025-02-23T20:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Mirandes",
+      "hid": 539,
+      "aid": 799
+    },
+    {
+      "id": 1217796,
+      "date": "2025-02-23T20:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Eldense",
+      "hid": 722,
+      "aid": 9692
+    },
+    {
+      "id": 1217798,
+      "date": "2025-02-23T23:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Castellón",
+      "hid": 724,
+      "aid": 5254
+    },
+    {
+      "id": 1217809,
+      "date": "2025-02-28T22:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Eibar",
+      "hid": 5262,
+      "aid": 545
+    },
+    {
+      "id": 1217816,
+      "date": "2025-03-01T18:15:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Racing Ferrol",
+      "hid": 726,
+      "aid": 9409
+    },
+    {
+      "id": 1217813,
+      "date": "2025-03-01T18:15:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Burgos",
+      "hid": 5254,
+      "aid": 9580
+    },
+    {
+      "id": 1217817,
+      "date": "2025-03-01T20:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Sporting Gijon",
+      "hid": 732,
+      "aid": 731
+    },
+    {
+      "id": 1217808,
+      "date": "2025-03-01T23:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Malaga",
+      "hid": 723,
+      "aid": 535
+    },
+    {
+      "id": 1217810,
+      "date": "2025-03-02T16:00:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Granada CF",
+      "hid": 713,
+      "aid": 715
+    },
+    {
+      "id": 1217814,
+      "date": "2025-03-02T18:15:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Deportivo La Coruna",
+      "hid": 718,
+      "aid": 544
+    },
+    {
+      "id": 1217807,
+      "date": "2025-03-02T20:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Cadiz",
+      "hid": 722,
+      "aid": 724
+    },
+    {
+      "id": 1217811,
+      "date": "2025-03-02T20:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Levante",
+      "hid": 9692,
+      "aid": 539
+    },
+    {
+      "id": 1217815,
+      "date": "2025-03-02T23:00:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Elche",
+      "hid": 4665,
+      "aid": 797
+    },
+    {
+      "id": 1217812,
+      "date": "2025-03-03T22:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Tenerife",
+      "hid": 799,
+      "aid": 719
+    },
+    {
+      "id": 1217758,
+      "date": "2025-03-05T22:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Burgos",
+      "hid": 9409,
+      "aid": 9580
+    },
+    {
+      "id": 1217820,
+      "date": "2025-03-07T21:00:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Almeria",
+      "hid": 545,
+      "aid": 723
+    },
+    {
+      "id": 1217824,
+      "date": "2025-03-07T23:00:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Cordoba",
+      "hid": 544,
+      "aid": 713
+    },
+    {
+      "id": 1217818,
+      "date": "2025-03-08T18:15:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Oviedo",
+      "hid": 799,
+      "aid": 718
+    },
+    {
+      "id": 1217828,
+      "date": "2025-03-08T20:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Racing Santander",
+      "hid": 731,
+      "aid": 4665
+    },
+    {
+      "id": 1217823,
+      "date": "2025-03-08T20:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Castellón",
+      "hid": 797,
+      "aid": 5254
+    },
+    {
+      "id": 1217825,
+      "date": "2025-03-08T23:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Eldense",
+      "hid": 732,
+      "aid": 9692
+    },
+    {
+      "id": 1217827,
+      "date": "2025-03-09T16:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Huesca",
+      "hid": 719,
+      "aid": 726
+    },
+    {
+      "id": 1217821,
+      "date": "2025-03-09T18:15:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Cadiz",
+      "hid": 535,
+      "aid": 724
+    },
+    {
+      "id": 1217822,
+      "date": "2025-03-09T20:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Levante",
+      "a": "FC Cartagena",
+      "hid": 539,
+      "aid": 5262
+    },
+    {
+      "id": 1217826,
+      "date": "2025-03-09T23:00:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Racing Ferrol",
+      "hid": 715,
+      "aid": 9409
+    },
+    {
+      "id": 1217819,
+      "date": "2025-03-10T22:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Albacete",
+      "hid": 9580,
+      "aid": 722
+    },
+    {
+      "id": 1217839,
+      "date": "2025-03-14T22:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Elche",
+      "hid": 718,
+      "aid": 797
+    },
+    {
+      "id": 1217838,
+      "date": "2025-03-15T16:00:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Eibar",
+      "hid": 9409,
+      "aid": 545
+    },
+    {
+      "id": 1217829,
+      "date": "2025-03-15T18:15:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Malaga",
+      "hid": 722,
+      "aid": 535
+    },
+    {
+      "id": 1217837,
+      "date": "2025-03-15T18:15:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Burgos",
+      "hid": 5262,
+      "aid": 9580
+    },
+    {
+      "id": 1217830,
+      "date": "2025-03-15T20:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Zaragoza",
+      "hid": 723,
+      "aid": 732
+    },
+    {
+      "id": 1217833,
+      "date": "2025-03-15T23:00:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Sporting Gijon",
+      "hid": 713,
+      "aid": 731
+    },
+    {
+      "id": 1217834,
+      "date": "2025-03-16T16:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Mirandes",
+      "hid": 9692,
+      "aid": 799
+    },
+    {
+      "id": 1217835,
+      "date": "2025-03-16T18:15:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Levante",
+      "hid": 726,
+      "aid": 539
+    },
+    {
+      "id": 1217836,
+      "date": "2025-03-16T18:15:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Tenerife",
+      "hid": 4665,
+      "aid": 719
+    },
+    {
+      "id": 1217831,
+      "date": "2025-03-16T20:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Granada CF",
+      "hid": 724,
+      "aid": 715
+    },
+    {
+      "id": 1217832,
+      "date": "2025-03-17T22:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Deportivo La Coruna",
+      "hid": 5254,
+      "aid": 544
+    },
+    {
+      "id": 1217845,
+      "date": "2025-03-21T22:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Almeria",
+      "hid": 9580,
+      "aid": 723
+    },
+    {
+      "id": 1217841,
+      "date": "2025-03-22T18:15:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Eldense",
+      "hid": 797,
+      "aid": 9692
+    },
+    {
+      "id": 1217850,
+      "date": "2025-03-22T20:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Racing Ferrol",
+      "hid": 535,
+      "aid": 9409
+    },
+    {
+      "id": 1217843,
+      "date": "2025-03-22T20:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Racing Santander",
+      "hid": 799,
+      "aid": 4665
+    },
+    {
+      "id": 1217842,
+      "date": "2025-03-22T23:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Oviedo",
+      "hid": 715,
+      "aid": 718
+    },
+    {
+      "id": 1217848,
+      "date": "2025-03-23T16:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Castellón",
+      "hid": 539,
+      "aid": 5254
+    },
+    {
+      "id": 1217840,
+      "date": "2025-03-23T18:15:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Huesca",
+      "hid": 545,
+      "aid": 726
+    },
+    {
+      "id": 1217844,
+      "date": "2025-03-23T18:15:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Albacete",
+      "hid": 731,
+      "aid": 722
+    },
+    {
+      "id": 1217847,
+      "date": "2025-03-23T20:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "FC Cartagena",
+      "hid": 544,
+      "aid": 5262
+    },
+    {
+      "id": 1217846,
+      "date": "2025-03-23T20:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Cadiz",
+      "hid": 719,
+      "aid": 724
+    },
+    {
+      "id": 1217849,
+      "date": "2025-03-24T22:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Cordoba",
+      "hid": 732,
+      "aid": 713
+    },
+    {
+      "id": 1217860,
+      "date": "2025-03-28T22:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Granada CF",
+      "hid": 719,
+      "aid": 715
+    },
+    {
+      "id": 1217858,
+      "date": "2025-03-29T16:00:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Burgos",
+      "hid": 9692,
+      "aid": 9580
+    },
+    {
+      "id": 1217859,
+      "date": "2025-03-29T18:15:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Deportivo La Coruna",
+      "hid": 9409,
+      "aid": 544
+    },
+    {
+      "id": 1217857,
+      "date": "2025-03-29T20:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Zaragoza",
+      "hid": 4665,
+      "aid": 732
+    },
+    {
+      "id": 1217854,
+      "date": "2025-03-29T20:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Castellón",
+      "hid": 5262,
+      "aid": 5254
+    },
+    {
+      "id": 1217852,
+      "date": "2025-03-29T23:00:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Levante",
+      "hid": 723,
+      "aid": 539
+    },
+    {
+      "id": 1217855,
+      "date": "2025-03-30T15:00:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Elche",
+      "hid": 713,
+      "aid": 797
+    },
+    {
+      "id": 1217861,
+      "date": "2025-03-30T17:15:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Malaga",
+      "hid": 718,
+      "aid": 535
+    },
+    {
+      "id": 1217851,
+      "date": "2025-03-30T19:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Mirandes",
+      "hid": 722,
+      "aid": 799
+    },
+    {
+      "id": 1217856,
+      "date": "2025-03-30T19:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Sporting Gijon",
+      "hid": 726,
+      "aid": 731
+    },
+    {
+      "id": 1217853,
+      "date": "2025-03-31T21:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Eibar",
+      "hid": 724,
+      "aid": 545
+    },
+    {
+      "id": 1217868,
+      "date": "2025-04-04T21:30:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Albacete",
+      "hid": 5254,
+      "aid": 722
+    },
+    {
+      "id": 1217864,
+      "date": "2025-04-05T17:15:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Oviedo",
+      "hid": 545,
+      "aid": 718
+    },
+    {
+      "id": 1217869,
+      "date": "2025-04-05T19:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Almeria",
+      "hid": 715,
+      "aid": 723
+    },
+    {
+      "id": 1217863,
+      "date": "2025-04-05T19:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Eldense",
+      "hid": 5262,
+      "aid": 9692
+    },
+    {
+      "id": 1217867,
+      "date": "2025-04-05T22:00:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Tenerife",
+      "hid": 731,
+      "aid": 719
+    },
+    {
+      "id": 1217872,
+      "date": "2025-04-06T15:00:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Mirandes",
+      "hid": 732,
+      "aid": 799
+    },
+    {
+      "id": 1217866,
+      "date": "2025-04-06T17:15:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Racing Santander",
+      "hid": 539,
+      "aid": 4665
+    },
+    {
+      "id": 1217871,
+      "date": "2025-04-06T19:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Cordoba",
+      "hid": 535,
+      "aid": 713
+    },
+    {
+      "id": 1217862,
+      "date": "2025-04-06T19:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Huesca",
+      "hid": 9580,
+      "aid": 726
+    },
+    {
+      "id": 1217870,
+      "date": "2025-04-06T22:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Cadiz",
+      "hid": 544,
+      "aid": 724
+    },
+    {
+      "id": 1217865,
+      "date": "2025-04-07T21:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Racing Ferrol",
+      "hid": 797,
+      "aid": 9409
+    },
+    {
+      "id": 1217876,
+      "date": "2025-04-11T21:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Levante",
+      "hid": 713,
+      "aid": 539
+    },
+    {
+      "id": 1217882,
+      "date": "2025-04-12T17:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Eibar",
+      "hid": 732,
+      "aid": 545
+    },
+    {
+      "id": 1217879,
+      "date": "2025-04-12T19:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Burgos",
+      "hid": 719,
+      "aid": 9580
+    },
+    {
+      "id": 1217875,
+      "date": "2025-04-12T19:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Elche",
+      "hid": 724,
+      "aid": 797
+    },
+    {
+      "id": 1217883,
+      "date": "2025-04-12T22:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Racing Ferrol",
+      "hid": 718,
+      "aid": 9409
+    },
+    {
+      "id": 1217873,
+      "date": "2025-04-13T15:00:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Granada CF",
+      "hid": 722,
+      "aid": 715
+    },
+    {
+      "id": 1217880,
+      "date": "2025-04-13T17:15:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Castellón",
+      "hid": 4665,
+      "aid": 5254
+    },
+    {
+      "id": 1217881,
+      "date": "2025-04-13T19:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Deportivo La Coruna",
+      "hid": 799,
+      "aid": 544
+    },
+    {
+      "id": 1217877,
+      "date": "2025-04-13T19:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Sporting Gijon",
+      "hid": 9692,
+      "aid": 731
+    },
+    {
+      "id": 1217874,
+      "date": "2025-04-13T22:00:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "FC Cartagena",
+      "hid": 723,
+      "aid": 5262
+    },
+    {
+      "id": 1217878,
+      "date": "2025-04-14T21:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Malaga",
+      "hid": 726,
+      "aid": 535
+    },
+    {
+      "id": 1217894,
+      "date": "2025-04-18T20:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Mirandes",
+      "hid": 731,
+      "aid": 799
+    },
+    {
+      "id": 1217892,
+      "date": "2025-04-18T22:00:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Almeria",
+      "hid": 5254,
+      "aid": 723
+    },
+    {
+      "id": 1217893,
+      "date": "2025-04-19T15:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Eldense",
+      "hid": 9409,
+      "aid": 9692
+    },
+    {
+      "id": 1217889,
+      "date": "2025-04-19T17:15:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Racing Santander",
+      "hid": 726,
+      "aid": 4665
+    },
+    {
+      "id": 1217890,
+      "date": "2025-04-19T19:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Zaragoza",
+      "hid": 539,
+      "aid": 732
+    },
+    {
+      "id": 1217884,
+      "date": "2025-04-19T22:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Cadiz",
+      "hid": 9580,
+      "aid": 724
+    },
+    {
+      "id": 1217885,
+      "date": "2025-04-20T15:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Granada CF",
+      "hid": 5262,
+      "aid": 715
+    },
+    {
+      "id": 1217886,
+      "date": "2025-04-20T17:15:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Oviedo",
+      "hid": 713,
+      "aid": 718
+    },
+    {
+      "id": 1217891,
+      "date": "2025-04-20T19:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Albacete",
+      "hid": 797,
+      "aid": 722
+    },
+    {
+      "id": 1217887,
+      "date": "2025-04-20T22:00:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Tenerife",
+      "hid": 544,
+      "aid": 719
+    },
+    {
+      "id": 1217888,
+      "date": "2025-04-21T21:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Malaga",
+      "hid": 545,
+      "aid": 535
+    },
+    {
+      "id": 1217897,
+      "date": "2025-04-25T21:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Sporting Gijon",
+      "hid": 724,
+      "aid": 731
+    },
+    {
+      "id": 1217895,
+      "date": "2025-04-26T15:00:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "FC Cartagena",
+      "hid": 722,
+      "aid": 5262
+    },
+    {
+      "id": 1217905,
+      "date": "2025-04-26T17:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Levante",
+      "hid": 718,
+      "aid": 539
+    },
+    {
+      "id": 1217900,
+      "date": "2025-04-26T17:15:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Cordoba",
+      "hid": 9692,
+      "aid": 713
+    },
+    {
+      "id": 1217903,
+      "date": "2025-04-26T19:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Elche",
+      "hid": 715,
+      "aid": 797
+    },
+    {
+      "id": 1217898,
+      "date": "2025-04-26T19:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Burgos",
+      "hid": 799,
+      "aid": 9580
+    },
+    {
+      "id": 1217901,
+      "date": "2025-04-27T17:15:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Deportivo La Coruna",
+      "hid": 4665,
+      "aid": 544
+    },
+    {
+      "id": 1217899,
+      "date": "2025-04-27T19:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Castellón",
+      "hid": 535,
+      "aid": 5254
+    },
+    {
+      "id": 1217902,
+      "date": "2025-04-27T19:30:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Eibar",
+      "hid": 719,
+      "aid": 545
+    },
+    {
+      "id": 1217904,
+      "date": "2025-04-27T22:00:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Huesca",
+      "hid": 732,
+      "aid": 726
+    },
+    {
+      "id": 1217896,
+      "date": "2025-04-29T21:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Racing Ferrol",
+      "hid": 723,
+      "aid": 9409
+    },
+    {
+      "id": 1217915,
+      "date": "2025-05-02T21:30:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Cadiz",
+      "hid": 713,
+      "aid": 724
+    },
+    {
+      "id": 1217912,
+      "date": "2025-05-03T17:15:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Oviedo",
+      "hid": 726,
+      "aid": 718
+    },
+    {
+      "id": 1217916,
+      "date": "2025-05-03T19:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Granada CF",
+      "hid": 535,
+      "aid": 715
+    },
+    {
+      "id": 1217910,
+      "date": "2025-05-03T19:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Mirandes",
+      "hid": 545,
+      "aid": 799
+    },
+    {
+      "id": 1217907,
+      "date": "2025-05-03T22:00:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Elche",
+      "hid": 9580,
+      "aid": 797
+    },
+    {
+      "id": 1217913,
+      "date": "2025-05-04T15:00:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Tenerife",
+      "hid": 539,
+      "aid": 719
+    },
+    {
+      "id": 1217911,
+      "date": "2025-05-04T17:15:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Zaragoza",
+      "hid": 9409,
+      "aid": 732
+    },
+    {
+      "id": 1217906,
+      "date": "2025-05-04T19:30:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Eldense",
+      "hid": 723,
+      "aid": 9692
+    },
+    {
+      "id": 1217908,
+      "date": "2025-05-04T19:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Racing Santander",
+      "hid": 5262,
+      "aid": 4665
+    },
+    {
+      "id": 1217914,
+      "date": "2025-05-04T22:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Albacete",
+      "hid": 544,
+      "aid": 722
+    },
+    {
+      "id": 1217909,
+      "date": "2025-05-05T21:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Sporting Gijon",
+      "hid": 5254,
+      "aid": 731
+    },
+    {
+      "id": 1217921,
+      "date": "2025-05-09T21:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Almeria",
+      "hid": 724,
+      "aid": 723
+    },
+    {
+      "id": 1217924,
+      "date": "2025-05-10T17:15:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "Deportivo La Coruna",
+      "hid": 731,
+      "aid": 544
+    },
+    {
+      "id": 1217923,
+      "date": "2025-05-10T17:15:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Castellón",
+      "hid": 799,
+      "aid": 5254
+    },
+    {
+      "id": 1217919,
+      "date": "2025-05-10T19:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Levante",
+      "hid": 797,
+      "aid": 539
+    },
+    {
+      "id": 1217918,
+      "date": "2025-05-10T19:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Cordoba",
+      "hid": 9580,
+      "aid": 713
+    },
+    {
+      "id": 1217922,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "FC Cartagena",
+      "hid": 732,
+      "aid": 5262
+    },
+    {
+      "id": 1217927,
+      "date": "2025-05-11T15:00:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Oviedo",
+      "hid": 4665,
+      "aid": 718
+    },
+    {
+      "id": 1217917,
+      "date": "2025-05-11T19:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Huesca",
+      "hid": 722,
+      "aid": 726
+    },
+    {
+      "id": 1217920,
+      "date": "2025-05-11T19:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Malaga",
+      "hid": 9692,
+      "aid": 535
+    },
+    {
+      "id": 1217926,
+      "date": "2025-05-11T22:00:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Racing Ferrol",
+      "hid": 719,
+      "aid": 9409
+    },
+    {
+      "id": 1217925,
+      "date": "2025-05-12T21:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Eibar",
+      "hid": 715,
+      "aid": 545
+    },
+    {
+      "id": 1217935,
+      "date": "2025-05-16T21:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Albacete",
+      "hid": 539,
+      "aid": 722
+    },
+    {
+      "id": 1217932,
+      "date": "2025-05-17T17:15:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Granada CF",
+      "hid": 544,
+      "aid": 715
+    },
+    {
+      "id": 1217936,
+      "date": "2025-05-17T17:15:00+03:00",
+      "ref": "Miguel González",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Burgos",
+      "hid": 545,
+      "aid": 9580
+    },
+    {
+      "id": 1217938,
+      "date": "2025-05-17T19:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Elche",
+      "hid": 726,
+      "aid": 797
+    },
+    {
+      "id": 1217929,
+      "date": "2025-05-17T19:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Tenerife",
+      "hid": 5262,
+      "aid": 719
+    },
+    {
+      "id": 1217933,
+      "date": "2025-05-17T22:00:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Sporting Gijon",
+      "hid": 535,
+      "aid": 731
+    },
+    {
+      "id": 1217937,
+      "date": "2025-05-18T15:00:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Cadiz",
+      "hid": 9409,
+      "aid": 724
+    },
+    {
+      "id": 1217934,
+      "date": "2025-05-18T17:15:00+03:00",
+      "ref": "Oliver De La Fuente",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Zaragoza",
+      "hid": 718,
+      "aid": 732
+    },
+    {
+      "id": 1217930,
+      "date": "2025-05-18T17:15:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Eldense",
+      "hid": 5254,
+      "aid": 9692
+    },
+    {
+      "id": 1217928,
+      "date": "2025-05-18T22:00:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Racing Santander",
+      "hid": 723,
+      "aid": 4665
+    },
+    {
+      "id": 1217931,
+      "date": "2025-05-19T21:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Mirandes",
+      "hid": 713,
+      "aid": 799
+    },
+    {
+      "id": 1217939,
+      "date": "2025-05-24T19:30:00+03:00",
+      "ref": "Marta Huerta",
+      "st": "FT",
+      "h": "Albacete",
+      "a": "Racing Ferrol",
+      "hid": 722,
+      "aid": 9409
+    },
+    {
+      "id": 1217947,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Salvador Lax",
+      "st": "FT",
+      "h": "Eibar",
+      "a": "Cordoba",
+      "hid": 545,
+      "aid": 713
+    },
+    {
+      "id": 1217946,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Manuel Pérez",
+      "st": "FT",
+      "h": "Granada CF",
+      "a": "Castellón",
+      "hid": 715,
+      "aid": 5254
+    },
+    {
+      "id": 1217949,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Daniel Palencia",
+      "st": "FT",
+      "h": "Tenerife",
+      "a": "Oviedo",
+      "hid": 719,
+      "aid": 718
+    },
+    {
+      "id": 1217941,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Sergiu Muresan",
+      "st": "FT",
+      "h": "Cadiz",
+      "a": "Huesca",
+      "hid": 724,
+      "aid": 726
+    },
+    {
+      "id": 1217945,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Manuel Orellana",
+      "st": "FT",
+      "h": "Sporting Gijon",
+      "a": "FC Cartagena",
+      "hid": 731,
+      "aid": 5262
+    },
+    {
+      "id": 1217948,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Eder Mallo",
+      "st": "FT",
+      "h": "Zaragoza",
+      "a": "Deportivo La Coruna",
+      "hid": 732,
+      "aid": 544
+    },
+    {
+      "id": 1217942,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Jon González",
+      "st": "FT",
+      "h": "Elche",
+      "a": "Malaga",
+      "hid": 797,
+      "aid": 535
+    },
+    {
+      "id": 1217944,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Almeria",
+      "hid": 799,
+      "aid": 723
+    },
+    {
+      "id": 1217940,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Burgos",
+      "a": "Levante",
+      "hid": 9580,
+      "aid": 539
+    },
+    {
+      "id": 1217943,
+      "date": "2025-05-25T19:30:00+03:00",
+      "ref": "Rubén Ávalos",
+      "st": "FT",
+      "h": "Eldense",
+      "a": "Racing Santander",
+      "hid": 9692,
+      "aid": 4665
+    },
+    {
+      "id": 1217952,
+      "date": "2025-05-30T21:30:00+03:00",
+      "ref": "Germán Cid",
+      "st": "FT",
+      "h": "Castellón",
+      "a": "Zaragoza",
+      "hid": 5254,
+      "aid": 732
+    },
+    {
+      "id": 1217954,
+      "date": "2025-05-31T17:15:00+03:00",
+      "ref": "José Sánchez",
+      "st": "FT",
+      "h": "Racing Ferrol",
+      "a": "Sporting Gijon",
+      "hid": 9409,
+      "aid": 731
+    },
+    {
+      "id": 1217956,
+      "date": "2025-05-31T19:30:00+03:00",
+      "ref": "Andrés Fuentes",
+      "st": "FT",
+      "h": "Malaga",
+      "a": "Burgos",
+      "hid": 535,
+      "aid": 9580
+    },
+    {
+      "id": 1217958,
+      "date": "2025-06-01T19:30:00+03:00",
+      "ref": "Carlos Muñiz",
+      "st": "FT",
+      "h": "Levante",
+      "a": "Eibar",
+      "hid": 539,
+      "aid": 545
+    },
+    {
+      "id": 1217953,
+      "date": "2025-06-01T19:30:00+03:00",
+      "ref": "Miguel Sesma",
+      "st": "FT",
+      "h": "Deportivo La Coruna",
+      "a": "Elche",
+      "hid": 544,
+      "aid": 797
+    },
+    {
+      "id": 1217957,
+      "date": "2025-06-01T19:30:00+03:00",
+      "ref": "Iosu Galech",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Cadiz",
+      "hid": 718,
+      "aid": 724
+    },
+    {
+      "id": 1217950,
+      "date": "2025-06-01T19:30:00+03:00",
+      "ref": "Saúl Ais",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Tenerife",
+      "hid": 723,
+      "aid": 719
+    },
+    {
+      "id": 1217959,
+      "date": "2025-06-01T19:30:00+03:00",
+      "ref": "Álvaro Moreno",
+      "st": "FT",
+      "h": "Huesca",
+      "a": "Eldense",
+      "hid": 726,
+      "aid": 9692
+    },
+    {
+      "id": 1217960,
+      "date": "2025-06-01T19:30:00+03:00",
+      "ref": "Dámaso Arcediano",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Granada CF",
+      "hid": 4665,
+      "aid": 715
+    },
+    {
+      "id": 1217951,
+      "date": "2025-06-01T19:30:00+03:00",
+      "ref": "José Guzmán",
+      "st": "FT",
+      "h": "FC Cartagena",
+      "a": "Mirandes",
+      "hid": 5262,
+      "aid": 799
+    },
+    {
+      "id": 1217955,
+      "date": "2025-06-01T22:00:00+03:00",
+      "ref": "Rafael Sánchez",
+      "st": "FT",
+      "h": "Cordoba",
+      "a": "Albacete",
+      "hid": 713,
+      "aid": 722
+    },
+    {
+      "id": 1377428,
+      "date": "2025-06-07T22:00:00+03:00",
+      "ref": "Damaso Arcediano Monescillo",
+      "st": "FT",
+      "h": "Almeria",
+      "a": "Oviedo",
+      "hid": 723,
+      "aid": 718
+    },
+    {
+      "id": 1377430,
+      "date": "2025-06-08T19:30:00+03:00",
+      "ref": "Damaso Arcediano Monescillo",
+      "st": "FT",
+      "h": "Racing Santander",
+      "a": "Mirandes",
+      "hid": 4665,
+      "aid": 799
+    },
+    {
+      "id": 1377429,
+      "date": "2025-06-11T22:00:00+03:00",
+      "ref": "Jon Ander Gonzalez Esteban",
+      "st": "FT",
+      "h": "Oviedo",
+      "a": "Almeria",
+      "hid": 718,
+      "aid": 723
+    },
+    {
+      "id": 1377431,
+      "date": "2025-06-12T22:00:00+03:00",
+      "ref": "Jose Luis Guzman Mansilla",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Racing Santander",
+      "hid": 799,
+      "aid": 4665
+    },
+    {
+      "id": 1378301,
+      "date": "2025-06-15T20:00:00+03:00",
+      "ref": "Iosu Galech Apezteguía",
+      "st": "FT",
+      "h": "Mirandes",
+      "a": "Oviedo",
+      "hid": 799,
+      "aid": 718
+    },
+    {
+      "id": 1378902,
+      "date": "2025-06-21T22:00:00+03:00",
+      "ref": "Miguel Sesma Espinosa",
+      "st": "AET",
+      "h": "Oviedo",
+      "a": "Mirandes",
+      "hid": 718,
+      "aid": 799
+    }
+  ]
+}

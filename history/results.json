@@ -1,1 +1,116 @@
-{}
+{
+  "2026-12-17_ENG2_crewe_alexandra_salford_city": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_as_monaco_lincoln_red_imps_fc": {
+    "hg": 6,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_ajax_getafe": {
+    "hg": 1,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_atalanta_bc_mjallby_aif": {
+    "hg": 4,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_fc_lugano_sint_truiden": {
+    "hg": 2,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_fc_midtjylland_hajduk_split": {
+    "hg": 0,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_fc_nordsjaelland_kups_kuopio": {
+    "hg": 5,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_fc_twente_enschede_fc_kairat": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_fk_borac_banja_luka_riga_fc": {
+    "hg": 0,
+    "ag": 6,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_fk_jablonec_fc_iberia_1999": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_fk_kauno_zalgiris_sc_freiburg": {
+    "hg": 0,
+    "ag": 3,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_gent_sk_brann": {
+    "hg": 2,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_inter_club_d_escaldes_agf_aarhus": {
+    "hg": 0,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_pfc_cska_sofia_fc_thun": {
+    "hg": 4,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_pafos_fc_hearts": {
+    "hg": 0,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_panathinaikos_fc_brighton_and_hove_albion": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_red_star_belgrade_trabzonspor": {
+    "hg": 2,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_sc_braga_kf_egnatia": {
+    "hg": 4,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-17_UECL_universitatea_craiova_fc_copenhagen": {
+    "hg": 0,
+    "ag": 3,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  }
+}

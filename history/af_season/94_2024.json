@@ -1,0 +1,3088 @@
+{
+  "league": 94,
+  "season": 2024,
+  "code": "P1",
+  "fetched_utc": "2026-12-18T07:42:11.588685+00:00",
+  "fixtures": [
+    {
+      "id": 1231733,
+      "date": "2024-08-09T22:15:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Rio Ave",
+      "hid": 228,
+      "aid": 226
+    },
+    {
+      "id": 1231737,
+      "date": "2024-08-10T17:30:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Nacional",
+      "hid": 21595,
+      "aid": 225
+    },
+    {
+      "id": 1231732,
+      "date": "2024-08-10T20:00:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Boavista",
+      "hid": 4716,
+      "aid": 222
+    },
+    {
+      "id": 1231729,
+      "date": "2024-08-10T22:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "GIL Vicente",
+      "hid": 212,
+      "aid": 762
+    },
+    {
+      "id": 1231730,
+      "date": "2024-08-11T17:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Santa Clara",
+      "hid": 230,
+      "aid": 227
+    },
+    {
+      "id": 1231736,
+      "date": "2024-08-11T20:00:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Moreirense",
+      "hid": 231,
+      "aid": 215
+    },
+    {
+      "id": 1231735,
+      "date": "2024-08-11T20:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Benfica",
+      "hid": 242,
+      "aid": 211
+    },
+    {
+      "id": 1231731,
+      "date": "2024-08-11T22:30:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Estrela",
+      "hid": 217,
+      "aid": 15130
+    },
+    {
+      "id": 1231734,
+      "date": "2024-08-12T22:15:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Vitória SC",
+      "hid": 240,
+      "aid": 224
+    },
+    {
+      "id": 1231744,
+      "date": "2024-08-16T19:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "FC Porto",
+      "hid": 227,
+      "aid": 212
+    },
+    {
+      "id": 1231740,
+      "date": "2024-08-16T22:15:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "AVS",
+      "hid": 762,
+      "aid": 21595
+    },
+    {
+      "id": 1231739,
+      "date": "2024-08-17T17:30:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Farense",
+      "hid": 226,
+      "aid": 231
+    },
+    {
+      "id": 1231746,
+      "date": "2024-08-17T20:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Sporting CP",
+      "hid": 225,
+      "aid": 228
+    },
+    {
+      "id": 1231743,
+      "date": "2024-08-17T22:30:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Casa Pia",
+      "hid": 211,
+      "aid": 4716
+    },
+    {
+      "id": 1231741,
+      "date": "2024-08-18T17:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Arouca",
+      "hid": 215,
+      "aid": 240
+    },
+    {
+      "id": 1231738,
+      "date": "2024-08-18T20:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Estoril",
+      "hid": 224,
+      "aid": 230
+    },
+    {
+      "id": 1231742,
+      "date": "2024-08-18T22:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "SC Braga",
+      "hid": 222,
+      "aid": 217
+    },
+    {
+      "id": 1231745,
+      "date": "2024-08-19T22:15:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Famalicao",
+      "hid": 15130,
+      "aid": 242
+    },
+    {
+      "id": 1231749,
+      "date": "2024-08-23T22:15:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Sporting CP",
+      "hid": 231,
+      "aid": 228
+    },
+    {
+      "id": 1231750,
+      "date": "2024-08-24T17:30:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Santa Clara",
+      "hid": 4716,
+      "aid": 227
+    },
+    {
+      "id": 1231751,
+      "date": "2024-08-24T20:00:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Rio Ave",
+      "hid": 212,
+      "aid": 226
+    },
+    {
+      "id": 1231754,
+      "date": "2024-08-24T22:30:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Estrela",
+      "hid": 211,
+      "aid": 15130
+    },
+    {
+      "id": 1231748,
+      "date": "2024-08-24T22:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Boavista",
+      "hid": 242,
+      "aid": 222
+    },
+    {
+      "id": 1231755,
+      "date": "2024-08-25T17:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Nacional",
+      "hid": 240,
+      "aid": 225
+    },
+    {
+      "id": 1231752,
+      "date": "2024-08-25T20:00:00+03:00",
+      "ref": "Anzhony Rodrigues",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "GIL Vicente",
+      "hid": 230,
+      "aid": 762
+    },
+    {
+      "id": 1231753,
+      "date": "2024-08-25T22:30:00+03:00",
+      "ref": "Nuno Almeida",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Moreirense",
+      "hid": 217,
+      "aid": 215
+    },
+    {
+      "id": 1231747,
+      "date": "2024-08-25T22:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Vitória SC",
+      "hid": 21595,
+      "aid": 224
+    },
+    {
+      "id": 1231762,
+      "date": "2024-08-30T22:15:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Benfica",
+      "hid": 215,
+      "aid": 211
+    },
+    {
+      "id": 1231759,
+      "date": "2024-08-31T17:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "AVS",
+      "hid": 227,
+      "aid": 21595
+    },
+    {
+      "id": 1231763,
+      "date": "2024-08-31T20:00:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Estoril",
+      "hid": 222,
+      "aid": 230
+    },
+    {
+      "id": 1231756,
+      "date": "2024-08-31T20:00:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Casa Pia",
+      "hid": 15130,
+      "aid": 4716
+    },
+    {
+      "id": 1231764,
+      "date": "2024-08-31T22:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "FC Porto",
+      "hid": 228,
+      "aid": 212
+    },
+    {
+      "id": 1231757,
+      "date": "2024-09-01T17:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Farense",
+      "hid": 225,
+      "aid": 231
+    },
+    {
+      "id": 1231760,
+      "date": "2024-09-01T20:00:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Arouca",
+      "hid": 226,
+      "aid": 240
+    },
+    {
+      "id": 1231758,
+      "date": "2024-09-01T22:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Famalicao",
+      "hid": 224,
+      "aid": 242
+    },
+    {
+      "id": 1231761,
+      "date": "2024-09-01T22:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "SC Braga",
+      "hid": 762,
+      "aid": 217
+    },
+    {
+      "id": 1231771,
+      "date": "2024-09-13T22:15:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Sporting CP",
+      "hid": 240,
+      "aid": 228
+    },
+    {
+      "id": 1231773,
+      "date": "2024-09-14T17:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Moreirense",
+      "hid": 4716,
+      "aid": 215
+    },
+    {
+      "id": 1231765,
+      "date": "2024-09-14T20:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Rio Ave",
+      "hid": 21595,
+      "aid": 226
+    },
+    {
+      "id": 1231772,
+      "date": "2024-09-14T22:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Santa Clara",
+      "hid": 211,
+      "aid": 227
+    },
+    {
+      "id": 1231768,
+      "date": "2024-09-14T22:30:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "GIL Vicente",
+      "hid": 242,
+      "aid": 762
+    },
+    {
+      "id": 1231767,
+      "date": "2024-09-15T17:30:00+03:00",
+      "ref": "Nuno Almeida",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Farense",
+      "hid": 212,
+      "aid": 231
+    },
+    {
+      "id": 1231770,
+      "date": "2024-09-15T20:00:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Nacional",
+      "hid": 230,
+      "aid": 225
+    },
+    {
+      "id": 1231769,
+      "date": "2024-09-15T22:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Vitória SC",
+      "hid": 217,
+      "aid": 224
+    },
+    {
+      "id": 1231766,
+      "date": "2024-09-16T22:15:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Boavista",
+      "hid": 15130,
+      "aid": 222
+    },
+    {
+      "id": 1231779,
+      "date": "2024-09-20T22:15:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "SC Braga",
+      "hid": 225,
+      "aid": 217
+    },
+    {
+      "id": 1231775,
+      "date": "2024-09-21T17:30:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Estoril",
+      "hid": 226,
+      "aid": 230
+    },
+    {
+      "id": 1231780,
+      "date": "2024-09-21T17:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Estrela",
+      "hid": 227,
+      "aid": 15130
+    },
+    {
+      "id": 1231781,
+      "date": "2024-09-21T20:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "FC Porto",
+      "hid": 224,
+      "aid": 212
+    },
+    {
+      "id": 1231776,
+      "date": "2024-09-21T22:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Famalicao",
+      "hid": 215,
+      "aid": 242
+    },
+    {
+      "id": 1231774,
+      "date": "2024-09-22T17:30:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Casa Pia",
+      "hid": 762,
+      "aid": 4716
+    },
+    {
+      "id": 1231778,
+      "date": "2024-09-22T20:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Arouca",
+      "hid": 231,
+      "aid": 240
+    },
+    {
+      "id": 1231777,
+      "date": "2024-09-22T22:30:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "AVS",
+      "hid": 228,
+      "aid": 21595
+    },
+    {
+      "id": 1231782,
+      "date": "2024-09-23T22:15:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Benfica",
+      "hid": 222,
+      "aid": 211
+    },
+    {
+      "id": 1231788,
+      "date": "2024-09-27T22:15:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Sporting CP",
+      "hid": 230,
+      "aid": 228
+    },
+    {
+      "id": 1231787,
+      "date": "2024-09-28T17:30:00+03:00",
+      "ref": "Miguel Fonseca",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Moreirense",
+      "hid": 15130,
+      "aid": 215
+    },
+    {
+      "id": 1231791,
+      "date": "2024-09-28T20:00:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Vitória SC",
+      "hid": 4716,
+      "aid": 224
+    },
+    {
+      "id": 1231790,
+      "date": "2024-09-28T22:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "GIL Vicente",
+      "hid": 211,
+      "aid": 762
+    },
+    {
+      "id": 1231783,
+      "date": "2024-09-29T17:30:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Nacional",
+      "hid": 242,
+      "aid": 225
+    },
+    {
+      "id": 1231785,
+      "date": "2024-09-29T20:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Arouca",
+      "hid": 212,
+      "aid": 240
+    },
+    {
+      "id": 1231789,
+      "date": "2024-09-29T22:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Rio Ave",
+      "hid": 217,
+      "aid": 226
+    },
+    {
+      "id": 1231786,
+      "date": "2024-09-29T22:30:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Boavista",
+      "hid": 227,
+      "aid": 222
+    },
+    {
+      "id": 1231784,
+      "date": "2024-09-30T22:15:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Farense",
+      "hid": 21595,
+      "aid": 231
+    },
+    {
+      "id": 1231794,
+      "date": "2024-10-04T22:15:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Famalicao",
+      "hid": 226,
+      "aid": 242
+    },
+    {
+      "id": 1231795,
+      "date": "2024-10-05T17:30:00+03:00",
+      "ref": "Nuno Almeida",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Santa Clara",
+      "hid": 215,
+      "aid": 227
+    },
+    {
+      "id": 1231793,
+      "date": "2024-10-05T17:30:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Estrela",
+      "hid": 762,
+      "aid": 15130
+    },
+    {
+      "id": 1231799,
+      "date": "2024-10-05T20:00:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "AVS",
+      "hid": 240,
+      "aid": 21595
+    },
+    {
+      "id": 1231796,
+      "date": "2024-10-05T22:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Casa Pia",
+      "hid": 228,
+      "aid": 4716
+    },
+    {
+      "id": 1231797,
+      "date": "2024-10-06T17:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Boavista",
+      "hid": 224,
+      "aid": 222
+    },
+    {
+      "id": 1231792,
+      "date": "2024-10-06T17:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Estoril",
+      "hid": 231,
+      "aid": 230
+    },
+    {
+      "id": 1231800,
+      "date": "2024-10-06T22:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "SC Braga",
+      "hid": 212,
+      "aid": 217
+    },
+    {
+      "id": 1231809,
+      "date": "2024-10-25T20:45:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Nacional",
+      "hid": 4716,
+      "aid": 225
+    },
+    {
+      "id": 1231802,
+      "date": "2024-10-25T22:45:00+03:00",
+      "ref": "Anzhony Rodrigues",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "GIL Vicente",
+      "hid": 227,
+      "aid": 762
+    },
+    {
+      "id": 1231803,
+      "date": "2024-10-26T17:30:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Arouca",
+      "hid": 230,
+      "aid": 240
+    },
+    {
+      "id": 1231807,
+      "date": "2024-10-26T20:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Moreirense",
+      "hid": 222,
+      "aid": 215
+    },
+    {
+      "id": 1231804,
+      "date": "2024-10-26T22:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Sporting CP",
+      "hid": 242,
+      "aid": 228
+    },
+    {
+      "id": 1231805,
+      "date": "2024-10-27T18:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Farense",
+      "hid": 217,
+      "aid": 231
+    },
+    {
+      "id": 1231808,
+      "date": "2024-10-27T21:00:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Rio Ave",
+      "hid": 211,
+      "aid": 226
+    },
+    {
+      "id": 1231806,
+      "date": "2024-10-27T23:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Vitória SC",
+      "hid": 15130,
+      "aid": 224
+    },
+    {
+      "id": 1231801,
+      "date": "2024-10-28T23:15:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "AVS",
+      "a": "FC Porto",
+      "hid": 21595,
+      "aid": 212
+    },
+    {
+      "id": 1231812,
+      "date": "2024-11-01T23:15:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Estrela",
+      "hid": 228,
+      "aid": 15130
+    },
+    {
+      "id": 1231810,
+      "date": "2024-11-02T18:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Casa Pia",
+      "hid": 226,
+      "aid": 4716
+    },
+    {
+      "id": 1231815,
+      "date": "2024-11-02T21:00:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Benfica",
+      "hid": 231,
+      "aid": 211
+    },
+    {
+      "id": 1231814,
+      "date": "2024-11-02T23:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Boavista",
+      "hid": 762,
+      "aid": 222
+    },
+    {
+      "id": 1231818,
+      "date": "2024-11-03T18:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Famalicao",
+      "hid": 21595,
+      "aid": 242
+    },
+    {
+      "id": 1231816,
+      "date": "2024-11-03T21:00:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Moreirense",
+      "hid": 224,
+      "aid": 215
+    },
+    {
+      "id": 1231817,
+      "date": "2024-11-03T21:00:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "SC Braga",
+      "hid": 240,
+      "aid": 217
+    },
+    {
+      "id": 1231811,
+      "date": "2024-11-03T23:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Estoril",
+      "hid": 212,
+      "aid": 230
+    },
+    {
+      "id": 1231813,
+      "date": "2024-11-04T23:15:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Santa Clara",
+      "hid": 225,
+      "aid": 227
+    },
+    {
+      "id": 1231821,
+      "date": "2024-11-08T23:15:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "GIL Vicente",
+      "hid": 215,
+      "aid": 762
+    },
+    {
+      "id": 1231822,
+      "date": "2024-11-09T18:30:00+03:00",
+      "ref": "Gonçalo Neves",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "AVS",
+      "hid": 230,
+      "aid": 21595
+    },
+    {
+      "id": 1231824,
+      "date": "2024-11-09T18:30:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Farense",
+      "hid": 4716,
+      "aid": 231
+    },
+    {
+      "id": 1231820,
+      "date": "2024-11-09T21:00:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Arouca",
+      "hid": 242,
+      "aid": 240
+    },
+    {
+      "id": 1231827,
+      "date": "2024-11-09T23:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Rio Ave",
+      "hid": 222,
+      "aid": 226
+    },
+    {
+      "id": 1231823,
+      "date": "2024-11-10T18:30:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Nacional",
+      "hid": 15130,
+      "aid": 225
+    },
+    {
+      "id": 1231819,
+      "date": "2024-11-10T19:30:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Vitória SC",
+      "hid": 227,
+      "aid": 224
+    },
+    {
+      "id": 1231825,
+      "date": "2024-11-10T21:45:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Sporting CP",
+      "hid": 217,
+      "aid": 228
+    },
+    {
+      "id": 1231826,
+      "date": "2024-11-10T23:45:00+03:00",
+      "ref": "Jose Antonio De Almeida Pinheiro",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "FC Porto",
+      "hid": 211,
+      "aid": 212
+    },
+    {
+      "id": 1231829,
+      "date": "2024-11-29T23:15:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Estrela",
+      "hid": 231,
+      "aid": 15130
+    },
+    {
+      "id": 1231830,
+      "date": "2024-11-30T18:30:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Moreirense",
+      "hid": 226,
+      "aid": 215
+    },
+    {
+      "id": 1231832,
+      "date": "2024-11-30T21:00:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Boavista",
+      "hid": 225,
+      "aid": 222
+    },
+    {
+      "id": 1231831,
+      "date": "2024-11-30T23:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Santa Clara",
+      "hid": 228,
+      "aid": 227
+    },
+    {
+      "id": 1231836,
+      "date": "2024-12-01T18:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Famalicao",
+      "hid": 230,
+      "aid": 242
+    },
+    {
+      "id": 1231835,
+      "date": "2024-12-01T21:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Benfica",
+      "hid": 240,
+      "aid": 211
+    },
+    {
+      "id": 1231833,
+      "date": "2024-12-01T23:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "AVS",
+      "a": "SC Braga",
+      "hid": 21595,
+      "aid": 217
+    },
+    {
+      "id": 1231834,
+      "date": "2024-12-02T21:45:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "GIL Vicente",
+      "hid": 224,
+      "aid": 762
+    },
+    {
+      "id": 1231828,
+      "date": "2024-12-02T23:45:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Casa Pia",
+      "hid": 212,
+      "aid": 4716
+    },
+    {
+      "id": 1231841,
+      "date": "2024-12-05T23:15:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Sporting CP",
+      "hid": 215,
+      "aid": 228
+    },
+    {
+      "id": 1231843,
+      "date": "2024-12-06T23:15:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Estoril",
+      "hid": 217,
+      "aid": 230
+    },
+    {
+      "id": 1231842,
+      "date": "2024-12-07T18:30:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Nacional",
+      "hid": 762,
+      "aid": 225
+    },
+    {
+      "id": 1231844,
+      "date": "2024-12-07T21:00:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Vitória SC",
+      "hid": 211,
+      "aid": 224
+    },
+    {
+      "id": 1231838,
+      "date": "2024-12-07T21:00:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Rio Ave",
+      "hid": 227,
+      "aid": 226
+    },
+    {
+      "id": 1231837,
+      "date": "2024-12-07T23:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "FC Porto",
+      "hid": 242,
+      "aid": 212
+    },
+    {
+      "id": 1231845,
+      "date": "2024-12-08T18:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Farense",
+      "hid": 222,
+      "aid": 231
+    },
+    {
+      "id": 1231840,
+      "date": "2024-12-08T21:00:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "AVS",
+      "hid": 4716,
+      "aid": 21595
+    },
+    {
+      "id": 1231839,
+      "date": "2024-12-09T23:15:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Arouca",
+      "hid": 15130,
+      "aid": 240
+    },
+    {
+      "id": 1231854,
+      "date": "2024-12-14T18:30:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Farense",
+      "a": "GIL Vicente",
+      "hid": 231,
+      "aid": 762
+    },
+    {
+      "id": 1231849,
+      "date": "2024-12-14T21:00:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Moreirense",
+      "hid": 225,
+      "aid": 215
+    },
+    {
+      "id": 1231846,
+      "date": "2024-12-14T23:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Boavista",
+      "hid": 228,
+      "aid": 222
+    },
+    {
+      "id": 1231852,
+      "date": "2024-12-15T18:30:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Santa Clara",
+      "hid": 240,
+      "aid": 227
+    },
+    {
+      "id": 1231851,
+      "date": "2024-12-15T21:00:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Benfica",
+      "hid": 21595,
+      "aid": 211
+    },
+    {
+      "id": 1231847,
+      "date": "2024-12-15T23:30:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Casa Pia",
+      "hid": 230,
+      "aid": 4716
+    },
+    {
+      "id": 1231853,
+      "date": "2024-12-16T21:45:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Famalicao",
+      "hid": 217,
+      "aid": 242
+    },
+    {
+      "id": 1231848,
+      "date": "2024-12-16T23:15:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Estrela",
+      "hid": 212,
+      "aid": 15130
+    },
+    {
+      "id": 1231850,
+      "date": "2024-12-16T23:45:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Vitória SC",
+      "hid": 226,
+      "aid": 224
+    },
+    {
+      "id": 1231798,
+      "date": "2024-12-19T20:00:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Benfica",
+      "hid": 225,
+      "aid": 211
+    },
+    {
+      "id": 1231857,
+      "date": "2024-12-20T23:15:00+03:00",
+      "ref": "Anzhony Rodrigues",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Arouca",
+      "hid": 4716,
+      "aid": 240
+    },
+    {
+      "id": 1231855,
+      "date": "2024-12-21T18:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Farense",
+      "hid": 242,
+      "aid": 231
+    },
+    {
+      "id": 1231858,
+      "date": "2024-12-21T21:00:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "AVS",
+      "hid": 222,
+      "aid": 21595
+    },
+    {
+      "id": 1231859,
+      "date": "2024-12-21T23:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "FC Porto",
+      "hid": 215,
+      "aid": 212
+    },
+    {
+      "id": 1231856,
+      "date": "2024-12-22T20:00:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "SC Braga",
+      "hid": 227,
+      "aid": 217
+    },
+    {
+      "id": 1231863,
+      "date": "2024-12-22T23:30:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Sporting CP",
+      "hid": 762,
+      "aid": 228
+    },
+    {
+      "id": 1231862,
+      "date": "2024-12-23T21:45:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Estoril",
+      "hid": 211,
+      "aid": 230
+    },
+    {
+      "id": 1231861,
+      "date": "2024-12-23T21:45:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Nacional",
+      "hid": 224,
+      "aid": 225
+    },
+    {
+      "id": 1231860,
+      "date": "2024-12-23T23:45:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Rio Ave",
+      "hid": 15130,
+      "aid": 226
+    },
+    {
+      "id": 1231870,
+      "date": "2024-12-27T23:15:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "GIL Vicente",
+      "hid": 240,
+      "aid": 762
+    },
+    {
+      "id": 1231868,
+      "date": "2024-12-28T18:30:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Estrela",
+      "hid": 21595,
+      "aid": 15130
+    },
+    {
+      "id": 1231872,
+      "date": "2024-12-28T21:00:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Moreirense",
+      "hid": 230,
+      "aid": 215
+    },
+    {
+      "id": 1231865,
+      "date": "2024-12-28T23:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Boavista",
+      "hid": 212,
+      "aid": 222
+    },
+    {
+      "id": 1231866,
+      "date": "2024-12-29T18:30:00+03:00",
+      "ref": "Gonçalo Neves",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Nacional",
+      "hid": 226,
+      "aid": 225
+    },
+    {
+      "id": 1231869,
+      "date": "2024-12-29T18:30:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Vitória SC",
+      "hid": 231,
+      "aid": 224
+    },
+    {
+      "id": 1231871,
+      "date": "2024-12-29T21:00:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Casa Pia",
+      "hid": 217,
+      "aid": 4716
+    },
+    {
+      "id": 1231864,
+      "date": "2024-12-29T23:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Benfica",
+      "hid": 228,
+      "aid": 211
+    },
+    {
+      "id": 1231867,
+      "date": "2024-12-30T23:15:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Santa Clara",
+      "hid": 242,
+      "aid": 227
+    },
+    {
+      "id": 1231879,
+      "date": "2025-01-03T23:15:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Sporting CP",
+      "hid": 224,
+      "aid": 228
+    },
+    {
+      "id": 1231877,
+      "date": "2025-01-04T18:30:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "AVS",
+      "hid": 215,
+      "aid": 21595
+    },
+    {
+      "id": 1231880,
+      "date": "2025-01-04T21:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "SC Braga",
+      "hid": 211,
+      "aid": 217
+    },
+    {
+      "id": 1231875,
+      "date": "2025-01-04T23:30:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Arouca",
+      "hid": 222,
+      "aid": 240
+    },
+    {
+      "id": 1231874,
+      "date": "2025-01-05T18:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Farense",
+      "hid": 227,
+      "aid": 231
+    },
+    {
+      "id": 1231881,
+      "date": "2025-01-05T21:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Famalicao",
+      "hid": 4716,
+      "aid": 242
+    },
+    {
+      "id": 1231876,
+      "date": "2025-01-05T23:30:00+03:00",
+      "ref": "Anzhony Rodrigues",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Estoril",
+      "hid": 15130,
+      "aid": 230
+    },
+    {
+      "id": 1231878,
+      "date": "2025-01-06T23:15:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Rio Ave",
+      "hid": 762,
+      "aid": 226
+    },
+    {
+      "id": 1231873,
+      "date": "2025-01-12T18:30:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "FC Porto",
+      "hid": 225,
+      "aid": 212
+    },
+    {
+      "id": 1231886,
+      "date": "2025-01-17T23:15:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Famalicao",
+      "hid": 211,
+      "aid": 242
+    },
+    {
+      "id": 1231884,
+      "date": "2025-01-18T18:30:00+03:00",
+      "ref": "Miguel Fonseca",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Estoril",
+      "hid": 227,
+      "aid": 230
+    },
+    {
+      "id": 1231882,
+      "date": "2025-01-18T21:00:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Sporting CP",
+      "hid": 226,
+      "aid": 228
+    },
+    {
+      "id": 1231889,
+      "date": "2025-01-18T23:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Arouca",
+      "hid": 224,
+      "aid": 240
+    },
+    {
+      "id": 1231888,
+      "date": "2025-01-19T18:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Farense",
+      "hid": 215,
+      "aid": 231
+    },
+    {
+      "id": 1231890,
+      "date": "2025-01-19T18:30:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "AVS",
+      "hid": 225,
+      "aid": 21595
+    },
+    {
+      "id": 1231887,
+      "date": "2025-01-19T21:00:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "SC Braga",
+      "hid": 15130,
+      "aid": 217
+    },
+    {
+      "id": 1231883,
+      "date": "2025-01-19T23:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "FC Porto",
+      "hid": 762,
+      "aid": 212
+    },
+    {
+      "id": 1231885,
+      "date": "2025-01-20T23:15:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Casa Pia",
+      "hid": 222,
+      "aid": 4716
+    },
+    {
+      "id": 1231894,
+      "date": "2025-01-24T23:15:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Moreirense",
+      "hid": 240,
+      "aid": 215
+    },
+    {
+      "id": 1231892,
+      "date": "2025-01-25T18:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Rio Ave",
+      "hid": 231,
+      "aid": 226
+    },
+    {
+      "id": 1231897,
+      "date": "2025-01-25T18:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Estrela",
+      "hid": 242,
+      "aid": 15130
+    },
+    {
+      "id": 1231896,
+      "date": "2025-01-25T21:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Benfica",
+      "hid": 4716,
+      "aid": 211
+    },
+    {
+      "id": 1231899,
+      "date": "2025-01-25T23:30:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Nacional",
+      "hid": 228,
+      "aid": 225
+    },
+    {
+      "id": 1231891,
+      "date": "2025-01-26T18:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Vitória SC",
+      "hid": 230,
+      "aid": 224
+    },
+    {
+      "id": 1231895,
+      "date": "2025-01-26T21:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Santa Clara",
+      "hid": 212,
+      "aid": 227
+    },
+    {
+      "id": 1231898,
+      "date": "2025-01-26T23:30:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Boavista",
+      "hid": 217,
+      "aid": 222
+    },
+    {
+      "id": 1231893,
+      "date": "2025-01-27T23:15:00+03:00",
+      "ref": "Anzhony Rodrigues",
+      "st": "FT",
+      "h": "AVS",
+      "a": "GIL Vicente",
+      "hid": 21595,
+      "aid": 762
+    },
+    {
+      "id": 1231901,
+      "date": "2025-01-31T23:15:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Famalicao",
+      "hid": 222,
+      "aid": 242
+    },
+    {
+      "id": 1231908,
+      "date": "2025-02-01T18:30:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Arouca",
+      "hid": 225,
+      "aid": 240
+    },
+    {
+      "id": 1231902,
+      "date": "2025-02-01T18:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Casa Pia",
+      "hid": 227,
+      "aid": 4716
+    },
+    {
+      "id": 1231904,
+      "date": "2025-02-01T21:00:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Estoril",
+      "hid": 762,
+      "aid": 230
+    },
+    {
+      "id": 1231900,
+      "date": "2025-02-01T23:30:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "AVS",
+      "hid": 224,
+      "aid": 21595
+    },
+    {
+      "id": 1231903,
+      "date": "2025-02-02T21:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Farense",
+      "hid": 228,
+      "aid": 231
+    },
+    {
+      "id": 1231905,
+      "date": "2025-02-02T23:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Benfica",
+      "hid": 15130,
+      "aid": 211
+    },
+    {
+      "id": 1231906,
+      "date": "2025-02-03T21:45:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "SC Braga",
+      "hid": 215,
+      "aid": 217
+    },
+    {
+      "id": 1231907,
+      "date": "2025-02-03T23:45:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "FC Porto",
+      "hid": 226,
+      "aid": 212
+    },
+    {
+      "id": 1231917,
+      "date": "2025-02-07T23:15:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Sporting CP",
+      "hid": 212,
+      "aid": 228
+    },
+    {
+      "id": 1231913,
+      "date": "2025-02-08T18:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Santa Clara",
+      "hid": 21595,
+      "aid": 227
+    },
+    {
+      "id": 1231915,
+      "date": "2025-02-08T21:00:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Moreirense",
+      "hid": 211,
+      "aid": 215
+    },
+    {
+      "id": 1231911,
+      "date": "2025-02-08T23:30:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Vitória SC",
+      "hid": 242,
+      "aid": 224
+    },
+    {
+      "id": 1231916,
+      "date": "2025-02-09T18:30:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Boavista",
+      "hid": 230,
+      "aid": 222
+    },
+    {
+      "id": 1231910,
+      "date": "2025-02-09T18:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Nacional",
+      "hid": 231,
+      "aid": 225
+    },
+    {
+      "id": 1231914,
+      "date": "2025-02-09T21:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "GIL Vicente",
+      "hid": 217,
+      "aid": 762
+    },
+    {
+      "id": 1231909,
+      "date": "2025-02-09T23:30:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Estrela",
+      "hid": 4716,
+      "aid": 15130
+    },
+    {
+      "id": 1231912,
+      "date": "2025-02-10T23:15:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Rio Ave",
+      "hid": 240,
+      "aid": 226
+    },
+    {
+      "id": 1231919,
+      "date": "2025-02-14T23:15:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Estrela",
+      "hid": 222,
+      "aid": 15130
+    },
+    {
+      "id": 1231926,
+      "date": "2025-02-15T18:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Casa Pia",
+      "hid": 215,
+      "aid": 4716
+    },
+    {
+      "id": 1231922,
+      "date": "2025-02-15T20:00:00+03:00",
+      "ref": "Miguel Fonseca",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Estoril",
+      "hid": 225,
+      "aid": 230
+    },
+    {
+      "id": 1231923,
+      "date": "2025-02-15T21:00:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Benfica",
+      "hid": 227,
+      "aid": 211
+    },
+    {
+      "id": 1231924,
+      "date": "2025-02-15T23:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Arouca",
+      "hid": 228,
+      "aid": 240
+    },
+    {
+      "id": 1231918,
+      "date": "2025-02-16T18:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "AVS",
+      "hid": 226,
+      "aid": 21595
+    },
+    {
+      "id": 1231920,
+      "date": "2025-02-16T21:00:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Farense",
+      "a": "FC Porto",
+      "hid": 231,
+      "aid": 212
+    },
+    {
+      "id": 1231925,
+      "date": "2025-02-16T23:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "SC Braga",
+      "hid": 224,
+      "aid": 217
+    },
+    {
+      "id": 1231921,
+      "date": "2025-02-17T23:15:00+03:00",
+      "ref": "Anzhony Rodrigues",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Famalicao",
+      "hid": 762,
+      "aid": 242
+    },
+    {
+      "id": 1231932,
+      "date": "2025-02-21T23:15:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Nacional",
+      "hid": 217,
+      "aid": 225
+    },
+    {
+      "id": 1231927,
+      "date": "2025-02-22T18:30:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "GIL Vicente",
+      "hid": 4716,
+      "aid": 762
+    },
+    {
+      "id": 1231935,
+      "date": "2025-02-22T21:00:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Boavista",
+      "hid": 211,
+      "aid": 222
+    },
+    {
+      "id": 1231928,
+      "date": "2025-02-22T23:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Rio Ave",
+      "hid": 230,
+      "aid": 226
+    },
+    {
+      "id": 1231930,
+      "date": "2025-02-23T18:30:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Farense",
+      "hid": 240,
+      "aid": 231
+    },
+    {
+      "id": 1231933,
+      "date": "2025-02-23T18:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Santa Clara",
+      "hid": 15130,
+      "aid": 227
+    },
+    {
+      "id": 1231931,
+      "date": "2025-02-23T21:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Sporting CP",
+      "hid": 21595,
+      "aid": 228
+    },
+    {
+      "id": 1231929,
+      "date": "2025-02-23T23:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Moreirense",
+      "hid": 242,
+      "aid": 215
+    },
+    {
+      "id": 1231934,
+      "date": "2025-02-24T23:15:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Vitória SC",
+      "hid": 212,
+      "aid": 224
+    },
+    {
+      "id": 1231936,
+      "date": "2025-03-01T18:30:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Famalicao",
+      "hid": 225,
+      "aid": 242
+    },
+    {
+      "id": 1231938,
+      "date": "2025-03-01T21:00:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "FC Porto",
+      "hid": 240,
+      "aid": 212
+    },
+    {
+      "id": 1231944,
+      "date": "2025-03-01T23:30:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Casa Pia",
+      "hid": 224,
+      "aid": 4716
+    },
+    {
+      "id": 1231939,
+      "date": "2025-03-02T18:30:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Estrela",
+      "hid": 215,
+      "aid": 15130
+    },
+    {
+      "id": 1231940,
+      "date": "2025-03-02T18:30:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Santa Clara",
+      "hid": 222,
+      "aid": 227
+    },
+    {
+      "id": 1231937,
+      "date": "2025-03-02T21:00:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Farense",
+      "a": "AVS",
+      "hid": 231,
+      "aid": 21595
+    },
+    {
+      "id": 1231942,
+      "date": "2025-03-02T23:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "SC Braga",
+      "hid": 226,
+      "aid": 217
+    },
+    {
+      "id": 1231941,
+      "date": "2025-03-03T23:15:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Estoril",
+      "hid": 228,
+      "aid": 230
+    },
+    {
+      "id": 1231946,
+      "date": "2025-03-07T23:15:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "GIL Vicente",
+      "hid": 15130,
+      "aid": 762
+    },
+    {
+      "id": 1231952,
+      "date": "2025-03-08T18:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Arouca",
+      "hid": 21595,
+      "aid": 240
+    },
+    {
+      "id": 1231951,
+      "date": "2025-03-08T21:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Nacional",
+      "hid": 211,
+      "aid": 225
+    },
+    {
+      "id": 1231945,
+      "date": "2025-03-08T21:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Farense",
+      "hid": 230,
+      "aid": 231
+    },
+    {
+      "id": 1231953,
+      "date": "2025-03-08T23:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "FC Porto",
+      "hid": 217,
+      "aid": 212
+    },
+    {
+      "id": 1231948,
+      "date": "2025-03-09T18:30:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Moreirense",
+      "hid": 227,
+      "aid": 215
+    },
+    {
+      "id": 1231949,
+      "date": "2025-03-09T21:00:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Sporting CP",
+      "hid": 4716,
+      "aid": 228
+    },
+    {
+      "id": 1231950,
+      "date": "2025-03-09T23:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Vitória SC",
+      "hid": 222,
+      "aid": 224
+    },
+    {
+      "id": 1231947,
+      "date": "2025-03-10T23:15:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Rio Ave",
+      "hid": 242,
+      "aid": 226
+    },
+    {
+      "id": 1231960,
+      "date": "2025-03-15T18:30:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Farense",
+      "a": "SC Braga",
+      "hid": 231,
+      "aid": 217
+    },
+    {
+      "id": 1231956,
+      "date": "2025-03-15T18:30:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Santa Clara",
+      "hid": 762,
+      "aid": 227
+    },
+    {
+      "id": 1231954,
+      "date": "2025-03-15T21:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "AVS",
+      "hid": 212,
+      "aid": 21595
+    },
+    {
+      "id": 1231955,
+      "date": "2025-03-15T23:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Famalicao",
+      "hid": 228,
+      "aid": 242
+    },
+    {
+      "id": 1231962,
+      "date": "2025-03-16T18:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Casa Pia",
+      "hid": 225,
+      "aid": 4716
+    },
+    {
+      "id": 1231957,
+      "date": "2025-03-16T18:30:00+03:00",
+      "ref": "Anzhony Rodrigues",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Estoril",
+      "hid": 240,
+      "aid": 230
+    },
+    {
+      "id": 1231961,
+      "date": "2025-03-16T21:00:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Benfica",
+      "hid": 226,
+      "aid": 211
+    },
+    {
+      "id": 1231958,
+      "date": "2025-03-16T23:30:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Boavista",
+      "hid": 215,
+      "aid": 222
+    },
+    {
+      "id": 1231959,
+      "date": "2025-03-16T23:30:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Estrela",
+      "hid": 224,
+      "aid": 15130
+    },
+    {
+      "id": 1231943,
+      "date": "2025-03-28T23:15:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Benfica",
+      "hid": 762,
+      "aid": 211
+    },
+    {
+      "id": 1231966,
+      "date": "2025-03-29T18:30:00+03:00",
+      "ref": "Catarina Ferreira",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Rio Ave",
+      "hid": 4716,
+      "aid": 226
+    },
+    {
+      "id": 1231964,
+      "date": "2025-03-29T21:00:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Sporting CP",
+      "hid": 15130,
+      "aid": 228
+    },
+    {
+      "id": 1231968,
+      "date": "2025-03-29T23:30:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Arouca",
+      "hid": 217,
+      "aid": 240
+    },
+    {
+      "id": 1231965,
+      "date": "2025-03-30T17:30:00+03:00",
+      "ref": "Miguel Fonseca",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Nacional",
+      "hid": 227,
+      "aid": 225
+    },
+    {
+      "id": 1231969,
+      "date": "2025-03-30T17:30:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "AVS",
+      "hid": 242,
+      "aid": 21595
+    },
+    {
+      "id": 1231963,
+      "date": "2025-03-30T20:00:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "FC Porto",
+      "hid": 230,
+      "aid": 212
+    },
+    {
+      "id": 1231970,
+      "date": "2025-03-30T22:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Vitória SC",
+      "hid": 215,
+      "aid": 224
+    },
+    {
+      "id": 1231967,
+      "date": "2025-04-01T22:15:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "GIL Vicente",
+      "hid": 222,
+      "aid": 762
+    },
+    {
+      "id": 1231971,
+      "date": "2025-04-02T22:15:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Farense",
+      "hid": 211,
+      "aid": 231
+    },
+    {
+      "id": 1231974,
+      "date": "2025-04-04T22:15:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Estoril",
+      "hid": 21595,
+      "aid": 230
+    },
+    {
+      "id": 1231972,
+      "date": "2025-04-05T20:00:00+03:00",
+      "ref": "Gonçalo Neves",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Famalicao",
+      "hid": 240,
+      "aid": 242
+    },
+    {
+      "id": 1231975,
+      "date": "2025-04-05T22:30:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Santa Clara",
+      "hid": 224,
+      "aid": 227
+    },
+    {
+      "id": 1231973,
+      "date": "2025-04-06T17:30:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Moreirense",
+      "hid": 762,
+      "aid": 215
+    },
+    {
+      "id": 1231976,
+      "date": "2025-04-06T20:00:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Estrela",
+      "hid": 225,
+      "aid": 15130
+    },
+    {
+      "id": 1231977,
+      "date": "2025-04-06T22:30:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Benfica",
+      "hid": 212,
+      "aid": 211
+    },
+    {
+      "id": 1231980,
+      "date": "2025-04-07T20:45:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Casa Pia",
+      "hid": 231,
+      "aid": 4716
+    },
+    {
+      "id": 1231978,
+      "date": "2025-04-07T22:15:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Boavista",
+      "hid": 226,
+      "aid": 222
+    },
+    {
+      "id": 1231979,
+      "date": "2025-04-07T22:45:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "SC Braga",
+      "hid": 228,
+      "aid": 217
+    },
+    {
+      "id": 1231988,
+      "date": "2025-04-11T22:15:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Vitória SC",
+      "hid": 762,
+      "aid": 224
+    },
+    {
+      "id": 1231985,
+      "date": "2025-04-12T17:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Nacional",
+      "hid": 222,
+      "aid": 225
+    },
+    {
+      "id": 1231987,
+      "date": "2025-04-12T17:30:00+03:00",
+      "ref": "Miguel Fonseca",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Estoril",
+      "hid": 242,
+      "aid": 230
+    },
+    {
+      "id": 1231983,
+      "date": "2025-04-12T20:00:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Sporting CP",
+      "hid": 227,
+      "aid": 228
+    },
+    {
+      "id": 1231984,
+      "date": "2025-04-12T22:30:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "FC Porto",
+      "hid": 4716,
+      "aid": 212
+    },
+    {
+      "id": 1231981,
+      "date": "2025-04-13T17:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "Farense",
+      "hid": 15130,
+      "aid": 231
+    },
+    {
+      "id": 1231986,
+      "date": "2025-04-13T20:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Arouca",
+      "hid": 211,
+      "aid": 240
+    },
+    {
+      "id": 1231989,
+      "date": "2025-04-13T20:00:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "AVS",
+      "hid": 217,
+      "aid": 21595
+    },
+    {
+      "id": 1231982,
+      "date": "2025-04-13T22:30:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Rio Ave",
+      "hid": 215,
+      "aid": 226
+    },
+    {
+      "id": 1231994,
+      "date": "2025-04-18T17:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Santa Clara",
+      "hid": 226,
+      "aid": 227
+    },
+    {
+      "id": 1231998,
+      "date": "2025-04-18T17:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Boavista",
+      "hid": 231,
+      "aid": 222
+    },
+    {
+      "id": 1231990,
+      "date": "2025-04-18T20:00:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Famalicao",
+      "hid": 212,
+      "aid": 242
+    },
+    {
+      "id": 1231993,
+      "date": "2025-04-18T22:30:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Moreirense",
+      "hid": 228,
+      "aid": 215
+    },
+    {
+      "id": 1231995,
+      "date": "2025-04-19T17:30:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "GIL Vicente",
+      "hid": 225,
+      "aid": 762
+    },
+    {
+      "id": 1231992,
+      "date": "2025-04-19T17:30:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Casa Pia",
+      "hid": 21595,
+      "aid": 4716
+    },
+    {
+      "id": 1231996,
+      "date": "2025-04-19T20:00:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "SC Braga",
+      "hid": 230,
+      "aid": 217
+    },
+    {
+      "id": 1231991,
+      "date": "2025-04-19T20:00:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Estrela",
+      "hid": 240,
+      "aid": 15130
+    },
+    {
+      "id": 1231997,
+      "date": "2025-04-19T22:30:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Benfica",
+      "hid": 224,
+      "aid": 211
+    },
+    {
+      "id": 1232004,
+      "date": "2025-04-25T22:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "SC Braga",
+      "hid": 242,
+      "aid": 217
+    },
+    {
+      "id": 1232006,
+      "date": "2025-04-26T17:30:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Arouca",
+      "hid": 227,
+      "aid": 240
+    },
+    {
+      "id": 1232005,
+      "date": "2025-04-26T20:00:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Farense",
+      "hid": 762,
+      "aid": 231
+    },
+    {
+      "id": 1232000,
+      "date": "2025-04-26T22:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "FC Porto",
+      "hid": 15130,
+      "aid": 212
+    },
+    {
+      "id": 1232001,
+      "date": "2025-04-27T17:30:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Nacional",
+      "hid": 215,
+      "aid": 225
+    },
+    {
+      "id": 1232007,
+      "date": "2025-04-27T20:00:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "AVS",
+      "hid": 211,
+      "aid": 21595
+    },
+    {
+      "id": 1232003,
+      "date": "2025-04-27T20:00:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Rio Ave",
+      "hid": 224,
+      "aid": 226
+    },
+    {
+      "id": 1232002,
+      "date": "2025-04-27T22:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "Sporting CP",
+      "hid": 222,
+      "aid": 228
+    },
+    {
+      "id": 1231999,
+      "date": "2025-04-29T22:30:00+03:00",
+      "ref": "Gonçalo Neves",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Estoril",
+      "hid": 4716,
+      "aid": 230
+    },
+    {
+      "id": 1232011,
+      "date": "2025-05-02T22:15:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Moreirense",
+      "hid": 212,
+      "aid": 215
+    },
+    {
+      "id": 1232014,
+      "date": "2025-05-03T17:30:00+03:00",
+      "ref": "Sérgio Guelho",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Vitória SC",
+      "hid": 225,
+      "aid": 224
+    },
+    {
+      "id": 1232008,
+      "date": "2025-05-03T17:30:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Famalicao",
+      "hid": 231,
+      "aid": 242
+    },
+    {
+      "id": 1232012,
+      "date": "2025-05-03T20:00:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Santa Clara",
+      "hid": 217,
+      "aid": 227
+    },
+    {
+      "id": 1232015,
+      "date": "2025-05-03T22:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Benfica",
+      "hid": 230,
+      "aid": 211
+    },
+    {
+      "id": 1232009,
+      "date": "2025-05-04T20:00:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Casa Pia",
+      "hid": 240,
+      "aid": 4716
+    },
+    {
+      "id": 1232016,
+      "date": "2025-05-04T22:30:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "GIL Vicente",
+      "hid": 228,
+      "aid": 762
+    },
+    {
+      "id": 1232013,
+      "date": "2025-05-05T21:30:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "Estrela",
+      "hid": 226,
+      "aid": 15130
+    },
+    {
+      "id": 1232010,
+      "date": "2025-05-05T22:15:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Boavista",
+      "hid": 21595,
+      "aid": 222
+    },
+    {
+      "id": 1232018,
+      "date": "2025-05-10T17:30:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Rio Ave",
+      "hid": 225,
+      "aid": 226
+    },
+    {
+      "id": 1232019,
+      "date": "2025-05-10T17:30:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "Santa Clara",
+      "a": "Famalicao",
+      "hid": 227,
+      "aid": 242
+    },
+    {
+      "id": 1232017,
+      "date": "2025-05-10T20:00:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Benfica",
+      "a": "Sporting CP",
+      "hid": 211,
+      "aid": 228
+    },
+    {
+      "id": 1232023,
+      "date": "2025-05-10T22:30:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Arouca",
+      "hid": 762,
+      "aid": 240
+    },
+    {
+      "id": 1232024,
+      "date": "2025-05-10T22:30:00+03:00",
+      "ref": "Luís Godinho",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "SC Braga",
+      "hid": 4716,
+      "aid": 217
+    },
+    {
+      "id": 1232020,
+      "date": "2025-05-11T17:30:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "FT",
+      "h": "Estrela",
+      "a": "AVS",
+      "hid": 15130,
+      "aid": 21595
+    },
+    {
+      "id": 1232025,
+      "date": "2025-05-11T20:00:00+03:00",
+      "ref": "Miguel Fonseca",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Estoril",
+      "hid": 215,
+      "aid": 230
+    },
+    {
+      "id": 1232022,
+      "date": "2025-05-11T20:00:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Vitória SC",
+      "a": "Farense",
+      "hid": 224,
+      "aid": 231
+    },
+    {
+      "id": 1232021,
+      "date": "2025-05-11T22:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Boavista",
+      "a": "FC Porto",
+      "hid": 222,
+      "aid": 212
+    },
+    {
+      "id": 1232033,
+      "date": "2025-05-16T21:00:00+03:00",
+      "ref": "Bruno Vieira",
+      "st": "FT",
+      "h": "Rio Ave",
+      "a": "GIL Vicente",
+      "hid": 226,
+      "aid": 762
+    },
+    {
+      "id": 1232030,
+      "date": "2025-05-16T21:00:00+03:00",
+      "ref": "Bruno Pires Costa",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Casa Pia",
+      "hid": 242,
+      "aid": 4716
+    },
+    {
+      "id": 1232029,
+      "date": "2025-05-17T20:00:00+03:00",
+      "ref": "José Bessa",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Nacional",
+      "hid": 212,
+      "aid": 225
+    },
+    {
+      "id": 1232031,
+      "date": "2025-05-17T20:00:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Benfica",
+      "hid": 217,
+      "aid": 211
+    },
+    {
+      "id": 1232032,
+      "date": "2025-05-17T20:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Sporting CP",
+      "a": "Vitória SC",
+      "hid": 228,
+      "aid": 224
+    },
+    {
+      "id": 1232034,
+      "date": "2025-05-17T20:00:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Estrela",
+      "hid": 230,
+      "aid": 15130
+    },
+    {
+      "id": 1232026,
+      "date": "2025-05-17T20:00:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Farense",
+      "a": "Santa Clara",
+      "hid": 231,
+      "aid": 227
+    },
+    {
+      "id": 1232027,
+      "date": "2025-05-17T20:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Arouca",
+      "a": "Boavista",
+      "hid": 240,
+      "aid": 222
+    },
+    {
+      "id": 1232028,
+      "date": "2025-05-17T20:00:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Moreirense",
+      "hid": 21595,
+      "aid": 215
+    },
+    {
+      "id": 1376468,
+      "date": "2025-05-24T21:45:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "AVS",
+      "a": "Vizela",
+      "hid": 21595,
+      "aid": 810
+    },
+    {
+      "id": 1376469,
+      "date": "2025-06-01T21:45:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Vizela",
+      "a": "AVS",
+      "hid": 810,
+      "aid": 21595
+    }
+  ]
+}

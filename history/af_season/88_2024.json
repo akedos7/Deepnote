@@ -1,0 +1,3218 @@
+{
+  "league": 88,
+  "season": 2024,
+  "code": "N1",
+  "fetched_utc": "2026-12-18T07:42:11.588685+00:00",
+  "fixtures": [
+    {
+      "id": 1213441,
+      "date": "2024-08-09T21:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "NAC Breda",
+      "hid": 202,
+      "aid": 203
+    },
+    {
+      "id": 1213442,
+      "date": "2024-08-10T17:30:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Willem II",
+      "hid": 209,
+      "aid": 195
+    },
+    {
+      "id": 1213443,
+      "date": "2024-08-10T19:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Twente",
+      "hid": 413,
+      "aid": 415
+    },
+    {
+      "id": 1213444,
+      "date": "2024-08-10T21:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "AZ Alkmaar",
+      "hid": 419,
+      "aid": 201
+    },
+    {
+      "id": 1213445,
+      "date": "2024-08-10T22:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Waalwijk",
+      "hid": 197,
+      "aid": 417
+    },
+    {
+      "id": 1213446,
+      "date": "2024-08-11T13:15:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Heracles",
+      "hid": 426,
+      "aid": 206
+    },
+    {
+      "id": 1213447,
+      "date": "2024-08-11T15:30:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "PEC Zwolle",
+      "hid": 207,
+      "aid": 193
+    },
+    {
+      "id": 1213448,
+      "date": "2024-08-11T15:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Fortuna Sittard",
+      "hid": 410,
+      "aid": 205
+    },
+    {
+      "id": 1213449,
+      "date": "2024-08-11T17:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Heerenveen",
+      "hid": 194,
+      "aid": 210
+    },
+    {
+      "id": 1213450,
+      "date": "2024-08-16T21:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Almere City FC",
+      "hid": 205,
+      "aid": 419
+    },
+    {
+      "id": 1213451,
+      "date": "2024-08-17T17:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Utrecht",
+      "hid": 210,
+      "aid": 207
+    },
+    {
+      "id": 1213452,
+      "date": "2024-08-17T19:45:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Sparta Rotterdam",
+      "hid": 415,
+      "aid": 426
+    },
+    {
+      "id": 1213453,
+      "date": "2024-08-17T21:00:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "NEC Nijmegen",
+      "hid": 201,
+      "aid": 413
+    },
+    {
+      "id": 1213454,
+      "date": "2024-08-17T22:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Groningen",
+      "hid": 417,
+      "aid": 202
+    },
+    {
+      "id": 1213455,
+      "date": "2024-08-18T13:15:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "PSV Eindhoven",
+      "hid": 206,
+      "aid": 197
+    },
+    {
+      "id": 1213456,
+      "date": "2024-08-18T15:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Feyenoord",
+      "hid": 193,
+      "aid": 209
+    },
+    {
+      "id": 1213457,
+      "date": "2024-08-18T15:30:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "GO Ahead Eagles",
+      "hid": 195,
+      "aid": 410
+    },
+    {
+      "id": 1213458,
+      "date": "2024-08-18T17:45:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Ajax",
+      "hid": 203,
+      "aid": 194
+    },
+    {
+      "id": 1213459,
+      "date": "2024-08-24T19:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "PEC Zwolle",
+      "hid": 413,
+      "aid": 193
+    },
+    {
+      "id": 1213460,
+      "date": "2024-08-24T21:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "PSV Eindhoven",
+      "hid": 419,
+      "aid": 197
+    },
+    {
+      "id": 1213461,
+      "date": "2024-08-24T22:00:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Utrecht",
+      "hid": 203,
+      "aid": 207
+    },
+    {
+      "id": 1213464,
+      "date": "2024-08-25T13:15:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "AZ Alkmaar",
+      "hid": 202,
+      "aid": 201
+    },
+    {
+      "id": 1213465,
+      "date": "2024-08-25T15:30:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Willem II",
+      "hid": 206,
+      "aid": 195
+    },
+    {
+      "id": 1213466,
+      "date": "2024-08-25T15:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Feyenoord",
+      "hid": 426,
+      "aid": 209
+    },
+    {
+      "id": 1213467,
+      "date": "2024-08-25T17:45:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Waalwijk",
+      "hid": 410,
+      "aid": 417
+    },
+    {
+      "id": 1213468,
+      "date": "2024-08-30T21:00:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "AZ Alkmaar",
+      "hid": 417,
+      "aid": 201
+    },
+    {
+      "id": 1213469,
+      "date": "2024-08-31T17:30:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Groningen",
+      "hid": 419,
+      "aid": 202
+    },
+    {
+      "id": 1213470,
+      "date": "2024-08-31T19:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "NEC Nijmegen",
+      "hid": 205,
+      "aid": 413
+    },
+    {
+      "id": 1213471,
+      "date": "2024-08-31T21:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "NAC Breda",
+      "hid": 210,
+      "aid": 203
+    },
+    {
+      "id": 1213472,
+      "date": "2024-08-31T22:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Sparta Rotterdam",
+      "hid": 195,
+      "aid": 426
+    },
+    {
+      "id": 1213473,
+      "date": "2024-09-01T13:15:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Twente",
+      "hid": 207,
+      "aid": 415
+    },
+    {
+      "id": 1213475,
+      "date": "2024-09-01T15:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Heracles",
+      "hid": 193,
+      "aid": 206
+    },
+    {
+      "id": 1213476,
+      "date": "2024-09-01T17:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "GO Ahead Eagles",
+      "hid": 197,
+      "aid": 410
+    },
+    {
+      "id": 1213481,
+      "date": "2024-09-14T17:30:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "NEC Nijmegen",
+      "hid": 197,
+      "aid": 413
+    },
+    {
+      "id": 1213477,
+      "date": "2024-09-14T17:30:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "Twente",
+      "a": "PEC Zwolle",
+      "hid": 415,
+      "aid": 193
+    },
+    {
+      "id": 1213478,
+      "date": "2024-09-14T19:45:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Feyenoord",
+      "hid": 202,
+      "aid": 209
+    },
+    {
+      "id": 1213479,
+      "date": "2024-09-14T21:00:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Fortuna Sittard",
+      "hid": 203,
+      "aid": 205
+    },
+    {
+      "id": 1213480,
+      "date": "2024-09-14T22:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Heerenveen",
+      "hid": 201,
+      "aid": 210
+    },
+    {
+      "id": 1213482,
+      "date": "2024-09-15T13:15:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "GO Ahead Eagles",
+      "hid": 426,
+      "aid": 410
+    },
+    {
+      "id": 1213484,
+      "date": "2024-09-15T15:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Waalwijk",
+      "hid": 195,
+      "aid": 417
+    },
+    {
+      "id": 1213485,
+      "date": "2024-09-15T17:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Almere City FC",
+      "hid": 206,
+      "aid": 419
+    },
+    {
+      "id": 1213462,
+      "date": "2024-09-17T21:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Heerenveen",
+      "hid": 415,
+      "aid": 210
+    },
+    {
+      "id": 1213463,
+      "date": "2024-09-18T21:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Fortuna Sittard",
+      "hid": 194,
+      "aid": 205
+    },
+    {
+      "id": 1213486,
+      "date": "2024-09-20T21:00:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "AZ Alkmaar",
+      "hid": 193,
+      "aid": 201
+    },
+    {
+      "id": 1213487,
+      "date": "2024-09-21T17:30:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Willem II",
+      "hid": 207,
+      "aid": 195
+    },
+    {
+      "id": 1213488,
+      "date": "2024-09-21T19:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Sparta Rotterdam",
+      "hid": 417,
+      "aid": 426
+    },
+    {
+      "id": 1213489,
+      "date": "2024-09-21T21:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Ajax",
+      "hid": 410,
+      "aid": 194
+    },
+    {
+      "id": 1213490,
+      "date": "2024-09-21T22:00:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Heracles",
+      "hid": 413,
+      "aid": 206
+    },
+    {
+      "id": 1213491,
+      "date": "2024-09-22T13:15:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Groningen",
+      "hid": 210,
+      "aid": 202
+    },
+    {
+      "id": 1213493,
+      "date": "2024-09-22T15:30:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "NAC Breda",
+      "hid": 209,
+      "aid": 203
+    },
+    {
+      "id": 1213492,
+      "date": "2024-09-22T15:30:00+03:00",
+      "ref": "R. Martens",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Twente",
+      "hid": 419,
+      "aid": 415
+    },
+    {
+      "id": 1213494,
+      "date": "2024-09-22T17:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "PSV Eindhoven",
+      "hid": 205,
+      "aid": 197
+    },
+    {
+      "id": 1213495,
+      "date": "2024-09-27T21:00:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Heerenveen",
+      "hid": 206,
+      "aid": 210
+    },
+    {
+      "id": 1213499,
+      "date": "2024-09-28T17:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "PSV Eindhoven",
+      "hid": 195,
+      "aid": 197
+    },
+    {
+      "id": 1213497,
+      "date": "2024-09-28T19:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Feyenoord",
+      "hid": 413,
+      "aid": 209
+    },
+    {
+      "id": 1213498,
+      "date": "2024-09-28T22:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Fortuna Sittard",
+      "hid": 426,
+      "aid": 205
+    },
+    {
+      "id": 1213500,
+      "date": "2024-09-29T13:15:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Almere City FC",
+      "hid": 193,
+      "aid": 419
+    },
+    {
+      "id": 1213501,
+      "date": "2024-09-29T15:30:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "GO Ahead Eagles",
+      "hid": 202,
+      "aid": 410
+    },
+    {
+      "id": 1213496,
+      "date": "2024-09-29T15:30:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Twente",
+      "a": "NAC Breda",
+      "hid": 415,
+      "aid": 203
+    },
+    {
+      "id": 1213502,
+      "date": "2024-09-29T17:45:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Ajax",
+      "hid": 417,
+      "aid": 194
+    },
+    {
+      "id": 1213503,
+      "date": "2024-09-29T21:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Utrecht",
+      "hid": 201,
+      "aid": 207
+    },
+    {
+      "id": 1213504,
+      "date": "2024-10-04T21:00:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Willem II",
+      "hid": 419,
+      "aid": 195
+    },
+    {
+      "id": 1213506,
+      "date": "2024-10-05T19:45:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "NEC Nijmegen",
+      "hid": 203,
+      "aid": 413
+    },
+    {
+      "id": 1213507,
+      "date": "2024-10-05T21:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Sparta Rotterdam",
+      "hid": 197,
+      "aid": 426
+    },
+    {
+      "id": 1213508,
+      "date": "2024-10-05T22:00:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Waalwijk",
+      "hid": 207,
+      "aid": 417
+    },
+    {
+      "id": 1213511,
+      "date": "2024-10-06T13:15:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Heracles",
+      "hid": 410,
+      "aid": 206
+    },
+    {
+      "id": 1213509,
+      "date": "2024-10-06T15:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Twente",
+      "hid": 209,
+      "aid": 415
+    },
+    {
+      "id": 1213505,
+      "date": "2024-10-06T15:30:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "PEC Zwolle",
+      "hid": 210,
+      "aid": 193
+    },
+    {
+      "id": 1213510,
+      "date": "2024-10-06T17:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Groningen",
+      "hid": 194,
+      "aid": 202
+    },
+    {
+      "id": 1213512,
+      "date": "2024-10-06T21:00:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "AZ Alkmaar",
+      "hid": 205,
+      "aid": 201
+    },
+    {
+      "id": 1213513,
+      "date": "2024-10-19T17:30:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Almere City FC",
+      "hid": 426,
+      "aid": 419
+    },
+    {
+      "id": 1213514,
+      "date": "2024-10-19T19:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "PSV Eindhoven",
+      "hid": 201,
+      "aid": 197
+    },
+    {
+      "id": 1213515,
+      "date": "2024-10-19T21:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Heerenveen",
+      "hid": 413,
+      "aid": 210
+    },
+    {
+      "id": 1213516,
+      "date": "2024-10-19T21:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Twente",
+      "hid": 417,
+      "aid": 415
+    },
+    {
+      "id": 1213517,
+      "date": "2024-10-19T22:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Feyenoord",
+      "hid": 410,
+      "aid": 209
+    },
+    {
+      "id": 1213518,
+      "date": "2024-10-20T13:15:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Fortuna Sittard",
+      "hid": 195,
+      "aid": 205
+    },
+    {
+      "id": 1213519,
+      "date": "2024-10-20T15:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Utrecht",
+      "hid": 202,
+      "aid": 207
+    },
+    {
+      "id": 1213520,
+      "date": "2024-10-20T15:30:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Ajax",
+      "hid": 206,
+      "aid": 194
+    },
+    {
+      "id": 1213521,
+      "date": "2024-10-20T17:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "NAC Breda",
+      "hid": 193,
+      "aid": 203
+    },
+    {
+      "id": 1213522,
+      "date": "2024-10-25T21:00:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "NEC Nijmegen",
+      "hid": 419,
+      "aid": 413
+    },
+    {
+      "id": 1213523,
+      "date": "2024-10-26T17:30:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Groningen",
+      "hid": 205,
+      "aid": 202
+    },
+    {
+      "id": 1213525,
+      "date": "2024-10-26T19:45:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "PEC Zwolle",
+      "hid": 197,
+      "aid": 193
+    },
+    {
+      "id": 1213524,
+      "date": "2024-10-26T21:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Waalwijk",
+      "hid": 203,
+      "aid": 417
+    },
+    {
+      "id": 1213526,
+      "date": "2024-10-26T22:00:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Sparta Rotterdam",
+      "hid": 210,
+      "aid": 426
+    },
+    {
+      "id": 1213527,
+      "date": "2024-10-27T14:15:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Feyenoord",
+      "hid": 207,
+      "aid": 209
+    },
+    {
+      "id": 1213529,
+      "date": "2024-10-27T16:30:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Heracles",
+      "hid": 415,
+      "aid": 206
+    },
+    {
+      "id": 1213530,
+      "date": "2024-10-27T18:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Willem II",
+      "hid": 194,
+      "aid": 195
+    },
+    {
+      "id": 1213528,
+      "date": "2024-10-27T22:00:00+03:00",
+      "ref": "R. Martens",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "GO Ahead Eagles",
+      "hid": 201,
+      "aid": 410
+    },
+    {
+      "id": 1213474,
+      "date": "2024-10-30T20:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Ajax",
+      "hid": 209,
+      "aid": 194
+    },
+    {
+      "id": 1213533,
+      "date": "2024-11-02T18:30:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Twente",
+      "hid": 195,
+      "aid": 415
+    },
+    {
+      "id": 1213534,
+      "date": "2024-11-02T20:45:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "PSV Eindhoven",
+      "hid": 194,
+      "aid": 197
+    },
+    {
+      "id": 1213532,
+      "date": "2024-11-02T20:45:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "NAC Breda",
+      "hid": 206,
+      "aid": 203
+    },
+    {
+      "id": 1213535,
+      "date": "2024-11-02T23:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Heerenveen",
+      "hid": 205,
+      "aid": 210
+    },
+    {
+      "id": 1213531,
+      "date": "2024-11-02T23:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "AZ Alkmaar",
+      "hid": 209,
+      "aid": 201
+    },
+    {
+      "id": 1213536,
+      "date": "2024-11-03T14:15:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "PEC Zwolle",
+      "hid": 410,
+      "aid": 193
+    },
+    {
+      "id": 1213537,
+      "date": "2024-11-03T16:30:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Groningen",
+      "hid": 413,
+      "aid": 202
+    },
+    {
+      "id": 1213538,
+      "date": "2024-11-03T16:30:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Utrecht",
+      "hid": 426,
+      "aid": 207
+    },
+    {
+      "id": 1213539,
+      "date": "2024-11-03T18:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Almere City FC",
+      "hid": 417,
+      "aid": 419
+    },
+    {
+      "id": 1213540,
+      "date": "2024-11-08T22:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Heracles",
+      "hid": 207,
+      "aid": 206
+    },
+    {
+      "id": 1213541,
+      "date": "2024-11-09T18:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Sparta Rotterdam",
+      "hid": 202,
+      "aid": 426
+    },
+    {
+      "id": 1213542,
+      "date": "2024-11-09T20:45:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Fortuna Sittard",
+      "hid": 193,
+      "aid": 205
+    },
+    {
+      "id": 1213543,
+      "date": "2024-11-09T22:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "PSV Eindhoven",
+      "hid": 203,
+      "aid": 197
+    },
+    {
+      "id": 1213544,
+      "date": "2024-11-09T23:00:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "NEC Nijmegen",
+      "hid": 417,
+      "aid": 413
+    },
+    {
+      "id": 1213545,
+      "date": "2024-11-10T14:15:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Feyenoord",
+      "hid": 419,
+      "aid": 209
+    },
+    {
+      "id": 1213547,
+      "date": "2024-11-10T16:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "GO Ahead Eagles",
+      "hid": 210,
+      "aid": 410
+    },
+    {
+      "id": 1213546,
+      "date": "2024-11-10T16:30:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Ajax",
+      "hid": 415,
+      "aid": 194
+    },
+    {
+      "id": 1213548,
+      "date": "2024-11-10T18:45:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Willem II",
+      "hid": 201,
+      "aid": 195
+    },
+    {
+      "id": 1213550,
+      "date": "2024-11-23T18:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Almere City FC",
+      "hid": 410,
+      "aid": 419
+    },
+    {
+      "id": 1213552,
+      "date": "2024-11-23T20:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Waalwijk",
+      "hid": 206,
+      "aid": 417
+    },
+    {
+      "id": 1213551,
+      "date": "2024-11-23T20:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Heerenveen",
+      "hid": 209,
+      "aid": 210
+    },
+    {
+      "id": 1213549,
+      "date": "2024-11-23T23:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Groningen",
+      "hid": 197,
+      "aid": 202
+    },
+    {
+      "id": 1213553,
+      "date": "2024-11-23T23:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Twente",
+      "hid": 205,
+      "aid": 415
+    },
+    {
+      "id": 1213554,
+      "date": "2024-11-24T14:15:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Utrecht",
+      "hid": 413,
+      "aid": 207
+    },
+    {
+      "id": 1213556,
+      "date": "2024-11-24T16:30:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "NAC Breda",
+      "hid": 195,
+      "aid": 203
+    },
+    {
+      "id": 1213555,
+      "date": "2024-11-24T16:30:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "AZ Alkmaar",
+      "hid": 426,
+      "aid": 201
+    },
+    {
+      "id": 1213557,
+      "date": "2024-11-24T18:45:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "PEC Zwolle",
+      "hid": 194,
+      "aid": 193
+    },
+    {
+      "id": 1213558,
+      "date": "2024-11-29T22:00:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Waalwijk",
+      "hid": 210,
+      "aid": 417
+    },
+    {
+      "id": 1213559,
+      "date": "2024-11-30T18:30:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Almere City FC",
+      "hid": 203,
+      "aid": 419
+    },
+    {
+      "id": 1213560,
+      "date": "2024-11-30T20:45:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Willem II",
+      "hid": 202,
+      "aid": 195
+    },
+    {
+      "id": 1213561,
+      "date": "2024-11-30T22:00:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Fortuna Sittard",
+      "hid": 209,
+      "aid": 205
+    },
+    {
+      "id": 1213562,
+      "date": "2024-11-30T23:00:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Sparta Rotterdam",
+      "hid": 193,
+      "aid": 426
+    },
+    {
+      "id": 1213563,
+      "date": "2024-12-01T14:15:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "PSV Eindhoven",
+      "hid": 207,
+      "aid": 197
+    },
+    {
+      "id": 1213564,
+      "date": "2024-12-01T16:30:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Heracles",
+      "hid": 201,
+      "aid": 206
+    },
+    {
+      "id": 1213565,
+      "date": "2024-12-01T16:30:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Twente",
+      "a": "GO Ahead Eagles",
+      "hid": 415,
+      "aid": 410
+    },
+    {
+      "id": 1213566,
+      "date": "2024-12-01T18:45:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Ajax",
+      "hid": 413,
+      "aid": 194
+    },
+    {
+      "id": 1213483,
+      "date": "2024-12-04T22:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Utrecht",
+      "hid": 194,
+      "aid": 207
+    },
+    {
+      "id": 1213572,
+      "date": "2024-12-06T22:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Twente",
+      "hid": 197,
+      "aid": 415
+    },
+    {
+      "id": 1213570,
+      "date": "2024-12-07T18:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "NEC Nijmegen",
+      "hid": 410,
+      "aid": 413
+    },
+    {
+      "id": 1213574,
+      "date": "2024-12-07T20:45:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "NAC Breda",
+      "hid": 426,
+      "aid": 203
+    },
+    {
+      "id": 1213573,
+      "date": "2024-12-07T22:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Feyenoord",
+      "hid": 417,
+      "aid": 209
+    },
+    {
+      "id": 1213571,
+      "date": "2024-12-07T23:00:00+03:00",
+      "ref": "R. Martens",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Fortuna Sittard",
+      "hid": 206,
+      "aid": 205
+    },
+    {
+      "id": 1213569,
+      "date": "2024-12-08T14:15:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "PEC Zwolle",
+      "hid": 202,
+      "aid": 193
+    },
+    {
+      "id": 1213575,
+      "date": "2024-12-08T16:30:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Heerenveen",
+      "hid": 195,
+      "aid": 210
+    },
+    {
+      "id": 1213568,
+      "date": "2024-12-08T16:30:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Ajax",
+      "hid": 201,
+      "aid": 194
+    },
+    {
+      "id": 1213567,
+      "date": "2024-12-08T18:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Utrecht",
+      "hid": 419,
+      "aid": 207
+    },
+    {
+      "id": 1213583,
+      "date": "2024-12-13T22:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Willem II",
+      "hid": 193,
+      "aid": 195
+    },
+    {
+      "id": 1213584,
+      "date": "2024-12-14T20:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "PSV Eindhoven",
+      "hid": 210,
+      "aid": 197
+    },
+    {
+      "id": 1213580,
+      "date": "2024-12-14T22:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Waalwijk",
+      "hid": 205,
+      "aid": 417
+    },
+    {
+      "id": 1213579,
+      "date": "2024-12-14T23:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Heracles",
+      "hid": 209,
+      "aid": 206
+    },
+    {
+      "id": 1213578,
+      "date": "2024-12-15T14:15:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "GO Ahead Eagles",
+      "hid": 207,
+      "aid": 410
+    },
+    {
+      "id": 1213581,
+      "date": "2024-12-15T16:30:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Sparta Rotterdam",
+      "hid": 413,
+      "aid": 426
+    },
+    {
+      "id": 1213577,
+      "date": "2024-12-15T16:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Groningen",
+      "hid": 415,
+      "aid": 202
+    },
+    {
+      "id": 1213576,
+      "date": "2024-12-15T18:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Almere City FC",
+      "hid": 194,
+      "aid": 419
+    },
+    {
+      "id": 1213582,
+      "date": "2024-12-15T22:00:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "AZ Alkmaar",
+      "hid": 203,
+      "aid": 201
+    },
+    {
+      "id": 1213591,
+      "date": "2024-12-20T22:00:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "PEC Zwolle",
+      "hid": 417,
+      "aid": 193
+    },
+    {
+      "id": 1213588,
+      "date": "2024-12-21T18:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "NAC Breda",
+      "hid": 410,
+      "aid": 203
+    },
+    {
+      "id": 1213585,
+      "date": "2024-12-21T20:45:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Heerenveen",
+      "hid": 419,
+      "aid": 210
+    },
+    {
+      "id": 1213586,
+      "date": "2024-12-21T22:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Twente",
+      "hid": 201,
+      "aid": 415
+    },
+    {
+      "id": 1213592,
+      "date": "2024-12-22T14:15:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Ajax",
+      "hid": 426,
+      "aid": 194
+    },
+    {
+      "id": 1213590,
+      "date": "2024-12-22T16:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Feyenoord",
+      "hid": 197,
+      "aid": 209
+    },
+    {
+      "id": 1213587,
+      "date": "2024-12-22T16:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Fortuna Sittard",
+      "hid": 207,
+      "aid": 205
+    },
+    {
+      "id": 1213593,
+      "date": "2024-12-22T18:45:00+03:00",
+      "ref": "R. Martens",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "NEC Nijmegen",
+      "hid": 195,
+      "aid": 413
+    },
+    {
+      "id": 1213598,
+      "date": "2025-01-10T22:00:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "GO Ahead Eagles",
+      "hid": 205,
+      "aid": 410
+    },
+    {
+      "id": 1213599,
+      "date": "2025-01-11T18:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Sparta Rotterdam",
+      "hid": 206,
+      "aid": 426
+    },
+    {
+      "id": 1213594,
+      "date": "2025-01-11T20:45:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Waalwijk",
+      "hid": 194,
+      "aid": 417
+    },
+    {
+      "id": 1213601,
+      "date": "2025-01-11T22:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "NEC Nijmegen",
+      "hid": 193,
+      "aid": 413
+    },
+    {
+      "id": 1213602,
+      "date": "2025-01-11T23:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "AZ Alkmaar",
+      "hid": 197,
+      "aid": 201
+    },
+    {
+      "id": 1213596,
+      "date": "2025-01-12T14:15:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Willem II",
+      "hid": 415,
+      "aid": 195
+    },
+    {
+      "id": 1213595,
+      "date": "2025-01-12T16:30:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Almere City FC",
+      "hid": 202,
+      "aid": 419
+    },
+    {
+      "id": 1213597,
+      "date": "2025-01-12T16:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Utrecht",
+      "hid": 209,
+      "aid": 207
+    },
+    {
+      "id": 1213600,
+      "date": "2025-01-12T18:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Heerenveen",
+      "hid": 203,
+      "aid": 210
+    },
+    {
+      "id": 1213608,
+      "date": "2025-01-18T18:30:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "PSV Eindhoven",
+      "hid": 193,
+      "aid": 197
+    },
+    {
+      "id": 1213604,
+      "date": "2025-01-18T20:45:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "AZ Alkmaar",
+      "hid": 207,
+      "aid": 201
+    },
+    {
+      "id": 1213611,
+      "date": "2025-01-18T22:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Feyenoord",
+      "hid": 195,
+      "aid": 209
+    },
+    {
+      "id": 1213605,
+      "date": "2025-01-18T23:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Groningen",
+      "hid": 410,
+      "aid": 202
+    },
+    {
+      "id": 1213607,
+      "date": "2025-01-19T14:15:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Twente",
+      "hid": 203,
+      "aid": 415
+    },
+    {
+      "id": 1213609,
+      "date": "2025-01-19T16:30:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Ajax",
+      "hid": 210,
+      "aid": 194
+    },
+    {
+      "id": 1213603,
+      "date": "2025-01-19T16:30:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Heracles",
+      "hid": 419,
+      "aid": 206
+    },
+    {
+      "id": 1213606,
+      "date": "2025-01-19T18:45:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Fortuna Sittard",
+      "hid": 413,
+      "aid": 205
+    },
+    {
+      "id": 1213610,
+      "date": "2025-01-19T22:00:00+03:00",
+      "ref": "P. van Boekel",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Waalwijk",
+      "hid": 426,
+      "aid": 417
+    },
+    {
+      "id": 1213618,
+      "date": "2025-01-24T22:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Utrecht",
+      "hid": 206,
+      "aid": 207
+    },
+    {
+      "id": 1213619,
+      "date": "2025-01-25T20:45:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "NAC Breda",
+      "hid": 197,
+      "aid": 203
+    },
+    {
+      "id": 1213614,
+      "date": "2025-01-25T23:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Heerenveen",
+      "hid": 202,
+      "aid": 210
+    },
+    {
+      "id": 1213617,
+      "date": "2025-01-26T14:15:00+03:00",
+      "ref": "P. van Boekel",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "PEC Zwolle",
+      "hid": 205,
+      "aid": 193
+    },
+    {
+      "id": 1213620,
+      "date": "2025-01-26T16:30:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Willem II",
+      "hid": 417,
+      "aid": 195
+    },
+    {
+      "id": 1213613,
+      "date": "2025-01-26T18:45:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Sparta Rotterdam",
+      "hid": 201,
+      "aid": 426
+    },
+    {
+      "id": 1213589,
+      "date": "2025-01-28T22:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Groningen",
+      "hid": 206,
+      "aid": 202
+    },
+    {
+      "id": 1213625,
+      "date": "2025-01-31T22:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Heracles",
+      "hid": 203,
+      "aid": 206
+    },
+    {
+      "id": 1213626,
+      "date": "2025-02-01T20:45:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Utrecht",
+      "hid": 193,
+      "aid": 207
+    },
+    {
+      "id": 1213627,
+      "date": "2025-02-01T22:00:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Fortuna Sittard",
+      "hid": 210,
+      "aid": 205
+    },
+    {
+      "id": 1213624,
+      "date": "2025-02-01T23:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "PSV Eindhoven",
+      "hid": 413,
+      "aid": 197
+    },
+    {
+      "id": 1213622,
+      "date": "2025-02-02T14:15:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Waalwijk",
+      "hid": 419,
+      "aid": 417
+    },
+    {
+      "id": 1213621,
+      "date": "2025-02-02T16:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Feyenoord",
+      "hid": 194,
+      "aid": 209
+    },
+    {
+      "id": 1213623,
+      "date": "2025-02-02T16:30:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Twente",
+      "hid": 410,
+      "aid": 415
+    },
+    {
+      "id": 1213628,
+      "date": "2025-02-02T18:45:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Groningen",
+      "hid": 426,
+      "aid": 202
+    },
+    {
+      "id": 1213629,
+      "date": "2025-02-02T22:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "AZ Alkmaar",
+      "hid": 195,
+      "aid": 201
+    },
+    {
+      "id": 1213635,
+      "date": "2025-02-08T18:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "GO Ahead Eagles",
+      "hid": 206,
+      "aid": 410
+    },
+    {
+      "id": 1213636,
+      "date": "2025-02-08T20:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Willem II",
+      "hid": 197,
+      "aid": 195
+    },
+    {
+      "id": 1213631,
+      "date": "2025-02-08T22:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "NEC Nijmegen",
+      "hid": 202,
+      "aid": 413
+    },
+    {
+      "id": 1213633,
+      "date": "2025-02-08T23:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Sparta Rotterdam",
+      "hid": 209,
+      "aid": 426
+    },
+    {
+      "id": 1213632,
+      "date": "2025-02-09T14:15:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Almere City FC",
+      "hid": 207,
+      "aid": 419
+    },
+    {
+      "id": 1213634,
+      "date": "2025-02-09T16:30:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Ajax",
+      "hid": 205,
+      "aid": 194
+    },
+    {
+      "id": 1213637,
+      "date": "2025-02-09T16:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "NAC Breda",
+      "hid": 417,
+      "aid": 203
+    },
+    {
+      "id": 1213630,
+      "date": "2025-02-09T18:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "PEC Zwolle",
+      "hid": 201,
+      "aid": 193
+    },
+    {
+      "id": 1213638,
+      "date": "2025-02-09T18:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Twente",
+      "hid": 210,
+      "aid": 415
+    },
+    {
+      "id": 1213642,
+      "date": "2025-02-14T22:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Sparta Rotterdam",
+      "hid": 410,
+      "aid": 426
+    },
+    {
+      "id": 1213646,
+      "date": "2025-02-15T18:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Utrecht",
+      "hid": 197,
+      "aid": 207
+    },
+    {
+      "id": 1213644,
+      "date": "2025-02-15T20:45:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Feyenoord",
+      "hid": 203,
+      "aid": 209
+    },
+    {
+      "id": 1213647,
+      "date": "2025-02-15T23:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Groningen",
+      "hid": 195,
+      "aid": 202
+    },
+    {
+      "id": 1213643,
+      "date": "2025-02-16T14:15:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Almere City FC",
+      "hid": 413,
+      "aid": 419
+    },
+    {
+      "id": 1213645,
+      "date": "2025-02-16T16:30:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Heerenveen",
+      "hid": 193,
+      "aid": 210
+    },
+    {
+      "id": 1213641,
+      "date": "2025-02-16T16:30:00+03:00",
+      "ref": "P. van Boekel",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Waalwijk",
+      "hid": 415,
+      "aid": 417
+    },
+    {
+      "id": 1213639,
+      "date": "2025-02-16T18:45:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Heracles",
+      "hid": 194,
+      "aid": 206
+    },
+    {
+      "id": 1213616,
+      "date": "2025-02-22T22:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Almere City FC",
+      "hid": 209,
+      "aid": 419
+    },
+    {
+      "id": 1213612,
+      "date": "2025-02-23T16:30:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "GO Ahead Eagles",
+      "hid": 194,
+      "aid": 410
+    },
+    {
+      "id": 1213615,
+      "date": "2025-02-23T16:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Twente",
+      "a": "NEC Nijmegen",
+      "hid": 415,
+      "aid": 413
+    },
+    {
+      "id": 1213640,
+      "date": "2025-02-23T18:45:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Fortuna Sittard",
+      "hid": 201,
+      "aid": 205
+    },
+    {
+      "id": 1213654,
+      "date": "2025-02-28T22:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Fortuna Sittard",
+      "hid": 417,
+      "aid": 205
+    },
+    {
+      "id": 1213650,
+      "date": "2025-03-01T18:30:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "NAC Breda",
+      "hid": 207,
+      "aid": 203
+    },
+    {
+      "id": 1213652,
+      "date": "2025-03-01T20:45:00+03:00",
+      "ref": "P. van Boekel",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "PSV Eindhoven",
+      "hid": 410,
+      "aid": 197
+    },
+    {
+      "id": 1213649,
+      "date": "2025-03-01T22:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Twente",
+      "hid": 202,
+      "aid": 415
+    },
+    {
+      "id": 1213651,
+      "date": "2025-03-01T23:00:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "NEC Nijmegen",
+      "hid": 209,
+      "aid": 413
+    },
+    {
+      "id": 1213655,
+      "date": "2025-03-02T14:15:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "AZ Alkmaar",
+      "hid": 210,
+      "aid": 201
+    },
+    {
+      "id": 1213653,
+      "date": "2025-03-02T16:30:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "PEC Zwolle",
+      "hid": 206,
+      "aid": 193
+    },
+    {
+      "id": 1213648,
+      "date": "2025-03-02T16:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Ajax",
+      "hid": 419,
+      "aid": 194
+    },
+    {
+      "id": 1213656,
+      "date": "2025-03-02T18:45:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Willem II",
+      "hid": 426,
+      "aid": 195
+    },
+    {
+      "id": 1213662,
+      "date": "2025-03-07T22:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Sparta Rotterdam",
+      "hid": 203,
+      "aid": 426
+    },
+    {
+      "id": 1213660,
+      "date": "2025-03-08T18:30:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Heracles",
+      "hid": 205,
+      "aid": 206
+    },
+    {
+      "id": 1213664,
+      "date": "2025-03-08T22:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Heerenveen",
+      "hid": 197,
+      "aid": 210
+    },
+    {
+      "id": 1213665,
+      "date": "2025-03-09T14:15:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Utrecht",
+      "hid": 195,
+      "aid": 207
+    },
+    {
+      "id": 1213663,
+      "date": "2025-03-09T16:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Ajax",
+      "hid": 193,
+      "aid": 194
+    },
+    {
+      "id": 1213661,
+      "date": "2025-03-09T16:30:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "GO Ahead Eagles",
+      "hid": 413,
+      "aid": 410
+    },
+    {
+      "id": 1213658,
+      "date": "2025-03-09T18:45:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Almere City FC",
+      "hid": 415,
+      "aid": 419
+    },
+    {
+      "id": 1213667,
+      "date": "2025-03-14T22:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "NAC Breda",
+      "hid": 419,
+      "aid": 203
+    },
+    {
+      "id": 1213670,
+      "date": "2025-03-15T18:30:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "NEC Nijmegen",
+      "hid": 207,
+      "aid": 413
+    },
+    {
+      "id": 1213674,
+      "date": "2025-03-15T20:45:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "PEC Zwolle",
+      "hid": 426,
+      "aid": 193
+    },
+    {
+      "id": 1213672,
+      "date": "2025-03-15T22:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "PSV Eindhoven",
+      "hid": 417,
+      "aid": 197
+    },
+    {
+      "id": 1213673,
+      "date": "2025-03-15T23:00:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Heracles",
+      "hid": 210,
+      "aid": 206
+    },
+    {
+      "id": 1213671,
+      "date": "2025-03-16T14:15:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Willem II",
+      "hid": 410,
+      "aid": 195
+    },
+    {
+      "id": 1213668,
+      "date": "2025-03-16T16:30:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Fortuna Sittard",
+      "hid": 202,
+      "aid": 205
+    },
+    {
+      "id": 1213669,
+      "date": "2025-03-16T16:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Feyenoord",
+      "hid": 415,
+      "aid": 209
+    },
+    {
+      "id": 1213666,
+      "date": "2025-03-16T18:45:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "AZ Alkmaar",
+      "hid": 194,
+      "aid": 201
+    },
+    {
+      "id": 1213680,
+      "date": "2025-03-29T18:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Groningen",
+      "hid": 203,
+      "aid": 202
+    },
+    {
+      "id": 1213683,
+      "date": "2025-03-29T20:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Almere City FC",
+      "hid": 195,
+      "aid": 419
+    },
+    {
+      "id": 1213677,
+      "date": "2025-03-29T20:45:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Sparta Rotterdam",
+      "hid": 205,
+      "aid": 426
+    },
+    {
+      "id": 1213681,
+      "date": "2025-03-29T23:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Waalwijk",
+      "hid": 193,
+      "aid": 417
+    },
+    {
+      "id": 1213679,
+      "date": "2025-03-29T23:00:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "AZ Alkmaar",
+      "hid": 413,
+      "aid": 201
+    },
+    {
+      "id": 1213675,
+      "date": "2025-03-30T13:15:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Heerenveen",
+      "hid": 207,
+      "aid": 210
+    },
+    {
+      "id": 1213682,
+      "date": "2025-03-30T15:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Ajax",
+      "hid": 197,
+      "aid": 194
+    },
+    {
+      "id": 1213678,
+      "date": "2025-03-30T15:30:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Twente",
+      "hid": 206,
+      "aid": 415
+    },
+    {
+      "id": 1213676,
+      "date": "2025-03-30T17:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "GO Ahead Eagles",
+      "hid": 209,
+      "aid": 410
+    },
+    {
+      "id": 1213657,
+      "date": "2025-04-01T21:00:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Waalwijk",
+      "hid": 201,
+      "aid": 417
+    },
+    {
+      "id": 1213659,
+      "date": "2025-04-02T21:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Groningen",
+      "hid": 209,
+      "aid": 202
+    },
+    {
+      "id": 1213691,
+      "date": "2025-04-04T21:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Willem II",
+      "hid": 210,
+      "aid": 195
+    },
+    {
+      "id": 1213686,
+      "date": "2025-04-05T17:30:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Feyenoord",
+      "hid": 201,
+      "aid": 209
+    },
+    {
+      "id": 1213688,
+      "date": "2025-04-05T19:45:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Fortuna Sittard",
+      "hid": 415,
+      "aid": 205
+    },
+    {
+      "id": 1213687,
+      "date": "2025-04-05T21:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "PSV Eindhoven",
+      "hid": 202,
+      "aid": 197
+    },
+    {
+      "id": 1213685,
+      "date": "2025-04-05T22:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "PEC Zwolle",
+      "hid": 419,
+      "aid": 193
+    },
+    {
+      "id": 1213690,
+      "date": "2025-04-06T13:15:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Heracles",
+      "hid": 417,
+      "aid": 206
+    },
+    {
+      "id": 1213689,
+      "date": "2025-04-06T15:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Utrecht",
+      "hid": 410,
+      "aid": 207
+    },
+    {
+      "id": 1213692,
+      "date": "2025-04-06T15:30:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "NEC Nijmegen",
+      "hid": 426,
+      "aid": 413
+    },
+    {
+      "id": 1213684,
+      "date": "2025-04-06T17:45:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "NAC Breda",
+      "hid": 194,
+      "aid": 203
+    },
+    {
+      "id": 1213696,
+      "date": "2025-04-11T21:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Waalwijk",
+      "hid": 413,
+      "aid": 417
+    },
+    {
+      "id": 1213694,
+      "date": "2025-04-12T17:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Feyenoord",
+      "hid": 205,
+      "aid": 209
+    },
+    {
+      "id": 1213700,
+      "date": "2025-04-12T19:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Heerenveen",
+      "hid": 426,
+      "aid": 210
+    },
+    {
+      "id": 1213699,
+      "date": "2025-04-12T21:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Almere City FC",
+      "hid": 197,
+      "aid": 419
+    },
+    {
+      "id": 1213697,
+      "date": "2025-04-12T22:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "GO Ahead Eagles",
+      "hid": 203,
+      "aid": 410
+    },
+    {
+      "id": 1213693,
+      "date": "2025-04-13T13:15:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Groningen",
+      "hid": 207,
+      "aid": 202
+    },
+    {
+      "id": 1213698,
+      "date": "2025-04-13T15:30:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Twente",
+      "hid": 193,
+      "aid": 415
+    },
+    {
+      "id": 1213695,
+      "date": "2025-04-13T15:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "AZ Alkmaar",
+      "hid": 206,
+      "aid": 201
+    },
+    {
+      "id": 1213701,
+      "date": "2025-04-13T17:45:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Ajax",
+      "hid": 195,
+      "aid": 194
+    },
+    {
+      "id": 1213712,
+      "date": "2025-04-19T21:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Almere City FC",
+      "hid": 210,
+      "aid": 419
+    },
+    {
+      "id": 1213711,
+      "date": "2025-04-20T13:15:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Ajax",
+      "hid": 207,
+      "aid": 194
+    },
+    {
+      "id": 1213705,
+      "date": "2025-04-23T21:00:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Heracles",
+      "hid": 202,
+      "aid": 206
+    },
+    {
+      "id": 1213704,
+      "date": "2025-04-24T19:45:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "NAC Breda",
+      "hid": 201,
+      "aid": 203
+    },
+    {
+      "id": 1213706,
+      "date": "2025-04-24T22:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Twente",
+      "a": "PSV Eindhoven",
+      "hid": 415,
+      "aid": 197
+    },
+    {
+      "id": 1213709,
+      "date": "2025-04-25T19:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Utrecht",
+      "hid": 417,
+      "aid": 207
+    },
+    {
+      "id": 1213707,
+      "date": "2025-04-25T22:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "PEC Zwolle",
+      "hid": 209,
+      "aid": 193
+    },
+    {
+      "id": 1213708,
+      "date": "2025-04-27T13:15:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Willem II",
+      "hid": 205,
+      "aid": 195
+    },
+    {
+      "id": 1213702,
+      "date": "2025-04-27T15:30:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Sparta Rotterdam",
+      "hid": 194,
+      "aid": 426
+    },
+    {
+      "id": 1213710,
+      "date": "2025-04-27T15:30:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "NEC Nijmegen",
+      "hid": 210,
+      "aid": 413
+    },
+    {
+      "id": 1213703,
+      "date": "2025-04-27T17:45:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "GO Ahead Eagles",
+      "hid": 419,
+      "aid": 410
+    },
+    {
+      "id": 1213719,
+      "date": "2025-05-03T17:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Willem II",
+      "hid": 413,
+      "aid": 195
+    },
+    {
+      "id": 1213715,
+      "date": "2025-05-03T19:45:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "Feyenoord",
+      "hid": 206,
+      "aid": 209
+    },
+    {
+      "id": 1213718,
+      "date": "2025-05-03T21:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Waalwijk",
+      "hid": 202,
+      "aid": 417
+    },
+    {
+      "id": 1213716,
+      "date": "2025-05-03T22:00:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Fortuna Sittard",
+      "hid": 197,
+      "aid": 205
+    },
+    {
+      "id": 1213717,
+      "date": "2025-05-04T13:15:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "PEC Zwolle",
+      "hid": 203,
+      "aid": 193
+    },
+    {
+      "id": 1213713,
+      "date": "2025-05-04T15:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "AZ Alkmaar",
+      "hid": 410,
+      "aid": 201
+    },
+    {
+      "id": 1213714,
+      "date": "2025-05-04T15:30:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "Twente",
+      "hid": 426,
+      "aid": 415
+    },
+    {
+      "id": 1213728,
+      "date": "2025-05-09T21:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Heracles",
+      "hid": 195,
+      "aid": 206
+    },
+    {
+      "id": 1213727,
+      "date": "2025-05-10T17:30:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "Heerenveen",
+      "hid": 417,
+      "aid": 210
+    },
+    {
+      "id": 1213725,
+      "date": "2025-05-10T19:45:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "NAC Breda",
+      "hid": 205,
+      "aid": 203
+    },
+    {
+      "id": 1213721,
+      "date": "2025-05-10T22:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Sparta Rotterdam",
+      "hid": 419,
+      "aid": 426
+    },
+    {
+      "id": 1213726,
+      "date": "2025-05-11T13:15:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "GO Ahead Eagles",
+      "hid": 193,
+      "aid": 410
+    },
+    {
+      "id": 1213724,
+      "date": "2025-05-11T15:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "PSV Eindhoven",
+      "hid": 209,
+      "aid": 197
+    },
+    {
+      "id": 1213723,
+      "date": "2025-05-11T15:30:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Utrecht",
+      "hid": 415,
+      "aid": 207
+    },
+    {
+      "id": 1213720,
+      "date": "2025-05-11T17:45:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "NEC Nijmegen",
+      "hid": 194,
+      "aid": 413
+    },
+    {
+      "id": 1213722,
+      "date": "2025-05-11T17:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Groningen",
+      "hid": 201,
+      "aid": 202
+    },
+    {
+      "id": 1375152,
+      "date": "2025-05-12T21:00:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Den Bosch",
+      "a": "Cambuur",
+      "hid": 421,
+      "aid": 420
+    },
+    {
+      "id": 1375154,
+      "date": "2025-05-13T19:45:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Telstar",
+      "a": "ADO Den Haag",
+      "hid": 427,
+      "aid": 198
+    },
+    {
+      "id": 1375156,
+      "date": "2025-05-13T22:00:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "De Graafschap",
+      "a": "Dordrecht",
+      "hid": 199,
+      "aid": 409
+    },
+    {
+      "id": 1213737,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "PEC Zwolle",
+      "hid": 195,
+      "aid": 193
+    },
+    {
+      "id": 1213736,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Heracles",
+      "hid": 197,
+      "aid": 206
+    },
+    {
+      "id": 1213730,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Ajax",
+      "hid": 202,
+      "aid": 194
+    },
+    {
+      "id": 1213732,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Sparta Rotterdam",
+      "hid": 207,
+      "aid": 426
+    },
+    {
+      "id": 1213733,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Waalwijk",
+      "hid": 209,
+      "aid": 417
+    },
+    {
+      "id": 1213734,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Heerenveen",
+      "hid": 410,
+      "aid": 210
+    },
+    {
+      "id": 1213735,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "E. Blank",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "NAC Breda",
+      "hid": 413,
+      "aid": 203
+    },
+    {
+      "id": 1213731,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Twente",
+      "a": "AZ Alkmaar",
+      "hid": 415,
+      "aid": 201
+    },
+    {
+      "id": 1213729,
+      "date": "2025-05-14T21:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "Fortuna Sittard",
+      "hid": 419,
+      "aid": 205
+    },
+    {
+      "id": 1375153,
+      "date": "2025-05-16T21:00:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "AET",
+      "h": "Cambuur",
+      "a": "Den Bosch",
+      "hid": 420,
+      "aid": 421
+    },
+    {
+      "id": 1375155,
+      "date": "2025-05-17T17:30:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "ADO Den Haag",
+      "a": "Telstar",
+      "hid": 198,
+      "aid": 427
+    },
+    {
+      "id": 1375157,
+      "date": "2025-05-17T21:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "Dordrecht",
+      "a": "De Graafschap",
+      "hid": 409,
+      "aid": 199
+    },
+    {
+      "id": 1213743,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "PEC Zwolle",
+      "a": "Groningen",
+      "hid": 193,
+      "aid": 202
+    },
+    {
+      "id": 1213738,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Ajax",
+      "a": "Twente",
+      "hid": 194,
+      "aid": 415
+    },
+    {
+      "id": 1213739,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Almere City FC",
+      "hid": 201,
+      "aid": 419
+    },
+    {
+      "id": 1213742,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Willem II",
+      "hid": 203,
+      "aid": 195
+    },
+    {
+      "id": 1213740,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "Fortuna Sittard",
+      "a": "Utrecht",
+      "hid": 205,
+      "aid": 207
+    },
+    {
+      "id": 1213741,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "NEC Nijmegen",
+      "hid": 206,
+      "aid": 413
+    },
+    {
+      "id": 1213745,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Feyenoord",
+      "hid": 210,
+      "aid": 209
+    },
+    {
+      "id": 1213744,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "Waalwijk",
+      "a": "GO Ahead Eagles",
+      "hid": 417,
+      "aid": 410
+    },
+    {
+      "id": 1213746,
+      "date": "2025-05-18T15:30:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "PSV Eindhoven",
+      "hid": 426,
+      "aid": 197
+    },
+    {
+      "id": 1375804,
+      "date": "2025-05-20T21:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Den Bosch",
+      "a": "Telstar",
+      "hid": 421,
+      "aid": 427
+    },
+    {
+      "id": 1375841,
+      "date": "2025-05-21T19:45:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Dordrecht",
+      "a": "Willem II",
+      "hid": 409,
+      "aid": 195
+    },
+    {
+      "id": 1375839,
+      "date": "2025-05-22T19:45:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Heerenveen",
+      "hid": 201,
+      "aid": 210
+    },
+    {
+      "id": 1375840,
+      "date": "2025-05-22T22:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "AET",
+      "h": "Twente",
+      "a": "NEC Nijmegen",
+      "hid": 415,
+      "aid": 413
+    },
+    {
+      "id": 1375803,
+      "date": "2025-05-23T21:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "AET",
+      "h": "Telstar",
+      "a": "Den Bosch",
+      "hid": 427,
+      "aid": 421
+    },
+    {
+      "id": 1375842,
+      "date": "2025-05-24T21:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "PEN",
+      "h": "Willem II",
+      "a": "Dordrecht",
+      "hid": 195,
+      "aid": 409
+    },
+    {
+      "id": 1376257,
+      "date": "2025-05-25T19:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "AZ Alkmaar",
+      "a": "Twente",
+      "hid": 201,
+      "aid": 415
+    },
+    {
+      "id": 1376436,
+      "date": "2025-05-29T21:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Telstar",
+      "a": "Willem II",
+      "hid": 427,
+      "aid": 195
+    },
+    {
+      "id": 1376437,
+      "date": "2025-06-01T19:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Willem II",
+      "a": "Telstar",
+      "hid": 195,
+      "aid": 427
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+Date,HomeTeam,AwayTeam,Referee,af_fixture,af_home,af_away
+16/08/2024,Brescia,Palermo,G. Aureliano,1234631,518,522
+17/08/2024,Bari,Juve Stabia,G. Collu,1234630,508,863
+17/08/2024,Pisa,Spezia,G. Manganiello,1234636,801,515
+17/08/2024,Salernitana,Cittadella,F. Fourneau,1234638,514,510
+17/08/2024,Sudtirol,Modena,M. Perri,1234639,1578,899
+18/08/2024,Catanzaro,Sassuolo,M. Piccinini,1234632,1687,488
+18/08/2024,Cesena,Carrarese,A. Prontera,1234633,509,1581
+18/08/2024,Cosenza,Cremonese,K. Bonacina,1234634,10137,520
+18/08/2024,Frosinone,Sampdoria,R. Abisso,1234635,512,498
+18/08/2024,Reggiana,Mantova,A. Arena,1234637,880,1693
+23/08/2024,Modena,Bari,G. Scatena,1234644,899,508
+24/08/2024,Sudtirol,Salernitana,D. Perenzoni,1234649,1578,514
+24/08/2024,Brescia,Cittadella,S. Galipò,1234640,518,510
+24/08/2024,Cremonese,Carrarese,D. Ghersini,1234642,520,1581
+24/08/2024,Pisa,Palermo,A. Colombo,1234645,801,522
+24/08/2024,Sampdoria,Reggiana,F. Cosso,1234646,498,880
+24/08/2024,Sassuolo,Cesena,L. Massimi,1234647,488,509
+24/08/2024,Spezia,Frosinone,I. Pezzuto,1234648,515,512
+25/08/2024,Catanzaro,Juve Stabia,D. Rutella,1234641,1687,863
+25/08/2024,Mantova,Cosenza,V. Crezzini,1234643,1693,10137
+27/08/2024,Bari,Sassuolo,F. La Penna,1234650,508,488
+27/08/2024,Carrarese,Sudtirol,M. Monaldi,1234651,1581,1578
+27/08/2024,Cittadella,Pisa,A. Arena,1234653,510,801
+27/08/2024,Cremonese,Palermo,F. Fourneau,1234655,520,522
+27/08/2024,Frosinone,Modena,M. Piccinini,1234656,512,899
+27/08/2024,Reggiana,Brescia,J. Sacchi,1234658,880,518
+27/08/2024,Salernitana,Sampdoria,E. Feliciani,1234659,514,498
+28/08/2024,Cesena,Catanzaro,G. Collu,1234652,509,1687
+28/08/2024,Cosenza,Spezia,D. Di Marco,1234654,10137,515
+28/08/2024,Juve Stabia,Mantova,M. Perri,1234657,863,1693
+31/08/2024,Sampdoria,Bari,F. Maresca,1234666,498,508
+31/08/2024,Modena,Cittadella,F. Cosso,1234663,899,510
+31/08/2024,Pisa,Reggiana,S. Galipò,1234665,801,880
+31/08/2024,Sassuolo,Cremonese,G. Manganiello,1234667,488,520
+31/08/2024,Sudtirol,Brescia,D. Rutella,1234669,1578,518
+01/09/2024,Catanzaro,Carrarese,D. Perenzoni,1234660,1687,1581
+01/09/2024,Frosinone,Juve Stabia,K. Bonacina,1234661,512,863
+01/09/2024,Mantova,Salernitana,R. Abisso,1234662,1693,514
+01/09/2024,Palermo,Cosenza,L. Massimi,1234664,522,10137
+01/09/2024,Spezia,Cesena,G. Aureliano,1234668,515,509
+13/09/2024,Cesena,Modena,M. Monaldi,1234673,509,899
+14/09/2024,Bari,Mantova,I. Pezzuto,1234670,508,1693
+14/09/2024,Brescia,Frosinone,D. Ghersini,1234671,518,512
+14/09/2024,Cittadella,Catanzaro,E. Feliciani,1234674,510,1687
+14/09/2024,Cremonese,Spezia,D. Perenzoni,1234676,520,515
+14/09/2024,Juve Stabia,Palermo,S. Sozza,1234677,863,522
+15/09/2024,Carrarese,Sassuolo,M. Mariani,1234672,1581,488
+15/09/2024,Cosenza,Sampdoria,G. Collu,1234675,10137,498
+15/09/2024,Reggiana,Sudtirol,V. Crezzini,1234678,880,1578
+15/09/2024,Salernitana,Pisa,K. Bonacina,1234679,514,801
+20/09/2024,Catanzaro,Cremonese,I. Pezzuto,1234680,1687,520
+21/09/2024,Cosenza,Sassuolo,A. Arena,1234681,10137,488
+21/09/2024,Palermo,Cesena,G. Manganiello,1234685,522,509
+21/09/2024,Pisa,Brescia,F. Fourneau,1234686,801,518
+21/09/2024,Reggiana,Salernitana,L. Zufferli,1234687,880,514
+21/09/2024,Sampdoria,Sudtirol,M. Perri,1234688,498,1578
+21/09/2024,Modena,Juve Stabia,A. Prontera,1234684,899,863
+22/09/2024,Frosinone,Bari,L. Massimi,1234682,512,508
+22/09/2024,Mantova,Cittadella,G. Scatena,1234683,1693,510
+22/09/2024,Spezia,Carrarese,A. Rapuano,1234689,515,1581
+27/09/2024,Cittadella,Frosinone,V. Crezzini,1234694,510,512
+28/09/2024,Bari,Cosenza,M. Marchetti,1234690,508,10137
+28/09/2024,Carrarese,Reggiana,M. Marcenaro,1234692,1581,880
+28/09/2024,Sassuolo,Spezia,M. Piccinini,1234698,488,515
+29/09/2024,Cesena,Mantova,D. Chiffi,1234693,509,1693
+29/09/2024,Juve Stabia,Pisa,D. Doveri,1234695,863,801
+29/09/2024,Modena,Sampdoria,F. Dionisi,1234696,899,498
+29/09/2024,Salernitana,Catanzaro,L. Marinelli,1234697,514,1687
+30/09/2024,Sudtirol,Palermo,S. Galipò,1234699,1578,522
+30/09/2024,Brescia,Cremonese,G. Ayroldi,1234691,518,520
+04/10/2024,Sampdoria,Juve Stabia,L. Massimi,1234707,498,863
+05/10/2024,Frosinone,Carrarese,A. Arena,1234703,512,1581
+05/10/2024,Pisa,Cesena,P. Tremolada,1234706,801,509
+05/10/2024,Sassuolo,Cittadella,M. Perri,1234708,488,510
+05/10/2024,Spezia,Reggiana,K. Bonacina,1234709,515,880
+06/10/2024,Catanzaro,Modena,G. Collu,1234700,1687,899
+06/10/2024,Cosenza,Sudtirol,D. Perenzoni,1234701,10137,1578
+06/10/2024,Cremonese,Bari,G. Manganiello,1234702,520,508
+06/10/2024,Mantova,Brescia,M. Fabbri,1234704,1693,518
+06/10/2024,Palermo,Salernitana,F. Dionisi,1234705,522,514
+18/10/2024,Bari,Catanzaro,A. Colombo,1234710,508,1687
+19/10/2024,Cittadella,Cosenza,I. Pezzuto,1234714,510,10137
+19/10/2024,Modena,Palermo,A. Rapuano,1234716,899,522
+19/10/2024,Salernitana,Spezia,D. Ghersini,1234718,514,515
+19/10/2024,Sudtirol,Pisa,M. Marchetti,1234719,1578,801
+19/10/2024,Brescia,Sassuolo,A. Prontera,1234711,518,488
+20/10/2024,Carrarese,Mantova,M. Monaldi,1234712,1581,1693
+20/10/2024,Juve Stabia,Cremonese,M. Ferrieri Caputi,1234715,863,520
+20/10/2024,Reggiana,Frosinone,G. Scatena,1234717,880,512
+20/10/2024,Cesena,Sampdoria,M. Piccinini,1234713,509,498
+25/10/2024,Spezia,Bari,A. Arena,1234729,515,508
+26/10/2024,Cesena,Brescia,K. Bonacina,1234722,509,518
+26/10/2024,Cosenza,Juve Stabia,S. Galipò,1234723,10137,863
+26/10/2024,Cremonese,Salernitana,F. Cosso,1234724,520,514
+26/10/2024,Palermo,Reggiana,L. Massimi,1234726,522,880
+26/10/2024,Carrarese,Cittadella,D. Rutella,1234720,1581,510
+26/10/2024,Sassuolo,Modena,L. Pairetto,1234728,488,899
+27/10/2024,Catanzaro,Sudtirol,A. Santoro,1234721,1687,1578
+27/10/2024,Frosinone,Pisa,D. Di Marco,1234725,512,801
+27/10/2024,Sampdoria,Mantova,V. Crezzini,1234727,498,1693
+29/10/2024,Bari,Carrarese,F. Dionisi,1234730,508,1581
+29/10/2024,Brescia,Spezia,G. Manganiello,1234731,518,515
+29/10/2024,Juve Stabia,Sassuolo,D. Ghersini,1234733,863,488
+29/10/2024,Modena,Cremonese,M. Marcenaro,1234735,899,520
+29/10/2024,Reggiana,Cosenza,M. Monaldi,1234737,880,10137
+29/10/2024,Salernitana,Cesena,G. Scatena,1234738,514,509
+30/10/2024,Sudtirol,Frosinone,A. Prontera,1234739,1578,512
+30/10/2024,Cittadella,Sampdoria,A. Santoro,1234732,510,498
+30/10/2024,Mantova,Palermo,L. Marinelli,1234734,1693,522
+30/10/2024,Pisa,Catanzaro,D. Perenzoni,1234736,801,1687
+02/11/2024,Bari,Reggiana,J. Sacchi,1234740,508,880
+02/11/2024,Carrarese,Juve Stabia,K. Bonacina,1234741,1581,863
+02/11/2024,Spezia,Modena,D. Rutella,1234749,515,899
+03/11/2024,Catanzaro,Frosinone,S. Sozza,1234742,1687,512
+03/11/2024,Cesena,Sudtirol,L. Massimi,1234743,509,1578
+03/11/2024,Cosenza,Salernitana,G. Aureliano,1234744,10137,514
+03/11/2024,Cremonese,Pisa,I. Pezzuto,1234745,520,801
+03/11/2024,Palermo,Cittadella,F. Fourneau,1234746,522,510
+03/11/2024,Sampdoria,Brescia,A. Arena,1234747,498,518
+03/11/2024,Sassuolo,Mantova,F. Cosso,1234748,488,1693
+08/11/2024,Frosinone,Palermo,M. Marchetti,1234752,512,522
+09/11/2024,Brescia,Cosenza,A. Santoro,1234750,518,10137
+09/11/2024,Modena,Carrarese,M. Perri,1234755,899,1581
+09/11/2024,Pisa,Sampdoria,L. Pairetto,1234756,801,498
+09/11/2024,Sudtirol,Sassuolo,A. Giua,1234759,1578,488
+09/11/2024,Mantova,Cremonese,D. Perenzoni,1234754,1693,520
+10/11/2024,Cittadella,Cesena,F. Dionisi,1234751,510,509
+10/11/2024,Juve Stabia,Spezia,P. Tremolada,1234753,863,515
+10/11/2024,Reggiana,Catanzaro,A. Prontera,1234757,880,1687
+10/11/2024,Salernitana,Bari,L. Marinelli,1234758,514,508
+22/11/2024,Cosenza,Modena,G. Collu,1234764,10137,899
+23/11/2024,Carrarese,Pisa,M. Guida,1234761,1581,801
+23/11/2024,Catanzaro,Mantova,M. Monaldi,1234762,1687,1693
+23/11/2024,Juve Stabia,Brescia,D. Rutella,1234766,863,518
+23/11/2024,Sassuolo,Salernitana,V. Crezzini,1234768,488,514
+23/11/2024,Cesena,Reggiana,D. Ghersini,1234763,509,880
+24/11/2024,Bari,Cittadella,K. Bonacina,1234760,508,510
+24/11/2024,Cremonese,Frosinone,S. Galipò,1234765,520,512
+24/11/2024,Spezia,Sudtirol,M. Ferrieri Caputi,1234769,515,1578
+24/11/2024,Palermo,Sampdoria,D. Doveri,1234767,522,498
+29/11/2024,Reggiana,Sassuolo,F. Fourneau,1234776,880,488
+30/11/2024,Brescia,Bari,A. Giua,1234770,518,508
+30/11/2024,Cittadella,Juve Stabia,F. Cosso,1234771,510,863
+30/11/2024,Sampdoria,Catanzaro,P. Tremolada,1234778,498,1687
+30/11/2024,Sudtirol,Cremonese,A. Arena,1234779,1578,520
+30/11/2024,Mantova,Modena,M. Piccinini,1234773,1693,899
+01/12/2024,Frosinone,Cesena,I. Pezzuto,1234772,512,509
+01/12/2024,Palermo,Spezia,A. Prontera,1234774,522,515
+01/12/2024,Pisa,Cosenza,M. Di Bello,1234775,801,10137
+01/12/2024,Salernitana,Carrarese,F. La Penna,1234777,514,1581
+06/12/2024,Juve Stabia,Sudtirol,E. Feliciani,1234785,863,1578
+07/12/2024,Bari,Cesena,A. Santoro,1234780,508,509
+07/12/2024,Carrarese,Palermo,V. Crezzini,1234781,1581,522
+07/12/2024,Mantova,Pisa,S. Sozza,1234786,1693,801
+07/12/2024,Modena,Salernitana,D. Perenzoni,1234787,899,514
+07/12/2024,Cosenza,Frosinone,G. Ayroldi,1234783,10137,512
+08/12/2024,Catanzaro,Brescia,M. Perri,1234782,1687,518
+08/12/2024,Cremonese,Reggiana,G. Scatena,1234784,520,880
+08/12/2024,Spezia,Cittadella,D. Rutella,1234789,515,510
+08/12/2024,Sassuolo,Sampdoria,M. Ferrieri Caputi,1234788,488,498
+13/12/2024,Pisa,Bari,L. Massimi,1234795,801,508
+14/12/2024,Cesena,Cosenza,S. Galipò,1234791,509,10137
+14/12/2024,Frosinone,Sassuolo,D. Massa,1234793,512,488
+14/12/2024,Reggiana,Modena,V. Crezzini,1234796,880,899
+14/12/2024,Sudtirol,Mantova,F. Cosso,1234799,1578,1693
+14/12/2024,Sampdoria,Spezia,G. Aureliano,1234798,498,515
+15/12/2024,Brescia,Carrarese,M. Monaldi,1234790,518,1581
+15/12/2024,Cittadella,Cremonese,M. Marcenaro,1234792,510,520
+15/12/2024,Palermo,Catanzaro,A. Arena,1234794,522,1687
+15/12/2024,Salernitana,Juve Stabia,D. Ghersini,1234797,514,863
+20/12/2024,Salernitana,Brescia,K. Bonacina,1234808,514,518
+21/12/2024,Bari,Sudtirol,M. Ferrieri Caputi,1234800,508,1578
+21/12/2024,Carrarese,Cosenza,F. Fourneau,1234801,1581,10137
+21/12/2024,Mantova,Frosinone,G. Collu,1234806,1693,512
+21/12/2024,Sassuolo,Palermo,G. Ayroldi,1234809,488,522
+21/12/2024,Catanzaro,Spezia,M. Marchetti,1234802,1687,515
+21/12/2024,Cittadella,Reggiana,A. Colombo,1234803,510,880
+21/12/2024,Modena,Pisa,A. Santoro,1234807,899,801
+22/12/2024,Juve Stabia,Cesena,F. Dionisi,1234805,863,509
+22/12/2024,Cremonese,Sampdoria,M. Mariani,1234804,520,498
+26/12/2024,Pisa,Sassuolo,R. Abisso,1234815,801,488
+26/12/2024,Brescia,Modena,L. Zufferli,1234810,518,899
+26/12/2024,Cesena,Cremonese,D. Ghersini,1234811,509,520
+26/12/2024,Cosenza,Catanzaro,G. Aureliano,1234812,10137,1687
+26/12/2024,Frosinone,Salernitana,I. Pezzuto,1234813,512,514
+26/12/2024,Reggiana,Juve Stabia,P. Tremolada,1234816,880,863
+26/12/2024,Spezia,Mantova,A. Arena,1234818,515,1693
+26/12/2024,Sudtirol,Cittadella,D. Chiffi,1234819,1578,510
+26/12/2024,Palermo,Bari,S. Sozza,1234814,522,508
+26/12/2024,Sampdoria,Carrarese,A. Prontera,1234817,498,1581
+29/12/2024,Cremonese,Brescia,D. Rutella,1234824,520,518
+29/12/2024,Bari,Spezia,L. Pairetto,1234820,508,515
+29/12/2024,Carrarese,Cesena,M. Perri,1234821,1581,509
+29/12/2024,Mantova,Reggiana,M. Monaldi,1234826,1693,880
+29/12/2024,Modena,Sudtirol,G. Scatena,1234827,899,1578
+29/12/2024,Sassuolo,Cosenza,A. Santoro,1234829,488,10137
+29/12/2024,Catanzaro,Salernitana,D. Perenzoni,1234822,1687,514
+29/12/2024,Cittadella,Palermo,S. Galipò,1234823,510,522
+29/12/2024,Juve Stabia,Frosinone,V. Crezzini,1234825,863,512
+29/12/2024,Sampdoria,Pisa,J. Sacchi,1234828,498,801
+12/01/2025,Salernitana,Sassuolo,A. Rapuano,1234837,514,488
+12/01/2025,Cosenza,Mantova,A. Giua,1234832,10137,1693
+12/01/2025,Frosinone,Cremonese,M. Ferrieri Caputi,1234833,512,520
+12/01/2025,Palermo,Modena,K. Bonacina,1234834,522,899
+12/01/2025,Reggiana,Bari,A. Prontera,1234836,880,508
+12/01/2025,Spezia,Juve Stabia,I. Pezzuto,1234838,515,863
+12/01/2025,Sudtirol,Catanzaro,L. Massimi,1234839,1578,1687
+12/01/2025,Cesena,Cittadella,D. Perenzoni,1234831,509,510
+12/01/2025,Brescia,Sampdoria,D. Massa,1234830,518,498
+13/01/2025,Pisa,Carrarese,F. Cosso,1234835,801,1581
+17/01/2025,Sampdoria,Cesena,G. Collu,1234848,498,509
+18/01/2025,Cittadella,Mantova,D. Ghersini,1234843,510,1693
+18/01/2025,Cremonese,Cosenza,S. Galipò,1234844,520,10137
+18/01/2025,Modena,Frosinone,M. Monaldi,1234845,899,512
+18/01/2025,Salernitana,Reggiana,G. Ayroldi,1234847,514,880
+18/01/2025,Bari,Brescia,A. Arena,1234840,508,518
+19/01/2025,Catanzaro,Pisa,F. La Penna,1234842,1687,801
+19/01/2025,Palermo,Juve Stabia,L. Massimi,1234846,522,863
+19/01/2025,Sassuolo,Sudtirol,M. Perri,1234849,488,1578
+19/01/2025,Carrarese,Spezia,S. Sozza,1234841,1581,515
+24/01/2025,Spezia,Sassuolo,M. Piccinini,1234859,515,488
+25/01/2025,Cesena,Bari,A. Giua,1234851,509,508
+25/01/2025,Cosenza,Cittadella,M. Monaldi,1234852,10137,510
+25/01/2025,Frosinone,Sudtirol,P. Tremolada,1234854,512,1578
+25/01/2025,Juve Stabia,Carrarese,A. Santoro,1234855,863,1581
+25/01/2025,Mantova,Sampdoria,G. Aureliano,1234856,1693,498
+26/01/2025,Brescia,Catanzaro,M. Ferrieri Caputi,1234850,518,1687
+26/01/2025,Pisa,Salernitana,I. Pezzuto,1234857,801,514
+26/01/2025,Reggiana,Palermo,M. Marchetti,1234858,880,522
+26/01/2025,Cremonese,Modena,D. Perenzoni,1234853,520,899
+31/01/2025,Palermo,Pisa,K. Bonacina,1234865,522,801
+01/02/2025,Catanzaro,Cesena,S. Galipò,1234862,1687,509
+01/02/2025,Cittadella,Spezia,G. Ayroldi,1234863,510,515
+01/02/2025,Sampdoria,Cosenza,M. Di Bello,1234867,498,10137
+01/02/2025,Sassuolo,Juve Stabia,M. Ferrieri Caputi,1234868,488,863
+01/02/2025,Modena,Mantova,D. Rutella,1234864,899,1693
+02/02/2025,Carrarese,Brescia,G. Scatena,1234861,1581,518
+02/02/2025,Salernitana,Cremonese,F. Fourneau,1234866,514,520
+02/02/2025,Sudtirol,Reggiana,V. Crezzini,1234869,1578,880
+02/02/2025,Bari,Frosinone,F. Cosso,1234860,508,512
+07/02/2025,Brescia,Salernitana,A. Santoro,1234870,518,514
+08/02/2025,Cosenza,Carrarese,M. Perri,1234871,10137,1581
+08/02/2025,Frosinone,Catanzaro,F. Maresca,1234873,512,1687
+08/02/2025,Mantova,Sassuolo,D. Perenzoni,1234875,1693,488
+08/02/2025,Pisa,Cittadella,M. Marchetti,1234876,801,510
+08/02/2025,Sampdoria,Modena,F. Dionisi,1234878,498,899
+09/02/2025,Cremonese,Sudtirol,A. Prontera,1234872,520,1578
+09/02/2025,Reggiana,Cesena,A. Arena,1234877,880,509
+09/02/2025,Spezia,Palermo,D. Ghersini,1234879,515,522
+09/02/2025,Juve Stabia,Bari,G. Sacchi,1234874,863,508
+14/02/2025,Catanzaro,Cittadella,V. Crezzini,1234882,1687,510
+15/02/2025,Carrarese,Salernitana,K. Bonacina,1234881,1581,514
+15/02/2025,Modena,Spezia,I. Pezzuto,1234886,899,515
+15/02/2025,Sassuolo,Brescia,P. Tremolada,1234888,488,518
+15/02/2025,Sudtirol,Sampdoria,M. Monaldi,1234889,1578,498
+15/02/2025,Bari,Cremonese,M. Ferrieri Caputi,1234880,508,520
+16/02/2025,Frosinone,Reggiana,A. Rapuano,1234884,512,880
+16/02/2025,Juve Stabia,Cosenza,G. Ayroldi,1234885,863,10137
+16/02/2025,Palermo,Mantova,S. Galipò,1234887,522,1693
+16/02/2025,Cesena,Pisa,F. Maresca,1234883,509,801
+21/02/2025,Sampdoria,Sassuolo,L. Pairetto,1234898,498,488
+22/02/2025,Cittadella,Modena,A. Prontera,1234891,510,899
+22/02/2025,Mantova,Bari,G. Scatena,1234894,1693,508
+22/02/2025,Pisa,Juve Stabia,G. Aureliano,1234895,801,863
+22/02/2025,Reggiana,Carrarese,D. Rutella,1234896,880,1581
+22/02/2025,Cremonese,Cesena,A. Santoro,1234893,520,509
+23/02/2025,Brescia,Sudtirol,A. Giua,1234890,518,1578
+23/02/2025,Cosenza,Palermo,F. Dionisi,1234892,10137,522
+23/02/2025,Spezia,Catanzaro,F. La Penna,1234899,515,1687
+23/02/2025,Salernitana,Frosinone,L. Massimi,1234897,514,512
+28/02/2025,Sudtirol,Spezia,G. Ayroldi,1234909,1578,515
+01/03/2025,Carrarese,Cremonese,P. Tremolada,1234901,1581,520
+01/03/2025,Cesena,Salernitana,F. Cosso,1234903,509,514
+01/03/2025,Frosinone,Mantova,A. Arena,1234904,512,1693
+01/03/2025,Juve Stabia,Cittadella,D. Perenzoni,1234905,863,510
+01/03/2025,Sassuolo,Pisa,D. Ghersini,1234908,488,801
+02/03/2025,Catanzaro,Reggiana,J. Sacchi,1234902,1687,880
+02/03/2025,Modena,Cosenza,M. Ferrieri Caputi,1234906,899,10137
+02/03/2025,Palermo,Brescia,M. Perri,1234907,522,518
+02/03/2025,Bari,Sampdoria,V. Crezzini,1234900,508,498
+07/03/2025,Cosenza,Reggiana,I. Pezzuto,1234913,10137,880
+08/03/2025,Carrarese,Frosinone,V. Crezzini,1234911,1581,512
+08/03/2025,Cremonese,Catanzaro,A. Arena,1234914,520,1687
+08/03/2025,Mantova,Juve Stabia,E. Feliciani,1234915,1693,863
+08/03/2025,Salernitana,Modena,A. Giua,1234916,514,899
+08/03/2025,Sampdoria,Palermo,D. Perenzoni,1234917,498,522
+08/03/2025,Brescia,Cesena,S. Galipò,1234910,518,509
+09/03/2025,Sassuolo,Bari,F. Dionisi,1234918,488,508
+09/03/2025,Spezia,Pisa,M. Mariani,1234919,515,801
+09/03/2025,Cittadella,Sudtirol,M. Perri,1234912,510,1578
+14/03/2025,Palermo,Cremonese,G. Collu,1234926,522,520
+15/03/2025,Cesena,Spezia,A. Prontera,1234922,509,515
+15/03/2025,Cittadella,Sassuolo,M. Monaldi,1234923,510,488
+15/03/2025,Frosinone,Brescia,D. Rutella,1234924,512,518
+15/03/2025,Juve Stabia,Modena,L. Massimi,1234925,863,899
+15/03/2025,Bari,Salernitana,J. Sacchi,1234920,508,514
+16/03/2025,Pisa,Mantova,K. Bonacina,1234927,801,1693
+16/03/2025,Reggiana,Sampdoria,L. Marinelli,1234928,880,498
+16/03/2025,Sudtirol,Carrarese,P. Tremolada,1234929,1578,1581
+16/03/2025,Catanzaro,Cosenza,D. Ghersini,1234921,1687,10137
+28/03/2025,Spezia,Brescia,E. Feliciani,1234939,515,518
+29/03/2025,Cosenza,Pisa,D. Rutella,1234932,10137,801
+29/03/2025,Mantova,Sudtirol,M. Ferrieri Caputi,1234934,1693,1578
+29/03/2025,Modena,Catanzaro,D. Perenzoni,1234935,899,1687
+29/03/2025,Sampdoria,Frosinone,F. Dionisi,1234937,498,512
+29/03/2025,Cremonese,Cittadella,V. Crezzini,1234933,520,510
+29/03/2025,Sassuolo,Reggiana,F. La Penna,1234938,488,880
+30/03/2025,Carrarese,Bari,R. Abisso,1234930,1581,508
+30/03/2025,Cesena,Juve Stabia,M. Marcenaro,1234931,509,863
+30/03/2025,Salernitana,Palermo,A. Arena,1234936,514,522
+04/04/2025,Reggiana,Cremonese,M. Marcenaro,1234947,880,520
+05/04/2025,Brescia,Mantova,D. Di Marco,1234940,518,1693
+05/04/2025,Cittadella,Carrarese,L. Pairetto,1234942,510,1581
+05/04/2025,Frosinone,Cosenza,F. Cosso,1234943,512,10137
+05/04/2025,Sudtirol,Cesena,I. Pezzuto,1234949,1578,509
+05/04/2025,Pisa,Modena,M. Perri,1234946,801,899
+05/04/2025,Juve Stabia,Salernitana,M. Marchetti,1234944,863,514
+06/04/2025,Catanzaro,Bari,A. Giua,1234941,1687,508
+06/04/2025,Palermo,Sassuolo,F. Maresca,1234945,522,488
+06/04/2025,Spezia,Sampdoria,A. Rapuano,1234948,515,498
+11/04/2025,Bari,Palermo,K. Bonacina,1234950,508,522
+12/04/2025,Carrarese,Catanzaro,M. Monaldi,1234951,1581,1687
+12/04/2025,Cosenza,Brescia,A. Prontera,1234953,10137,518
+12/04/2025,Reggiana,Pisa,E. Feliciani,1234957,880,801
+12/04/2025,Salernitana,Sudtirol,L. Marinelli,1234958,514,1578
+12/04/2025,Sampdoria,Cittadella,R. Abisso,1234959,498,510
+12/04/2025,Modena,Sassuolo,A. Santoro,1234956,899,488
+13/04/2025,Cesena,Frosinone,S. Galipò,1234952,509,512
+13/04/2025,Cremonese,Juve Stabia,D. Di Marco,1234954,520,863
+13/04/2025,Mantova,Spezia,D. Ghersini,1234955,1693,515
+25/04/2025,Frosinone,Spezia,A. Prontera,1234976,512,515
+25/04/2025,Bari,Modena,G. Aureliano,1234970,508,899
+25/04/2025,Brescia,Pisa,L. Massimi,1234971,518,801
+25/04/2025,Carrarese,Sampdoria,L. Zufferli,1234972,1581,498
+25/04/2025,Reggiana,Cittadella,D. Rutella,1234977,880,510
+25/04/2025,Salernitana,Cosenza,D. Di Marco,1234978,514,10137
+25/04/2025,Cremonese,Mantova,F. Dionisi,1234975,520,1693
+25/04/2025,Cesena,Sassuolo,P. Tremolada,1234974,509,488
+27/04/2025,Catanzaro,Palermo,E. Feliciani,1234973,1687,522
+27/04/2025,Sudtirol,Juve Stabia,A. Giua,1234979,1578,863
+01/05/2025,Juve Stabia,Catanzaro,M. Monaldi,1234982,863,1687
+01/05/2025,Cosenza,Bari,V. Crezzini,1234981,10137,508
+01/05/2025,Mantova,Cesena,D. Di Marco,1234983,1693,509
+01/05/2025,Modena,Reggiana,F. Cosso,1234984,899,880
+01/05/2025,Palermo,Sudtirol,A. Santoro,1234985,522,1578
+01/05/2025,Pisa,Frosinone,D. Ghersini,1234986,801,512
+01/05/2025,Sampdoria,Cremonese,M. Marchetti,1234987,498,520
+01/05/2025,Spezia,Salernitana,F. Fourneau,1234989,515,514
+01/05/2025,Cittadella,Brescia,I. Pezzuto,1234980,510,518
+01/05/2025,Sassuolo,Carrarese,M. Ferrieri Caputi,1234988,488,1581
+04/05/2025,Bari,Pisa,M. Marcenaro,1234990,508,801
+04/05/2025,Brescia,Juve Stabia,L. Marinelli,1234991,518,863
+04/05/2025,Carrarese,Modena,M. Perri,1234992,1581,899
+04/05/2025,Catanzaro,Sampdoria,G. Ayroldi,1234993,1687,498
+04/05/2025,Cesena,Palermo,G. Aureliano,1234994,509,522
+04/05/2025,Frosinone,Cittadella,K. Bonacina,1234996,512,510
+04/05/2025,Reggiana,Spezia,M. Guida,1234997,880,515
+04/05/2025,Salernitana,Mantova,A. Prontera,1234998,514,1693
+04/05/2025,Sudtirol,Cosenza,P. Tremolada,1234999,1578,10137
+04/05/2025,Cremonese,Sassuolo,S. Galipò,1234995,520,488
+09/05/2025,Cittadella,Bari,L. Massimi,1235000,510,508
+09/05/2025,Cosenza,Cesena,A. Prontera,1235001,10137,509
+09/05/2025,Juve Stabia,Reggiana,L. Zufferli,1235002,863,880
+09/05/2025,Mantova,Carrarese,M. Monaldi,1235003,1693,1581
+09/05/2025,Modena,Brescia,A. Santoro,1235004,899,518
+09/05/2025,Palermo,Frosinone,F. Dionisi,1235005,522,512
+09/05/2025,Pisa,Sudtirol,F. Cosso,1235006,801,1578
+09/05/2025,Sampdoria,Salernitana,A. Rapuano,1235007,498,514
+09/05/2025,Sassuolo,Catanzaro,D. Perenzoni,1235008,488,1687
+09/05/2025,Spezia,Cremonese,D. Rutella,1235009,515,520
+13/05/2025,Brescia,Reggiana,D. Ghersini,1234960,518,880
+13/05/2025,Cittadella,Salernitana,L. Pairetto,1234961,510,514
+13/05/2025,Juve Stabia,Sampdoria,A. Colombo,1234962,863,498
+13/05/2025,Mantova,Catanzaro,G. Aureliano,1234963,1693,1687
+13/05/2025,Modena,Cesena,L. Marinelli,1234964,899,509
+13/05/2025,Palermo,Carrarese,M. Perri,1234965,522,1581
+13/05/2025,Pisa,Cremonese,A. Giua,1234966,801,520
+13/05/2025,Sassuolo,Frosinone,I. Pezzuto,1234967,488,512
+13/05/2025,Spezia,Cosenza,D. Di Marco,1234968,515,10137
+13/05/2025,Sudtirol,Bari,J. Sacchi,1234969,1578,508

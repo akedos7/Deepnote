@@ -1,0 +1,307 @@
+Date,HomeTeam,AwayTeam,Referee,af_fixture,af_home,af_away
+02/08/2024,FC Koln,Hamburg,M. Burda,1226165,192,175
+03/08/2024,Hannover,Regensburg,M. Bacher,1226168,166,177
+03/08/2024,Hertha,Paderborn,W. Haslberger,1226170,159,185
+03/08/2024,Karlsruhe,Nurnberg,R. Braun,1226167,785,171
+03/08/2024,Magdeburg,Elversberg,F. Heft,1226172,179,1660
+03/08/2024,Schalke 04,Braunschweig,T. Stieler,1226171,174,744
+04/08/2024,Darmstadt,Fortuna Dusseldorf,R. Kampka,1226166,181,158
+04/08/2024,Greuther Furth,Preußen Münster,R. Hempel,1226169,178,1313
+04/08/2024,Ulm,Kaiserslautern,R. Schröder,1226173,1652,745
+09/08/2024,Kaiserslautern,Greuther Furth,F. Lechner,1226179,745,178
+09/08/2024,Regensburg,Ulm,L. Benen,1226182,177,1652
+10/08/2024,Elversberg,FC Koln,T. Bauer,1226177,1660,192
+10/08/2024,Fortuna Dusseldorf,Karlsruhe,R. Hartmann,1226174,158,785
+10/08/2024,Nurnberg,Schalke 04,N. Winter,1226178,171,174
+10/08/2024,Hamburg,Hertha,T. Gerach,1226175,175,159
+11/08/2024,Braunschweig,Magdeburg,T. Reichel,1226180,744,179
+11/08/2024,Paderborn,Darmstadt,P. Schwengers,1226176,185,181
+11/08/2024,Preußen Münster,Hannover,L. Erbst,1226181,1313,166
+23/08/2024,Hannover,Hamburg,P. Alt,1226186,166,175
+23/08/2024,Karlsruhe,Elversberg,F. Prigan,1226185,785,1660
+24/08/2024,Greuther Furth,Paderborn,R. Braun,1226187,178,185
+24/08/2024,Hertha,Regensburg,R. Hempel,1226188,159,177
+24/08/2024,Preußen Münster,Kaiserslautern,M. Bacher,1226191,1313,745
+24/08/2024,FC Koln,Braunschweig,M. Jöllenbeck,1226183,192,744
+25/08/2024,Darmstadt,Nurnberg,M. Burda,1226184,181,171
+25/08/2024,Magdeburg,Schalke 04,T. Gerach,1226189,179,174
+25/08/2024,Ulm,Fortuna Dusseldorf,E. Weisbach,1226190,1652,158
+30/08/2024,Fortuna Dusseldorf,Hannover,F. Heft,1226192,158,166
+30/08/2024,Regensburg,Greuther Furth,P. Schwengers,1226200,177,178
+31/08/2024,Elversberg,Darmstadt,L. Benen,1226196,1660,181
+31/08/2024,Hamburg,Preußen Münster,D. Siebert,1226193,175,1313
+31/08/2024,Nurnberg,Magdeburg,F. Brych,1226197,171,179
+31/08/2024,Kaiserslautern,Hertha,B. Brand,1226198,745,159
+01/09/2024,Braunschweig,Karlsruhe,T. Bauer,1226199,744,785
+01/09/2024,Paderborn,Ulm,F. Lechner,1226194,185,1652
+01/09/2024,Schalke 04,FC Koln,S. Jablonski,1226195,174,192
+13/09/2024,Karlsruhe,Schalke 04,T. Welz,1226204,785,174
+13/09/2024,Preußen Münster,Paderborn,M. Burda,1226209,1313,185
+14/09/2024,Darmstadt,Braunschweig,F. Prigan,1226202,181,744
+14/09/2024,Hannover,Kaiserslautern,R. Kampka,1226205,166,745
+14/09/2024,Ulm,Nurnberg,W. Haslberger,1226208,1652,171
+14/09/2024,FC Koln,Magdeburg,R. Hempel,1226201,192,179
+15/09/2024,Greuther Furth,Elversberg,E. Weisbach,1226206,178,1660
+15/09/2024,Hamburg,Regensburg,R. Braun,1226203,175,177
+15/09/2024,Hertha,Fortuna Dusseldorf,M. Bacher,1226207,159,158
+20/09/2024,Paderborn,Hannover,T. Bauer,1226211,185,166
+20/09/2024,Schalke 04,Darmstadt,F. Heft,1226212,174,181
+21/09/2024,Braunschweig,Greuther Furth,L. Erbst,1226217,744,178
+21/09/2024,Fortuna Dusseldorf,FC Koln,C. Dingert,1226210,158,192
+21/09/2024,Nurnberg,Hertha,L. Benen,1226214,171,159
+21/09/2024,Kaiserslautern,Hamburg,F. Exner,1226215,745,175
+22/09/2024,Elversberg,Ulm,P. Schwengers,1226213,1660,1652
+22/09/2024,Magdeburg,Karlsruhe,P. Alt,1226216,179,785
+22/09/2024,Regensburg,Preußen Münster,F. Lechner,1226218,177,1313
+27/09/2024,Greuther Furth,Fortuna Dusseldorf,M. Jöllenbeck,1226223,178,158
+27/09/2024,Ulm,Braunschweig,R. Hempel,1226225,1652,744
+28/09/2024,Darmstadt,Magdeburg,M. Bacher,1226220,181,179
+28/09/2024,Hamburg,Paderborn,F. Badstübner,1226221,175,185
+28/09/2024,Regensburg,Kaiserslautern,M. Burda,1226227,177,745
+28/09/2024,Preußen Münster,Schalke 04,R. Braun,1226226,1313,174
+29/09/2024,FC Koln,Karlsruhe,B. Brand,1226219,192,785
+29/09/2024,Hannover,Nurnberg,E. Weisbach,1226222,166,171
+29/09/2024,Hertha,Elversberg,N. Winter,1226224,159,1660
+04/10/2024,Karlsruhe,Darmstadt,F. Lechner,1226230,785,181
+04/10/2024,Paderborn,Regensburg,F. Prigan,1226231,185,177
+05/10/2024,Elversberg,Kaiserslautern,L. Erbst,1226233,1660,745
+05/10/2024,FC Koln,Ulm,P. Alt,1226228,192,1652
+05/10/2024,Nurnberg,Preußen Münster,R. Kampka,1226234,171,1313
+05/10/2024,Schalke 04,Hertha,T. Bauer,1226232,174,159
+06/10/2024,Braunschweig,Hannover,D. Schlager,1226236,744,166
+06/10/2024,Fortuna Dusseldorf,Hamburg,M. Petersen,1226229,158,175
+06/10/2024,Magdeburg,Greuther Furth,B. Dankert,1226235,179,178
+18/10/2024,Darmstadt,FC Koln,F. Willenborg,1226237,181,192
+18/10/2024,Hertha,Braunschweig,R. Braun,1226241,159,744
+19/10/2024,Hannover,Schalke 04,E. Weisbach,1226239,166,174
+19/10/2024,Preußen Münster,Elversberg,W. Haslberger,1226244,1313,1660
+19/10/2024,Regensburg,Fortuna Dusseldorf,L. Benen,1226245,177,158
+19/10/2024,Kaiserslautern,Paderborn,R. Hempel,1226242,745,185
+20/10/2024,Greuther Furth,Nurnberg,F. Exner,1226240,178,171
+20/10/2024,Hamburg,Magdeburg,S. Jablonski,1226238,175,179
+20/10/2024,Ulm,Karlsruhe,M. Bacher,1226243,1652,785
+25/10/2024,FC Koln,Paderborn,F. Lechner,1226246,192,185
+25/10/2024,Nurnberg,Regensburg,R. Braun,1226252,171,177
+26/10/2024,Elversberg,Hamburg,R. Kampka,1226251,1660,175
+26/10/2024,Karlsruhe,Hertha,F. Heft,1226249,785,159
+26/10/2024,Schalke 04,Greuther Furth,P. Alt,1226250,174,178
+26/10/2024,Fortuna Dusseldorf,Kaiserslautern,F. Willenborg,1226248,158,745
+27/10/2024,Braunschweig,Preußen Münster,P. Schwengers,1226254,744,1313
+27/10/2024,Darmstadt,Ulm,S. Storks,1226247,181,1652
+27/10/2024,Magdeburg,Hannover,T. Stieler,1226253,179,166
+01/11/2024,Preußen Münster,Fortuna Dusseldorf,M. Bacher,1226262,1313,158
+01/11/2024,Ulm,Schalke 04,F. Prigan,1226261,1652,174
+02/11/2024,Greuther Furth,Darmstadt,M. Burda,1226258,178,181
+02/11/2024,Hannover,Karlsruhe,R. Hempel,1226256,166,785
+02/11/2024,Regensburg,Elversberg,E. Weisbach,1226263,177,1660
+02/11/2024,Hertha,FC Koln,H. Osmers,1226259,159,192
+03/11/2024,Hamburg,Nurnberg,T. Bauer,1226255,175,171
+03/11/2024,Kaiserslautern,Magdeburg,F. Badstübner,1226260,745,179
+03/11/2024,Paderborn,Braunschweig,W. Haslberger,1226257,185,744
+08/11/2024,Braunschweig,Hamburg,D. Siebert,1226272,744,175
+08/11/2024,Nurnberg,Kaiserslautern,M. Jöllenbeck,1226270,171,745
+09/11/2024,Darmstadt,Hertha,P. Alt,1226265,181,159
+09/11/2024,FC Koln,Greuther Furth,D. Schlager,1226264,192,178
+09/11/2024,Magdeburg,Ulm,L. Erbst,1226271,179,1652
+09/11/2024,Fortuna Dusseldorf,Paderborn,F. Exner,1226266,158,185
+10/11/2024,Elversberg,Hannover,F. Lechner,1226269,1660,166
+10/11/2024,Karlsruhe,Preußen Münster,R. Kampka,1226267,785,1313
+10/11/2024,Schalke 04,Regensburg,P. Schwengers,1226268,174,177
+22/11/2024,Paderborn,Nurnberg,S. Jablonski,1226276,185,171
+22/11/2024,Preußen Münster,FC Koln,F. Prigan,1226280,1313,192
+23/11/2024,Fortuna Dusseldorf,Elversberg,T. Bauer,1226273,158,1660
+23/11/2024,Greuther Furth,Karlsruhe,L. Benen,1226277,178,785
+23/11/2024,Hannover,Darmstadt,M. Bacher,1226275,166,181
+23/11/2024,Hertha,Ulm,E. Weisbach,1226278,159,1652
+23/11/2024,Hamburg,Schalke 04,W. Haslberger,1226274,175,174
+24/11/2024,Kaiserslautern,Braunschweig,M. Burda,1226279,745,744
+24/11/2024,Regensburg,Magdeburg,F. Heft,1226281,177,179
+29/11/2024,Magdeburg,Hertha,R. Hempel,1226288,179,159
+29/11/2024,Schalke 04,Kaiserslautern,R. Braun,1226285,174,745
+30/11/2024,Braunschweig,Regensburg,P. Alt,1226289,744,177
+30/11/2024,Elversberg,Paderborn,N. Winter,1226286,1660,185
+30/11/2024,FC Koln,Hannover,S. Storks,1226282,192,166
+30/11/2024,Darmstadt,Preußen Münster,T. Welz,1226283,181,1313
+01/12/2024,Karlsruhe,Hamburg,S. Stegemann,1226284,785,175
+01/12/2024,Nurnberg,Fortuna Dusseldorf,L. Erbst,1226287,171,158
+01/12/2024,Ulm,Greuther Furth,P. Schwengers,1226290,1652,178
+06/12/2024,Elversberg,Nurnberg,M. Bacher,1226296,1660,171
+06/12/2024,Paderborn,Schalke 04,R. Kampka,1226294,185,174
+07/12/2024,Greuther Furth,Hertha,W. Haslberger,1226295,178,159
+07/12/2024,Hannover,Ulm,T. Bauer,1226293,166,1652
+07/12/2024,Kaiserslautern,Karlsruhe,R. Hartmann,1226297,745,785
+07/12/2024,Preußen Münster,Magdeburg,M. Burda,1226298,1313,179
+08/12/2024,Fortuna Dusseldorf,Braunschweig,D. Schlager,1226291,158,744
+08/12/2024,Hamburg,Darmstadt,E. Weisbach,1226292,175,181
+08/12/2024,Regensburg,FC Koln,K. Oldhfer,1226299,177,192
+13/12/2024,Hertha,Preußen Münster,L. Erbst,1226304,159,1313
+13/12/2024,Karlsruhe,Regensburg,F. Prigan,1226302,785,177
+14/12/2024,Magdeburg,Paderborn,L. Benen,1226306,179,185
+14/12/2024,Schalke 04,Fortuna Dusseldorf,F. Heft,1226305,174,158
+14/12/2024,Ulm,Hamburg,P. Alt,1226308,1652,175
+14/12/2024,Darmstadt,Kaiserslautern,F. Lechner,1226301,181,745
+15/12/2024,Braunschweig,Elversberg,R. Hempel,1226307,744,1660
+15/12/2024,FC Koln,Nurnberg,R. Braun,1226300,192,171
+15/12/2024,Greuther Furth,Hannover,T. Reichel,1226303,178,166
+20/12/2024,Elversberg,Schalke 04,E. Weisbach,1226313,1660,174
+20/12/2024,Fortuna Dusseldorf,Magdeburg,S. Stegemann,1226309,158,179
+21/12/2024,Hamburg,Greuther Furth,T. Gerach,1226310,175,178
+21/12/2024,Paderborn,Karlsruhe,M. Burda,1226312,185,785
+21/12/2024,Preußen Münster,Ulm,C. Ballweg,1226316,1313,1652
+21/12/2024,Nurnberg,Braunschweig,P. Schwengers,1226314,171,744
+22/12/2024,Hannover,Hertha,D. Schlager,1226311,166,159
+22/12/2024,Kaiserslautern,FC Koln,W. Haslberger,1226315,745,192
+22/12/2024,Regensburg,Darmstadt,T. Bauer,1226317,177,181
+17/01/2025,Fortuna Dusseldorf,Darmstadt,R. Kampka,1226318,158,181
+17/01/2025,Regensburg,Hannover,R. Hempel,1226326,177,166
+18/01/2025,Braunschweig,Schalke 04,F. Lechner,1226324,744,174
+18/01/2025,Kaiserslautern,Ulm,M. Bacher,1226323,745,1652
+18/01/2025,Preußen Münster,Greuther Furth,N. Winter,1226325,1313,178
+18/01/2025,Hamburg,FC Koln,C. Dingert,1226319,175,192
+19/01/2025,Elversberg,Magdeburg,L. Erbst,1226321,1660,179
+19/01/2025,Nurnberg,Karlsruhe,S. Storks,1226322,171,785
+19/01/2025,Paderborn,Hertha,F. Heft,1226320,185,159
+24/01/2025,Greuther Furth,Kaiserslautern,F. Prigan,1226331,178,745
+24/01/2025,Magdeburg,Braunschweig,R. Braun,1226334,179,744
+25/01/2025,FC Koln,Elversberg,T. Bauer,1226327,192,1660
+25/01/2025,Karlsruhe,Fortuna Dusseldorf,W. Haslberger,1226329,785,158
+25/01/2025,Schalke 04,Nurnberg,M. Burda,1226333,174,171
+25/01/2025,Hertha,Hamburg,T. Welz,1226332,159,175
+26/01/2025,Darmstadt,Paderborn,M. Petersen,1226328,181,185
+26/01/2025,Hannover,Preußen Münster,F. Willenborg,1226330,166,1313
+26/01/2025,Ulm,Regensburg,E. Weisbach,1226335,1652,177
+31/01/2025,Elversberg,Karlsruhe,F. Heft,1226340,1660,785
+31/01/2025,Nurnberg,Darmstadt,D. Siebert,1226341,171,181
+01/02/2025,Braunschweig,FC Koln,L. Erbst,1226343,744,192
+01/02/2025,Fortuna Dusseldorf,Ulm,T. Gerach,1226336,158,1652
+01/02/2025,Regensburg,Hertha,R. Kampka,1226344,177,159
+01/02/2025,Schalke 04,Magdeburg,P. Alt,1226339,174,179
+02/02/2025,Hamburg,Hannover,M. Bacher,1226337,175,166
+02/02/2025,Kaiserslautern,Preußen Münster,P. Schwengers,1226342,745,1313
+02/02/2025,Paderborn,Greuther Furth,R. Hempel,1226338,185,178
+07/02/2025,Greuther Furth,Regensburg,F. Lechner,1226349,178,177
+07/02/2025,Preußen Münster,Hamburg,W. Haslberger,1226353,1313,175
+08/02/2025,Darmstadt,Elversberg,L. Benen,1226346,181,1660
+08/02/2025,Magdeburg,Nurnberg,F. Prigan,1226351,179,171
+08/02/2025,Ulm,Paderborn,T. Bauer,1226352,1652,185
+08/02/2025,Hertha,Kaiserslautern,M. Petersen,1226350,159,745
+09/02/2025,FC Koln,Schalke 04,T. Welz,1226345,192,174
+09/02/2025,Hannover,Fortuna Dusseldorf,M. Burda,1226348,166,158
+09/02/2025,Karlsruhe,Braunschweig,E. Weisbach,1226347,785,744
+14/02/2025,Magdeburg,FC Koln,F. Exner,1226360,179,192
+14/02/2025,Paderborn,Preußen Münster,P. Alt,1226355,185,1313
+15/02/2025,Braunschweig,Darmstadt,M. Burda,1226361,744,181
+15/02/2025,Elversberg,Greuther Furth,P. Schwengers,1226357,1660,178
+15/02/2025,Kaiserslautern,Hannover,R. Kampka,1226359,745,166
+15/02/2025,Fortuna Dusseldorf,Hertha,T. Reichel,1226354,158,159
+16/02/2025,Nurnberg,Ulm,R. Hempel,1226358,171,1652
+16/02/2025,Regensburg,Hamburg,L. Erbst,1226362,177,175
+16/02/2025,Schalke 04,Karlsruhe,R. Braun,1226356,174,785
+21/02/2025,Hamburg,Kaiserslautern,S. Storks,1226365,175,745
+21/02/2025,Hertha,Nurnberg,H. Osmers,1226369,159,171
+22/02/2025,Karlsruhe,Magdeburg,S. Jablonski,1226366,785,179
+22/02/2025,Preußen Münster,Regensburg,F. Prigan,1226371,1313,177
+22/02/2025,Ulm,Elversberg,T. Gansloweit,1226370,1652,1660
+22/02/2025,Hannover,Paderborn,F. Lechner,1226367,166,185
+23/02/2025,Darmstadt,Schalke 04,N. Winter,1226364,181,174
+23/02/2025,FC Koln,Fortuna Dusseldorf,M. Bacher,1226363,192,158
+23/02/2025,Greuther Furth,Braunschweig,W. Haslberger,1226368,178,744
+28/02/2025,Fortuna Dusseldorf,Greuther Furth,E. Weisbach,1226372,158,178
+28/02/2025,Schalke 04,Preußen Münster,D. Aytekin,1226375,174,1313
+01/03/2025,Braunschweig,Ulm,F. Heft,1226380,744,1652
+01/03/2025,Kaiserslautern,Regensburg,R. Braun,1226378,745,177
+01/03/2025,Nurnberg,Hannover,T. Bauer,1226377,171,166
+01/03/2025,Karlsruhe,FC Koln,R. Hempel,1226373,785,192
+02/03/2025,Elversberg,Hertha,F. Willenborg,1226376,1660,159
+02/03/2025,Magdeburg,Darmstadt,P. Alt,1226379,179,181
+02/03/2025,Paderborn,Hamburg,R. Kampka,1226374,185,175
+07/03/2025,Darmstadt,Karlsruhe,F. Prigan,1226381,181,785
+07/03/2025,Kaiserslautern,Elversberg,F. Lechner,1226386,745,1660
+08/03/2025,Greuther Furth,Magdeburg,T. Gansloweit,1226384,178,179
+08/03/2025,Hertha,Schalke 04,T. Gerach,1226385,159,174
+08/03/2025,Ulm,FC Koln,M. Burda,1226387,1652,192
+08/03/2025,Hamburg,Fortuna Dusseldorf,F. Exner,1226382,175,158
+09/03/2025,Hannover,Braunschweig,M. Jöllenbeck,1226383,166,744
+09/03/2025,Preußen Münster,Nurnberg,L. Erbst,1226388,1313,171
+09/03/2025,Regensburg,Paderborn,L. Benen,1226389,177,185
+14/03/2025,Magdeburg,Hamburg,T. Stieler,1226397,179,175
+14/03/2025,Schalke 04,Hannover,R. Hempel,1226394,174,166
+15/03/2025,Elversberg,Preußen Münster,M. Bacher,1226395,1660,1313
+15/03/2025,Fortuna Dusseldorf,Regensburg,N. Winter,1226391,158,177
+15/03/2025,Paderborn,Kaiserslautern,W. Haslberger,1226393,185,745
+15/03/2025,FC Koln,Darmstadt,F. Heft,1226390,192,181
+16/03/2025,Braunschweig,Hertha,F. Badstübner,1226398,744,159
+16/03/2025,Karlsruhe,Ulm,P. Schwengers,1226392,785,1652
+16/03/2025,Nurnberg,Greuther Furth,T. Reichel,1226396,171,178
+28/03/2025,Hamburg,Elversberg,F. Prigan,1226399,175,1660
+28/03/2025,Ulm,Darmstadt,R. Kampka,1226405,1652,181
+29/03/2025,Hannover,Magdeburg,R. Braun,1226400,166,179
+29/03/2025,Hertha,Karlsruhe,P. Alt,1226403,159,785
+29/03/2025,Paderborn,FC Koln,F. Willenborg,1226401,185,192
+29/03/2025,Kaiserslautern,Fortuna Dusseldorf,M. Burda,1226404,745,158
+30/03/2025,Greuther Furth,Schalke 04,T. Bauer,1226402,178,174
+30/03/2025,Preußen Münster,Braunschweig,E. Weisbach,1226406,1313,744
+30/03/2025,Regensburg,Nurnberg,T. Gansloweit,1226407,177,171
+04/04/2025,Braunschweig,Paderborn,P. Schwengers,1226416,744,185
+04/04/2025,Karlsruhe,Hannover,F. Exner,1226411,785,166
+05/04/2025,Darmstadt,Greuther Furth,L. Erbst,1226409,181,178
+05/04/2025,Fortuna Dusseldorf,Preußen Münster,F. Lechner,1226410,158,1313
+05/04/2025,Nurnberg,Hamburg,T. Gerach,1226414,171,175
+05/04/2025,FC Koln,Hertha,S. Jablonski,1226408,192,159
+06/04/2025,Elversberg,Regensburg,R. Hempel,1226413,1660,177
+06/04/2025,Magdeburg,Kaiserslautern,M. Bacher,1226415,179,745
+06/04/2025,Schalke 04,Ulm,L. Benen,1226412,174,1652
+11/04/2025,Greuther Furth,FC Koln,P. Alt,1226420,178,192
+11/04/2025,Hamburg,Braunschweig,F. Brych,1226417,175,744
+12/04/2025,Hannover,Elversberg,E. Weisbach,1226418,166,1660
+12/04/2025,Hertha,Darmstadt,T. Gansloweit,1226421,159,181
+12/04/2025,Ulm,Magdeburg,N. Winter,1226423,1652,179
+12/04/2025,Kaiserslautern,Nurnberg,R. Schröder,1226422,745,171
+13/04/2025,Paderborn,Fortuna Dusseldorf,R. Kampka,1226419,185,158
+13/04/2025,Preußen Münster,Karlsruhe,R. Braun,1226424,1313,785
+13/04/2025,Regensburg,Schalke 04,W. Haslberger,1226425,177,174
+19/04/2025,Braunschweig,Kaiserslautern,R. Hempel,1226433,744,745
+19/04/2025,Elversberg,Fortuna Dusseldorf,R. Hartmann,1226430,1660,158
+19/04/2025,Nurnberg,Paderborn,F. Prigan,1226431,171,185
+19/04/2025,Schalke 04,Hamburg,H. Osmers,1226429,174,175
+20/04/2025,Darmstadt,Hannover,M. Burda,1226427,181,166
+20/04/2025,FC Koln,Preußen Münster,T. Bauer,1226426,192,1313
+20/04/2025,Karlsruhe,Greuther Furth,F. Heft,1226428,785,178
+20/04/2025,Magdeburg,Regensburg,D. Aytekin,1226432,179,177
+20/04/2025,Ulm,Hertha,M. Bacher,1226434,1652,159
+25/04/2025,Greuther Furth,Ulm,E. Weisbach,1226439,178,1652
+25/04/2025,Hertha,Magdeburg,P. Schwengers,1226440,159,179
+26/04/2025,Paderborn,Elversberg,R. Braun,1226438,185,1660
+26/04/2025,Preußen Münster,Darmstadt,L. Benen,1226442,1313,181
+26/04/2025,Regensburg,Braunschweig,L. Erbst,1226443,177,744
+26/04/2025,Fortuna Dusseldorf,Nurnberg,M. Petersen,1226435,158,171
+27/04/2025,Hamburg,Karlsruhe,F. Lechner,1226436,175,785
+27/04/2025,Hannover,FC Koln,T. Gansloweit,1226437,166,192
+27/04/2025,Kaiserslautern,Schalke 04,D. Schlager,1226441,745,174
+02/05/2025,Magdeburg,Preußen Münster,F. Prigan,1226450,179,1313
+02/05/2025,Schalke 04,Paderborn,R. Schröder,1226448,174,185
+03/05/2025,Braunschweig,Fortuna Dusseldorf,D. Schlager,1226451,744,158
+03/05/2025,Darmstadt,Hamburg,P. Alt,1226445,181,175
+03/05/2025,Ulm,Hannover,T. Gerach,1226452,1652,166
+03/05/2025,FC Koln,Regensburg,N. Winter,1226444,192,177
+04/05/2025,Hertha,Greuther Furth,R. Kampka,1226447,159,178
+04/05/2025,Karlsruhe,Kaiserslautern,T. Stieler,1226446,785,745
+04/05/2025,Nurnberg,Elversberg,F. Heft,1226449,171,1660
+09/05/2025,Nurnberg,FC Koln,R. Hartmann,1226458,171,192
+09/05/2025,Preußen Münster,Hertha,P. Ittrich,1226460,1313,159
+10/05/2025,Elversberg,Braunschweig,T. Gansloweit,1226457,1660,744
+10/05/2025,Fortuna Dusseldorf,Schalke 04,M. Bacher,1226453,158,174
+10/05/2025,Paderborn,Magdeburg,M. Petersen,1226456,185,179
+10/05/2025,Hamburg,Ulm,M. Burda,1226454,175,1652
+11/05/2025,Hannover,Greuther Furth,R. Hempel,1226455,166,178
+11/05/2025,Kaiserslautern,Darmstadt,R. Braun,1226459,745,181
+11/05/2025,Regensburg,Karlsruhe,E. Weisbach,1226461,177,785
+18/05/2025,Braunschweig,Nurnberg,S. Jablonski,1226469,744,171
+18/05/2025,Darmstadt,Regensburg,N. Winter,1226463,181,177
+18/05/2025,FC Koln,Kaiserslautern,S. Storks,1226462,192,745
+18/05/2025,Greuther Furth,Hamburg,R. Schröder,1226465,178,175
+18/05/2025,Hertha,Hannover,F. Heft,1226466,159,166
+18/05/2025,Karlsruhe,Paderborn,D. Aytekin,1226464,785,185
+18/05/2025,Magdeburg,Fortuna Dusseldorf,P. Ittrich,1226468,179,158
+18/05/2025,Schalke 04,Elversberg,R. Hartmann,1226467,174,1660
+18/05/2025,Ulm,Preußen Münster,P. Alt,1226470,1652,1313
