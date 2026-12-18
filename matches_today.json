@@ -74,7 +74,7 @@
       },
       "referee": "J. Pignard",
       "sim_hash": "0fd95abc30d380b5",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_CDF_nimes_olympique_cannes",
@@ -136,7 +136,7 @@
       },
       "referee": "R. Landry",
       "sim_hash": "08ad5008b72a572c",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_CDF_stade_de_reims_fc_rouen",
@@ -198,7 +198,7 @@
       },
       "referee": "G. Kubler",
       "sim_hash": "495285ae03dc9c35",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_TSL_amed_sk_goztepe",
@@ -259,7 +259,7 @@
         "away_name": "Göztepe"
       },
       "sim_hash": "fe38277528b24c2b",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_TSL_kasimpasa_sk_fenerbahce",
@@ -320,7 +320,7 @@
         "away_name": "Fenerbahçe"
       },
       "sim_hash": "ba4dd2f9b1266d09",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck",
@@ -1234,5 +1234,5 @@
       "referee": "Matt Donohue"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T16:07:36.961865Z"
+  "odds_updated_at_utc": "2026-12-18T16:22:32.951055Z"
 }
