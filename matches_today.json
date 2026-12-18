@@ -1042,7 +1042,8 @@
         "home_name": "Cambridge United",
         "away_name": "Stevenage"
       },
-      "sim_hash": "cbe2b1e64fdd26d8"
+      "sim_hash": "cbe2b1e64fdd26d8",
+      "referee": "Blair Harrison"
     },
     {
       "match_id": "2026-12-18_SA_lecce_inter_milan",
@@ -1224,8 +1225,9 @@
         "home_name": "West Brom",
         "away_name": "Sheffield Utd"
       },
-      "sim_hash": "16200ccb2f9cc82a"
+      "sim_hash": "16200ccb2f9cc82a",
+      "referee": "Matt Donohue"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T12:52:35.662122Z"
+  "odds_updated_at_utc": "2026-12-18T13:07:30.586741Z"
 }

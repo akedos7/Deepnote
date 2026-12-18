@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18T01:13:00.563394Z",
+ "generated_at_utc": "2026-12-18T13:08:19.731518Z",
  "date_trt": "2026-12-18",
  "engine": "match_simulator_pro",
  "predictions": [
@@ -23850,20 +23850,19 @@
   {
    "match_id": "2026-12-18_ENG1_cambridge_united_stevenage",
    "engine": "pro",
-   "sig": "4668090a2695",
+   "sig": "94d2f6c6eb54",
    "competition": "ENG1",
    "kickoff_utc": "2026-12-18T19:45:00Z",
    "kickoff_time_trt": "22:45",
    "home_team": "Cambridge United",
    "away_team": "Stevenage",
-   "simulated_at_utc": "2026-12-18T01:13:51.244309Z",
-   "model_source": "Dixon-Coles %80 + Elo %20",
-   "note": "Hakem atanmadı/girilmedi (çarpan 1.0)",
+   "simulated_at_utc": "2026-12-18T13:08:21.026147Z",
+   "model_source": "Dixon-Coles %80 + Elo %20 + stil",
+   "note": "Hakem 'Blair Harrison' geçmiş veride bulunamadı (çarpan 1.0)",
    "degraded": false,
    "data_level": "tam",
    "caution": [
-    "Hakem henüz açıklanmadı",
-    "Hakem etkisi henüz test edilmedi",
+    "Hakem Blair Harrison: geçmiş veride yok, kart eğilimi bilinmiyor",
     "İlk 11 açıklanmadı / çekilemedi",
     "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
    ],
@@ -23885,10 +23884,12 @@
    "understat": null,
    "understat_applied": [],
    "fatigue_applied": [],
-   "style_applied": [],
+   "style_applied": [
+    "goals"
+   ],
    "lambdas": {
-    "home": 1.182,
-    "away": 1.156,
+    "home": 1.239,
+    "away": 1.145,
     "corners_h": 5.94,
     "corners_a": 4.18,
     "corners_t": 10.12,
@@ -23897,108 +23898,108 @@
     "yellow_t": 3.52,
     "fouls_t": 23.58
    },
-   "referee": "-",
+   "referee": "Blair Harrison",
    "referee_card_mult": null,
-   "top_scores": "1-1 (%13.6), 1-0 (%10.8), 0-1 (%10.7), 0-0 (%10.4), 2-1 (%7.7)",
+   "top_scores": "1-1 (%13.7), 1-0 (%10.8), 0-1 (%9.9), 0-0 (%9.9), 2-1 (%8.1)",
    "p": {
-    "1": 0.3595,
-    "X": 0.2921,
-    "2": 0.3483,
-    "o15": 0.6807,
-    "o25": 0.4131,
-    "o35": 0.2094,
-    "btts": 0.4787,
-    "ht1": 0.2735,
-    "htX": 0.4606,
-    "ht2": 0.2659,
+    "1": 0.3778,
+    "X": 0.2904,
+    "2": 0.3318,
+    "o15": 0.6946,
+    "o25": 0.4261,
+    "o35": 0.2179,
+    "btts": 0.4908,
+    "ht1": 0.286,
+    "htX": 0.4555,
+    "ht2": 0.2585,
     "c85": 0.6419,
     "c95": 0.5342,
     "c105": 0.4286,
     "y35": 0.467,
     "y45": 0.2786,
     "red": 0.0982,
-    "dc1X": 0.6517,
-    "dcX2": 0.6405
+    "dc1X": 0.6682,
+    "dcX2": 0.6222
    },
    "markets": {
-    "Maç Sonucu|MS 1": 0.3595,
-    "Maç Sonucu|MS X": 0.2921,
-    "Maç Sonucu|MS 2": 0.3483,
-    "Çifte Şans|1X": 0.6517,
-    "Çifte Şans|12": 0.7079,
-    "Çifte Şans|X2": 0.6405,
-    "Beraberlikte İade|İade 1": 0.5079,
-    "Beraberlikte İade|İade 2": 0.4921,
-    "Gol Alt/Üst|0.5 Üst": 0.8965,
-    "Gol Alt/Üst|0.5 Alt": 0.1035,
-    "Gol Alt/Üst|1.5 Üst": 0.6807,
-    "Gol Alt/Üst|1.5 Alt": 0.3193,
-    "Gol Alt/Üst|2.5 Üst": 0.4131,
-    "Gol Alt/Üst|2.5 Alt": 0.5869,
-    "Gol Alt/Üst|3.5 Üst": 0.2094,
-    "Gol Alt/Üst|3.5 Alt": 0.7906,
-    "Gol Alt/Üst|4.5 Üst": 0.0898,
-    "Gol Alt/Üst|4.5 Alt": 0.9102,
-    "Karşılıklı Gol|KG Var": 0.4787,
-    "Karşılıklı Gol|KG Yok": 0.5213,
-    "Takım Golü|Ev 0.5 Üst": 0.6903,
-    "Takım Golü|Ev 0.5 Alt": 0.3097,
-    "Takım Golü|Dep 0.5 Üst": 0.6848,
-    "Takım Golü|Dep 0.5 Alt": 0.3152,
-    "Takım Golü|Ev 1.5 Üst": 0.3301,
-    "Takım Golü|Ev 1.5 Alt": 0.6699,
-    "Takım Golü|Dep 1.5 Üst": 0.3213,
-    "Takım Golü|Dep 1.5 Alt": 0.6787,
-    "Takım Golü|Ev 2.5 Üst": 0.118,
-    "Takım Golü|Ev 2.5 Alt": 0.882,
-    "Takım Golü|Dep 2.5 Üst": 0.1113,
-    "Takım Golü|Dep 2.5 Alt": 0.8887,
-    "Toplam Gol Aralığı|0-1 gol": 0.3193,
-    "Toplam Gol Aralığı|2-3 gol": 0.4713,
-    "Toplam Gol Aralığı|4-5 gol": 0.176,
-    "Toplam Gol Aralığı|6+ gol": 0.0333,
-    "Tek/Çift|Tek": 0.4844,
-    "Tek/Çift|Çift": 0.5156,
-    "Handikaplı MS|(-1) 1": 0.1539,
-    "Handikaplı MS|(-1) X": 0.2056,
-    "Handikaplı MS|(-1) 2": 0.6405,
-    "Handikaplı MS|(+1) 1": 0.6517,
-    "Handikaplı MS|(+1) X": 0.2025,
-    "Handikaplı MS|(+1) 2": 0.1459,
-    "MS + 2.5|1 & Üst": 0.1846,
-    "MS + 2.5|1 & Alt": 0.1749,
-    "MS + KG|1 & Var": 0.1479,
-    "MS + KG|1 & Yok": 0.2116,
-    "MS + 2.5|X & Üst": 0.0523,
-    "MS + 2.5|X & Alt": 0.2398,
-    "MS + KG|X & Var": 0.1886,
-    "MS + KG|X & Yok": 0.1035,
-    "MS + 2.5|2 & Üst": 0.1762,
-    "MS + 2.5|2 & Alt": 0.1721,
-    "MS + KG|2 & Var": 0.1422,
-    "MS + KG|2 & Yok": 0.2061,
-    "KG + 2.5|Var & Üst": 0.3424,
-    "KG + 2.5|Var & Alt": 0.1363,
-    "KG + 2.5|Yok & Üst": 0.0707,
-    "KG + 2.5|Yok & Alt": 0.4506,
-    "İlk Yarı Sonucu|İY 1": 0.2735,
-    "İlk Yarı Sonucu|İY X": 0.4606,
-    "İlk Yarı Sonucu|İY 2": 0.2659,
-    "İlk Yarı Gol|İY 0.5 Üst": 0.6394,
-    "İlk Yarı Gol|İY 0.5 Alt": 0.3606,
-    "İlk Yarı Gol|İY 1.5 Üst": 0.2716,
-    "İlk Yarı Gol|İY 1.5 Alt": 0.7284,
-    "İlk Yarı Gol|İY 2.5 Üst": 0.084,
-    "İlk Yarı Gol|İY 2.5 Alt": 0.916,
-    "İY/MS|1/1": 0.2064,
-    "İY/MS|1/X": 0.049,
-    "İY/MS|1/2": 0.0181,
-    "İY/MS|X/1": 0.1409,
-    "İY/MS|X/X": 0.1829,
-    "İY/MS|X/2": 0.1368,
-    "İY/MS|2/1": 0.0186,
-    "İY/MS|2/X": 0.049,
-    "İY/MS|2/2": 0.1983,
+    "Maç Sonucu|MS 1": 0.3778,
+    "Maç Sonucu|MS X": 0.2904,
+    "Maç Sonucu|MS 2": 0.3318,
+    "Çifte Şans|1X": 0.6682,
+    "Çifte Şans|12": 0.7096,
+    "Çifte Şans|X2": 0.6222,
+    "Beraberlikte İade|İade 1": 0.5324,
+    "Beraberlikte İade|İade 2": 0.4676,
+    "Gol Alt/Üst|0.5 Üst": 0.9013,
+    "Gol Alt/Üst|0.5 Alt": 0.0987,
+    "Gol Alt/Üst|1.5 Üst": 0.6946,
+    "Gol Alt/Üst|1.5 Alt": 0.3054,
+    "Gol Alt/Üst|2.5 Üst": 0.4261,
+    "Gol Alt/Üst|2.5 Alt": 0.5739,
+    "Gol Alt/Üst|3.5 Üst": 0.2179,
+    "Gol Alt/Üst|3.5 Alt": 0.7821,
+    "Gol Alt/Üst|4.5 Üst": 0.0939,
+    "Gol Alt/Üst|4.5 Alt": 0.9061,
+    "Karşılıklı Gol|KG Var": 0.4908,
+    "Karşılıklı Gol|KG Yok": 0.5092,
+    "Takım Golü|Ev 0.5 Üst": 0.7104,
+    "Takım Golü|Ev 0.5 Alt": 0.2896,
+    "Takım Golü|Dep 0.5 Üst": 0.6817,
+    "Takım Golü|Dep 0.5 Alt": 0.3183,
+    "Takım Golü|Ev 1.5 Üst": 0.3515,
+    "Takım Golü|Ev 1.5 Alt": 0.6485,
+    "Takım Golü|Dep 1.5 Üst": 0.3173,
+    "Takım Golü|Dep 1.5 Alt": 0.6827,
+    "Takım Golü|Ev 2.5 Üst": 0.1291,
+    "Takım Golü|Ev 2.5 Alt": 0.8709,
+    "Takım Golü|Dep 2.5 Üst": 0.1087,
+    "Takım Golü|Dep 2.5 Alt": 0.8913,
+    "Toplam Gol Aralığı|0-1 gol": 0.3054,
+    "Toplam Gol Aralığı|2-3 gol": 0.4767,
+    "Toplam Gol Aralığı|4-5 gol": 0.1832,
+    "Toplam Gol Aralığı|6+ gol": 0.0347,
+    "Tek/Çift|Tek": 0.4827,
+    "Tek/Çift|Çift": 0.5173,
+    "Handikaplı MS|(-1) 1": 0.1675,
+    "Handikaplı MS|(-1) X": 0.2103,
+    "Handikaplı MS|(-1) 2": 0.6222,
+    "Handikaplı MS|(+1) 1": 0.6682,
+    "Handikaplı MS|(+1) X": 0.1938,
+    "Handikaplı MS|(+1) 2": 0.138,
+    "MS + 2.5|1 & Üst": 0.1993,
+    "MS + 2.5|1 & Alt": 0.1785,
+    "MS + KG|1 & Var": 0.1582,
+    "MS + KG|1 & Yok": 0.2196,
+    "MS + 2.5|X & Üst": 0.0544,
+    "MS + 2.5|X & Alt": 0.236,
+    "MS + KG|X & Var": 0.1917,
+    "MS + KG|X & Yok": 0.0987,
+    "MS + 2.5|2 & Üst": 0.1724,
+    "MS + 2.5|2 & Alt": 0.1594,
+    "MS + KG|2 & Var": 0.1409,
+    "MS + KG|2 & Yok": 0.1909,
+    "KG + 2.5|Var & Üst": 0.3535,
+    "KG + 2.5|Var & Alt": 0.1373,
+    "KG + 2.5|Yok & Üst": 0.0726,
+    "KG + 2.5|Yok & Alt": 0.4366,
+    "İlk Yarı Sonucu|İY 1": 0.286,
+    "İlk Yarı Sonucu|İY X": 0.4555,
+    "İlk Yarı Sonucu|İY 2": 0.2585,
+    "İlk Yarı Gol|İY 0.5 Üst": 0.6466,
+    "İlk Yarı Gol|İY 0.5 Alt": 0.3534,
+    "İlk Yarı Gol|İY 1.5 Üst": 0.279,
+    "İlk Yarı Gol|İY 1.5 Alt": 0.721,
+    "İlk Yarı Gol|İY 2.5 Üst": 0.0878,
+    "İlk Yarı Gol|İY 2.5 Alt": 0.9122,
+    "İY/MS|1/1": 0.2187,
+    "İY/MS|1/X": 0.0493,
+    "İY/MS|1/2": 0.018,
+    "İY/MS|X/1": 0.1458,
+    "İY/MS|X/X": 0.1787,
+    "İY/MS|X/2": 0.131,
+    "İY/MS|2/1": 0.0198,
+    "İY/MS|2/X": 0.0493,
+    "İY/MS|2/2": 0.1894,
     "Korner|Toplam 7.5 Üst": 0.7439,
     "Korner|Toplam 7.5 Alt": 0.2561,
     "Korner|Toplam 8.5 Üst": 0.6419,
@@ -24080,673 +24081,673 @@
     {
      "g": "Maç Sonucu",
      "n": "1",
-     "p": 0.3595,
+     "p": 0.3778,
      "id": "MS_1"
     },
     {
      "g": "Maç Sonucu",
      "n": "0",
-     "p": 0.2921,
+     "p": 0.2904,
      "id": "MS_X"
     },
     {
      "g": "Maç Sonucu",
      "n": "2",
-     "p": 0.3483,
+     "p": 0.3318,
      "id": "MS_2"
     },
     {
      "g": "Çifte Şans",
      "n": "1 ve 0",
-     "p": 0.6517,
+     "p": 0.6682,
      "id": "CS_1X"
     },
     {
      "g": "Çifte Şans",
      "n": "1 ve 2",
-     "p": 0.7079,
+     "p": 0.7096,
      "id": "CS_12"
     },
     {
      "g": "Çifte Şans",
      "n": "0 ve 2",
-     "p": 0.6405,
+     "p": 0.6222,
      "id": "CS_X2"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:1)",
      "n": "1",
-     "p": 0.1539,
+     "p": 0.1675,
      "id": "HCP_A1_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:1)",
      "n": "0",
-     "p": 0.2056,
+     "p": 0.2103,
      "id": "HCP_A1_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:1)",
      "n": "2",
-     "p": 0.6405,
+     "p": 0.6222,
      "id": "HCP_A1_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (1:0)",
      "n": "1",
-     "p": 0.6517,
+     "p": 0.6682,
      "id": "HCP_H1_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (1:0)",
      "n": "0",
-     "p": 0.2025,
+     "p": 0.1938,
      "id": "HCP_H1_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (1:0)",
      "n": "2",
-     "p": 0.1459,
+     "p": 0.138,
      "id": "HCP_H1_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:2)",
      "n": "1",
-     "p": 0.0507,
+     "p": 0.0567,
      "id": "HCP_A2_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:2)",
      "n": "0",
-     "p": 0.1032,
+     "p": 0.1108,
      "id": "HCP_A2_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:2)",
      "n": "2",
-     "p": 0.8461,
+     "p": 0.8325,
      "id": "HCP_A2_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (2:0)",
      "n": "1",
-     "p": 0.8541,
+     "p": 0.862,
      "id": "HCP_H2_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (2:0)",
      "n": "0",
-     "p": 0.0994,
+     "p": 0.0945,
      "id": "HCP_H2_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (2:0)",
      "n": "2",
-     "p": 0.0464,
+     "p": 0.0435,
      "id": "HCP_H2_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:3)",
      "n": "1",
-     "p": 0.0136,
+     "p": 0.0155,
      "id": "HCP_A3_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:3)",
      "n": "0",
-     "p": 0.0371,
+     "p": 0.0412,
      "id": "HCP_A3_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:3)",
      "n": "2",
-     "p": 0.9493,
+     "p": 0.9433,
      "id": "HCP_A3_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (3:0)",
      "n": "1",
-     "p": 0.9536,
+     "p": 0.9565,
      "id": "HCP_H3_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (3:0)",
      "n": "0",
-     "p": 0.0345,
+     "p": 0.0325,
      "id": "HCP_H3_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (3:0)",
      "n": "2",
-     "p": 0.0119,
+     "p": 0.011,
      "id": "HCP_H3_2"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.8965,
+     "p": 0.9013,
      "id": "OU_0.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.1035,
+     "p": 0.0987,
      "id": "OU_0.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.6807,
+     "p": 0.6946,
      "id": "OU_1.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.3193,
+     "p": 0.3054,
      "id": "OU_1.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.4131,
+     "p": 0.4261,
      "id": "OU_2.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.5869,
+     "p": 0.5739,
      "id": "OU_2.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 3.5",
-     "p": 0.2094,
+     "p": 0.2179,
      "id": "OU_3.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 3.5",
-     "p": 0.7906,
+     "p": 0.7821,
      "id": "OU_3.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 4.5",
-     "p": 0.0898,
+     "p": 0.0939,
      "id": "OU_4.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 4.5",
-     "p": 0.9102,
+     "p": 0.9061,
      "id": "OU_4.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 5.5",
-     "p": 0.0333,
+     "p": 0.0347,
      "id": "OU_5.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 5.5",
-     "p": 0.9667,
+     "p": 0.9653,
      "id": "OU_5.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.6903,
+     "p": 0.7104,
      "id": "TH_0.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.3097,
+     "p": 0.2896,
      "id": "TH_0.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.3301,
+     "p": 0.3515,
      "id": "TH_1.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.6699,
+     "p": 0.6485,
      "id": "TH_1.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.118,
+     "p": 0.1291,
      "id": "TH_2.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.882,
+     "p": 0.8709,
      "id": "TH_2.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 3.5",
-     "p": 0.0336,
+     "p": 0.0373,
      "id": "TH_3.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 3.5",
-     "p": 0.9664,
+     "p": 0.9627,
      "id": "TH_3.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.6848,
+     "p": 0.6817,
      "id": "TA_0.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.3152,
+     "p": 0.3183,
      "id": "TA_0.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.3213,
+     "p": 0.3173,
      "id": "TA_1.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.6787,
+     "p": 0.6827,
      "id": "TA_1.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.1113,
+     "p": 0.1087,
      "id": "TA_2.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.8887,
+     "p": 0.8913,
      "id": "TA_2.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 3.5",
-     "p": 0.0303,
+     "p": 0.0292,
      "id": "TA_3.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 3.5",
-     "p": 0.9697,
+     "p": 0.9708,
      "id": "TA_3.5_U"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "0-1",
-     "p": 0.3193,
+     "p": 0.3054,
      "id": "TG_0_1"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "2-3",
-     "p": 0.4713,
+     "p": 0.4767,
      "id": "TG_2_3"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "4-5",
-     "p": 0.176,
+     "p": 0.1832,
      "id": "TG_4_5"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "6+",
-     "p": 0.0333,
+     "p": 0.0347,
      "id": "TG_6_99"
     },
     {
      "g": "Karşılıklı Gol",
      "n": "Var",
-     "p": 0.4787,
+     "p": 0.4908,
      "id": "KG_Y"
     },
     {
      "g": "Karşılıklı Gol",
      "n": "Yok",
-     "p": 0.5213,
+     "p": 0.5092,
      "id": "KG_N"
     },
     {
      "g": "Tek / Çift",
      "n": "Tek",
-     "p": 0.4844,
+     "p": 0.4827,
      "id": "TC_T"
     },
     {
      "g": "Tek / Çift",
      "n": "Çift",
-     "p": 0.5156,
+     "p": 0.5173,
      "id": "TC_C"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "1 ve Var",
-     "p": 0.1479,
+     "p": 0.1582,
      "id": "MSKG_1_Y"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "1 ve Yok",
-     "p": 0.2116,
+     "p": 0.2196,
      "id": "MSKG_1_N"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "1 ve Üst",
-     "p": 0.2511,
+     "p": 0.2701,
      "id": "MSOU_1_1.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "1 ve Alt",
-     "p": 0.1084,
+     "p": 0.1077,
      "id": "MSOU_1_1.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "1 ve Üst",
-     "p": 0.1846,
+     "p": 0.1993,
      "id": "MSOU_1_2.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "1 ve Alt",
-     "p": 0.1749,
+     "p": 0.1785,
      "id": "MSOU_1_2.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "1 ve Üst",
-     "p": 0.0812,
+     "p": 0.089,
      "id": "MSOU_1_3.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "1 ve Alt",
-     "p": 0.2783,
+     "p": 0.2888,
      "id": "MSOU_1_3.5_U"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "0 ve Var",
-     "p": 0.1886,
+     "p": 0.1917,
      "id": "MSKG_X_Y"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "0 ve Yok",
-     "p": 0.1035,
+     "p": 0.0987,
      "id": "MSKG_X_N"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "0 ve Üst",
-     "p": 0.1886,
+     "p": 0.1917,
      "id": "MSOU_X_1.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "0 ve Alt",
-     "p": 0.1035,
+     "p": 0.0987,
      "id": "MSOU_X_1.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "0 ve Üst",
-     "p": 0.0523,
+     "p": 0.0544,
      "id": "MSOU_X_2.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "0 ve Alt",
-     "p": 0.2398,
+     "p": 0.236,
      "id": "MSOU_X_2.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "0 ve Üst",
-     "p": 0.0523,
+     "p": 0.0544,
      "id": "MSOU_X_3.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "0 ve Alt",
-     "p": 0.2398,
+     "p": 0.236,
      "id": "MSOU_X_3.5_U"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "2 ve Var",
-     "p": 0.1422,
+     "p": 0.1409,
      "id": "MSKG_2_Y"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "2 ve Yok",
-     "p": 0.2061,
+     "p": 0.1909,
      "id": "MSKG_2_N"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "2 ve Üst",
-     "p": 0.2409,
+     "p": 0.2328,
      "id": "MSOU_2_1.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "2 ve Alt",
-     "p": 0.1074,
+     "p": 0.099,
      "id": "MSOU_2_1.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "2 ve Üst",
-     "p": 0.1762,
+     "p": 0.1724,
      "id": "MSOU_2_2.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "2 ve Alt",
-     "p": 0.1721,
+     "p": 0.1594,
      "id": "MSOU_2_2.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "2 ve Üst",
-     "p": 0.0758,
+     "p": 0.0745,
      "id": "MSOU_2_3.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "2 ve Alt",
-     "p": 0.2725,
+     "p": 0.2573,
      "id": "MSOU_2_3.5_U"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Var ve Üst",
-     "p": 0.3424,
+     "p": 0.3535,
      "id": "KGOU_Y_O"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Var ve Alt",
-     "p": 0.1363,
+     "p": 0.1373,
      "id": "KGOU_Y_U"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Yok ve Üst",
-     "p": 0.0707,
+     "p": 0.0726,
      "id": "KGOU_N_O"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Yok ve Alt",
-     "p": 0.4506,
+     "p": 0.4366,
      "id": "KGOU_N_U"
     },
     {
      "g": "Maç Skoru",
      "n": "0:0",
-     "p": 0.1035,
+     "p": 0.0987,
      "id": "SC_0_0"
     },
     {
      "g": "Maç Skoru",
      "n": "0:1",
-     "p": 0.1074,
+     "p": 0.099,
      "id": "SC_0_1"
     },
     {
      "g": "Maç Skoru",
      "n": "0:2",
-     "p": 0.0647,
+     "p": 0.0604,
      "id": "SC_0_2"
     },
     {
      "g": "Maç Skoru",
      "n": "0:3",
-     "p": 0.0248,
+     "p": 0.023,
      "id": "SC_0_3"
     },
     {
      "g": "Maç Skoru",
      "n": "0:4",
-     "p": 0.0072,
+     "p": 0.0066,
      "id": "SC_0_4"
     },
     {
      "g": "Maç Skoru",
      "n": "1:0",
-     "p": 0.1084,
+     "p": 0.1077,
      "id": "SC_1_0"
     },
     {
      "g": "Maç Skoru",
      "n": "1:1",
-     "p": 0.1363,
+     "p": 0.1373,
      "id": "SC_1_1"
     },
     {
      "g": "Maç Skoru",
      "n": "1:2",
-     "p": 0.0756,
+     "p": 0.0748,
      "id": "SC_1_2"
     },
     {
      "g": "Maç Skoru",
      "n": "1:3",
-     "p": 0.0291,
+     "p": 0.0286,
      "id": "SC_1_3"
     },
     {
      "g": "Maç Skoru",
      "n": "1:4",
-     "p": 0.0084,
+     "p": 0.0082,
      "id": "SC_1_4"
     },
     {
      "g": "Maç Skoru",
      "n": "2:0",
-     "p": 0.0666,
+     "p": 0.0708,
      "id": "SC_2_0"
     },
     {
      "g": "Maç Skoru",
      "n": "2:1",
-     "p": 0.077,
+     "p": 0.081,
      "id": "SC_2_1"
     },
     {
      "g": "Maç Skoru",
      "n": "2:2",
-     "p": 0.0447,
+     "p": 0.0464,
      "id": "SC_2_2"
     },
     {
      "g": "Maç Skoru",
      "n": "2:3",
-     "p": 0.0173,
+     "p": 0.0177,
      "id": "SC_2_3"
     },
     {
      "g": "Maç Skoru",
      "n": "2:4",
-     "p": 0.005,
+     "p": 0.0051,
      "id": "SC_2_4"
     },
     {
      "g": "Maç Skoru",
      "n": "3:0",
-     "p": 0.0263,
+     "p": 0.0292,
      "id": "SC_3_0"
     },
     {
      "g": "Maç Skoru",
      "n": "3:1",
-     "p": 0.0306,
+     "p": 0.0335,
      "id": "SC_3_1"
     },
     {
      "g": "Maç Skoru",
      "n": "3:2",
-     "p": 0.0179,
+     "p": 0.0192,
      "id": "SC_3_2"
     },
     {
      "g": "Maç Skoru",
      "n": "3:3",
-     "p": 0.007,
+     "p": 0.0073,
      "id": "SC_3_3"
     },
     {
      "g": "Maç Skoru",
      "n": "3:4",
-     "p": 0.002,
+     "p": 0.0021,
      "id": "SC_3_4"
     },
     {
      "g": "Maç Skoru",
      "n": "4:0",
-     "p": 0.0079,
+     "p": 0.0091,
      "id": "SC_4_0"
     },
     {
      "g": "Maç Skoru",
      "n": "4:1",
-     "p": 0.0093,
+     "p": 0.0104,
      "id": "SC_4_1"
     },
     {
      "g": "Maç Skoru",
      "n": "4:2",
-     "p": 0.0055,
+     "p": 0.0059,
      "id": "SC_4_2"
     },
     {
      "g": "Maç Skoru",
      "n": "4:3",
-     "p": 0.0021,
+     "p": 0.0023,
      "id": "SC_4_3"
     },
     {
@@ -24758,427 +24759,427 @@
     {
      "g": "Maç Skoru",
      "n": "diğer",
-     "p": 0.0146,
+     "p": 0.0152,
      "id": "SC_OTHER"
     },
     {
      "g": "İlk Golü Kim Atar",
      "n": "1",
-     "p": 0.4568,
+     "p": 0.4719,
      "id": "FG_1"
     },
     {
      "g": "İlk Golü Kim Atar",
      "n": "Olmaz",
-     "p": 0.0965,
+     "p": 0.0922,
      "id": "FG_0"
     },
     {
      "g": "İlk Golü Kim Atar",
      "n": "2",
-     "p": 0.4467,
+     "p": 0.4359,
      "id": "FG_2"
     },
     {
      "g": "1. Yarı Sonucu",
      "n": "1",
-     "p": 0.2735,
+     "p": 0.286,
      "id": "H1_1"
     },
     {
      "g": "1. Yarı Sonucu",
      "n": "0",
-     "p": 0.4606,
+     "p": 0.4555,
      "id": "H1_X"
     },
     {
      "g": "1. Yarı Sonucu",
      "n": "2",
-     "p": 0.2659,
+     "p": 0.2585,
      "id": "H1_2"
     },
     {
      "g": "1. Yarı Karşılıklı Gol",
      "n": "Var",
-     "p": 0.1596,
+     "p": 0.1642,
      "id": "H1KG_Y"
     },
     {
      "g": "1. Yarı Karşılıklı Gol",
      "n": "Yok",
-     "p": 0.8404,
+     "p": 0.8358,
      "id": "H1KG_N"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.6394,
+     "p": 0.6466,
      "id": "H1OU_0.5_O"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.3606,
+     "p": 0.3534,
      "id": "H1OU_0.5_U"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.2716,
+     "p": 0.279,
      "id": "H1OU_1.5_O"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.7284,
+     "p": 0.721,
      "id": "H1OU_1.5_U"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.084,
+     "p": 0.0878,
      "id": "H1OU_2.5_O"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.916,
+     "p": 0.9122,
      "id": "H1OU_2.5_U"
     },
     {
      "g": "1. Yarı Çifte Şans",
      "n": "1 ve 0",
-     "p": 0.7341,
+     "p": 0.7415,
      "id": "H1CS_1X"
     },
     {
      "g": "1. Yarı Çifte Şans",
      "n": "1 ve 2",
-     "p": 0.5394,
+     "p": 0.5445,
      "id": "H1CS_12"
     },
     {
      "g": "1. Yarı Çifte Şans",
      "n": "0 ve 2",
-     "p": 0.7265,
+     "p": 0.714,
      "id": "H1CS_X2"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.4029,
+     "p": 0.4177,
      "id": "H1TH_0.5_O"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.5971,
+     "p": 0.5823,
      "id": "H1TH_0.5_U"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.095,
+     "p": 0.1028,
      "id": "H1TH_1.5_O"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.905,
+     "p": 0.8972,
      "id": "H1TH_1.5_U"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.3961,
+     "p": 0.3931,
      "id": "H1TA_0.5_O"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.6039,
+     "p": 0.6069,
      "id": "H1TA_0.5_U"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.0915,
+     "p": 0.09,
      "id": "H1TA_1.5_O"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.9085,
+     "p": 0.91,
      "id": "H1TA_1.5_U"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "0:0",
-     "p": 0.3606,
+     "p": 0.3534,
      "id": "H1SC_0_0"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "0:1",
-     "p": 0.1819,
+     "p": 0.1765,
      "id": "H1SC_0_1"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "0:2",
-     "p": 0.0459,
+     "p": 0.0441,
      "id": "H1SC_0_2"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "1:0",
-     "p": 0.1859,
+     "p": 0.1911,
      "id": "H1SC_1_0"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "1:1",
-     "p": 0.0938,
+     "p": 0.0954,
      "id": "H1SC_1_1"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "1:2",
-     "p": 0.0237,
+     "p": 0.0238,
      "id": "H1SC_1_2"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "2:0",
-     "p": 0.0479,
+     "p": 0.0517,
      "id": "H1SC_2_0"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "2:1",
-     "p": 0.0242,
+     "p": 0.0258,
      "id": "H1SC_2_1"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "2:2",
-     "p": 0.0061,
+     "p": 0.0064,
      "id": "H1SC_2_2"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "diğer",
-     "p": 0.0301,
+     "p": 0.0318,
      "id": "H1SC_OTHER"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "1 ve Var",
-     "p": 0.0302,
+     "p": 0.0325,
      "id": "H1MSKG_1_Y"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "1 ve Yok",
-     "p": 0.2433,
+     "p": 0.2535,
      "id": "H1MSKG_1_N"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "1 ve Üst",
-     "p": 0.0875,
+     "p": 0.0949,
      "id": "H1MSOU_1_O"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "1 ve Alt",
-     "p": 0.1859,
+     "p": 0.1911,
      "id": "H1MSOU_1_U"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "0 ve Var",
-     "p": 0.1001,
+     "p": 0.1021,
      "id": "H1MSKG_X_Y"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "0 ve Yok",
-     "p": 0.3606,
+     "p": 0.3534,
      "id": "H1MSKG_X_N"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "0 ve Üst",
-     "p": 0.1001,
+     "p": 0.1021,
      "id": "H1MSOU_X_O"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "0 ve Alt",
-     "p": 0.3606,
+     "p": 0.3534,
      "id": "H1MSOU_X_U"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "2 ve Var",
-     "p": 0.0294,
+     "p": 0.0296,
      "id": "H1MSKG_2_Y"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "2 ve Yok",
-     "p": 0.2365,
+     "p": 0.2289,
      "id": "H1MSKG_2_N"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "2 ve Üst",
-     "p": 0.084,
+     "p": 0.082,
      "id": "H1MSOU_2_O"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "2 ve Alt",
-     "p": 0.1819,
+     "p": 0.1765,
      "id": "H1MSOU_2_U"
     },
     {
      "g": "2. Yarı Sonucu",
      "n": "1",
-     "p": 0.3059,
+     "p": 0.3201,
      "id": "H2_1"
     },
     {
      "g": "2. Yarı Sonucu",
      "n": "0",
-     "p": 0.3972,
+     "p": 0.3924,
      "id": "H2_X"
     },
     {
      "g": "2. Yarı Sonucu",
      "n": "2",
-     "p": 0.2969,
+     "p": 0.2875,
      "id": "H2_2"
     },
     {
      "g": "2. Yarı Karşılıklı Gol",
      "n": "Var",
-     "p": 0.2329,
+     "p": 0.239,
      "id": "H2KG_Y"
     },
     {
      "g": "2. Yarı Karşılıklı Gol",
      "n": "Yok",
-     "p": 0.7671,
+     "p": 0.761,
      "id": "H2KG_N"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.7323,
+     "p": 0.7391,
      "id": "H2OU_0.5_O"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.2677,
+     "p": 0.2609,
      "id": "H2OU_0.5_U"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.3795,
+     "p": 0.3886,
      "id": "H2OU_1.5_O"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.6205,
+     "p": 0.6114,
      "id": "H2OU_1.5_U"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.147,
+     "p": 0.1531,
      "id": "H2OU_2.5_O"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.853,
+     "p": 0.8469,
      "id": "H2OU_2.5_U"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "1/1",
-     "p": 0.2064,
+     "p": 0.2187,
      "id": "HTFT_1_1"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "1/2",
-     "p": 0.0181,
+     "p": 0.018,
      "id": "HTFT_1_2"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "1/0",
-     "p": 0.049,
+     "p": 0.0493,
      "id": "HTFT_1_X"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "2/1",
-     "p": 0.0186,
+     "p": 0.0198,
      "id": "HTFT_2_1"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "2/2",
-     "p": 0.1983,
+     "p": 0.1894,
      "id": "HTFT_2_2"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "2/0",
-     "p": 0.049,
+     "p": 0.0493,
      "id": "HTFT_2_X"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "0/1",
-     "p": 0.1409,
+     "p": 0.1458,
      "id": "HTFT_X_1"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "0/2",
-     "p": 0.1368,
+     "p": 0.131,
      "id": "HTFT_X_2"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "0/0",
-     "p": 0.1829,
+     "p": 0.1787,
      "id": "HTFT_X_X"
     },
     {
      "g": "Hangi Yarıda Daha Fazla Gol Olur",
      "n": "1.",
-     "p": 0.2888,
+     "p": 0.2896,
      "id": "MORE_1"
     },
     {
      "g": "Hangi Yarıda Daha Fazla Gol Olur",
      "n": "Eşit",
-     "p": 0.277,
+     "p": 0.2737,
      "id": "MORE_E"
     },
     {
      "g": "Hangi Yarıda Daha Fazla Gol Olur",
      "n": "2.",
-     "p": 0.4343,
+     "p": 0.4367,
      "id": "MORE_2"
     },
     {
@@ -27542,24 +27543,23 @@
   {
    "match_id": "2026-12-18_ELC_west_bromwich_albion_sheffield_united",
    "engine": "pro",
-   "sig": "1400911fc9d9",
+   "sig": "6338aaf79084",
    "competition": "ELC",
    "kickoff_utc": "2026-12-18T20:00:00Z",
    "kickoff_time_trt": "23:00",
    "home_team": "West Bromwich Albion",
    "away_team": "Sheffield United",
-   "simulated_at_utc": "2026-12-18T01:13:51.260668Z",
-   "model_source": "Dixon-Coles %80 + Elo %20",
-   "note": "Hakem atanmadı/girilmedi (çarpan 1.0)",
+   "simulated_at_utc": "2026-12-18T13:08:21.032077Z",
+   "model_source": "Dixon-Coles %80 + Elo %20 + stil",
+   "note": "",
    "degraded": false,
    "data_level": "tam",
    "caution": [
-    "Hakem henüz açıklanmadı",
-    "Hakem etkisi henüz test edilmedi",
+    "Hakem kart eğilimi ×1.05 (58 maç; tahmine katıldı)",
     "İlk 11 açıklanmadı / çekilemedi",
     "İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)"
    ],
-   "card_conf": "düşük",
+   "card_conf": "iyi",
    "standing": {
     "home": "4. sıra",
     "away": "8. sıra",
@@ -27577,120 +27577,122 @@
    "understat": null,
    "understat_applied": [],
    "fatigue_applied": [],
-   "style_applied": [],
+   "style_applied": [
+    "goals"
+   ],
    "lambdas": {
-    "home": 1.37,
-    "away": 1.096,
+    "home": 1.476,
+    "away": 1.056,
     "corners_h": 6.1,
     "corners_a": 4.39,
     "corners_t": 10.49,
-    "yellow_h": 1.87,
-    "yellow_a": 2.08,
-    "yellow_t": 3.96,
-    "fouls_t": 22.65
+    "yellow_h": 1.97,
+    "yellow_a": 2.19,
+    "yellow_t": 4.17,
+    "fouls_t": 22.91
    },
-   "referee": "-",
-   "referee_card_mult": null,
-   "top_scores": "1-1 (%13.1), 1-0 (%11.3), 0-1 (%8.9), 0-0 (%8.9), 2-1 (%8.7)",
+   "referee": "M Donohue",
+   "referee_card_mult": 1.05,
+   "top_scores": "1-1 (%13.0), 1-0 (%11.1), 2-1 (%9.1), 2-0 (%8.7), 0-0 (%8.6)",
    "p": {
-    "1": 0.427,
-    "X": 0.277,
-    "2": 0.2961,
-    "o15": 0.7086,
-    "o25": 0.4471,
-    "o35": 0.2355,
-    "btts": 0.5,
-    "ht1": 0.3238,
-    "htX": 0.4335,
-    "ht2": 0.2427,
+    "1": 0.4621,
+    "X": 0.2733,
+    "2": 0.2645,
+    "o15": 0.7253,
+    "o25": 0.4643,
+    "o35": 0.2492,
+    "btts": 0.5092,
+    "ht1": 0.3491,
+    "htX": 0.4251,
+    "ht2": 0.2259,
     "c85": 0.6731,
     "c95": 0.5697,
     "c105": 0.4661,
-    "y35": 0.5568,
-    "y45": 0.3624,
-    "red": 0.1057,
-    "dc1X": 0.7039,
-    "dcX2": 0.573
+    "y35": 0.5971,
+    "y45": 0.4034,
+    "red": 0.1083,
+    "dc1X": 0.7355,
+    "dcX2": 0.5379
    },
    "markets": {
-    "Maç Sonucu|MS 1": 0.427,
-    "Maç Sonucu|MS X": 0.277,
-    "Maç Sonucu|MS 2": 0.2961,
-    "Çifte Şans|1X": 0.7039,
-    "Çifte Şans|12": 0.723,
-    "Çifte Şans|X2": 0.573,
-    "Beraberlikte İade|İade 1": 0.5905,
-    "Beraberlikte İade|İade 2": 0.4095,
-    "Gol Alt/Üst|0.5 Üst": 0.9107,
-    "Gol Alt/Üst|0.5 Alt": 0.0893,
-    "Gol Alt/Üst|1.5 Üst": 0.7086,
-    "Gol Alt/Üst|1.5 Alt": 0.2914,
-    "Gol Alt/Üst|2.5 Üst": 0.4471,
-    "Gol Alt/Üst|2.5 Alt": 0.5529,
-    "Gol Alt/Üst|3.5 Üst": 0.2355,
-    "Gol Alt/Üst|3.5 Alt": 0.7645,
-    "Gol Alt/Üst|4.5 Üst": 0.1049,
-    "Gol Alt/Üst|4.5 Alt": 0.8951,
-    "Karşılıklı Gol|KG Var": 0.5,
-    "Karşılıklı Gol|KG Yok": 0.5,
-    "Takım Golü|Ev 0.5 Üst": 0.7455,
-    "Takım Golü|Ev 0.5 Alt": 0.2545,
-    "Takım Golü|Dep 0.5 Üst": 0.6652,
-    "Takım Golü|Dep 0.5 Alt": 0.3348,
-    "Takım Golü|Ev 1.5 Üst": 0.3976,
-    "Takım Golü|Ev 1.5 Alt": 0.6024,
-    "Takım Golü|Dep 1.5 Üst": 0.2996,
-    "Takım Golü|Dep 1.5 Alt": 0.7004,
-    "Takım Golü|Ev 2.5 Üst": 0.1594,
-    "Takım Golü|Ev 2.5 Alt": 0.8406,
-    "Takım Golü|Dep 2.5 Üst": 0.0992,
-    "Takım Golü|Dep 2.5 Alt": 0.9008,
-    "Toplam Gol Aralığı|0-1 gol": 0.2914,
-    "Toplam Gol Aralığı|2-3 gol": 0.4731,
-    "Toplam Gol Aralığı|4-5 gol": 0.1952,
-    "Toplam Gol Aralığı|6+ gol": 0.0403,
-    "Tek/Çift|Tek": 0.4887,
-    "Tek/Çift|Çift": 0.5113,
-    "Handikaplı MS|(-1) 1": 0.2022,
-    "Handikaplı MS|(-1) X": 0.2248,
-    "Handikaplı MS|(-1) 2": 0.573,
-    "Handikaplı MS|(+1) 1": 0.7039,
-    "Handikaplı MS|(+1) X": 0.1789,
-    "Handikaplı MS|(+1) 2": 0.1172,
-    "MS + 2.5|1 & Üst": 0.2345,
-    "MS + 2.5|1 & Alt": 0.1924,
-    "MS + KG|1 & Var": 0.1814,
-    "MS + KG|1 & Yok": 0.2455,
-    "MS + 2.5|X & Üst": 0.0566,
-    "MS + 2.5|X & Alt": 0.2203,
-    "MS + KG|X & Var": 0.1877,
-    "MS + KG|X & Yok": 0.0893,
-    "MS + 2.5|2 & Üst": 0.1559,
-    "MS + 2.5|2 & Alt": 0.1401,
-    "MS + KG|2 & Var": 0.1309,
-    "MS + KG|2 & Yok": 0.1652,
-    "KG + 2.5|Var & Üst": 0.369,
-    "KG + 2.5|Var & Alt": 0.131,
-    "KG + 2.5|Yok & Üst": 0.0782,
-    "KG + 2.5|Yok & Alt": 0.4219,
-    "İlk Yarı Sonucu|İY 1": 0.3238,
-    "İlk Yarı Sonucu|İY X": 0.4335,
-    "İlk Yarı Sonucu|İY 2": 0.2427,
-    "İlk Yarı Gol|İY 0.5 Üst": 0.6765,
-    "İlk Yarı Gol|İY 0.5 Alt": 0.3235,
-    "İlk Yarı Gol|İY 1.5 Üst": 0.3114,
-    "İlk Yarı Gol|İY 1.5 Alt": 0.6886,
-    "İlk Yarı Gol|İY 2.5 Üst": 0.1054,
-    "İlk Yarı Gol|İY 2.5 Alt": 0.8946,
-    "İY/MS|1/1": 0.2578,
-    "İY/MS|1/X": 0.0496,
-    "İY/MS|1/2": 0.0164,
-    "İY/MS|X/1": 0.1514,
-    "İY/MS|X/X": 0.1699,
-    "İY/MS|X/2": 0.1122,
-    "İY/MS|2/1": 0.0216,
-    "İY/MS|2/X": 0.0496,
-    "İY/MS|2/2": 0.1716,
+    "Maç Sonucu|MS 1": 0.4621,
+    "Maç Sonucu|MS X": 0.2733,
+    "Maç Sonucu|MS 2": 0.2645,
+    "Çifte Şans|1X": 0.7355,
+    "Çifte Şans|12": 0.7267,
+    "Çifte Şans|X2": 0.5379,
+    "Beraberlikte İade|İade 1": 0.6359,
+    "Beraberlikte İade|İade 2": 0.3641,
+    "Gol Alt/Üst|0.5 Üst": 0.9143,
+    "Gol Alt/Üst|0.5 Alt": 0.0857,
+    "Gol Alt/Üst|1.5 Üst": 0.7253,
+    "Gol Alt/Üst|1.5 Alt": 0.2747,
+    "Gol Alt/Üst|2.5 Üst": 0.4643,
+    "Gol Alt/Üst|2.5 Alt": 0.5357,
+    "Gol Alt/Üst|3.5 Üst": 0.2492,
+    "Gol Alt/Üst|3.5 Alt": 0.7508,
+    "Gol Alt/Üst|4.5 Üst": 0.1131,
+    "Gol Alt/Üst|4.5 Alt": 0.8869,
+    "Karşılıklı Gol|KG Var": 0.5092,
+    "Karşılıklı Gol|KG Yok": 0.4908,
+    "Takım Golü|Ev 0.5 Üst": 0.7714,
+    "Takım Golü|Ev 0.5 Alt": 0.2286,
+    "Takım Golü|Dep 0.5 Üst": 0.6521,
+    "Takım Golü|Dep 0.5 Alt": 0.3479,
+    "Takım Golü|Ev 1.5 Üst": 0.434,
+    "Takım Golü|Ev 1.5 Alt": 0.566,
+    "Takım Golü|Dep 1.5 Üst": 0.2848,
+    "Takım Golü|Dep 1.5 Alt": 0.7152,
+    "Takım Golü|Ev 2.5 Üst": 0.1851,
+    "Takım Golü|Ev 2.5 Alt": 0.8149,
+    "Takım Golü|Dep 2.5 Üst": 0.0909,
+    "Takım Golü|Dep 2.5 Alt": 0.9091,
+    "Toplam Gol Aralığı|0-1 gol": 0.2747,
+    "Toplam Gol Aralığı|2-3 gol": 0.4761,
+    "Toplam Gol Aralığı|4-5 gol": 0.205,
+    "Toplam Gol Aralığı|6+ gol": 0.0442,
+    "Tek/Çift|Tek": 0.4844,
+    "Tek/Çift|Çift": 0.5156,
+    "Handikaplı MS|(-1) 1": 0.2324,
+    "Handikaplı MS|(-1) X": 0.2297,
+    "Handikaplı MS|(-1) 2": 0.5379,
+    "Handikaplı MS|(+1) 1": 0.7355,
+    "Handikaplı MS|(+1) X": 0.1626,
+    "Handikaplı MS|(+1) 2": 0.102,
+    "MS + 2.5|1 & Üst": 0.2643,
+    "MS + 2.5|1 & Alt": 0.1978,
+    "MS + KG|1 & Var": 0.1999,
+    "MS + KG|1 & Yok": 0.2622,
+    "MS + 2.5|X & Üst": 0.0575,
+    "MS + 2.5|X & Alt": 0.2158,
+    "MS + KG|X & Var": 0.1876,
+    "MS + KG|X & Yok": 0.0857,
+    "MS + 2.5|2 & Üst": 0.1424,
+    "MS + 2.5|2 & Alt": 0.1221,
+    "MS + KG|2 & Var": 0.1217,
+    "MS + KG|2 & Yok": 0.1429,
+    "KG + 2.5|Var & Üst": 0.3791,
+    "KG + 2.5|Var & Alt": 0.1301,
+    "KG + 2.5|Yok & Üst": 0.0852,
+    "KG + 2.5|Yok & Alt": 0.4056,
+    "İlk Yarı Sonucu|İY 1": 0.3491,
+    "İlk Yarı Sonucu|İY X": 0.4251,
+    "İlk Yarı Sonucu|İY 2": 0.2259,
+    "İlk Yarı Gol|İY 0.5 Üst": 0.686,
+    "İlk Yarı Gol|İY 0.5 Alt": 0.314,
+    "İlk Yarı Gol|İY 1.5 Üst": 0.3223,
+    "İlk Yarı Gol|İY 1.5 Alt": 0.6777,
+    "İlk Yarı Gol|İY 2.5 Üst": 0.1116,
+    "İlk Yarı Gol|İY 2.5 Alt": 0.8884,
+    "İY/MS|1/1": 0.2847,
+    "İY/MS|1/X": 0.049,
+    "İY/MS|1/2": 0.0154,
+    "İY/MS|X/1": 0.1603,
+    "İY/MS|X/X": 0.163,
+    "İY/MS|X/2": 0.1018,
+    "İY/MS|2/1": 0.0233,
+    "İY/MS|2/X": 0.049,
+    "İY/MS|2/2": 0.1535,
     "Korner|Toplam 7.5 Üst": 0.7689,
     "Korner|Toplam 7.5 Alt": 0.2311,
     "Korner|Toplam 8.5 Üst": 0.6731,
@@ -27726,689 +27728,689 @@
     "Korner|Korner Ev çok": 0.6187,
     "Korner|Korner eşit": 0.0982,
     "Korner|Korner Dep çok": 0.2831,
-    "Sarı Kart|Toplam 1.5 Üst": 0.904,
-    "Sarı Kart|Toplam 1.5 Alt": 0.096,
-    "Sarı Kart|Toplam 2.5 Üst": 0.7538,
-    "Sarı Kart|Toplam 2.5 Alt": 0.2462,
-    "Sarı Kart|Toplam 3.5 Üst": 0.5568,
-    "Sarı Kart|Toplam 3.5 Alt": 0.4432,
-    "Sarı Kart|Toplam 4.5 Üst": 0.3624,
-    "Sarı Kart|Toplam 4.5 Alt": 0.6376,
-    "Sarı Kart|Toplam 5.5 Üst": 0.2087,
-    "Sarı Kart|Toplam 5.5 Alt": 0.7913,
-    "Sarı Kart|Toplam 6.5 Üst": 0.1071,
-    "Sarı Kart|Toplam 6.5 Alt": 0.8929,
-    "Sarı Kart|Ev 0.5 Üst": 0.845,
-    "Sarı Kart|Ev 0.5 Alt": 0.155,
-    "Sarı Kart|Dep 0.5 Üst": 0.874,
-    "Sarı Kart|Dep 0.5 Alt": 0.126,
-    "Sarı Kart|Ev 1.5 Üst": 0.5574,
-    "Sarı Kart|Ev 1.5 Alt": 0.4426,
-    "Sarı Kart|Dep 1.5 Üst": 0.6143,
-    "Sarı Kart|Dep 1.5 Alt": 0.3857,
-    "Sarı Kart|Ev 2.5 Üst": 0.2892,
-    "Sarı Kart|Ev 2.5 Alt": 0.7108,
-    "Sarı Kart|Dep 2.5 Üst": 0.3454,
-    "Sarı Kart|Dep 2.5 Alt": 0.6546,
-    "Sarı Kart|Sarı Ev çok": 0.3564,
-    "Sarı Kart|Sarı eşit": 0.2067,
-    "Sarı Kart|Sarı Dep çok": 0.4369,
-    "Kırmızı Kart|Kırmızı var": 0.1057,
-    "Kırmızı Kart|Kırmızı yok": 0.8943,
-    "Kırmızı Kart|Ev kırmızı": 0.0504,
-    "Kırmızı Kart|Dep kırmızı": 0.0582,
-    "Faul|Toplam 20.5 Üst": 0.6582,
-    "Faul|Toplam 20.5 Alt": 0.3418,
-    "Faul|Toplam 22.5 Üst": 0.4967,
-    "Faul|Toplam 22.5 Alt": 0.5033,
-    "Faul|Toplam 24.5 Üst": 0.3404,
-    "Faul|Toplam 24.5 Alt": 0.6596,
-    "Faul|Toplam 26.5 Üst": 0.211,
-    "Faul|Toplam 26.5 Alt": 0.789,
-    "Faul|Toplam 28.5 Üst": 0.1181,
-    "Faul|Toplam 28.5 Alt": 0.8819
+    "Sarı Kart|Toplam 1.5 Üst": 0.9188,
+    "Sarı Kart|Toplam 1.5 Alt": 0.0812,
+    "Sarı Kart|Toplam 2.5 Üst": 0.7837,
+    "Sarı Kart|Toplam 2.5 Alt": 0.2163,
+    "Sarı Kart|Toplam 3.5 Üst": 0.5971,
+    "Sarı Kart|Toplam 3.5 Alt": 0.4029,
+    "Sarı Kart|Toplam 4.5 Üst": 0.4034,
+    "Sarı Kart|Toplam 4.5 Alt": 0.5966,
+    "Sarı Kart|Toplam 5.5 Üst": 0.242,
+    "Sarı Kart|Toplam 5.5 Alt": 0.758,
+    "Sarı Kart|Toplam 6.5 Üst": 0.1297,
+    "Sarı Kart|Toplam 6.5 Alt": 0.8703,
+    "Sarı Kart|Ev 0.5 Üst": 0.8596,
+    "Sarı Kart|Ev 0.5 Alt": 0.1404,
+    "Sarı Kart|Dep 0.5 Üst": 0.8871,
+    "Sarı Kart|Dep 0.5 Alt": 0.1129,
+    "Sarı Kart|Ev 1.5 Üst": 0.5853,
+    "Sarı Kart|Ev 1.5 Alt": 0.4147,
+    "Sarı Kart|Dep 1.5 Üst": 0.6421,
+    "Sarı Kart|Dep 1.5 Alt": 0.3579,
+    "Sarı Kart|Ev 2.5 Üst": 0.316,
+    "Sarı Kart|Ev 2.5 Alt": 0.684,
+    "Sarı Kart|Dep 2.5 Üst": 0.3751,
+    "Sarı Kart|Dep 2.5 Alt": 0.6249,
+    "Sarı Kart|Sarı Ev çok": 0.3582,
+    "Sarı Kart|Sarı eşit": 0.2008,
+    "Sarı Kart|Sarı Dep çok": 0.441,
+    "Kırmızı Kart|Kırmızı var": 0.1083,
+    "Kırmızı Kart|Kırmızı yok": 0.8917,
+    "Kırmızı Kart|Ev kırmızı": 0.0516,
+    "Kırmızı Kart|Dep kırmızı": 0.0597,
+    "Faul|Toplam 20.5 Üst": 0.6772,
+    "Faul|Toplam 20.5 Alt": 0.3228,
+    "Faul|Toplam 22.5 Üst": 0.5179,
+    "Faul|Toplam 22.5 Alt": 0.4821,
+    "Faul|Toplam 24.5 Üst": 0.3604,
+    "Faul|Toplam 24.5 Alt": 0.6396,
+    "Faul|Toplam 26.5 Üst": 0.2272,
+    "Faul|Toplam 26.5 Alt": 0.7728,
+    "Faul|Toplam 28.5 Üst": 0.1295,
+    "Faul|Toplam 28.5 Alt": 0.8705
    },
    "iddaa": [
     {
      "g": "Maç Sonucu",
      "n": "1",
-     "p": 0.427,
+     "p": 0.4621,
      "id": "MS_1"
     },
     {
      "g": "Maç Sonucu",
      "n": "0",
-     "p": 0.277,
+     "p": 0.2733,
      "id": "MS_X"
     },
     {
      "g": "Maç Sonucu",
      "n": "2",
-     "p": 0.2961,
+     "p": 0.2645,
      "id": "MS_2"
     },
     {
      "g": "Çifte Şans",
      "n": "1 ve 0",
-     "p": 0.7039,
+     "p": 0.7355,
      "id": "CS_1X"
     },
     {
      "g": "Çifte Şans",
      "n": "1 ve 2",
-     "p": 0.723,
+     "p": 0.7267,
      "id": "CS_12"
     },
     {
      "g": "Çifte Şans",
      "n": "0 ve 2",
-     "p": 0.573,
+     "p": 0.5379,
      "id": "CS_X2"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:1)",
      "n": "1",
-     "p": 0.2022,
+     "p": 0.2324,
      "id": "HCP_A1_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:1)",
      "n": "0",
-     "p": 0.2248,
+     "p": 0.2297,
      "id": "HCP_A1_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:1)",
      "n": "2",
-     "p": 0.573,
+     "p": 0.5379,
      "id": "HCP_A1_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (1:0)",
      "n": "1",
-     "p": 0.7039,
+     "p": 0.7355,
      "id": "HCP_H1_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (1:0)",
      "n": "0",
-     "p": 0.1789,
+     "p": 0.1626,
      "id": "HCP_H1_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (1:0)",
      "n": "2",
-     "p": 0.1172,
+     "p": 0.102,
      "id": "HCP_H1_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:2)",
      "n": "1",
-     "p": 0.0745,
+     "p": 0.0911,
      "id": "HCP_A2_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:2)",
      "n": "0",
-     "p": 0.1277,
+     "p": 0.1413,
      "id": "HCP_A2_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:2)",
      "n": "2",
-     "p": 0.7978,
+     "p": 0.7676,
      "id": "HCP_A2_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (2:0)",
      "n": "1",
-     "p": 0.8828,
+     "p": 0.898,
      "id": "HCP_H2_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (2:0)",
      "n": "0",
-     "p": 0.0817,
+     "p": 0.0723,
      "id": "HCP_H2_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (2:0)",
      "n": "2",
-     "p": 0.0354,
+     "p": 0.0296,
      "id": "HCP_H2_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:3)",
      "n": "1",
-     "p": 0.0223,
+     "p": 0.0291,
      "id": "HCP_A3_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:3)",
      "n": "0",
-     "p": 0.0522,
+     "p": 0.062,
      "id": "HCP_A3_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (0:3)",
      "n": "2",
-     "p": 0.9255,
+     "p": 0.9089,
      "id": "HCP_A3_2"
     },
     {
      "g": "Handikaplı Maç Sonucu (3:0)",
      "n": "1",
-     "p": 0.9646,
+     "p": 0.9704,
      "id": "HCP_H3_1"
     },
     {
      "g": "Handikaplı Maç Sonucu (3:0)",
      "n": "0",
-     "p": 0.0268,
+     "p": 0.0227,
      "id": "HCP_H3_X"
     },
     {
      "g": "Handikaplı Maç Sonucu (3:0)",
      "n": "2",
-     "p": 0.0086,
+     "p": 0.0069,
      "id": "HCP_H3_2"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.9107,
+     "p": 0.9143,
      "id": "OU_0.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.0893,
+     "p": 0.0857,
      "id": "OU_0.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.7086,
+     "p": 0.7253,
      "id": "OU_1.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.2914,
+     "p": 0.2747,
      "id": "OU_1.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.4471,
+     "p": 0.4643,
      "id": "OU_2.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.5529,
+     "p": 0.5357,
      "id": "OU_2.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 3.5",
-     "p": 0.2355,
+     "p": 0.2492,
      "id": "OU_3.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 3.5",
-     "p": 0.7645,
+     "p": 0.7508,
      "id": "OU_3.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 4.5",
-     "p": 0.1049,
+     "p": 0.1131,
      "id": "OU_4.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 4.5",
-     "p": 0.8951,
+     "p": 0.8869,
      "id": "OU_4.5_U"
     },
     {
      "g": "Alt/Üst",
      "n": "Üst 5.5",
-     "p": 0.0403,
+     "p": 0.0442,
      "id": "OU_5.5_O"
     },
     {
      "g": "Alt/Üst",
      "n": "Alt 5.5",
-     "p": 0.9597,
+     "p": 0.9558,
      "id": "OU_5.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.7455,
+     "p": 0.7714,
      "id": "TH_0.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.2545,
+     "p": 0.2286,
      "id": "TH_0.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.3976,
+     "p": 0.434,
      "id": "TH_1.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.6024,
+     "p": 0.566,
      "id": "TH_1.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.1594,
+     "p": 0.1851,
      "id": "TH_2.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.8406,
+     "p": 0.8149,
      "id": "TH_2.5_U"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Üst 3.5",
-     "p": 0.0506,
+     "p": 0.0626,
      "id": "TH_3.5_O"
     },
     {
      "g": "Ev Sahibi Alt/Üst",
      "n": "Alt 3.5",
-     "p": 0.9494,
+     "p": 0.9374,
      "id": "TH_3.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.6652,
+     "p": 0.6521,
      "id": "TA_0.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.3348,
+     "p": 0.3479,
      "id": "TA_0.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.2996,
+     "p": 0.2848,
      "id": "TA_1.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.7004,
+     "p": 0.7152,
      "id": "TA_1.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.0992,
+     "p": 0.0909,
      "id": "TA_2.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.9008,
+     "p": 0.9091,
      "id": "TA_2.5_U"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Üst 3.5",
-     "p": 0.0258,
+     "p": 0.0226,
      "id": "TA_3.5_O"
     },
     {
      "g": "Deplasman Alt/Üst",
      "n": "Alt 3.5",
-     "p": 0.9742,
+     "p": 0.9774,
      "id": "TA_3.5_U"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "0-1",
-     "p": 0.2914,
+     "p": 0.2747,
      "id": "TG_0_1"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "2-3",
-     "p": 0.4731,
+     "p": 0.4761,
      "id": "TG_2_3"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "4-5",
-     "p": 0.1952,
+     "p": 0.205,
      "id": "TG_4_5"
     },
     {
      "g": "Toplam Gol Aralığı",
      "n": "6+",
-     "p": 0.0403,
+     "p": 0.0442,
      "id": "TG_6_99"
     },
     {
      "g": "Karşılıklı Gol",
      "n": "Var",
-     "p": 0.5,
+     "p": 0.5092,
      "id": "KG_Y"
     },
     {
      "g": "Karşılıklı Gol",
      "n": "Yok",
-     "p": 0.5,
+     "p": 0.4908,
      "id": "KG_N"
     },
     {
      "g": "Tek / Çift",
      "n": "Tek",
-     "p": 0.4887,
+     "p": 0.4844,
      "id": "TC_T"
     },
     {
      "g": "Tek / Çift",
      "n": "Çift",
-     "p": 0.5113,
+     "p": 0.5156,
      "id": "TC_C"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "1 ve Var",
-     "p": 0.1814,
+     "p": 0.1999,
      "id": "MSKG_1_Y"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "1 ve Yok",
-     "p": 0.2455,
+     "p": 0.2622,
      "id": "MSKG_1_N"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "1 ve Üst",
-     "p": 0.3142,
+     "p": 0.3509,
      "id": "MSOU_1_1.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "1 ve Alt",
-     "p": 0.1128,
+     "p": 0.1112,
      "id": "MSOU_1_1.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "1 ve Üst",
-     "p": 0.2345,
+     "p": 0.2643,
      "id": "MSOU_1_2.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "1 ve Alt",
-     "p": 0.1924,
+     "p": 0.1978,
      "id": "MSOU_1_2.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "1 ve Üst",
-     "p": 0.1112,
+     "p": 0.1303,
      "id": "MSOU_1_3.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "1 ve Alt",
-     "p": 0.3158,
+     "p": 0.3318,
      "id": "MSOU_1_3.5_U"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "0 ve Var",
-     "p": 0.1877,
+     "p": 0.1876,
      "id": "MSKG_X_Y"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "0 ve Yok",
-     "p": 0.0893,
+     "p": 0.0857,
      "id": "MSKG_X_N"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "0 ve Üst",
-     "p": 0.1877,
+     "p": 0.1876,
      "id": "MSOU_X_1.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "0 ve Alt",
-     "p": 0.0893,
+     "p": 0.0857,
      "id": "MSOU_X_1.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "0 ve Üst",
-     "p": 0.0566,
+     "p": 0.0575,
      "id": "MSOU_X_2.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "0 ve Alt",
-     "p": 0.2203,
+     "p": 0.2158,
      "id": "MSOU_X_2.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "0 ve Üst",
-     "p": 0.0566,
+     "p": 0.0575,
      "id": "MSOU_X_3.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "0 ve Alt",
-     "p": 0.2203,
+     "p": 0.2158,
      "id": "MSOU_X_3.5_U"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "2 ve Var",
-     "p": 0.1309,
+     "p": 0.1217,
      "id": "MSKG_2_Y"
     },
     {
      "g": "Maç Sonucu ve Karşılıklı Gol",
      "n": "2 ve Yok",
-     "p": 0.1652,
+     "p": 0.1429,
      "id": "MSKG_2_N"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "2 ve Üst",
-     "p": 0.2068,
+     "p": 0.1868,
      "id": "MSOU_2_1.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 1.5",
      "n": "2 ve Alt",
-     "p": 0.0893,
+     "p": 0.0778,
      "id": "MSOU_2_1.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "2 ve Üst",
-     "p": 0.1559,
+     "p": 0.1424,
      "id": "MSOU_2_2.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 2.5",
      "n": "2 ve Alt",
-     "p": 0.1401,
+     "p": 0.1221,
      "id": "MSOU_2_2.5_U"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "2 ve Üst",
-     "p": 0.0677,
+     "p": 0.0614,
      "id": "MSOU_2_3.5_O"
     },
     {
      "g": "Maç Sonucu ve Alt/Üst 3.5",
      "n": "2 ve Alt",
-     "p": 0.2284,
+     "p": 0.2031,
      "id": "MSOU_2_3.5_U"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Var ve Üst",
-     "p": 0.369,
+     "p": 0.3791,
      "id": "KGOU_Y_O"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Var ve Alt",
-     "p": 0.131,
+     "p": 0.1301,
      "id": "KGOU_Y_U"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Yok ve Üst",
-     "p": 0.0782,
+     "p": 0.0852,
      "id": "KGOU_N_O"
     },
     {
      "g": "Karşılıklı Gol ve Alt/Üst 2.5",
      "n": "KG Yok ve Alt",
-     "p": 0.4219,
+     "p": 0.4056,
      "id": "KGOU_N_U"
     },
     {
      "g": "Maç Skoru",
      "n": "0:0",
-     "p": 0.0893,
+     "p": 0.0857,
      "id": "SC_0_0"
     },
     {
      "g": "Maç Skoru",
      "n": "0:1",
-     "p": 0.0893,
+     "p": 0.0778,
      "id": "SC_0_1"
     },
     {
      "g": "Maç Skoru",
      "n": "0:2",
-     "p": 0.0508,
+     "p": 0.0443,
      "id": "SC_0_2"
     },
     {
      "g": "Maç Skoru",
      "n": "0:3",
-     "p": 0.0186,
+     "p": 0.0156,
      "id": "SC_0_3"
     },
     {
      "g": "Maç Skoru",
      "n": "0:4",
-     "p": 0.0051,
+     "p": 0.0041,
      "id": "SC_0_4"
     },
     {
      "g": "Maç Skoru",
      "n": "1:0",
-     "p": 0.1128,
+     "p": 0.1112,
      "id": "SC_1_0"
     },
     {
      "g": "Maç Skoru",
      "n": "1:1",
-     "p": 0.131,
+     "p": 0.1301,
      "id": "SC_1_1"
     },
     {
      "g": "Maç Skoru",
      "n": "1:2",
-     "p": 0.0696,
+     "p": 0.0654,
      "id": "SC_1_2"
     },
     {
      "g": "Maç Skoru",
      "n": "1:3",
-     "p": 0.0255,
+     "p": 0.023,
      "id": "SC_1_3"
     },
     {
      "g": "Maç Skoru",
      "n": "1:4",
-     "p": 0.007,
+     "p": 0.0061,
      "id": "SC_1_4"
     },
     {
      "g": "Maç Skoru",
      "n": "2:0",
-     "p": 0.0796,
+     "p": 0.0866,
      "id": "SC_2_0"
     },
     {
      "g": "Maç Skoru",
      "n": "2:1",
-     "p": 0.0871,
+     "p": 0.0914,
      "id": "SC_2_1"
     },
     {
      "g": "Maç Skoru",
      "n": "2:2",
-     "p": 0.0478,
+     "p": 0.0483,
      "id": "SC_2_2"
     },
     {
      "g": "Maç Skoru",
      "n": "2:3",
-     "p": 0.0175,
+     "p": 0.017,
      "id": "SC_2_3"
     },
     {
      "g": "Maç Skoru",
      "n": "2:4",
-     "p": 0.0049,
+     "p": 0.0045,
      "id": "SC_2_4"
     },
     {
      "g": "Maç Skoru",
      "n": "3:0",
-     "p": 0.0363,
+     "p": 0.0426,
      "id": "SC_3_0"
     },
     {
      "g": "Maç Skoru",
      "n": "3:1",
-     "p": 0.0398,
+     "p": 0.045,
      "id": "SC_3_1"
     },
     {
      "g": "Maç Skoru",
      "n": "3:2",
-     "p": 0.0219,
+     "p": 0.0237,
      "id": "SC_3_2"
     },
     {
      "g": "Maç Skoru",
      "n": "3:3",
-     "p": 0.0081,
+     "p": 0.0084,
      "id": "SC_3_3"
     },
     {
@@ -28420,25 +28422,25 @@
     {
      "g": "Maç Skoru",
      "n": "4:0",
-     "p": 0.0124,
+     "p": 0.0157,
      "id": "SC_4_0"
     },
     {
      "g": "Maç Skoru",
      "n": "4:1",
-     "p": 0.0137,
+     "p": 0.0166,
      "id": "SC_4_1"
     },
     {
      "g": "Maç Skoru",
      "n": "4:2",
-     "p": 0.0075,
+     "p": 0.0088,
      "id": "SC_4_2"
     },
     {
      "g": "Maç Skoru",
      "n": "4:3",
-     "p": 0.0028,
+     "p": 0.0031,
      "id": "SC_4_3"
     },
     {
@@ -28450,427 +28452,427 @@
     {
      "g": "Maç Skoru",
      "n": "diğer",
-     "p": 0.0186,
+     "p": 0.022,
      "id": "SC_OTHER"
     },
     {
      "g": "İlk Golü Kim Atar",
      "n": "1",
-     "p": 0.5083,
+     "p": 0.5366,
      "id": "FG_1"
     },
     {
      "g": "İlk Golü Kim Atar",
      "n": "Olmaz",
-     "p": 0.0849,
+     "p": 0.0795,
      "id": "FG_0"
     },
     {
      "g": "İlk Golü Kim Atar",
      "n": "2",
-     "p": 0.4068,
+     "p": 0.3839,
      "id": "FG_2"
     },
     {
      "g": "1. Yarı Sonucu",
      "n": "1",
-     "p": 0.3238,
+     "p": 0.3491,
      "id": "H1_1"
     },
     {
      "g": "1. Yarı Sonucu",
      "n": "0",
-     "p": 0.4335,
+     "p": 0.4251,
      "id": "H1_X"
     },
     {
      "g": "1. Yarı Sonucu",
      "n": "2",
-     "p": 0.2427,
+     "p": 0.2259,
      "id": "H1_2"
     },
     {
      "g": "1. Yarı Karşılıklı Gol",
      "n": "Var",
-     "p": 0.1837,
+     "p": 0.1881,
      "id": "H1KG_Y"
     },
     {
      "g": "1. Yarı Karşılıklı Gol",
      "n": "Yok",
-     "p": 0.8163,
+     "p": 0.8119,
      "id": "H1KG_N"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.6765,
+     "p": 0.686,
      "id": "H1OU_0.5_O"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.3235,
+     "p": 0.314,
      "id": "H1OU_0.5_U"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.3114,
+     "p": 0.3223,
      "id": "H1OU_1.5_O"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.6886,
+     "p": 0.6777,
      "id": "H1OU_1.5_U"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.1054,
+     "p": 0.1116,
      "id": "H1OU_2.5_O"
     },
     {
      "g": "1. Yarı Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.8946,
+     "p": 0.8884,
      "id": "H1OU_2.5_U"
     },
     {
      "g": "1. Yarı Çifte Şans",
      "n": "1 ve 0",
-     "p": 0.7573,
+     "p": 0.7741,
      "id": "H1CS_1X"
     },
     {
      "g": "1. Yarı Çifte Şans",
      "n": "1 ve 2",
-     "p": 0.5665,
+     "p": 0.5749,
      "id": "H1CS_12"
     },
     {
      "g": "1. Yarı Çifte Şans",
      "n": "0 ve 2",
-     "p": 0.6762,
+     "p": 0.6509,
      "id": "H1CS_X2"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.4657,
+     "p": 0.491,
      "id": "H1TH_0.5_O"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.5343,
+     "p": 0.509,
      "id": "H1TH_0.5_U"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.1308,
+     "p": 0.1473,
      "id": "H1TH_1.5_O"
     },
     {
      "g": "Ev Sahibi 1. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.8692,
+     "p": 0.8527,
      "id": "H1TH_1.5_U"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.3945,
+     "p": 0.3832,
      "id": "H1TA_0.5_O"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.6055,
+     "p": 0.6168,
      "id": "H1TA_0.5_U"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.0907,
+     "p": 0.0851,
      "id": "H1TA_1.5_O"
     },
     {
      "g": "Deplasman 1. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.9093,
+     "p": 0.9149,
      "id": "H1TA_1.5_U"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "0:0",
-     "p": 0.3235,
+     "p": 0.314,
      "id": "H1SC_0_0"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "0:1",
-     "p": 0.1623,
+     "p": 0.1517,
      "id": "H1SC_0_1"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "0:2",
-     "p": 0.0407,
+     "p": 0.0366,
      "id": "H1SC_0_2"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "1:0",
-     "p": 0.2028,
+     "p": 0.212,
      "id": "H1SC_1_0"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "1:1",
-     "p": 0.1017,
+     "p": 0.1024,
      "id": "H1SC_1_1"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "1:2",
-     "p": 0.0255,
+     "p": 0.0247,
      "id": "H1SC_1_2"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "2:0",
-     "p": 0.0636,
+     "p": 0.0716,
      "id": "H1SC_2_0"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "2:1",
-     "p": 0.0319,
+     "p": 0.0346,
      "id": "H1SC_2_1"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "2:2",
-     "p": 0.008,
+     "p": 0.0084,
      "id": "H1SC_2_2"
     },
     {
      "g": "1. Yarı Skoru",
      "n": "diğer",
-     "p": 0.04,
+     "p": 0.0439,
      "id": "H1SC_OTHER"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "1 ve Var",
-     "p": 0.0418,
+     "p": 0.0462,
      "id": "H1MSKG_1_Y"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "1 ve Yok",
-     "p": 0.282,
+     "p": 0.3029,
      "id": "H1MSKG_1_N"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "1 ve Üst",
-     "p": 0.121,
+     "p": 0.137,
      "id": "H1MSOU_1_O"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "1 ve Alt",
-     "p": 0.2028,
+     "p": 0.212,
      "id": "H1MSOU_1_U"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "0 ve Var",
-     "p": 0.11,
+     "p": 0.1111,
      "id": "H1MSKG_X_Y"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "0 ve Yok",
-     "p": 0.3235,
+     "p": 0.314,
      "id": "H1MSKG_X_N"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "0 ve Üst",
-     "p": 0.11,
+     "p": 0.1111,
      "id": "H1MSOU_X_O"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "0 ve Alt",
-     "p": 0.3235,
+     "p": 0.314,
      "id": "H1MSOU_X_U"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "2 ve Var",
-     "p": 0.0319,
+     "p": 0.0308,
      "id": "H1MSKG_2_Y"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol",
      "n": "2 ve Yok",
-     "p": 0.2108,
+     "p": 0.195,
      "id": "H1MSKG_2_N"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "2 ve Üst",
-     "p": 0.0804,
+     "p": 0.0742,
      "id": "H1MSOU_2_O"
     },
     {
      "g": "1. Yarı Sonucu ve 1. Yarı Alt/Üst 1.5",
      "n": "2 ve Alt",
-     "p": 0.1623,
+     "p": 0.1517,
      "id": "H1MSOU_2_U"
     },
     {
      "g": "2. Yarı Sonucu",
      "n": "1",
-     "p": 0.3494,
+     "p": 0.3771,
      "id": "H2_1"
     },
     {
      "g": "2. Yarı Sonucu",
      "n": "0",
-     "p": 0.3919,
+     "p": 0.3834,
      "id": "H2_X"
     },
     {
      "g": "2. Yarı Sonucu",
      "n": "2",
-     "p": 0.2588,
+     "p": 0.2395,
      "id": "H2_2"
     },
     {
      "g": "2. Yarı Karşılıklı Gol",
      "n": "Var",
-     "p": 0.235,
+     "p": 0.2402,
      "id": "H2KG_Y"
     },
     {
      "g": "2. Yarı Karşılıklı Gol",
      "n": "Yok",
-     "p": 0.765,
+     "p": 0.7598,
      "id": "H2KG_N"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.7375,
+     "p": 0.7467,
      "id": "H2OU_0.5_O"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.2625,
+     "p": 0.2533,
      "id": "H2OU_0.5_U"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.3865,
+     "p": 0.3988,
      "id": "H2OU_1.5_O"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.6135,
+     "p": 0.6012,
      "id": "H2OU_1.5_U"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.1517,
+     "p": 0.16,
      "id": "H2OU_2.5_O"
     },
     {
      "g": "2. Yarı Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.8483,
+     "p": 0.84,
      "id": "H2OU_2.5_U"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "1/1",
-     "p": 0.2578,
+     "p": 0.2847,
      "id": "HTFT_1_1"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "1/2",
-     "p": 0.0164,
+     "p": 0.0154,
      "id": "HTFT_1_2"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "1/0",
-     "p": 0.0496,
+     "p": 0.049,
      "id": "HTFT_1_X"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "2/1",
-     "p": 0.0216,
+     "p": 0.0233,
      "id": "HTFT_2_1"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "2/2",
-     "p": 0.1716,
+     "p": 0.1535,
      "id": "HTFT_2_2"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "2/0",
-     "p": 0.0496,
+     "p": 0.049,
      "id": "HTFT_2_X"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "0/1",
-     "p": 0.1514,
+     "p": 0.1603,
      "id": "HTFT_X_1"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "0/2",
-     "p": 0.1122,
+     "p": 0.1018,
      "id": "HTFT_X_2"
     },
     {
      "g": "İlk Yarı / Maç Sonucu",
      "n": "0/0",
-     "p": 0.1699,
+     "p": 0.163,
      "id": "HTFT_X_X"
     },
     {
      "g": "Hangi Yarıda Daha Fazla Gol Olur",
      "n": "1.",
-     "p": 0.3148,
+     "p": 0.3161,
      "id": "MORE_1"
     },
     {
      "g": "Hangi Yarıda Daha Fazla Gol Olur",
      "n": "Eşit",
-     "p": 0.2704,
+     "p": 0.2662,
      "id": "MORE_E"
     },
     {
      "g": "Hangi Yarıda Daha Fazla Gol Olur",
      "n": "2.",
-     "p": 0.4148,
+     "p": 0.4177,
      "id": "MORE_2"
     },
     {
@@ -29224,174 +29226,169 @@
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.7538,
+     "p": 0.7837,
      "id": "YO_2.5_O"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.2462,
+     "p": 0.2163,
      "id": "YO_2.5_U"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Üst 3.5",
-     "p": 0.5568,
+     "p": 0.5971,
      "id": "YO_3.5_O"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Alt 3.5",
-     "p": 0.4432,
+     "p": 0.4029,
      "id": "YO_3.5_U"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Üst 4.5",
-     "p": 0.3624,
+     "p": 0.4034,
      "id": "YO_4.5_O"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Alt 4.5",
-     "p": 0.6376,
+     "p": 0.5966,
      "id": "YO_4.5_U"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Üst 5.5",
-     "p": 0.2087,
+     "p": 0.242,
      "id": "YO_5.5_O"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Alt 5.5",
-     "p": 0.7913,
+     "p": 0.758,
      "id": "YO_5.5_U"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Üst 6.5",
-     "p": 0.1071,
+     "p": 0.1297,
      "id": "YO_6.5_O"
     },
     {
      "g": "Sarı Kart Alt/Üst",
      "n": "Alt 6.5",
-     "p": 0.8929,
+     "p": 0.8703,
      "id": "YO_6.5_U"
     },
     {
      "g": "Ev Sahibi Sarı Kart Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.845,
+     "p": 0.8596,
      "id": "YH_0.5_O"
     },
     {
      "g": "Ev Sahibi Sarı Kart Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.155,
+     "p": 0.1404,
      "id": "YH_0.5_U"
     },
     {
      "g": "Ev Sahibi Sarı Kart Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.5574,
+     "p": 0.5853,
      "id": "YH_1.5_O"
     },
     {
      "g": "Ev Sahibi Sarı Kart Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.4426,
+     "p": 0.4147,
      "id": "YH_1.5_U"
     },
     {
      "g": "Ev Sahibi Sarı Kart Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.2892,
+     "p": 0.316,
      "id": "YH_2.5_O"
     },
     {
      "g": "Ev Sahibi Sarı Kart Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.7108,
+     "p": 0.684,
      "id": "YH_2.5_U"
     },
     {
      "g": "Deplasman Sarı Kart Alt/Üst",
      "n": "Üst 0.5",
-     "p": 0.874,
+     "p": 0.8871,
      "id": "YA_0.5_O"
     },
     {
      "g": "Deplasman Sarı Kart Alt/Üst",
      "n": "Alt 0.5",
-     "p": 0.126,
+     "p": 0.1129,
      "id": "YA_0.5_U"
     },
     {
      "g": "Deplasman Sarı Kart Alt/Üst",
      "n": "Üst 1.5",
-     "p": 0.6143,
+     "p": 0.6421,
      "id": "YA_1.5_O"
     },
     {
      "g": "Deplasman Sarı Kart Alt/Üst",
      "n": "Alt 1.5",
-     "p": 0.3857,
+     "p": 0.3579,
      "id": "YA_1.5_U"
     },
     {
      "g": "Deplasman Sarı Kart Alt/Üst",
      "n": "Üst 2.5",
-     "p": 0.3454,
+     "p": 0.3751,
      "id": "YA_2.5_O"
     },
     {
      "g": "Deplasman Sarı Kart Alt/Üst",
      "n": "Alt 2.5",
-     "p": 0.6546,
+     "p": 0.6249,
      "id": "YA_2.5_U"
     },
     {
      "g": "Hangi Takım Daha Çok Kart Görür",
      "n": "1",
-     "p": 0.3564,
+     "p": 0.3582,
      "id": "YM_1"
     },
     {
      "g": "Hangi Takım Daha Çok Kart Görür",
      "n": "0",
-     "p": 0.2067,
+     "p": 0.2008,
      "id": "YM_X"
     },
     {
      "g": "Hangi Takım Daha Çok Kart Görür",
      "n": "2",
-     "p": 0.4369,
+     "p": 0.441,
      "id": "YM_2"
     },
     {
      "g": "Kırmızı Kart",
      "n": "Var",
-     "p": 0.1057,
+     "p": 0.1083,
      "id": "RED_Y"
     },
     {
      "g": "Kırmızı Kart",
      "n": "Yok",
-     "p": 0.8943,
+     "p": 0.8917,
      "id": "RED_N"
     }
    ]
   }
  ],
- "skipped": [
-  "Aviron Bayonnais FC - Angers: model kurulamadi",
-  "Stade Bordelais - Lorient: model kurulamadi",
-  "US Oberlauterbach - Strasbourg: model kurulamadi",
-  "CA Pontarlier - Saint Etienne: model kurulamadi"
- ],
+ "skipped": [],
  "skipped_sigs": [
   "1aa9a225633e",
   "3e242fe15c62",
@@ -29402,15 +29399,5 @@
   "e3d8216b8dbe",
   "f29b1eef752e"
  ],
- "warnings": [
-  "Geçmişi olmayan takım (alt-3'lük ortalaması varsayıldı, düşük güven): Amed SK [Süper Lig]",
-  "ClubElo'da eşleşmeyen takım: Aviron Bayonnais FC",
-  "Gol modeli kurulamadı, maç atlandı: Aviron Bayonnais FC - Angers",
-  "ClubElo'da eşleşmeyen takım: Stade Bordelais",
-  "Gol modeli kurulamadı, maç atlandı: Stade Bordelais - Lorient",
-  "ClubElo'da eşleşmeyen takım: US Oberlauterbach",
-  "Gol modeli kurulamadı, maç atlandı: US Oberlauterbach - Strasbourg",
-  "ClubElo'da eşleşmeyen takım: CA Pontarlier",
-  "Gol modeli kurulamadı, maç atlandı: CA Pontarlier - Saint Etienne"
- ]
+ "warnings": []
 }
