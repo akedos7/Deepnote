@@ -3721,29 +3721,29 @@
     "away": "Sheffield United",
     "commence_time": "2026-12-18T20:00:00Z",
     "odds": {
-      "home": 2.15,
-      "draw": 3.38,
-      "away": 3.64,
+      "home": 2.03,
+      "draw": 3.42,
+      "away": 4.04,
       "median_h2h": {
-        "home": 2.075,
-        "draw": 3.295,
-        "away": 3.58
+        "home": 2.025,
+        "draw": 3.26,
+        "away": 3.675
       },
       "pinnacle_h2h": {
-        "away": 3.64,
-        "home": 2.15,
-        "draw": 3.38
+        "away": 4.04,
+        "home": 2.03,
+        "draw": 3.42
       },
       "fair_probs": {
-        "home": 0.4491,
-        "draw": 0.2857,
-        "away": 0.2653
+        "home": 0.4771,
+        "draw": 0.2832,
+        "away": 0.2397
       },
-      "overround": 0.0357,
+      "overround": 0.0325,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "b2f32707c4c710e7e6990083eb43f6c4": {
@@ -3752,29 +3752,29 @@
     "away": "West Ham United",
     "commence_time": "2026-12-19T12:30:00Z",
     "odds": {
-      "home": 2.88,
-      "draw": 3.56,
-      "away": 2.38,
+      "home": 2.82,
+      "draw": 3.53,
+      "away": 2.51,
       "median_h2h": {
-        "home": 2.8,
-        "draw": 3.495,
-        "away": 2.35
+        "home": 2.71,
+        "draw": 3.4,
+        "away": 2.445
       },
       "pinnacle_h2h": {
-        "home": 2.88,
-        "away": 2.38,
-        "draw": 3.56
+        "home": 2.82,
+        "away": 2.51,
+        "draw": 3.53
       },
       "fair_probs": {
-        "home": 0.3312,
-        "draw": 0.268,
-        "away": 0.4008
+        "home": 0.3422,
+        "draw": 0.2734,
+        "away": 0.3844
       },
-      "overround": 0.0483,
+      "overround": 0.0363,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "35a3e963cb6e430287abe6e6e2f8cb37": {
@@ -3783,29 +3783,29 @@
     "away": "Bolton Wanderers",
     "commence_time": "2026-12-19T12:30:00Z",
     "odds": {
-      "home": 2.35,
-      "draw": 3.56,
-      "away": 2.93,
+      "home": 2.45,
+      "draw": 3.6,
+      "away": 2.86,
       "median_h2h": {
-        "home": 2.35,
-        "draw": 3.455,
-        "away": 2.8
+        "home": 2.38,
+        "draw": 3.45,
+        "away": 2.765
       },
       "pinnacle_h2h": {
-        "away": 2.93,
-        "home": 2.35,
-        "draw": 3.56
+        "away": 2.86,
+        "home": 2.45,
+        "draw": 3.6
       },
       "fair_probs": {
-        "home": 0.4061,
-        "draw": 0.2681,
-        "away": 0.3257
+        "home": 0.3941,
+        "draw": 0.2682,
+        "away": 0.3376
       },
-      "overround": 0.0477,
+      "overround": 0.0356,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "9789a7f8225a374b763c6b2b9c925168": {
@@ -3814,29 +3814,29 @@
     "away": "Cardiff City",
     "commence_time": "2026-12-19T12:30:00Z",
     "odds": {
-      "home": 2.71,
-      "draw": 3.68,
-      "away": 2.46,
+      "home": 2.75,
+      "draw": 3.79,
+      "away": 2.45,
       "median_h2h": {
-        "home": 2.61,
+        "home": 2.65,
         "draw": 3.6,
-        "away": 2.45
+        "away": 2.41
       },
       "pinnacle_h2h": {
-        "home": 2.71,
-        "away": 2.46,
-        "draw": 3.68
+        "home": 2.75,
+        "away": 2.45,
+        "draw": 3.79
       },
       "fair_probs": {
-        "home": 0.3524,
-        "draw": 0.2595,
-        "away": 0.3882
+        "home": 0.3511,
+        "draw": 0.2548,
+        "away": 0.3941
       },
-      "overround": 0.0472,
+      "overround": 0.0357,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "bab6fbb8177710d49f5fc7187ebc1dea": {
@@ -3845,29 +3845,29 @@
     "away": "Charlton Athletic",
     "commence_time": "2026-12-19T12:30:00Z",
     "odds": {
-      "home": 1.8,
-      "draw": 3.77,
-      "away": 4.36,
+      "home": 1.81,
+      "draw": 3.82,
+      "away": 4.42,
       "median_h2h": {
-        "home": 1.785,
-        "draw": 3.635,
-        "away": 4.25
+        "home": 1.795,
+        "draw": 3.66,
+        "away": 4.2
       },
       "pinnacle_h2h": {
-        "away": 4.36,
-        "home": 1.8,
-        "draw": 3.77
+        "away": 4.42,
+        "home": 1.81,
+        "draw": 3.82
       },
       "fair_probs": {
-        "home": 0.529,
-        "draw": 0.2526,
-        "away": 0.2184
+        "home": 0.531,
+        "draw": 0.2516,
+        "away": 0.2174
       },
-      "overround": 0.0502,
+      "overround": 0.0405,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "605eac3313b1367fa84ee7bddc2e4fce": {
@@ -3876,29 +3876,29 @@
     "away": "Preston North End",
     "commence_time": "2026-12-19T12:30:00Z",
     "odds": {
-      "home": 1.55,
-      "draw": 4.39,
-      "away": 5.56,
+      "home": 1.56,
+      "draw": 4.55,
+      "away": 5.6,
       "median_h2h": {
-        "home": 1.535,
-        "draw": 4.2,
-        "away": 5.505
+        "home": 1.54,
+        "draw": 4.25,
+        "away": 5.455
       },
       "pinnacle_h2h": {
-        "away": 5.56,
-        "home": 1.55,
-        "draw": 4.39
+        "away": 5.6,
+        "home": 1.56,
+        "draw": 4.55
       },
       "fair_probs": {
-        "home": 0.6128,
-        "draw": 0.2164,
-        "away": 0.1708
+        "home": 0.6167,
+        "draw": 0.2115,
+        "away": 0.1718
       },
-      "overround": 0.0528,
+      "overround": 0.0394,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "02ace7616ffddd2ba9e6334067f28600": {
@@ -3907,29 +3907,29 @@
     "away": "Blackburn Rovers",
     "commence_time": "2026-12-19T15:00:00Z",
     "odds": {
-      "home": 1.66,
-      "draw": 4.23,
-      "away": 4.69,
+      "home": 1.59,
+      "draw": 4.46,
+      "away": 5.31,
       "median_h2h": {
-        "home": 1.63,
-        "draw": 4.1,
-        "away": 4.77
+        "home": 1.59,
+        "draw": 4.225,
+        "away": 4.95
       },
       "pinnacle_h2h": {
-        "away": 4.69,
-        "home": 1.66,
-        "draw": 4.23
+        "away": 5.31,
+        "home": 1.59,
+        "draw": 4.46
       },
       "fair_probs": {
-        "home": 0.5726,
-        "draw": 0.2247,
-        "away": 0.2027
+        "home": 0.6039,
+        "draw": 0.2153,
+        "away": 0.1808
       },
-      "overround": 0.052,
+      "overround": 0.0415,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "716a71781cfd2a2fe8c573ce066ec64a": {
@@ -3938,29 +3938,29 @@
     "away": "Stoke City",
     "commence_time": "2026-12-19T15:00:00Z",
     "odds": {
-      "home": 2.59,
-      "draw": 3.49,
-      "away": 2.68,
+      "home": 2.62,
+      "draw": 3.53,
+      "away": 2.69,
       "median_h2h": {
-        "home": 2.47,
-        "draw": 3.3,
-        "away": 2.7
+        "home": 2.5,
+        "draw": 3.305,
+        "away": 2.695
       },
       "pinnacle_h2h": {
-        "home": 2.59,
-        "away": 2.68,
-        "draw": 3.49
+        "home": 2.62,
+        "away": 2.69,
+        "draw": 3.53
       },
       "fair_probs": {
-        "home": 0.3692,
-        "draw": 0.274,
-        "away": 0.3568
+        "home": 0.3682,
+        "draw": 0.2733,
+        "away": 0.3586
       },
-      "overround": 0.0458,
+      "overround": 0.0367,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "cfcbdc102bed265806a56fe1ccb83684": {
@@ -3969,29 +3969,29 @@
     "away": "Lincoln City",
     "commence_time": "2026-12-19T15:00:00Z",
     "odds": {
-      "home": 2.33,
+      "home": 2.49,
       "draw": 3.34,
-      "away": 3.14,
+      "away": 2.99,
       "median_h2h": {
-        "home": 2.27,
-        "draw": 3.3,
-        "away": 3.05
+        "home": 2.385,
+        "draw": 3.245,
+        "away": 2.95
       },
       "pinnacle_h2h": {
-        "home": 2.33,
-        "away": 3.14,
+        "home": 2.49,
+        "away": 2.99,
         "draw": 3.34
       },
       "fair_probs": {
-        "home": 0.4099,
-        "draw": 0.2859,
-        "away": 0.3042
+        "home": 0.3879,
+        "draw": 0.2891,
+        "away": 0.323
       },
-      "overround": 0.0471,
+      "overround": 0.0355,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "db105e76eb13ff904ca46ec5c40a3edf": {
@@ -4000,29 +4000,29 @@
     "away": "Portsmouth",
     "commence_time": "2026-12-19T15:00:00Z",
     "odds": {
-      "home": 1.42,
-      "draw": 4.74,
-      "away": 7.2,
+      "home": 1.43,
+      "draw": 4.82,
+      "away": 7.38,
       "median_h2h": {
-        "home": 1.41,
-        "draw": 4.56,
+        "home": 1.405,
+        "draw": 4.6,
         "away": 6.98
       },
       "pinnacle_h2h": {
-        "home": 1.42,
-        "away": 7.2,
-        "draw": 4.74
+        "home": 1.43,
+        "away": 7.38,
+        "draw": 4.82
       },
       "fair_probs": {
-        "home": 0.6681,
-        "draw": 0.2001,
-        "away": 0.1318
+        "home": 0.6709,
+        "draw": 0.1991,
+        "away": 0.13
       },
-      "overround": 0.0541,
+      "overround": 0.0423,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "ebc41bd1b9bad71c2a6bae1d6acea5f7": {
@@ -4031,29 +4031,29 @@
     "away": "Wolverhampton Wanderers",
     "commence_time": "2026-12-19T15:00:00Z",
     "odds": {
-      "home": 3.15,
-      "draw": 3.58,
-      "away": 2.22,
+      "home": 3.18,
+      "draw": 3.63,
+      "away": 2.24,
       "median_h2h": {
         "home": 3.075,
         "draw": 3.445,
         "away": 2.2
       },
       "pinnacle_h2h": {
-        "home": 3.15,
-        "away": 2.22,
-        "draw": 3.58
+        "home": 3.18,
+        "away": 2.24,
+        "draw": 3.63
       },
       "fair_probs": {
-        "home": 0.3031,
-        "draw": 0.2667,
-        "away": 0.4301
+        "home": 0.3034,
+        "draw": 0.2658,
+        "away": 0.4308
       },
-      "overround": 0.0472,
+      "overround": 0.0364,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "44106665948f3a384bbf2a244d2eef7a": {
@@ -4062,29 +4062,29 @@
     "away": "Queens Park Rangers",
     "commence_time": "2026-12-19T15:00:00Z",
     "odds": {
-      "home": 2.25,
-      "draw": 3.35,
-      "away": 3.29,
+      "home": 2.37,
+      "draw": 3.34,
+      "away": 3.18,
       "median_h2h": {
-        "home": 2.25,
+        "home": 2.3,
         "draw": 3.2,
-        "away": 3.195
+        "away": 3.1
       },
       "pinnacle_h2h": {
-        "away": 3.29,
-        "home": 2.25,
-        "draw": 3.35
+        "away": 3.18,
+        "home": 2.37,
+        "draw": 3.34
       },
       "fair_probs": {
-        "home": 0.4245,
-        "draw": 0.2851,
-        "away": 0.2903
+        "home": 0.4074,
+        "draw": 0.2891,
+        "away": 0.3036
       },
-      "overround": 0.0469,
+      "overround": 0.0358,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T05:43:27.176286Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "cf8deff15fa1c82529ac3ea26c0a79cc": {
@@ -4208,7 +4208,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "aade37a549732a500c410e205ce8acb7": {
@@ -4239,7 +4239,7 @@
       "bookmaker_count": 15,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "13d45bffdf3c58f1504d344e68d2a919": {
@@ -4248,29 +4248,29 @@
     "away": "Nantes",
     "commence_time": "2026-12-18T19:45:00Z",
     "odds": {
-      "home": 2.93,
-      "draw": 3.2,
-      "away": 2.48,
+      "home": 3.35,
+      "draw": 3.36,
+      "away": 2.17,
       "median_h2h": {
-        "home": 3.05,
+        "home": 3.23,
         "draw": 3.25,
-        "away": 2.18
+        "away": 2.15
       },
       "pinnacle_h2h": {
-        "home": 2.93,
-        "away": 2.48,
-        "draw": 3.2
+        "home": 3.35,
+        "away": 2.17,
+        "draw": 3.36
       },
       "fair_probs": {
-        "home": 0.3229,
-        "draw": 0.2956,
-        "away": 0.3815
+        "home": 0.2824,
+        "draw": 0.2816,
+        "away": 0.436
       },
       "overround": 0.057,
       "bookmaker_count": 15,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "7f4c635944895fdc54597b4189201364": {
@@ -4279,8 +4279,8 @@
     "away": "Lorient",
     "commence_time": "2026-12-18T19:45:00Z",
     "odds": {
-      "home": 9.61,
-      "draw": 7.56,
+      "home": 9.63,
+      "draw": 7.58,
       "away": 1.12,
       "median_h2h": {
         "home": 15.0,
@@ -4289,19 +4289,19 @@
       },
       "pinnacle_h2h": {
         "away": 1.12,
-        "home": 9.61,
-        "draw": 7.56
+        "home": 9.63,
+        "draw": 7.58
       },
       "fair_probs": {
-        "home": 0.0922,
-        "draw": 0.1171,
-        "away": 0.7907
+        "home": 0.092,
+        "draw": 0.1169,
+        "away": 0.7911
       },
-      "overround": 0.1292,
+      "overround": 0.1286,
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "9fb3ab6869cda00e04b83e55ee535a34": {
@@ -4328,7 +4328,7 @@
       "bookmaker_count": 7,
       "totals": null,
       "source": "eu_median",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "e5c8e722a6d26191d87b28c3da889e9d": {
@@ -4341,9 +4341,9 @@
       "draw": 4.43,
       "away": 1.29,
       "median_h2h": {
-        "home": 8.8,
+        "home": 9.0,
         "draw": 4.8,
-        "away": 1.32
+        "away": 1.31
       },
       "pinnacle_h2h": {
         "home": 7.71,
@@ -4359,7 +4359,7 @@
       "bookmaker_count": 13,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "981c806c81bee58c0b0f6ee7fa041e1a": {
@@ -4390,7 +4390,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "642cc1cc4af12fd1c035d2032fb9e56b": {
@@ -4421,7 +4421,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "3add2b0849d274730c90f9efa0dbbfcb": {
@@ -4452,7 +4452,7 @@
       "bookmaker_count": 7,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "07ca7499be5410330e97fdfe8c1006fe": {
@@ -4483,7 +4483,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "5bafa1b758a20126ef088dbf3846ab74": {
@@ -4514,7 +4514,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "0fe3f3a0db484ba132d4aa84557f0064": {
@@ -4541,7 +4541,7 @@
       "bookmaker_count": 10,
       "totals": null,
       "source": "eu_median",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "6017e5d5feed92bce2181b86254d5d53": {
@@ -4572,7 +4572,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "095c19f80bd35e205b1282593ac16f21": {
@@ -4603,7 +4603,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "a90601b768f09fe6c95f4fbf5ff895cb": {
@@ -4630,7 +4630,7 @@
       "bookmaker_count": 8,
       "totals": null,
       "source": "eu_median",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "5185e595e213394b9166e2b8d51dd287": {
@@ -4661,7 +4661,7 @@
       "bookmaker_count": 14,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "eb74f4925b098c7942bba0bcfea08168": {
@@ -4692,7 +4692,7 @@
       "bookmaker_count": 15,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "403d730a9de8f9a62d749c1d4e85edfa": {
@@ -4723,7 +4723,7 @@
       "bookmaker_count": 13,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "a85ed111c9bb30d510c1ad79ca69b038": {
@@ -4754,7 +4754,7 @@
       "bookmaker_count": 15,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "5dd4f6ee8660a9ec7b9d8589e05269b7": {
@@ -4781,7 +4781,7 @@
       "bookmaker_count": 5,
       "totals": null,
       "source": "eu_median",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "81ebeb7037c164b17fbe1cc99e0de71b": {
@@ -4812,7 +4812,7 @@
       "bookmaker_count": 11,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "7856123f02e7647d32815cd008d3967c": {
@@ -4843,7 +4843,7 @@
       "bookmaker_count": 13,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   },
   "dabea24cefadb8aaa223153c97fa0eb7": {
@@ -6761,25 +6761,25 @@
     "away": "Le Mans FC",
     "commence_time": "2026-12-19T17:00:00Z",
     "odds": {
-      "home": 20.625,
-      "draw": 14.875,
-      "away": 1.015,
+      "home": 21.0,
+      "draw": 14.0,
+      "away": 1.02,
       "median_h2h": {
-        "home": 20.625,
-        "draw": 14.875,
-        "away": 1.015
+        "home": 21.0,
+        "draw": 14.0,
+        "away": 1.02
       },
       "pinnacle_h2h": null,
       "fair_probs": {
-        "home": 0.044,
-        "draw": 0.0611,
-        "away": 0.8949
+        "home": 0.0433,
+        "draw": 0.065,
+        "away": 0.8917
       },
-      "overround": 0.1009,
-      "bookmaker_count": 6,
+      "overround": 0.0994,
+      "bookmaker_count": 7,
       "totals": null,
       "source": "eu_median",
-      "updated_at": "2026-12-18T18:52:38.366775Z"
+      "updated_at": "2026-12-18T19:07:34.350208Z"
     }
   }
 }

@@ -912,7 +912,7 @@
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:52:38.366775Z"
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
         "home": null,
@@ -935,7 +935,7 @@
         "away_name": "Angers"
       },
       "referee": "P. Gaillouste",
-      "sim_hash": "c0371a6cc6b74b52",
+      "sim_hash": "48a01e93b299f579",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -975,7 +975,7 @@
         "bookmaker_count": 15,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:52:38.366775Z"
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
         "home": null,
@@ -998,7 +998,7 @@
         "away_name": "RED Star FC 93"
       },
       "referee": "H. Ben El Hadj Salem",
-      "sim_hash": "a052bc36042e693e",
+      "sim_hash": "f1af110902cd91fa",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -1016,29 +1016,29 @@
       "away_team": "Nantes",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.93,
-        "draw": 3.2,
-        "away": 2.48,
+        "home": 3.35,
+        "draw": 3.36,
+        "away": 2.17,
         "median_h2h": {
-          "home": 3.05,
+          "home": 3.23,
           "draw": 3.25,
-          "away": 2.18
+          "away": 2.15
         },
         "pinnacle_h2h": {
-          "home": 2.93,
-          "away": 2.48,
-          "draw": 3.2
+          "home": 3.35,
+          "away": 2.17,
+          "draw": 3.36
         },
         "fair_probs": {
-          "home": 0.3229,
-          "draw": 0.2956,
-          "away": 0.3815
+          "home": 0.2824,
+          "draw": 0.2816,
+          "away": 0.436
         },
         "overround": 0.057,
         "bookmaker_count": 15,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:52:38.366775Z"
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
         "home": null,
@@ -1049,7 +1049,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "f5711ee8cd75f9ce",
+      "data_hash": "0f13412dec7c70ae",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653680,
@@ -1061,7 +1061,7 @@
         "away_name": "Nantes"
       },
       "referee": "M. Vernice",
-      "sim_hash": "87f58e99c7dbee45",
+      "sim_hash": "6187f69ae158aa68",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -1079,8 +1079,8 @@
       "away_team": "Lorient",
       "status": "SCHEDULED",
       "odds": {
-        "home": 9.61,
-        "draw": 7.56,
+        "home": 9.63,
+        "draw": 7.58,
         "away": 1.12,
         "median_h2h": {
           "home": 15.0,
@@ -1089,19 +1089,19 @@
         },
         "pinnacle_h2h": {
           "away": 1.12,
-          "home": 9.61,
-          "draw": 7.56
+          "home": 9.63,
+          "draw": 7.58
         },
         "fair_probs": {
-          "home": 0.0922,
-          "draw": 0.1171,
-          "away": 0.7907
+          "home": 0.092,
+          "draw": 0.1169,
+          "away": 0.7911
         },
-        "overround": 0.1292,
+        "overround": 0.1286,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:52:38.366775Z"
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
         "home": null,
@@ -1112,7 +1112,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "dac90fe19042a104",
+      "data_hash": "294e03b7e6a753a1",
       "needs_resim": false,
       "af": {
         "fixture_id": 1653675,
@@ -1124,7 +1124,7 @@
         "away_name": "Lorient"
       },
       "referee": "P. Retail",
-      "sim_hash": "be469f66d4a0d51f",
+      "sim_hash": "a3ad8001e72a34cf",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -1160,7 +1160,7 @@
         "bookmaker_count": 7,
         "totals": null,
         "source": "eu_median",
-        "updated_at": "2026-12-18T18:52:38.366775Z"
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
         "home": null,
@@ -1183,7 +1183,7 @@
         "away_name": "Strasbourg"
       },
       "referee": "T. Vincent",
-      "sim_hash": "fc221181ed5f0f5b",
+      "sim_hash": "74a7e22d0d2565dd",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -1331,9 +1331,9 @@
         "draw": 4.43,
         "away": 1.29,
         "median_h2h": {
-          "home": 8.8,
+          "home": 9.0,
           "draw": 4.8,
-          "away": 1.32
+          "away": 1.31
         },
         "pinnacle_h2h": {
           "home": 7.71,
@@ -1349,7 +1349,7 @@
         "bookmaker_count": 13,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:52:38.366775Z"
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
         "home": null,
@@ -1372,7 +1372,7 @@
         "away_name": "Saint Etienne"
       },
       "referee": "B. Roffet",
-      "sim_hash": "f78031a82f98e297",
+      "sim_hash": "d768f7e30f2b8a45",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     },
@@ -1390,29 +1390,29 @@
       "away_team": "Sheffield United",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.15,
-        "draw": 3.38,
-        "away": 3.64,
+        "home": 2.03,
+        "draw": 3.42,
+        "away": 4.04,
         "median_h2h": {
-          "home": 2.075,
-          "draw": 3.295,
-          "away": 3.58
+          "home": 2.025,
+          "draw": 3.26,
+          "away": 3.675
         },
         "pinnacle_h2h": {
-          "away": 3.64,
-          "home": 2.15,
-          "draw": 3.38
+          "away": 4.04,
+          "home": 2.03,
+          "draw": 3.42
         },
         "fair_probs": {
-          "home": 0.4491,
-          "draw": 0.2857,
-          "away": 0.2653
+          "home": 0.4771,
+          "draw": 0.2832,
+          "away": 0.2397
         },
-        "overround": 0.0357,
+        "overround": 0.0325,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T19:07:34.350208Z"
       },
       "clubelo": {
         "home": null,
@@ -1423,7 +1423,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "6bfed9433c86607f",
+      "data_hash": "830b8847c4070006",
       "needs_resim": false,
       "af": {
         "fixture_id": 1563345,
@@ -1434,11 +1434,11 @@
         "home_name": "West Brom",
         "away_name": "Sheffield Utd"
       },
-      "sim_hash": "16200ccb2f9cc82a",
+      "sim_hash": "a93a1217550712b2",
       "referee": "Matt Donohue",
       "af_odds_try": 2,
       "af_odds_last": "2026-12-18T18:22:59.424548+00:00"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T18:52:38.366775Z"
+  "odds_updated_at_utc": "2026-12-18T19:07:34.350208Z"
 }
