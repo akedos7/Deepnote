@@ -8,20 +8,20 @@
     "soccer_germany_bundesliga": "2026-12-18T05:43:27.176286Z",
     "soccer_italy_serie_a": "2026-12-18T05:43:27.176286Z",
     "soccer_spain_la_liga": "2026-12-18T05:43:27.176286Z",
-    "soccer_turkey_super_league": "2026-12-18T05:43:27.176286Z",
+    "soccer_turkey_super_league": "2026-12-18T16:07:36.961865Z",
     "soccer_efl_champ": "2026-12-18T05:43:27.176286Z",
-    "soccer_france_coupe_de_france": "2026-12-18T05:43:27.176286Z",
+    "soccer_france_coupe_de_france": "2026-12-18T16:07:36.961865Z",
     "soccer_germany_bundesliga2": "2026-12-18T05:43:27.176286Z",
     "soccer_italy_serie_b": "2026-12-18T05:43:27.176286Z",
     "soccer_spain_segunda_division": "2026-12-18T05:43:27.176286Z",
     "soccer_england_league1": "2026-12-18T05:43:27.176286Z",
     "soccer_germany_liga3": "2026-12-18T05:43:27.176286Z"
   },
-  "last_remaining": "471",
-  "last_run_utc": "2026-12-18T15:56:00.014813Z",
+  "last_remaining": "438",
+  "last_run_utc": "2026-12-18T16:07:36.961865Z",
   "spent_by_day": {
     "2026-12-17": 4,
-    "2026-12-18": 13
+    "2026-12-18": 15
   },
   "batch_done": "2026-12-18"
 }
