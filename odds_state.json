@@ -15,13 +15,13 @@
     "soccer_italy_serie_b": "2026-12-18T05:43:27.176286Z",
     "soccer_spain_segunda_division": "2026-12-18T05:43:27.176286Z",
     "soccer_england_league1": "2026-12-18T05:43:27.176286Z",
-    "soccer_germany_liga3": "2026-12-18T05:43:27.176286Z"
+    "soccer_germany_liga3": "2026-12-18T17:07:58.759863Z"
   },
-  "last_remaining": "436",
-  "last_run_utc": "2026-12-18T16:37:31.584117Z",
+  "last_remaining": "433",
+  "last_run_utc": "2026-12-18T17:07:58.759863Z",
   "spent_by_day": {
     "2026-12-17": 4,
-    "2026-12-18": 17
+    "2026-12-18": 18
   },
   "batch_done": "2026-12-18"
 }

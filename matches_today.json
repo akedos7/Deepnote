@@ -26,7 +26,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Nice",
       "away_team": "Toulouse",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.35,
         "draw": 3.73,
@@ -89,7 +89,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Nîmes Olympique",
       "away_team": "Cannes",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.53,
         "draw": 3.38,
@@ -194,7 +194,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Stade de Reims",
       "away_team": "FC Rouen",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.7,
         "draw": 3.8,
@@ -299,7 +299,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Amed SK",
       "away_team": "Goztepe",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.35,
         "draw": 3.6,
@@ -403,7 +403,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Kasimpasa SK",
       "away_team": "Fenerbahce",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 7.35,
         "draw": 5.19,
@@ -555,7 +555,7 @@
       },
       "referee": "Marc Philip Eckermann",
       "sim_hash": "6ef920db0d8f120f",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
@@ -617,7 +617,7 @@
       },
       "referee": "Cristian Ballweg",
       "sim_hash": "e5f74b90df19961f",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_SA_frosinone_lazio",
@@ -679,7 +679,7 @@
       },
       "referee": "Simone Sozza",
       "sim_hash": "d8ba7cb1c0903401",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
@@ -695,29 +695,29 @@
       "away_team": "Waldhof Mannheim",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.55,
-        "draw": 4.7,
-        "away": 5.09,
+        "home": 1.51,
+        "draw": 4.78,
+        "away": 5.66,
         "median_h2h": {
-          "home": 1.52,
+          "home": 1.49,
           "draw": 4.45,
-          "away": 5.0
+          "away": 5.1
         },
         "pinnacle_h2h": {
-          "home": 1.55,
-          "away": 5.09,
-          "draw": 4.7
+          "home": 1.51,
+          "away": 5.66,
+          "draw": 4.78
         },
         "fair_probs": {
-          "home": 0.6119,
-          "draw": 0.2018,
-          "away": 0.1863
+          "home": 0.6318,
+          "draw": 0.1996,
+          "away": 0.1686
         },
-        "overround": 0.0544,
+        "overround": 0.0481,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-18T17:07:58.759863Z"
       },
       "clubelo": {
         "home": null,
@@ -728,7 +728,7 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "fa673f8513bda0ea",
+      "data_hash": "d3e83113505344eb",
       "needs_resim": false,
       "af": {
         "fixture_id": 1584122,
@@ -740,7 +740,7 @@
         "away_name": "Waldhof Mannheim"
       },
       "referee": "Leonidas Exuzidis",
-      "sim_hash": "bf626b0531fc540a"
+      "sim_hash": "bd7daae494937dd9"
     },
     {
       "match_id": "2026-12-18_BL1_bayern_munich_werder_bremen",
@@ -1410,5 +1410,5 @@
       "referee": "Matt Donohue"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T16:37:31.584117Z"
+  "odds_updated_at_utc": "2026-12-18T17:07:58.759863Z"
 }
