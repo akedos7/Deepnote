@@ -74,6 +74,48 @@ def gh(method, url, token, body=None):
         return None, {"message": str(e)}
 
 
+API_ROOT = os.getenv("GITHUB_API_URL_OVERRIDE", "https://api.github.com")       # yalniz test icin
+
+
+def push_one_commit(repo, branch, token, changed, removed, message):
+    """Tum degisen dosyalari TEK commit olarak gonderir (GitHub Pages saatte 10 yayin siniri icin).
+    Depo bossa ilk dosyalari tek tek gonderir (dal henuz yok)."""
+    api = f"{API_ROOT}/repos/{repo}"
+    st, ref = gh("GET", f"{api}/git/ref/heads/{branch}", token)
+    if st == 401:
+        return False, "token gecersiz ya da suresi dolmus (401)"
+    if st in (403,):
+        return False, f"izin yok (403): {ref.get('message')} - token'da bu depo ve 'Contents: Read and write' olmali"
+    if st != 200:                                    # bos depo: dal yok -> ilk kurulum icin dosya dosya
+        for dst, data in changed.items():
+            s2, r2 = gh("PUT", f"{api}/contents/{dst}", token, {"message": message, "branch": branch,
+                                                                 "content": base64.b64encode(data).decode()})
+            if s2 not in (200, 201):
+                return False, f"{dst}: {s2} {r2.get('message')}"
+        return True, "ilk gonderim"
+    head = ref["object"]["sha"]
+    st, cm = gh("GET", f"{api}/git/commits/{head}", token)
+    if st != 200:
+        return False, f"son commit okunamadi ({st})"
+    entries = []
+    for dst, data in changed.items():
+        st, bl = gh("POST", f"{api}/git/blobs", token, {"content": base64.b64encode(data).decode(), "encoding": "base64"})
+        if st != 201:
+            return False, f"{dst} blob olusturulamadi ({st}: {bl.get('message')})"
+        entries.append({"path": dst, "mode": "100644", "type": "blob", "sha": bl["sha"]})
+    entries += [{"path": dst, "mode": "100644", "type": "blob", "sha": None} for dst in removed]
+    st, tr = gh("POST", f"{api}/git/trees", token, {"base_tree": cm["tree"]["sha"], "tree": entries})
+    if st != 201:
+        return False, f"agac olusturulamadi ({st}: {tr.get('message')})"
+    st, nc = gh("POST", f"{api}/git/commits", token, {"message": message, "tree": tr["sha"], "parents": [head]})
+    if st != 201:
+        return False, f"commit olusturulamadi ({st}: {nc.get('message')})"
+    st, up = gh("PATCH", f"{api}/git/refs/heads/{branch}", token, {"sha": nc["sha"]})
+    if st != 200:
+        return False, f"dal guncellenemedi ({st}: {up.get('message')})"
+    return True, "tek commit"
+
+
 def main():
     ap = argparse.ArgumentParser(description="dashboard'u GitHub Pages'e gonder")
     ap.add_argument("--force", action="store_true", help="Sure sinirini yoksay")
@@ -110,48 +152,29 @@ def main():
             sys.exit(2)
         payload[dst] = data
 
-    api = f"https://api.github.com/repos/{repo}/contents"
-    sent, kept = [], 0
     shas = state.setdefault("sha", {})
-    for dst, data in payload.items():
-        local = blob_sha(data)
-        if shas.get(dst) == local:
-            kept += 1
-            continue
-        body = {"message": f"dashboard {now.strftime('%Y-%m-%d %H:%M')} UTC", "branch": branch,
-                "content": base64.b64encode(data).decode()}
-        if shas.get(dst):
-            body["sha"] = shas[dst]
-        st, res = gh("PUT", f"{api}/{dst}", token, body)
-        if st in (409, 422) or (st == 404 and "sha" in body):        # uzak dosya bizim bildigimizden farkli
-            st2, cur = gh("GET", f"{api}/{dst}?ref={branch}", token)
-            body.pop("sha", None)
-            if st2 == 200 and cur.get("sha"):
-                body["sha"] = cur["sha"]
-            st, res = gh("PUT", f"{api}/{dst}", token, body)
-        if st in (200, 201):
-            shas[dst] = (res.get("content") or {}).get("sha", local)
-            sent.append(dst)
-        elif st == 401:
-            print("publish_dashboard: token gecersiz ya da suresi dolmus (401).")
-            break
-        elif st == 403 or st == 404:
-            print(f"publish_dashboard: depoya yazma izni yok ya da depo bulunamadi ({st}): {res.get('message')}."
-                  " Token'da bu depo secili ve 'Contents: Read and write' olmali.")
-            break
+    changed = {dst: data for dst, data in payload.items() if shas.get(dst) != blob_sha(data)}
+    removed = [k for k in shas if k.startswith("data/") and k not in payload]      # 60 gunden eski gunler
+    kept = len(payload) - len(changed)
+    sent = []
+    if changed or removed:
+        ok, msg = push_one_commit(repo, branch, token, changed, removed,
+                                  f"panel {now.strftime('%Y-%m-%d %H:%M')} UTC ({len(changed)} dosya)")
+        if ok:
+            for dst, data in changed.items():
+                shas[dst] = blob_sha(data)
+            for dst in removed:
+                shas.pop(dst, None)
+            sent = list(changed)
         else:
-            print(f"publish_dashboard: {dst} gonderilemedi ({st}): {res.get('message')}")
-    for dst in [k for k in shas if k.startswith("data/") and k not in payload]:     # 60 gunden eski gunler
-        st, _ = gh("DELETE", f"{api}/{dst}", token, {"message": f"eski gun {dst}", "sha": shas[dst], "branch": branch})
-        if st in (200, 404):
-            shas.pop(dst, None)
+            print(f"publish_dashboard: gonderilemedi: {msg}")
     if sent:
         state["last_push_utc"] = now.isoformat()
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, indent=1), encoding="utf-8")
     owner, name = repo.split("/", 1)
     url = f"https://{owner}.github.io/" if name.lower() == f"{owner.lower()}.github.io" else f"https://{owner}.github.io/{name}/"
-    print(f"publish_dashboard: gonderilen {len(sent)} ({', '.join(sent) or '-'}) | degismeyen {kept} | adres: {url}")
+    print(f"publish_dashboard: tek commit, gonderilen {len(sent)} ({', '.join(sent[:6]) or '-'}{' ...' if len(sent) > 6 else ''}) | degismeyen {kept} | adres: {url}")
 
 
 if __name__ == "__main__":
