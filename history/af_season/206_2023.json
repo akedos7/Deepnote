@@ -1,0 +1,1658 @@
+{
+  "league": 206,
+  "season": 2023,
+  "code": "TFF",
+  "fetched_utc": "2026-12-18T10:19:24.072768+00:00",
+  "fixtures": [
+    {
+      "id": 1133263,
+      "date": "2023-09-17T14:30:00+03:00",
+      "ref": "B. Aslan",
+      "st": "FT",
+      "h": "12 Bingölspor",
+      "a": "Hakkari Zapspor",
+      "hid": 6504,
+      "aid": 13446
+    },
+    {
+      "id": 1133265,
+      "date": "2023-09-17T14:30:00+03:00",
+      "ref": "T. Çakıl",
+      "st": "FT",
+      "h": "Dersimspor",
+      "a": "Kars 36",
+      "hid": 6518,
+      "aid": 6527
+    },
+    {
+      "id": 1133261,
+      "date": "2023-09-17T14:30:00+03:00",
+      "ref": "G. Güneylioğlu",
+      "st": "FT",
+      "h": "Kilis Belediyespor",
+      "a": "Burdur MAKÜ Spor",
+      "hid": 6530,
+      "aid": 17020
+    },
+    {
+      "id": 1133264,
+      "date": "2023-09-17T14:30:00+03:00",
+      "ref": "B. Berkay",
+      "st": "FT",
+      "h": "Doğubayazıt FK",
+      "a": "Serhat Ardahanspor",
+      "hid": 22443,
+      "aid": 13373
+    },
+    {
+      "id": 1133262,
+      "date": "2023-09-17T14:30:00+03:00",
+      "ref": "O. Sekman",
+      "st": "FT",
+      "h": "Şırnak İdmanyurdu",
+      "a": "Mazıdağı Fosfatspor",
+      "hid": 22452,
+      "aid": 20295
+    },
+    {
+      "id": 1133266,
+      "date": "2023-09-17T15:00:00+03:00",
+      "ref": "M. Yıldırım",
+      "st": "FT",
+      "h": "Çarşambaspor",
+      "a": "Boyabat 1868 Spor",
+      "hid": 6544,
+      "aid": 6514
+    },
+    {
+      "id": 1133267,
+      "date": "2023-09-17T15:00:00+03:00",
+      "ref": "A. Özdemir",
+      "st": "PEN",
+      "h": "Karadeniz Ereğli BSK",
+      "a": "Bartınspor",
+      "hid": 13369,
+      "aid": 6510
+    },
+    {
+      "id": 1133269,
+      "date": "2023-09-17T15:00:00+03:00",
+      "ref": "A. Çalikuşu",
+      "st": "AET",
+      "h": "Kumluca Belediyespor",
+      "a": "Niğde Belediyesispor",
+      "hid": 22444,
+      "aid": 22445
+    },
+    {
+      "id": 1133268,
+      "date": "2023-09-17T15:00:00+03:00",
+      "ref": "B. Doğan",
+      "st": "AET",
+      "h": "Sincan Belediyespor",
+      "a": "Yozgat Bld Bozokspor",
+      "hid": 22446,
+      "aid": 22448
+    },
+    {
+      "id": 1133270,
+      "date": "2023-09-17T15:30:00+03:00",
+      "ref": "Y. Atabek",
+      "st": "FT",
+      "h": "Gölcükspor",
+      "a": "Gebzespor",
+      "hid": 7405,
+      "aid": 11085
+    },
+    {
+      "id": 1133272,
+      "date": "2023-09-17T15:30:00+03:00",
+      "ref": "N. Okat",
+      "st": "FT",
+      "h": "Bilecik 1969 Spor",
+      "a": "Çankırı Saray 18",
+      "hid": 20292,
+      "aid": 22450
+    },
+    {
+      "id": 1133274,
+      "date": "2023-09-17T15:30:00+03:00",
+      "ref": "C. Yurdagül",
+      "st": "PEN",
+      "h": "Sökespor",
+      "a": "Bigaspor",
+      "hid": 22447,
+      "aid": 6512
+    },
+    {
+      "id": 1133273,
+      "date": "2023-09-17T15:30:00+03:00",
+      "ref": "A. Şen",
+      "st": "FT",
+      "h": "Yunus Emre Belediyespor",
+      "a": "Burhaniye Belediyespor",
+      "hid": 22449,
+      "aid": 22442
+    },
+    {
+      "id": 1133271,
+      "date": "2023-09-17T15:30:00+03:00",
+      "ref": "T. Çakır",
+      "st": "AET",
+      "h": "Çorluspor 1947",
+      "a": "Altınova Belediyespor",
+      "hid": 22451,
+      "aid": 13365
+    },
+    {
+      "id": 1134730,
+      "date": "2023-09-26T14:00:00+03:00",
+      "ref": "E. Yolcu",
+      "st": "FT",
+      "h": "Edirnespor",
+      "a": "Çorluspor 1947",
+      "hid": 6519,
+      "aid": 22451
+    },
+    {
+      "id": 1134705,
+      "date": "2023-09-26T14:00:00+03:00",
+      "ref": "M. Cihangir",
+      "st": "FT",
+      "h": "Muş Sport Klübü",
+      "a": "Ağrı 1970",
+      "hid": 6536,
+      "aid": 6509
+    },
+    {
+      "id": 1134727,
+      "date": "2023-09-26T15:00:00+03:00",
+      "ref": "M. Ateş",
+      "st": "FT",
+      "h": "Çatalcaspor",
+      "a": "Tepecikspor",
+      "hid": 7429,
+      "aid": 7424
+    },
+    {
+      "id": 1134720,
+      "date": "2023-09-26T17:30:00+03:00",
+      "ref": "M. Argız",
+      "st": "FT",
+      "h": "Balıkesirspor",
+      "a": "Burhaniye Belediyespor",
+      "hid": 3568,
+      "aid": 22442
+    },
+    {
+      "id": 1134718,
+      "date": "2023-09-26T17:30:00+03:00",
+      "ref": "K. Kara",
+      "st": "FT",
+      "h": "Bornova 1877",
+      "a": "Akhisarspor",
+      "hid": 21999,
+      "aid": 995
+    },
+    {
+      "id": 1134710,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "M. Kurt",
+      "st": "FT",
+      "h": "Sivas Belediyespor",
+      "a": "Amasyaspor 1968",
+      "hid": 3606,
+      "aid": 19299
+    },
+    {
+      "id": 1134708,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "A. Koçak",
+      "st": "AET",
+      "h": "Bayburt İÖİ",
+      "a": "Eynesil Belediyespor",
+      "hid": 6338,
+      "aid": 19300
+    },
+    {
+      "id": 1134702,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "İ. Güzel",
+      "st": "FT",
+      "h": "12 Bingölspor",
+      "a": "Elazığ Belediyespor FK",
+      "hid": 6504,
+      "aid": 7400
+    },
+    {
+      "id": 1134701,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "K. Savaş",
+      "st": "AET",
+      "h": "Mardin 1969",
+      "a": "Batman Petrolspor",
+      "hid": 6533,
+      "aid": 7395
+    },
+    {
+      "id": 1134700,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "O. Karaboğa",
+      "st": "AET",
+      "h": "Siirt İl Özel İdaresi",
+      "a": "Şırnak İdmanyurdu",
+      "hid": 6537,
+      "aid": 22452
+    },
+    {
+      "id": 1134711,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "B. Baş",
+      "st": "FT",
+      "h": "Çarşambaspor",
+      "a": "Tokat Bld Plevnespor",
+      "hid": 6544,
+      "aid": 21035
+    },
+    {
+      "id": 1134709,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "Y. Bakır",
+      "st": "FT",
+      "h": "Erbaaspor",
+      "a": "Fatsa Belediyespor",
+      "hid": 7401,
+      "aid": 7404
+    },
+    {
+      "id": 1134707,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "M. Erölmez",
+      "st": "FT",
+      "h": "Pazarspor",
+      "a": "Gümüşhanespor",
+      "hid": 7420,
+      "aid": 3591
+    },
+    {
+      "id": 1134706,
+      "date": "2023-09-27T14:00:00+03:00",
+      "ref": "E. Temel",
+      "st": "FT",
+      "h": "Sebat Gençlikspor",
+      "a": "1954 Kelkit Belediyespor",
+      "hid": 22010,
+      "aid": 6506
+    },
+    {
+      "id": 1134713,
+      "date": "2023-09-27T14:30:00+03:00",
+      "ref": "O. Köksaldı",
+      "st": "AET",
+      "h": "Anadolu Selçukspor",
+      "a": "Talasgücü Belediyespor",
+      "hid": 3580,
+      "aid": 21995
+    },
+    {
+      "id": 1134722,
+      "date": "2023-09-27T14:30:00+03:00",
+      "ref": "B. Kamalak",
+      "st": "FT",
+      "h": "Altındağ Belediyesispor",
+      "a": "Kırıkkale Büyük Anadolu",
+      "hid": 7393,
+      "aid": 6531
+    },
+    {
+      "id": 1134714,
+      "date": "2023-09-27T14:30:00+03:00",
+      "ref": "İ. Güner",
+      "st": "FT",
+      "h": "Burdur MAKÜ Spor",
+      "a": "Tarsus İdman Yurdu",
+      "hid": 17020,
+      "aid": 3607
+    },
+    {
+      "id": 1134723,
+      "date": "2023-09-27T14:30:00+03:00",
+      "ref": "M. Keskin",
+      "st": "FT",
+      "h": "Anadolu Üniversitesi",
+      "a": "Sincan Belediyespor",
+      "hid": 21997,
+      "aid": 22446
+    },
+    {
+      "id": 1134715,
+      "date": "2023-09-27T14:30:00+03:00",
+      "ref": "A. Bozkurt",
+      "st": "FT",
+      "h": "Kumluca Belediyespor",
+      "a": "Silifke Belediyespor",
+      "hid": 22444,
+      "aid": 21998
+    },
+    {
+      "id": 1134721,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "B. Ağış",
+      "st": "PEN",
+      "h": "Bigaspor",
+      "a": "Bilecik 1969 Spor",
+      "hid": 6512,
+      "aid": 20292
+    },
+    {
+      "id": 1134719,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "B. Bayar",
+      "st": "FT",
+      "h": "Bursa Yıldırımspor",
+      "a": "İnegöl Kafkas Gençlik",
+      "hid": 6517,
+      "aid": 21996
+    },
+    {
+      "id": 1134724,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "A. Albayrak",
+      "st": "FT",
+      "h": "Gölcükspor",
+      "a": "Bartınspor",
+      "hid": 7405,
+      "aid": 6510
+    },
+    {
+      "id": 1134729,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "R. Haymana",
+      "st": "FT",
+      "h": "Silivrispor",
+      "a": "Ergene Velimeşespor",
+      "hid": 7422,
+      "aid": 6339
+    },
+    {
+      "id": 1134728,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "H. Yurtseven",
+      "st": "AET",
+      "h": "Sultanbeyli Belediyespor",
+      "a": "Küçükçekmece Sinopspor",
+      "hid": 7423,
+      "aid": 21994
+    },
+    {
+      "id": 1134716,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "H. Ergin",
+      "st": "AET",
+      "h": "Turgutluspor",
+      "a": "Aliağa FAŞ",
+      "hid": 7425,
+      "aid": 21993
+    },
+    {
+      "id": 1134726,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "M. Aylıoğlu",
+      "st": "AET",
+      "h": "Kartal Bulvarspor",
+      "a": "Karabük İdman Yurdu",
+      "hid": 19301,
+      "aid": 20294
+    },
+    {
+      "id": 1134725,
+      "date": "2023-09-27T15:00:00+03:00",
+      "ref": "Ö. Şivka",
+      "st": "AET",
+      "h": "Sapanca Gençlikspor",
+      "a": "Darıca Gençlerbirliği",
+      "hid": 19304,
+      "aid": 3586
+    },
+    {
+      "id": 1134717,
+      "date": "2023-09-27T17:30:00+03:00",
+      "ref": "M. Ömür",
+      "st": "FT",
+      "h": "Karsiyaka",
+      "a": "İzmir Çoruhlu FK",
+      "hid": 7409,
+      "aid": 11087
+    },
+    {
+      "id": 1134703,
+      "date": "2023-09-28T13:00:00+03:00",
+      "ref": "E. Artun",
+      "st": "AET",
+      "h": "Arguvan Belediyespor",
+      "a": "Elazığspor",
+      "hid": 19302,
+      "aid": 3571
+    },
+    {
+      "id": 1134712,
+      "date": "2023-09-28T15:30:00+03:00",
+      "ref": "O. Güneş",
+      "st": "FT",
+      "h": "Adana 01 FK",
+      "a": "Osmaniyespor",
+      "hid": 22009,
+      "aid": 7418
+    },
+    {
+      "id": 1134704,
+      "date": "2023-10-04T14:00:00+03:00",
+      "ref": "V. Yamaç",
+      "st": "FT",
+      "h": "Kars 36",
+      "a": "Doğubayazıt FK",
+      "hid": 6527,
+      "aid": 22443
+    },
+    {
+      "id": 1136453,
+      "date": "2023-10-10T14:00:00+03:00",
+      "ref": "G. Özbulut",
+      "st": "FT",
+      "h": "Kırklarelispor",
+      "a": "Çorluspor 1947",
+      "hid": 3596,
+      "aid": 22451
+    },
+    {
+      "id": 1136464,
+      "date": "2023-10-10T14:00:00+03:00",
+      "ref": "E. Küçük",
+      "st": "FT",
+      "h": "Kırşehir Belediyespor",
+      "a": "Şırnak İdmanyurdu",
+      "hid": 6341,
+      "aid": 22452
+    },
+    {
+      "id": 1136450,
+      "date": "2023-10-10T17:00:00+03:00",
+      "ref": "B. Sipahi",
+      "st": "FT",
+      "h": "Isparta 32 Spor",
+      "a": "Sincan Belediyespor",
+      "hid": 6523,
+      "aid": 22446
+    },
+    {
+      "id": 1136458,
+      "date": "2023-10-10T20:00:00+03:00",
+      "ref": "H. Erdoğan",
+      "st": "FT",
+      "h": "Bursaspor",
+      "a": "Gölcükspor",
+      "hid": 1003,
+      "aid": 7405
+    },
+    {
+      "id": 1136456,
+      "date": "2023-10-11T13:00:00+03:00",
+      "ref": "T. Akbaba",
+      "st": "AET",
+      "h": "Kastamonuspor",
+      "a": "Sebat Gençlikspor",
+      "hid": 3594,
+      "aid": 22010
+    },
+    {
+      "id": 1136466,
+      "date": "2023-10-11T13:00:00+03:00",
+      "ref": "O. Bingöl",
+      "st": "FT",
+      "h": "Zonguldak Kömürspor",
+      "a": "Tokat Bld Plevnespor",
+      "hid": 3611,
+      "aid": 21035
+    },
+    {
+      "id": 1136460,
+      "date": "2023-10-11T13:00:00+03:00",
+      "ref": "U. Gökler",
+      "st": "FT",
+      "h": "Muş Sport Klübü",
+      "a": "Küçükçekmece Sinopspor",
+      "hid": 6536,
+      "aid": 21994
+    },
+    {
+      "id": 1136471,
+      "date": "2023-10-11T13:00:00+03:00",
+      "ref": "M. Sarıdağ",
+      "st": "FT",
+      "h": "Eynesil Belediyespor",
+      "a": "Erbaaspor",
+      "hid": 19300,
+      "aid": 7401
+    },
+    {
+      "id": 1136465,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "Ş. Berker",
+      "st": "FT",
+      "h": "Altınordu",
+      "a": "Burdur MAKÜ Spor",
+      "hid": 3567,
+      "aid": 17020
+    },
+    {
+      "id": 1136467,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "D. Yıldırım",
+      "st": "FT",
+      "h": "Etimesgut SK",
+      "a": "Mardin 1969",
+      "hid": 3587,
+      "aid": 6533
+    },
+    {
+      "id": 1136455,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "M. Belder",
+      "st": "FT",
+      "h": "Menemen FK",
+      "a": "Bursa Yıldırımspor",
+      "hid": 3599,
+      "aid": 6517
+    },
+    {
+      "id": 1136463,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "A. Altunbakır",
+      "st": "AET",
+      "h": "Sarıyer",
+      "a": "Karabük İdman Yurdu",
+      "hid": 3605,
+      "aid": 20294
+    },
+    {
+      "id": 1136473,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "L. Gümüşdere",
+      "st": "FT",
+      "h": "Uşak Spor",
+      "a": "Aliağa FAŞ",
+      "hid": 3610,
+      "aid": 21993
+    },
+    {
+      "id": 1137556,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "S. Selvi",
+      "st": "AET",
+      "h": "İnegölspor",
+      "a": "Doğubayazıt FK",
+      "hid": 3612,
+      "aid": 22443
+    },
+    {
+      "id": 1136469,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "F. Kestanlıoğlu",
+      "st": "FT",
+      "h": "Nazilli Spor",
+      "a": "Altındağ Belediyesispor",
+      "hid": 7415,
+      "aid": 7393
+    },
+    {
+      "id": 1136462,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "H. Kaçar",
+      "st": "FT",
+      "h": "Serik Spor",
+      "a": "Arguvan Belediyespor",
+      "hid": 7421,
+      "aid": 19302
+    },
+    {
+      "id": 1136454,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "S. Soyutürk",
+      "st": "AET",
+      "h": "Arnavutköy Belediyespor",
+      "a": "Silivrispor",
+      "hid": 15101,
+      "aid": 7422
+    },
+    {
+      "id": 1136461,
+      "date": "2023-10-11T14:00:00+03:00",
+      "ref": "S. Yılmaz",
+      "st": "FT",
+      "h": "Sapanca Gençlikspor",
+      "a": "Talasgücü Belediyespor",
+      "hid": 19304,
+      "aid": 21995
+    },
+    {
+      "id": 1136451,
+      "date": "2023-10-11T15:00:00+03:00",
+      "ref": "T. Güldal",
+      "st": "FT",
+      "h": "Diyarbekirspor",
+      "a": "Tepecikspor",
+      "hid": 7398,
+      "aid": 7424
+    },
+    {
+      "id": 1136457,
+      "date": "2023-10-11T17:30:00+03:00",
+      "ref": "M. Bodur",
+      "st": "FT",
+      "h": "Denizlispor",
+      "a": "Burhaniye Belediyespor",
+      "hid": 3570,
+      "aid": 22442
+    },
+    {
+      "id": 1136470,
+      "date": "2023-10-11T20:00:00+03:00",
+      "ref": "A. Cinek",
+      "st": "AET",
+      "h": "Afjet Afyonspor",
+      "a": "Adana 01 FK",
+      "hid": 3565,
+      "aid": 22009
+    },
+    {
+      "id": 1136468,
+      "date": "2023-10-12T13:00:00+03:00",
+      "ref": "M. Terece",
+      "st": "AET",
+      "h": "Pazarspor",
+      "a": "Silifke Belediyespor",
+      "hid": 7420,
+      "aid": 21998
+    },
+    {
+      "id": 1136452,
+      "date": "2023-10-12T13:00:00+03:00",
+      "ref": "S. Yılmaz",
+      "st": "FT",
+      "h": "Adıyaman 1954",
+      "a": "Bornova 1877",
+      "hid": 11095,
+      "aid": 21999
+    },
+    {
+      "id": 1136459,
+      "date": "2023-10-12T14:30:00+03:00",
+      "ref": "E. Furuncu",
+      "st": "FT",
+      "h": "Sivas Belediyespor",
+      "a": "Elazığ Belediyespor FK",
+      "hid": 3606,
+      "aid": 7400
+    },
+    {
+      "id": 1136472,
+      "date": "2023-10-12T19:00:00+03:00",
+      "ref": "R. Altıntaş",
+      "st": "FT",
+      "h": "Karsiyaka",
+      "a": "Bigaspor",
+      "hid": 7409,
+      "aid": 6512
+    },
+    {
+      "id": 1138993,
+      "date": "2023-10-31T13:00:00+03:00",
+      "ref": "İ. Avcı",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "68 Aksaray Belediyespor",
+      "hid": 1004,
+      "aid": 6507
+    },
+    {
+      "id": 1139009,
+      "date": "2023-10-31T14:00:00+03:00",
+      "ref": "A. Altunbakır",
+      "st": "AET",
+      "h": "Gençlerbirliği S.K.",
+      "a": "Burdur MAKÜ Spor",
+      "hid": 997,
+      "aid": 17020
+    },
+    {
+      "id": 1138995,
+      "date": "2023-10-31T14:00:00+03:00",
+      "ref": "B. Çetin",
+      "st": "FT",
+      "h": "Keçiörengücü",
+      "a": "Burhaniye Belediyespor",
+      "hid": 3595,
+      "aid": 22442
+    },
+    {
+      "id": 1139002,
+      "date": "2023-10-31T14:00:00+03:00",
+      "ref": "O. Uğurlu",
+      "st": "FT",
+      "h": "Manisa F.K.",
+      "a": "Pazarspor",
+      "hid": 3597,
+      "aid": 7420
+    },
+    {
+      "id": 1139000,
+      "date": "2023-10-31T15:00:00+03:00",
+      "ref": "B. Çekal",
+      "st": "FT",
+      "h": "Afjet Afyonspor",
+      "a": "Muş Sport Klübü",
+      "hid": 3565,
+      "aid": 6536
+    },
+    {
+      "id": 1139007,
+      "date": "2023-10-31T17:30:00+03:00",
+      "ref": "Ö. Turtay",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Sarıyer",
+      "hid": 3575,
+      "aid": 3605
+    },
+    {
+      "id": 1139012,
+      "date": "2023-10-31T20:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Kütahyaspor",
+      "hid": 996,
+      "aid": 11092
+    },
+    {
+      "id": 1138992,
+      "date": "2023-11-01T13:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "AET",
+      "h": "İstanbulspor",
+      "a": "Kepezspor",
+      "hid": 3578,
+      "aid": 6529
+    },
+    {
+      "id": 1138984,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "S. Kurt",
+      "st": "FT",
+      "h": "Adanaspor",
+      "a": "Altındağ Belediyesispor",
+      "hid": 3564,
+      "aid": 7393
+    },
+    {
+      "id": 1139008,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "L. Aslan",
+      "st": "FT",
+      "h": "Altay",
+      "a": "Aliağa FAŞ",
+      "hid": 3566,
+      "aid": 21993
+    },
+    {
+      "id": 1138999,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "B. Demirkıran",
+      "st": "PEN",
+      "h": "Giresunspor",
+      "a": "Beyoğlu Yeni Çarşı",
+      "hid": 3574,
+      "aid": 7406
+    },
+    {
+      "id": 1138987,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "E. Aydın",
+      "st": "FT",
+      "h": "Ümraniyespor",
+      "a": "Orduspor 1967",
+      "hid": 3577,
+      "aid": 17261
+    },
+    {
+      "id": 1138982,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "C. Cengiz",
+      "st": "FT",
+      "h": "Bandırmaspor",
+      "a": "Alanya 1221 FK",
+      "hid": 3584,
+      "aid": 15361
+    },
+    {
+      "id": 1138997,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "S. Karaca",
+      "st": "FT",
+      "h": "Etimesgut SK",
+      "a": "Bigaspor",
+      "hid": 3587,
+      "aid": 6512
+    },
+    {
+      "id": 1139006,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "E. Küçük",
+      "st": "FT",
+      "h": "Fethiyespor",
+      "a": "Tokat Bld Plevnespor",
+      "hid": 3590,
+      "aid": 21035
+    },
+    {
+      "id": 1138985,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "M. Erölmez",
+      "st": "PEN",
+      "h": "Kastamonuspor",
+      "a": "Ayvalikgucu",
+      "hid": 3594,
+      "aid": 13407
+    },
+    {
+      "id": 1139011,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "E. Kösterelioğlu",
+      "st": "AET",
+      "h": "Kırklarelispor",
+      "a": "Karaköprü Belediyespor",
+      "hid": 3596,
+      "aid": 7408
+    },
+    {
+      "id": 1138996,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "G. Şaylan",
+      "st": "FT",
+      "h": "Menemen FK",
+      "a": "Nevşehir Belediyespor",
+      "hid": 3599,
+      "aid": 7416
+    },
+    {
+      "id": 1138998,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "B. Erdemir",
+      "st": "FT",
+      "h": "Beykoz Anadolu",
+      "a": "Çankaya FK",
+      "hid": 3609,
+      "aid": 7428
+    },
+    {
+      "id": 1139003,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "E. Çalışkan",
+      "st": "FT",
+      "h": "İnegölspor",
+      "a": "Güzide Gebzespor",
+      "hid": 3612,
+      "aid": 6511
+    },
+    {
+      "id": 1138989,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "B. Doğru",
+      "st": "FT",
+      "h": "Kırşehir Belediyespor",
+      "a": "Elazığ Belediyespor FK",
+      "hid": 6341,
+      "aid": 7400
+    },
+    {
+      "id": 1138988,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "B. Gültek",
+      "st": "FT",
+      "h": "Isparta 32 Spor",
+      "a": "Yeni Mersin Idmanyurdu",
+      "hid": 6523,
+      "aid": 6546
+    },
+    {
+      "id": 1138990,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "E. Yılmaz",
+      "st": "FT",
+      "h": "Somaspor",
+      "a": "Talasgücü Belediyespor",
+      "hid": 6538,
+      "aid": 21995
+    },
+    {
+      "id": 1138994,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "M. Kurt",
+      "st": "FT",
+      "h": "Düzcespor",
+      "a": "Kuşadasıspor",
+      "hid": 7399,
+      "aid": 17260
+    },
+    {
+      "id": 1139005,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "K. Ögen",
+      "st": "FT",
+      "h": "Karacabey Belediyespor",
+      "a": "Bornova 1877",
+      "hid": 7407,
+      "aid": 21999
+    },
+    {
+      "id": 1138991,
+      "date": "2023-11-01T14:00:00+03:00",
+      "ref": "K. Savaş",
+      "st": "FT",
+      "h": "Arnavutköy Belediyespor",
+      "a": "Gölcükspor",
+      "hid": 15101,
+      "aid": 7405
+    },
+    {
+      "id": 1138983,
+      "date": "2023-11-01T15:00:00+03:00",
+      "ref": "H. Ülker",
+      "st": "FT",
+      "h": "Boluspor",
+      "a": "Karaman FK",
+      "hid": 3569,
+      "aid": 6526
+    },
+    {
+      "id": 1138981,
+      "date": "2023-11-01T16:30:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Ankaragücü",
+      "a": "Arguvan Belediyespor",
+      "hid": 1010,
+      "aid": 19302
+    },
+    {
+      "id": 1139010,
+      "date": "2023-11-01T18:30:00+03:00",
+      "ref": "D. Yılmaz",
+      "st": "AET",
+      "h": "Erzurumspor FK",
+      "a": "Diyarbekirspor",
+      "hid": 1009,
+      "aid": 7398
+    },
+    {
+      "id": 1139001,
+      "date": "2023-11-01T20:30:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Yeni Orduspor",
+      "hid": 1005,
+      "aid": 7426
+    },
+    {
+      "id": 1139004,
+      "date": "2023-11-02T13:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Artvin Hopaspor",
+      "hid": 1002,
+      "aid": 7394
+    },
+    {
+      "id": 1138986,
+      "date": "2023-11-02T15:00:00+03:00",
+      "ref": "E. Mertoğlu",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Söke 1970",
+      "hid": 3573,
+      "aid": 19303
+    },
+    {
+      "id": 1139013,
+      "date": "2023-11-02T17:30:00+03:00",
+      "ref": "F. Tokail",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Erbaaspor",
+      "hid": 607,
+      "aid": 7401
+    },
+    {
+      "id": 1139014,
+      "date": "2023-11-02T20:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "AET",
+      "h": "Kayserispor",
+      "a": "Iğdır FK",
+      "hid": 1001,
+      "aid": 17259
+    },
+    {
+      "id": 1141627,
+      "date": "2023-12-05T13:00:00+03:00",
+      "ref": "Ö. Turtay",
+      "st": "FT",
+      "h": "Fatih Karagümrük",
+      "a": "Güzide Gebzespor",
+      "hid": 3589,
+      "aid": 6511
+    },
+    {
+      "id": 1141606,
+      "date": "2023-12-05T13:00:00+03:00",
+      "ref": "B. Erdemir",
+      "st": "FT",
+      "h": "Keçiörengücü",
+      "a": "Muş Sport Klübü",
+      "hid": 3595,
+      "aid": 6536
+    },
+    {
+      "id": 1141610,
+      "date": "2023-12-05T15:00:00+03:00",
+      "ref": "A. Kayatepe",
+      "st": "FT",
+      "h": "Pendikspor",
+      "a": "Isparta 32 Spor",
+      "hid": 3601,
+      "aid": 6523
+    },
+    {
+      "id": 1141630,
+      "date": "2023-12-05T17:00:00+03:00",
+      "ref": "R. Yorgancılar",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Kepezspor",
+      "hid": 1005,
+      "aid": 6529
+    },
+    {
+      "id": 1141613,
+      "date": "2023-12-05T19:00:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Samsunspor",
+      "a": "Tokat Bld Plevnespor",
+      "hid": 3603,
+      "aid": 21035
+    },
+    {
+      "id": 1141609,
+      "date": "2023-12-05T21:00:00+03:00",
+      "ref": "A. Yılmaz",
+      "st": "FT",
+      "h": "Alanyaspor",
+      "a": "Kocaelispor",
+      "hid": 996,
+      "aid": 7411
+    },
+    {
+      "id": 1141621,
+      "date": "2023-12-06T13:00:00+03:00",
+      "ref": "M. Özer",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Kırşehir Belediyespor",
+      "hid": 1004,
+      "aid": 6341
+    },
+    {
+      "id": 1141628,
+      "date": "2023-12-06T13:00:00+03:00",
+      "ref": "B. Demirkıran",
+      "st": "FT",
+      "h": "Erzurumspor FK",
+      "a": "24 Erzincanspor",
+      "hid": 1009,
+      "aid": 7392
+    },
+    {
+      "id": 1141623,
+      "date": "2023-12-06T13:00:00+03:00",
+      "ref": "L. Vartemel",
+      "st": "FT",
+      "h": "Bodrum FK",
+      "a": "Menemen FK",
+      "hid": 3583,
+      "aid": 3599
+    },
+    {
+      "id": 1141614,
+      "date": "2023-12-06T13:00:00+03:00",
+      "ref": "S. Kurt",
+      "st": "FT",
+      "h": "Bandırmaspor",
+      "a": "Somaspor",
+      "hid": 3584,
+      "aid": 6538
+    },
+    {
+      "id": 1141629,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "E. Çalışkan",
+      "st": "FT",
+      "h": "Göztepe",
+      "a": "1461 Trabzon FK",
+      "hid": 994,
+      "aid": 6340
+    },
+    {
+      "id": 1141620,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "L. Aslan",
+      "st": "FT",
+      "h": "Gençlerbirliği S.K.",
+      "a": "Bornova 1877",
+      "hid": 997,
+      "aid": 21999
+    },
+    {
+      "id": 1141622,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "E. Demirtaş",
+      "st": "FT",
+      "h": "Adanaspor",
+      "a": "Esenler Erokspor",
+      "hid": 3564,
+      "aid": 7402
+    },
+    {
+      "id": 1141631,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "B. Kolak",
+      "st": "FT",
+      "h": "Altay",
+      "a": "Kırklarelispor",
+      "hid": 3566,
+      "aid": 3596
+    },
+    {
+      "id": 1141612,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "O. Uğurlu",
+      "st": "FT",
+      "h": "Boluspor",
+      "a": "Amed",
+      "hid": 3569,
+      "aid": 3579
+    },
+    {
+      "id": 1141615,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "D. Yılmaz",
+      "st": "FT",
+      "h": "Ümraniyespor",
+      "a": "Çankaya FK",
+      "hid": 3577,
+      "aid": 7428
+    },
+    {
+      "id": 1141616,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "F. Aksuoğlu",
+      "st": "FT",
+      "h": "Eyüpspor",
+      "a": "Ankara Demirspor",
+      "hid": 3588,
+      "aid": 3581
+    },
+    {
+      "id": 1141607,
+      "date": "2023-12-06T14:00:00+03:00",
+      "ref": "A. Altunbakır",
+      "st": "FT",
+      "h": "Sakaryaspor",
+      "a": "Ankaraspor",
+      "hid": 3602,
+      "aid": 780
+    },
+    {
+      "id": 1141625,
+      "date": "2023-12-06T15:00:00+03:00",
+      "ref": "Y. Dursun",
+      "st": "FT",
+      "h": "Konyaspor",
+      "a": "Beyoğlu Yeni Çarşı",
+      "hid": 607,
+      "aid": 7406
+    },
+    {
+      "id": 1141605,
+      "date": "2023-12-06T17:00:00+03:00",
+      "ref": "D. Çelik",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Düzcespor",
+      "hid": 3575,
+      "aid": 7399
+    },
+    {
+      "id": 1141618,
+      "date": "2023-12-06T19:00:00+03:00",
+      "ref": "A. Demirbaş",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Vanspor FK",
+      "hid": 1001,
+      "aid": 6342
+    },
+    {
+      "id": 1141619,
+      "date": "2023-12-06T21:00:00+03:00",
+      "ref": "D. Tonusluoğlu",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Çorum FK",
+      "hid": 998,
+      "aid": 6343
+    },
+    {
+      "id": 1141626,
+      "date": "2023-12-07T13:00:00+03:00",
+      "ref": "A. Şen",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Arnavutköy Belediyespor",
+      "hid": 1002,
+      "aid": 15101
+    },
+    {
+      "id": 1141611,
+      "date": "2023-12-07T13:00:00+03:00",
+      "ref": "T. Akbaba",
+      "st": "FT",
+      "h": "Manisa F.K.",
+      "a": "Kastamonuspor",
+      "hid": 3597,
+      "aid": 3594
+    },
+    {
+      "id": 1141624,
+      "date": "2023-12-07T15:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "AET",
+      "h": "Gaziantep FK",
+      "a": "Etimesgut SK",
+      "hid": 3573,
+      "aid": 3587
+    },
+    {
+      "id": 1141608,
+      "date": "2023-12-07T17:00:00+03:00",
+      "ref": "E. Mertoğlu",
+      "st": "FT",
+      "h": "Ankaragücü",
+      "a": "İskenderunspor",
+      "hid": 1010,
+      "aid": 7403
+    },
+    {
+      "id": 1141617,
+      "date": "2023-12-07T19:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Rizespor",
+      "a": "Bucaspor 1928",
+      "hid": 1007,
+      "aid": 7396
+    },
+    {
+      "id": 1141632,
+      "date": "2023-12-07T21:00:00+03:00",
+      "ref": "Y. Kol",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Şanlıurfaspor",
+      "hid": 564,
+      "aid": 3613
+    },
+    {
+      "id": 1146588,
+      "date": "2024-01-16T13:00:00+03:00",
+      "ref": "O. Aksu",
+      "st": "FT",
+      "h": "Fatih Karagümrük",
+      "a": "Kırklarelispor",
+      "hid": 3589,
+      "aid": 3596
+    },
+    {
+      "id": 1146595,
+      "date": "2024-01-16T15:00:00+03:00",
+      "ref": "D. Çelik",
+      "st": "FT",
+      "h": "Kasımpaşa",
+      "a": "Bandırmaspor",
+      "hid": 1004,
+      "aid": 3584
+    },
+    {
+      "id": 1146593,
+      "date": "2024-01-16T17:00:00+03:00",
+      "ref": "A. Yılmaz",
+      "st": "FT",
+      "h": "Hatayspor",
+      "a": "Sakaryaspor",
+      "hid": 3575,
+      "aid": 3602
+    },
+    {
+      "id": 1146589,
+      "date": "2024-01-16T19:00:00+03:00",
+      "ref": "S. Saka",
+      "st": "FT",
+      "h": "Ankaragücü",
+      "a": "Rizespor",
+      "hid": 1010,
+      "aid": 1007
+    },
+    {
+      "id": 1146583,
+      "date": "2024-01-16T21:00:00+03:00",
+      "ref": "M. Erdoğan",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Eyüpspor",
+      "hid": 549,
+      "aid": 3588
+    },
+    {
+      "id": 1146590,
+      "date": "2024-01-17T13:00:00+03:00",
+      "ref": "B. Olcar",
+      "st": "FT",
+      "h": "Başakşehir",
+      "a": "Boluspor",
+      "hid": 564,
+      "aid": 3569
+    },
+    {
+      "id": 1146584,
+      "date": "2024-01-17T13:00:00+03:00",
+      "ref": "M. Türkmen",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Pendikspor",
+      "hid": 1005,
+      "aid": 3601
+    },
+    {
+      "id": 1146586,
+      "date": "2024-01-17T15:00:00+03:00",
+      "ref": "E. Kargın",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Bodrum FK",
+      "hid": 3573,
+      "aid": 3583
+    },
+    {
+      "id": 1146592,
+      "date": "2024-01-17T17:00:00+03:00",
+      "ref": "A. Akarsu",
+      "st": "AET",
+      "h": "Alanyaspor",
+      "a": "Samsunspor",
+      "hid": 996,
+      "aid": 3603
+    },
+    {
+      "id": 1146597,
+      "date": "2024-01-17T19:00:00+03:00",
+      "ref": "F. Daldaş",
+      "st": "PEN",
+      "h": "Adana Demirspor",
+      "a": "24 Erzincanspor",
+      "hid": 3563,
+      "aid": 7392
+    },
+    {
+      "id": 1146591,
+      "date": "2024-01-17T21:00:00+03:00",
+      "ref": "Ç. Altay",
+      "st": "FT",
+      "h": "Fenerbahçe",
+      "a": "Adanaspor",
+      "hid": 611,
+      "aid": 3564
+    },
+    {
+      "id": 1146594,
+      "date": "2024-01-18T13:00:00+03:00",
+      "ref": "Ö. Güldibi",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Keçiörengücü",
+      "hid": 1002,
+      "aid": 3595
+    },
+    {
+      "id": 1146598,
+      "date": "2024-01-18T15:00:00+03:00",
+      "ref": "O. Ergün",
+      "st": "FT",
+      "h": "Kayserispor",
+      "a": "Gençlerbirliği S.K.",
+      "hid": 1001,
+      "aid": 997
+    },
+    {
+      "id": 1146596,
+      "date": "2024-01-18T17:00:00+03:00",
+      "ref": "O. Çakır",
+      "st": "AET",
+      "h": "Konyaspor",
+      "a": "Göztepe",
+      "hid": 607,
+      "aid": 994
+    },
+    {
+      "id": 1146587,
+      "date": "2024-01-18T19:00:00+03:00",
+      "ref": "T. Doman",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Manisa F.K.",
+      "hid": 998,
+      "aid": 3597
+    },
+    {
+      "id": 1146585,
+      "date": "2024-01-18T21:00:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Ümraniyespor",
+      "hid": 645,
+      "aid": 3577
+    },
+    {
+      "id": 1162656,
+      "date": "2024-02-06T14:30:00+03:00",
+      "ref": "B. Pakkan",
+      "st": "FT",
+      "h": "Fatih Karagümrük",
+      "a": "Samsunspor",
+      "hid": 3589,
+      "aid": 3603
+    },
+    {
+      "id": 1162657,
+      "date": "2024-02-06T17:30:00+03:00",
+      "ref": "B. Taşkınsoy",
+      "st": "FT",
+      "h": "Ankaragücü",
+      "a": "24 Erzincanspor",
+      "hid": 1010,
+      "aid": 7392
+    },
+    {
+      "id": 1162658,
+      "date": "2024-02-06T20:45:00+03:00",
+      "ref": "M. Metoğlu",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Bandırmaspor",
+      "hid": 645,
+      "aid": 3584
+    },
+    {
+      "id": 1162653,
+      "date": "2024-02-07T14:30:00+03:00",
+      "ref": "A. Karaoğlan",
+      "st": "FT",
+      "h": "Sivasspor",
+      "a": "Konyaspor",
+      "hid": 1002,
+      "aid": 607
+    },
+    {
+      "id": 1165959,
+      "date": "2024-02-07T17:30:00+03:00",
+      "ref": "B. Şimşek",
+      "st": "PEN",
+      "h": "Başakşehir",
+      "a": "Hatayspor",
+      "hid": 564,
+      "aid": 3575
+    },
+    {
+      "id": 1162659,
+      "date": "2024-02-07T20:45:00+03:00",
+      "ref": "B. Şeker",
+      "st": "FT",
+      "h": "Gaziantep FK",
+      "a": "Fenerbahçe",
+      "hid": 3573,
+      "aid": 611
+    },
+    {
+      "id": 1162654,
+      "date": "2024-02-08T17:30:00+03:00",
+      "ref": "M. Güzenge",
+      "st": "AET",
+      "h": "Gençlerbirliği S.K.",
+      "a": "Trabzonspor",
+      "hid": 997,
+      "aid": 998
+    },
+    {
+      "id": 1162655,
+      "date": "2024-02-08T20:45:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Antalyaspor",
+      "a": "Beşiktaş",
+      "hid": 1005,
+      "aid": 549
+    },
+    {
+      "id": 1174132,
+      "date": "2024-02-27T20:45:00+03:00",
+      "ref": "B. Şimşek",
+      "st": "FT",
+      "h": "Ankaragücü",
+      "a": "Fenerbahçe",
+      "hid": 1010,
+      "aid": 611
+    },
+    {
+      "id": 1174130,
+      "date": "2024-02-28T17:30:00+03:00",
+      "ref": "K. Sağlam",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Başakşehir",
+      "hid": 998,
+      "aid": 564
+    },
+    {
+      "id": 1174131,
+      "date": "2024-02-28T20:45:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Konyaspor",
+      "hid": 549,
+      "aid": 607
+    },
+    {
+      "id": 1174133,
+      "date": "2024-02-29T20:45:00+03:00",
+      "ref": "A. Kardeşler",
+      "st": "FT",
+      "h": "Galatasaray",
+      "a": "Fatih Karagümrük",
+      "hid": 645,
+      "aid": 3589
+    },
+    {
+      "id": 1190435,
+      "date": "2024-04-23T20:30:00+03:00",
+      "ref": "Ü. Öztürk",
+      "st": "FT",
+      "h": "Ankaragücü",
+      "a": "Beşiktaş",
+      "hid": 1010,
+      "aid": 549
+    },
+    {
+      "id": 1190437,
+      "date": "2024-04-24T20:30:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Trabzonspor",
+      "a": "Fatih Karagümrük",
+      "hid": 998,
+      "aid": 3589
+    },
+    {
+      "id": 1190436,
+      "date": "2024-05-07T20:30:00+03:00",
+      "ref": "Z. Küçük",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Ankaragücü",
+      "hid": 549,
+      "aid": 1010
+    },
+    {
+      "id": 1190438,
+      "date": "2024-05-08T20:30:00+03:00",
+      "ref": "C. Aydın",
+      "st": "FT",
+      "h": "Fatih Karagümrük",
+      "a": "Trabzonspor",
+      "hid": 3589,
+      "aid": 998
+    },
+    {
+      "id": 1199889,
+      "date": "2024-05-23T20:45:00+03:00",
+      "ref": "A. Şansalan",
+      "st": "FT",
+      "h": "Beşiktaş",
+      "a": "Trabzonspor",
+      "hid": 549,
+      "aid": 998
+    }
+  ]
+}

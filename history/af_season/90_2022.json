@@ -1,0 +1,858 @@
+{
+  "league": 90,
+  "season": 2022,
+  "code": "KNVB",
+  "fetched_utc": "2026-12-18T10:19:24.072768+00:00",
+  "fixtures": [
+    {
+      "id": 923432,
+      "date": "2022-08-13T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Groene Ster",
+      "a": "Barendrecht",
+      "hid": 1236,
+      "aid": 1271
+    },
+    {
+      "id": 923428,
+      "date": "2022-08-13T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Staphorst",
+      "a": "TOGB",
+      "hid": 1239,
+      "aid": 19739
+    },
+    {
+      "id": 923431,
+      "date": "2022-08-13T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "OJC Rosmalen",
+      "a": "Sportlust '46",
+      "hid": 1241,
+      "aid": 3904
+    },
+    {
+      "id": 923429,
+      "date": "2022-08-13T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Hercules",
+      "a": "Ter Leede",
+      "hid": 1264,
+      "aid": 1279
+    },
+    {
+      "id": 923430,
+      "date": "2022-08-13T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "JOS Watergraafsmeer",
+      "a": "Hoek",
+      "hid": 3895,
+      "aid": 1276
+    },
+    {
+      "id": 923433,
+      "date": "2022-08-13T20:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "ADO '20",
+      "a": "VVOG",
+      "hid": 3886,
+      "aid": 3907
+    },
+    {
+      "id": 942449,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "K. Puts",
+      "st": "FT",
+      "h": "Dovo",
+      "a": "Spakenburg",
+      "hid": 1234,
+      "aid": 1249
+    },
+    {
+      "id": 942454,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "M. Eijgelsheim",
+      "st": "AET",
+      "h": "SVV Scheveningen",
+      "a": "Harkemase Boys",
+      "hid": 1250,
+      "aid": 1258
+    },
+    {
+      "id": 942455,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "R. Vereijken",
+      "st": "FT",
+      "h": "ASWH",
+      "a": "Kozakken Boys",
+      "hid": 1254,
+      "aid": 1242
+    },
+    {
+      "id": 942451,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "W. Wiersma",
+      "st": "FT",
+      "h": "FC Lisse",
+      "a": "DVS 33 Ermelo",
+      "hid": 1257,
+      "aid": 1244
+    },
+    {
+      "id": 942452,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "Quick Boys",
+      "a": "Sportlust '46",
+      "hid": 1272,
+      "aid": 3904
+    },
+    {
+      "id": 942456,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "L. Timmer",
+      "st": "FT",
+      "h": "De Treffers",
+      "a": "Noordwijk",
+      "hid": 1277,
+      "aid": 1247
+    },
+    {
+      "id": 942450,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "N. Smit",
+      "st": "PEN",
+      "h": "Ijsselmeervogels",
+      "a": "Hoek",
+      "hid": 1280,
+      "aid": 1276
+    },
+    {
+      "id": 942453,
+      "date": "2022-09-20T21:00:00+03:00",
+      "ref": "J. Rozendal",
+      "st": "FT",
+      "h": "Rijnvogels",
+      "a": "ACV",
+      "hid": 1288,
+      "aid": 3911
+    },
+    {
+      "id": 942465,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "L. Tissingh",
+      "st": "AET",
+      "h": "Gemert",
+      "a": "URK",
+      "hid": 1230,
+      "aid": 1253
+    },
+    {
+      "id": 942461,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "J. Aafouallah",
+      "st": "AET",
+      "h": "OFC Oostzaan",
+      "a": "UDI '19",
+      "hid": 1232,
+      "aid": 3938
+    },
+    {
+      "id": 942468,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "D. Prick",
+      "st": "FT",
+      "h": "Groene Ster",
+      "a": "HV & CV Quick",
+      "hid": 1236,
+      "aid": 3894
+    },
+    {
+      "id": 942458,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "T. Hardeman",
+      "st": "AET",
+      "h": "AFC Amsterdam",
+      "a": "Staphorst",
+      "hid": 1252,
+      "aid": 1239
+    },
+    {
+      "id": 942463,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "S. Spaan",
+      "st": "FT",
+      "h": "TEC",
+      "a": "UNA",
+      "hid": 1255,
+      "aid": 1284
+    },
+    {
+      "id": 942457,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "T. Visser",
+      "st": "FT",
+      "h": "GVVV Veenendaal",
+      "a": "Sparta Nijkerk",
+      "hid": 1261,
+      "aid": 1274
+    },
+    {
+      "id": 942462,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "R. Sturm",
+      "st": "FT",
+      "h": "Blauw Geel",
+      "a": "Baronie",
+      "hid": 1263,
+      "aid": 14631
+    },
+    {
+      "id": 942469,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "J. Kuipers",
+      "st": "AET",
+      "h": "Hsc 21",
+      "a": "RKAV Volendam",
+      "hid": 1281,
+      "aid": 1238
+    },
+    {
+      "id": 942460,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "F. Lodeweeg",
+      "st": "FT",
+      "h": "ADO '20",
+      "a": "Vvsb",
+      "hid": 3886,
+      "aid": 1251
+    },
+    {
+      "id": 942467,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "N. Boel",
+      "st": "FT",
+      "h": "OSS '20",
+      "a": "Excelsior '31",
+      "hid": 3898,
+      "aid": 6263
+    },
+    {
+      "id": 942464,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "T. Dogterom",
+      "st": "FT",
+      "h": "SteDoCo",
+      "a": "Dongen",
+      "hid": 3905,
+      "aid": 1285
+    },
+    {
+      "id": 942466,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "S. Janssen",
+      "st": "PEN",
+      "h": "GVV Unitas",
+      "a": "DEM",
+      "hid": 14233,
+      "aid": 6260
+    },
+    {
+      "id": 942459,
+      "date": "2022-09-21T21:00:00+03:00",
+      "ref": "M. de Bruijn",
+      "st": "FT",
+      "h": "Excelsior Maassluis",
+      "a": "Hercules",
+      "hid": 17129,
+      "aid": 1264
+    },
+    {
+      "id": 963834,
+      "date": "2022-10-18T19:45:00+03:00",
+      "ref": "P. van Boekel",
+      "st": "FT",
+      "h": "FC Eindhoven",
+      "a": "Willem II",
+      "hid": 422,
+      "aid": 195
+    },
+    {
+      "id": 962570,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "FC OSS",
+      "hid": 419,
+      "aid": 423
+    },
+    {
+      "id": 962548,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "Koninklijke HFC",
+      "a": "Telstar",
+      "hid": 1246,
+      "aid": 427
+    },
+    {
+      "id": 962556,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "R. Vereijken",
+      "st": "FT",
+      "h": "Rijnsburgse Boys",
+      "a": "De Graafschap",
+      "hid": 1248,
+      "aid": 199
+    },
+    {
+      "id": 962569,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "L. Timmer",
+      "st": "FT",
+      "h": "URK",
+      "a": "Staphorst",
+      "hid": 1253,
+      "aid": 1239
+    },
+    {
+      "id": 962558,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "J. Rozendal",
+      "st": "FT",
+      "h": "Harkemase Boys",
+      "a": "FC Volendam",
+      "hid": 1258,
+      "aid": 416
+    },
+    {
+      "id": 962552,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "GVVV Veenendaal",
+      "a": "Den Bosch",
+      "hid": 1261,
+      "aid": 421
+    },
+    {
+      "id": 962559,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "R. Martens",
+      "st": "AET",
+      "h": "Hoek",
+      "a": "Heerenveen",
+      "hid": 1276,
+      "aid": 210
+    },
+    {
+      "id": 962566,
+      "date": "2022-10-18T21:00:00+03:00",
+      "ref": "M. Perez",
+      "st": "FT",
+      "h": "Excelsior '31",
+      "a": "ADO Den Haag",
+      "hid": 6263,
+      "aid": 198
+    },
+    {
+      "id": 962564,
+      "date": "2022-10-18T22:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "PEN",
+      "h": "Roda",
+      "a": "Heracles",
+      "hid": 414,
+      "aid": 206
+    },
+    {
+      "id": 962547,
+      "date": "2022-10-19T19:45:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Dordrecht",
+      "a": "Groningen",
+      "hid": 409,
+      "aid": 202
+    },
+    {
+      "id": 962571,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Excelsior",
+      "a": "MVV",
+      "hid": 196,
+      "aid": 412
+    },
+    {
+      "id": 962561,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "GO Ahead Eagles",
+      "a": "Helmond Sport",
+      "hid": 410,
+      "aid": 424
+    },
+    {
+      "id": 962555,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "PEN",
+      "h": "Kozakken Boys",
+      "a": "Vitesse",
+      "hid": 1242,
+      "aid": 200
+    },
+    {
+      "id": 962550,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "M. Vos",
+      "st": "FT",
+      "h": "Spakenburg",
+      "a": "TEC",
+      "hid": 1249,
+      "aid": 1255
+    },
+    {
+      "id": 962554,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "C. Ruperti",
+      "st": "FT",
+      "h": "Hercules",
+      "a": "NAC Breda",
+      "hid": 1264,
+      "aid": 203
+    },
+    {
+      "id": 962553,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "De Treffers",
+      "a": "Waalwijk",
+      "hid": 1277,
+      "aid": 417
+    },
+    {
+      "id": 962565,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "S. Teuben",
+      "st": "FT",
+      "h": "Rijnvogels",
+      "a": "Cambuur",
+      "hid": 1288,
+      "aid": 420
+    },
+    {
+      "id": 962563,
+      "date": "2022-10-19T21:00:00+03:00",
+      "ref": "E. Blank",
+      "st": "AET",
+      "h": "ADO '20",
+      "a": "Emmen",
+      "hid": 3886,
+      "aid": 208
+    },
+    {
+      "id": 962568,
+      "date": "2022-10-19T22:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "NEC Nijmegen",
+      "a": "Fortuna Sittard",
+      "hid": 413,
+      "aid": 205
+    },
+    {
+      "id": 962546,
+      "date": "2022-10-20T19:45:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Sportlust '46",
+      "a": "Utrecht",
+      "hid": 3904,
+      "aid": 207
+    },
+    {
+      "id": 962562,
+      "date": "2022-10-20T21:00:00+03:00",
+      "ref": "R. Gansner",
+      "st": "FT",
+      "h": "OFC Oostzaan",
+      "a": "Sparta Rotterdam",
+      "hid": 1232,
+      "aid": 426
+    },
+    {
+      "id": 962560,
+      "date": "2022-10-20T21:00:00+03:00",
+      "ref": "M. Eijgelsheim",
+      "st": "FT",
+      "h": "Katwijk",
+      "a": "DVS 33 Ermelo",
+      "hid": 1237,
+      "aid": 1244
+    },
+    {
+      "id": 962549,
+      "date": "2022-10-20T21:00:00+03:00",
+      "ref": "W. Wiersma",
+      "st": "FT",
+      "h": "RKAV Volendam",
+      "a": "HV & CV Quick",
+      "hid": 1238,
+      "aid": 3894
+    },
+    {
+      "id": 962557,
+      "date": "2022-10-20T21:00:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Dongen",
+      "a": "VVV Venlo",
+      "hid": 1285,
+      "aid": 204
+    },
+    {
+      "id": 962567,
+      "date": "2022-10-20T21:00:00+03:00",
+      "ref": "N. Smit",
+      "st": "FT",
+      "h": "DEM",
+      "a": "Blauw Geel",
+      "hid": 6260,
+      "aid": 1263
+    },
+    {
+      "id": 962551,
+      "date": "2022-10-20T22:00:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "HHC",
+      "a": "PEC Zwolle",
+      "hid": 1278,
+      "aid": 193
+    },
+    {
+      "id": 968109,
+      "date": "2023-01-10T20:45:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Telstar",
+      "hid": 415,
+      "aid": 427
+    },
+    {
+      "id": 968110,
+      "date": "2023-01-10T22:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "AET",
+      "h": "NAC Breda",
+      "a": "FC Eindhoven",
+      "hid": 203,
+      "aid": 422
+    },
+    {
+      "id": 968098,
+      "date": "2023-01-10T22:00:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "FT",
+      "h": "Kozakken Boys",
+      "a": "ADO Den Haag",
+      "hid": 1242,
+      "aid": 198
+    },
+    {
+      "id": 968099,
+      "date": "2023-01-10T22:00:00+03:00",
+      "ref": "L. Gerrets",
+      "st": "FT",
+      "h": "HV & CV Quick",
+      "a": "De Graafschap",
+      "hid": 3894,
+      "aid": 199
+    },
+    {
+      "id": 968111,
+      "date": "2023-01-10T23:00:00+03:00",
+      "ref": "S. Gözübüyük",
+      "st": "FT",
+      "h": "Sparta Rotterdam",
+      "a": "PSV Eindhoven",
+      "hid": 426,
+      "aid": 197
+    },
+    {
+      "id": 968108,
+      "date": "2023-01-11T20:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "Excelsior",
+      "a": "AZ Alkmaar",
+      "hid": 196,
+      "aid": 201
+    },
+    {
+      "id": 968101,
+      "date": "2023-01-11T22:00:00+03:00",
+      "ref": "M. Perez",
+      "st": "FT",
+      "h": "VVV Venlo",
+      "a": "Emmen",
+      "hid": 204,
+      "aid": 208
+    },
+    {
+      "id": 968113,
+      "date": "2023-01-11T22:00:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "FC Volendam",
+      "hid": 210,
+      "aid": 416
+    },
+    {
+      "id": 968104,
+      "date": "2023-01-11T22:00:00+03:00",
+      "ref": "M. Nagtegaal",
+      "st": "FT",
+      "h": "Almere City FC",
+      "a": "NEC Nijmegen",
+      "hid": 419,
+      "aid": 413
+    },
+    {
+      "id": 968105,
+      "date": "2023-01-11T22:00:00+03:00",
+      "ref": "J. Kooij",
+      "st": "FT",
+      "h": "De Treffers",
+      "a": "Cambuur",
+      "hid": 1277,
+      "aid": 420
+    },
+    {
+      "id": 968107,
+      "date": "2023-01-11T23:00:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "Den Bosch",
+      "a": "Ajax",
+      "hid": 421,
+      "aid": 194
+    },
+    {
+      "id": 968106,
+      "date": "2023-01-12T20:45:00+03:00",
+      "ref": "J. van der Laan",
+      "st": "FT",
+      "h": "Heracles",
+      "a": "GO Ahead Eagles",
+      "hid": 206,
+      "aid": 410
+    },
+    {
+      "id": 968103,
+      "date": "2023-01-12T22:00:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Groningen",
+      "a": "Spakenburg",
+      "hid": 202,
+      "aid": 1249
+    },
+    {
+      "id": 968100,
+      "date": "2023-01-12T22:00:00+03:00",
+      "ref": "R. Hensgens",
+      "st": "FT",
+      "h": "URK",
+      "a": "Katwijk",
+      "hid": 1253,
+      "aid": 1237
+    },
+    {
+      "id": 968102,
+      "date": "2023-01-12T22:00:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "FT",
+      "h": "Blauw Geel",
+      "a": "Utrecht",
+      "hid": 1263,
+      "aid": 207
+    },
+    {
+      "id": 968112,
+      "date": "2023-01-12T23:00:00+03:00",
+      "ref": "P. van Boekel",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "PEC Zwolle",
+      "hid": 209,
+      "aid": 193
+    },
+    {
+      "id": 989524,
+      "date": "2023-02-07T20:45:00+03:00",
+      "ref": "J. Kamphuis",
+      "st": "AET",
+      "h": "AZ Alkmaar",
+      "a": "Utrecht",
+      "hid": 201,
+      "aid": 207
+    },
+    {
+      "id": 989525,
+      "date": "2023-02-07T22:00:00+03:00",
+      "ref": "S. van der Eijk",
+      "st": "FT",
+      "h": "De Graafschap",
+      "a": "De Treffers",
+      "hid": 199,
+      "aid": 1277
+    },
+    {
+      "id": 989519,
+      "date": "2023-02-07T23:00:00+03:00",
+      "ref": "A. Bos",
+      "st": "FT",
+      "h": "NAC Breda",
+      "a": "Heerenveen",
+      "hid": 203,
+      "aid": 210
+    },
+    {
+      "id": 989518,
+      "date": "2023-02-08T20:45:00+03:00",
+      "ref": "I. Oostrom",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "Emmen",
+      "hid": 197,
+      "aid": 208
+    },
+    {
+      "id": 989523,
+      "date": "2023-02-08T22:00:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "PEN",
+      "h": "Spakenburg",
+      "a": "Katwijk",
+      "hid": 1249,
+      "aid": 1237
+    },
+    {
+      "id": 989521,
+      "date": "2023-02-08T23:00:00+03:00",
+      "ref": "R. Dieperink",
+      "st": "PEN",
+      "h": "Feyenoord",
+      "a": "NEC Nijmegen",
+      "hid": 209,
+      "aid": 413
+    },
+    {
+      "id": 989520,
+      "date": "2023-02-09T20:45:00+03:00",
+      "ref": "D. Makkelie",
+      "st": "FT",
+      "h": "Twente",
+      "a": "Ajax",
+      "hid": 415,
+      "aid": 194
+    },
+    {
+      "id": 989522,
+      "date": "2023-02-09T23:00:00+03:00",
+      "ref": "E. van de Graaf",
+      "st": "FT",
+      "h": "ADO Den Haag",
+      "a": "GO Ahead Eagles",
+      "hid": 198,
+      "aid": 410
+    },
+    {
+      "id": 1004770,
+      "date": "2023-02-28T22:00:00+03:00",
+      "ref": "M. van den Kerkhof",
+      "st": "FT",
+      "h": "Utrecht",
+      "a": "Spakenburg",
+      "hid": 207,
+      "aid": 1249
+    },
+    {
+      "id": 1004767,
+      "date": "2023-03-01T22:00:00+03:00",
+      "ref": "P. van Boekel",
+      "st": "FT",
+      "h": "Heerenveen",
+      "a": "Feyenoord",
+      "hid": 210,
+      "aid": 209
+    },
+    {
+      "id": 1004769,
+      "date": "2023-03-02T20:45:00+03:00",
+      "ref": "B. Nijhuis",
+      "st": "FT",
+      "h": "PSV Eindhoven",
+      "a": "ADO Den Haag",
+      "hid": 197,
+      "aid": 198
+    },
+    {
+      "id": 1004768,
+      "date": "2023-03-02T23:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "De Graafschap",
+      "a": "Ajax",
+      "hid": 199,
+      "aid": 194
+    },
+    {
+      "id": 1012127,
+      "date": "2023-04-04T21:00:00+03:00",
+      "ref": "J. Manschot",
+      "st": "FT",
+      "h": "Spakenburg",
+      "a": "PSV Eindhoven",
+      "hid": 1249,
+      "aid": 197
+    },
+    {
+      "id": 1012126,
+      "date": "2023-04-05T21:00:00+03:00",
+      "ref": "A. Lindhout",
+      "st": "FT",
+      "h": "Feyenoord",
+      "a": "Ajax",
+      "hid": 209,
+      "aid": 194
+    },
+    {
+      "id": 1020792,
+      "date": "2023-04-30T19:00:00+03:00",
+      "ref": "D. Higler",
+      "st": "PEN",
+      "h": "Ajax",
+      "a": "PSV Eindhoven",
+      "hid": 194,
+      "aid": 197
+    }
+  ]
+}

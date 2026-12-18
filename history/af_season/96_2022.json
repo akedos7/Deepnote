@@ -1,0 +1,1538 @@
+{
+  "league": 96,
+  "season": 2022,
+  "code": "TDP",
+  "fetched_utc": "2026-12-18T10:19:24.072768+00:00",
+  "fixtures": [
+    {
+      "id": 945971,
+      "date": "2022-09-09T18:45:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Alverca",
+      "a": "UD Rio Maior",
+      "hid": 4724,
+      "aid": 20041
+    },
+    {
+      "id": 945972,
+      "date": "2022-09-09T22:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Lusitânia",
+      "a": "Praiense",
+      "hid": 4763,
+      "aid": 4786
+    },
+    {
+      "id": 945988,
+      "date": "2022-09-10T13:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Valadares Gaia",
+      "a": "Salgueiros",
+      "hid": 4805,
+      "aid": 4859
+    },
+    {
+      "id": 945973,
+      "date": "2022-09-10T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Bragança",
+      "a": "Monção",
+      "hid": 4827,
+      "aid": 4849
+    },
+    {
+      "id": 945974,
+      "date": "2022-09-10T22:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Lagos",
+      "a": "Comércio Indústria",
+      "hid": 6357,
+      "aid": 17985
+    },
+    {
+      "id": 945984,
+      "date": "2022-09-11T13:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Gondomar",
+      "a": "Rebordosa",
+      "hid": 4750,
+      "aid": 6365
+    },
+    {
+      "id": 945982,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Freamunde",
+      "a": "Joane",
+      "hid": 808,
+      "aid": 4754
+    },
+    {
+      "id": 945981,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Fafe",
+      "a": "Ribeira Brava",
+      "hid": 809,
+      "aid": 20040
+    },
+    {
+      "id": 945993,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Alcains",
+      "a": "Sertanense",
+      "hid": 4721,
+      "aid": 4794
+    },
+    {
+      "id": 945997,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Benfica Castelo Branco",
+      "a": "Águias do Moradal",
+      "hid": 4731,
+      "aid": 4867
+    },
+    {
+      "id": 946009,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Juventude Évora",
+      "a": "Moncarapachense",
+      "hid": 4755,
+      "aid": 4847
+    },
+    {
+      "id": 945986,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Leça",
+      "a": "Resende",
+      "hid": 4757,
+      "aid": 13162
+    },
+    {
+      "id": 945992,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Lusitano FCV",
+      "a": "Sanjoanense",
+      "hid": 4761,
+      "aid": 4792
+    },
+    {
+      "id": 945977,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Maria da Fonte",
+      "a": "Merelinense",
+      "hid": 4765,
+      "aid": 4768
+    },
+    {
+      "id": 946005,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Oriental Lisboa",
+      "a": "Madalena",
+      "hid": 4775,
+      "aid": 15208
+    },
+    {
+      "id": 946000,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Sintrense",
+      "a": "Fazendense",
+      "hid": 4796,
+      "aid": 4883
+    },
+    {
+      "id": 945991,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Sporting Mêda",
+      "a": "Beira-Mar",
+      "hid": 4797,
+      "aid": 4661
+    },
+    {
+      "id": 945976,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Vilaverdense",
+      "a": "Atlético Arcos",
+      "hid": 4814,
+      "aid": 4825
+    },
+    {
+      "id": 945975,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Vinhais",
+      "a": "Vianense",
+      "hid": 4815,
+      "aid": 4809
+    },
+    {
+      "id": 945983,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Camacha",
+      "a": "Amarante",
+      "hid": 4828,
+      "aid": 4725
+    },
+    {
+      "id": 945987,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Canelas 2010",
+      "a": "Régua",
+      "hid": 4829,
+      "aid": 4790
+    },
+    {
+      "id": 945994,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Marinhense",
+      "a": "União de Leiria",
+      "hid": 4845,
+      "aid": 4662
+    },
+    {
+      "id": 945995,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Pombal",
+      "a": "União de Tomar",
+      "hid": 4853,
+      "aid": 4804
+    },
+    {
+      "id": 945998,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Pêro Pinheiro",
+      "a": "AD Portomosense",
+      "hid": 4854,
+      "aid": 6347
+    },
+    {
+      "id": 945978,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Rebordelo",
+      "a": "Montalegre",
+      "hid": 6364,
+      "aid": 4770
+    },
+    {
+      "id": 945990,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "São João Ver",
+      "a": "Mortágua",
+      "hid": 6367,
+      "aid": 4850
+    },
+    {
+      "id": 946001,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "União Santarém",
+      "a": "Gavionenses",
+      "hid": 6369,
+      "aid": 4884
+    },
+    {
+      "id": 946018,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Santa Eulália",
+      "a": "Tirsense",
+      "hid": 13163,
+      "aid": 15128
+    },
+    {
+      "id": 946002,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Oriental Dragon",
+      "a": "1º Dezembro",
+      "hid": 15131,
+      "aid": 4718
+    },
+    {
+      "id": 946004,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Lusitano Évora 1911",
+      "a": "Fontinhas",
+      "hid": 15207,
+      "aid": 6355
+    },
+    {
+      "id": 945999,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Arronches e Benfica",
+      "a": "Mosteirense",
+      "hid": 17379,
+      "aid": 4851
+    },
+    {
+      "id": 946006,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "FC Serpa",
+      "a": "Castrense",
+      "hid": 17442,
+      "aid": 4830
+    },
+    {
+      "id": 945985,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Alpendorada",
+      "a": "Paredes",
+      "hid": 17775,
+      "aid": 4778
+    },
+    {
+      "id": 946007,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Atlético Reguengos",
+      "a": "Olhanense",
+      "hid": 20035,
+      "aid": 807
+    },
+    {
+      "id": 945979,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Dumiense",
+      "a": "Brito",
+      "hid": 20036,
+      "aid": 15126
+    },
+    {
+      "id": 946003,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Lajense",
+      "a": "São Roque (Açores)",
+      "hid": 20037,
+      "aid": 4892
+    },
+    {
+      "id": 945989,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Os Marialvas",
+      "a": "Vila Cortez",
+      "hid": 20038,
+      "aid": 6372
+    },
+    {
+      "id": 945996,
+      "date": "2022-09-11T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "UD da Serra",
+      "a": "Pedrógão São Pedro",
+      "hid": 20042,
+      "aid": 20039
+    },
+    {
+      "id": 946011,
+      "date": "2022-09-11T18:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Varzim",
+      "a": "Vila Meã",
+      "hid": 237,
+      "aid": 15211
+    },
+    {
+      "id": 946008,
+      "date": "2022-09-11T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Ferreiras",
+      "a": "Culatrense",
+      "hid": 4745,
+      "aid": 15205
+    },
+    {
+      "id": 946010,
+      "date": "2022-09-11T18:45:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Oliveira Hospital",
+      "a": "Lusitânia Lourosa",
+      "hid": 4773,
+      "aid": 6358
+    },
+    {
+      "id": 945980,
+      "date": "2022-09-11T22:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Felgueiras 1932",
+      "a": "Mondinense",
+      "hid": 4744,
+      "aid": 4848
+    },
+    {
+      "id": 961566,
+      "date": "2022-10-01T13:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Benfica Castelo Branco",
+      "a": "Farense",
+      "hid": 4731,
+      "aid": 231
+    },
+    {
+      "id": 961574,
+      "date": "2022-10-01T16:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Varzim",
+      "a": "Feirense",
+      "hid": 237,
+      "aid": 213
+    },
+    {
+      "id": 961567,
+      "date": "2022-10-01T16:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Lajense",
+      "a": "Moreirense",
+      "hid": 20037,
+      "aid": 215
+    },
+    {
+      "id": 961592,
+      "date": "2022-10-01T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "União de Leiria",
+      "a": "Montalegre",
+      "hid": 4662,
+      "aid": 4770
+    },
+    {
+      "id": 961580,
+      "date": "2022-10-01T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Joane",
+      "a": "Belenenses",
+      "hid": 4754,
+      "aid": 221
+    },
+    {
+      "id": 961575,
+      "date": "2022-10-01T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Oliveira Hospital",
+      "a": "Estrela",
+      "hid": 4773,
+      "aid": 15130
+    },
+    {
+      "id": 961569,
+      "date": "2022-10-01T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Sanjoanense",
+      "a": "Os Marialvas",
+      "hid": 4792,
+      "aid": 20038
+    },
+    {
+      "id": 961568,
+      "date": "2022-10-01T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Vasco da Gama Vidigueira",
+      "a": "Leixoes",
+      "hid": 4808,
+      "aid": 244
+    },
+    {
+      "id": 961601,
+      "date": "2022-10-01T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Águeda",
+      "a": "Pevidem",
+      "hid": 4817,
+      "aid": 6362
+    },
+    {
+      "id": 961605,
+      "date": "2022-10-01T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "1º Maio Funchal",
+      "a": "FC Serpa",
+      "hid": 20350,
+      "aid": 17442
+    },
+    {
+      "id": 961570,
+      "date": "2022-10-01T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Arronches e Benfica",
+      "a": "Vianense",
+      "hid": 17379,
+      "aid": 4809
+    },
+    {
+      "id": 961571,
+      "date": "2022-10-01T18:45:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "CF Os Belenenses",
+      "a": "Torreense",
+      "hid": 17692,
+      "aid": 4799
+    },
+    {
+      "id": 961587,
+      "date": "2022-10-02T13:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "São João Ver",
+      "a": "Lagos",
+      "hid": 6367,
+      "aid": 6357
+    },
+    {
+      "id": 961607,
+      "date": "2022-10-02T13:00:00+03:00",
+      "ref": null,
+      "st": "PEN",
+      "h": "Recreativa de Lamelas",
+      "a": "Camacha",
+      "hid": 20353,
+      "aid": 4828
+    },
+    {
+      "id": 961572,
+      "date": "2022-10-02T14:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Gondomar",
+      "a": "Penafiel",
+      "hid": 4750,
+      "aid": 235
+    },
+    {
+      "id": 961573,
+      "date": "2022-10-02T16:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "União Santarém",
+      "a": "Mafra",
+      "hid": 6369,
+      "aid": 245
+    },
+    {
+      "id": 961595,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Vitoria Setubal",
+      "a": "Vilar de Perdizes",
+      "hid": 219,
+      "aid": 4896
+    },
+    {
+      "id": 961585,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Olhanense",
+      "a": "Monte Trigo",
+      "hid": 807,
+      "aid": 20352
+    },
+    {
+      "id": 961604,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Fafe",
+      "a": "Anadia",
+      "hid": 809,
+      "aid": 4727
+    },
+    {
+      "id": 961594,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "AR São Martinho",
+      "a": "Guarda Desportiva",
+      "hid": 4720,
+      "aid": 17384
+    },
+    {
+      "id": 961576,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Juventude Évora",
+      "a": "Vilafranquense",
+      "hid": 4755,
+      "aid": 4717
+    },
+    {
+      "id": 961586,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Loures",
+      "a": "Beira-Mar",
+      "hid": 4759,
+      "aid": 4661
+    },
+    {
+      "id": 961603,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Machico",
+      "a": "Alverca",
+      "hid": 4764,
+      "aid": 4724
+    },
+    {
+      "id": 961596,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Merelinense",
+      "a": "Rabo Peixe",
+      "hid": 4768,
+      "aid": 4787
+    },
+    {
+      "id": 961597,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Moura",
+      "a": "Dumiense",
+      "hid": 4771,
+      "aid": 20036
+    },
+    {
+      "id": 961600,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Oriental Lisboa",
+      "a": "Paredes",
+      "hid": 4775,
+      "aid": 4778
+    },
+    {
+      "id": 961606,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Sertanense",
+      "a": "Castro Daire",
+      "hid": 4794,
+      "aid": 6353
+    },
+    {
+      "id": 961598,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Silves",
+      "a": "Courense",
+      "hid": 4795,
+      "aid": 20351
+    },
+    {
+      "id": 961588,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Sintrense",
+      "a": "Real",
+      "hid": 4796,
+      "aid": 10149
+    },
+    {
+      "id": 961593,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Valadares Gaia",
+      "a": "CD Olivais e Moscavide",
+      "hid": 4805,
+      "aid": 17776
+    },
+    {
+      "id": 961589,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Vilaverdense",
+      "a": "Atlético CP",
+      "hid": 4814,
+      "aid": 4872
+    },
+    {
+      "id": 961581,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Bragança",
+      "a": "Olímpico do Montijo",
+      "hid": 4827,
+      "aid": 4774
+    },
+    {
+      "id": 961577,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Coruchense",
+      "a": "Trofense",
+      "hid": 4833,
+      "aid": 4801
+    },
+    {
+      "id": 961602,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Pombal",
+      "a": "GR Vigor Mocidade",
+      "hid": 4853,
+      "aid": 17383
+    },
+    {
+      "id": 961591,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Pêro Pinheiro",
+      "a": "Ferreiras",
+      "hid": 4854,
+      "aid": 4745
+    },
+    {
+      "id": 961579,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Fabril Barreiro",
+      "a": "Academico Viseu",
+      "hid": 4882,
+      "aid": 238
+    },
+    {
+      "id": 961599,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Resende",
+      "a": "Felgueiras 1932",
+      "hid": 13162,
+      "aid": 4744
+    },
+    {
+      "id": 961584,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Oriental Dragon",
+      "a": "Canelas 2010",
+      "hid": 15131,
+      "aid": 4829
+    },
+    {
+      "id": 961582,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Vasco Gama VF do Campo",
+      "a": "Imortal Albufeira",
+      "hid": 17392,
+      "aid": 17385
+    },
+    {
+      "id": 961578,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "UD da Serra",
+      "a": "Oliveirense",
+      "hid": 20042,
+      "aid": 233
+    },
+    {
+      "id": 961590,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "SC Paivense",
+      "a": "Tirsense",
+      "hid": 20355,
+      "aid": 15128
+    },
+    {
+      "id": 961583,
+      "date": "2022-10-02T17:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Vila Caíz",
+      "a": "Amora",
+      "hid": 20356,
+      "aid": 4726
+    },
+    {
+      "id": 961609,
+      "date": "2022-10-02T18:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Fontinhas",
+      "a": "Praiense",
+      "hid": 6355,
+      "aid": 4786
+    },
+    {
+      "id": 961608,
+      "date": "2022-10-02T19:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Angrense",
+      "a": "Nacional",
+      "hid": 4728,
+      "aid": 225
+    },
+    {
+      "id": 961610,
+      "date": "2022-10-02T19:00:00+03:00",
+      "ref": null,
+      "st": "FT",
+      "h": "Caldas",
+      "a": "SC Covilha",
+      "hid": 4733,
+      "aid": 236
+    },
+    {
+      "id": 961611,
+      "date": "2022-10-02T22:00:00+03:00",
+      "ref": null,
+      "st": "AET",
+      "h": "Academica",
+      "a": "Tondela",
+      "hid": 239,
+      "aid": 218
+    },
+    {
+      "id": 964151,
+      "date": "2022-10-14T17:00:00+03:00",
+      "ref": "Pedro Ramalho",
+      "st": "FT",
+      "h": "Olhanense",
+      "a": "Belenenses",
+      "hid": 807,
+      "aid": 221
+    },
+    {
+      "id": 964146,
+      "date": "2022-10-14T17:30:00+03:00",
+      "ref": "David Silva",
+      "st": "FT",
+      "h": "Moreirense",
+      "a": "Vilafranquense",
+      "hid": 215,
+      "aid": 4717
+    },
+    {
+      "id": 964159,
+      "date": "2022-10-14T22:45:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Amora",
+      "a": "Estoril",
+      "hid": 4726,
+      "aid": 230
+    },
+    {
+      "id": 964150,
+      "date": "2022-10-15T13:00:00+03:00",
+      "ref": "Flávio Lima",
+      "st": "AET",
+      "h": "Nacional",
+      "a": "Oliveirense",
+      "hid": 225,
+      "aid": 233
+    },
+    {
+      "id": 964165,
+      "date": "2022-10-15T13:00:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Fontinhas",
+      "a": "Arouca",
+      "hid": 6355,
+      "aid": 240
+    },
+    {
+      "id": 964156,
+      "date": "2022-10-15T17:00:00+03:00",
+      "ref": "Nuno Miguel Serrano Almeida",
+      "st": "AET",
+      "h": "Mafra",
+      "a": "Maritimo",
+      "hid": 245,
+      "aid": 214
+    },
+    {
+      "id": 964145,
+      "date": "2022-10-15T17:00:00+03:00",
+      "ref": "Marco Cruz",
+      "st": "AET",
+      "h": "Sanjoanense",
+      "a": "CF Os Belenenses",
+      "hid": 4792,
+      "aid": 17692
+    },
+    {
+      "id": 964162,
+      "date": "2022-10-15T17:00:00+03:00",
+      "ref": "Rui Costa",
+      "st": "FT",
+      "h": "Trofense",
+      "a": "Famalicao",
+      "hid": 4801,
+      "aid": 242
+    },
+    {
+      "id": 964157,
+      "date": "2022-10-15T17:00:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Canelas 2010",
+      "a": "Vitória SC",
+      "hid": 4829,
+      "aid": 224
+    },
+    {
+      "id": 964163,
+      "date": "2022-10-15T17:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "FC Serpa",
+      "a": "GIL Vicente",
+      "hid": 17442,
+      "aid": 762
+    },
+    {
+      "id": 964134,
+      "date": "2022-10-15T17:30:00+03:00",
+      "ref": "Manuel Oliveira",
+      "st": "AET",
+      "h": "Penafiel",
+      "a": "Vizela",
+      "hid": 235,
+      "aid": 810
+    },
+    {
+      "id": 964139,
+      "date": "2022-10-15T17:30:00+03:00",
+      "ref": "João Afonso",
+      "st": "FT",
+      "h": "Academico Viseu",
+      "a": "Oriental Lisboa",
+      "hid": 238,
+      "aid": 4775
+    },
+    {
+      "id": 964142,
+      "date": "2022-10-15T17:30:00+03:00",
+      "ref": "Iancu Vasilica",
+      "st": "FT",
+      "h": "Imortal Albufeira",
+      "a": "Farense",
+      "hid": 17385,
+      "aid": 231
+    },
+    {
+      "id": 964138,
+      "date": "2022-10-15T22:00:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "Tondela",
+      "a": "Santa Clara",
+      "hid": 218,
+      "aid": 227
+    },
+    {
+      "id": 964152,
+      "date": "2022-10-15T22:45:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "AET",
+      "h": "Caldas",
+      "a": "Benfica",
+      "hid": 4733,
+      "aid": 211
+    },
+    {
+      "id": 964136,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Vitoria Setubal",
+      "a": "Pacos Ferreira",
+      "hid": 219,
+      "aid": 234
+    },
+    {
+      "id": 964137,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Manuel Mota",
+      "st": "FT",
+      "h": "AR São Martinho",
+      "a": "Casa Pia",
+      "hid": 4720,
+      "aid": 4716
+    },
+    {
+      "id": 964155,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Machico",
+      "a": "Boavista",
+      "hid": 4764,
+      "aid": 222
+    },
+    {
+      "id": 964144,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Rui Lima",
+      "st": "FT",
+      "h": "Montalegre",
+      "a": "São João Ver",
+      "hid": 4770,
+      "aid": 6367
+    },
+    {
+      "id": 964161,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Luis Godinho",
+      "st": "AET",
+      "h": "Oliveira Hospital",
+      "a": "Rio Ave",
+      "hid": 4773,
+      "aid": 226
+    },
+    {
+      "id": 964164,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Fábio Nunes",
+      "st": "FT",
+      "h": "Rabo Peixe",
+      "a": "Sertanense",
+      "hid": 4787,
+      "aid": 4794
+    },
+    {
+      "id": 964154,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "AET",
+      "h": "Valadares Gaia",
+      "a": "Chaves",
+      "hid": 4805,
+      "aid": 223
+    },
+    {
+      "id": 964143,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Pedro Vieira",
+      "st": "FT",
+      "h": "Vianense",
+      "a": "Beira-Mar",
+      "hid": 4809,
+      "aid": 4661
+    },
+    {
+      "id": 964135,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Vitor Ferreira",
+      "st": "FT",
+      "h": "Vilaverdense",
+      "a": "Portimonense",
+      "hid": 4814,
+      "aid": 216
+    },
+    {
+      "id": 964141,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Miguel Silva",
+      "st": "FT",
+      "h": "Bragança",
+      "a": "Pevidem",
+      "hid": 4827,
+      "aid": 6362
+    },
+    {
+      "id": 964149,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Rui Inácio",
+      "st": "FT",
+      "h": "Pêro Pinheiro",
+      "a": "Pombal",
+      "hid": 4854,
+      "aid": 4853
+    },
+    {
+      "id": 964140,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "João Pinho",
+      "st": "FT",
+      "h": "Tirsense",
+      "a": "Leixoes",
+      "hid": 15128,
+      "aid": 244
+    },
+    {
+      "id": 964148,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "João Almeida",
+      "st": "FT",
+      "h": "Dumiense",
+      "a": "Real",
+      "hid": 20036,
+      "aid": 10149
+    },
+    {
+      "id": 964147,
+      "date": "2022-10-16T17:00:00+03:00",
+      "ref": "Flávio Jesus",
+      "st": "FT",
+      "h": "Courense",
+      "a": "Camacha",
+      "hid": 20351,
+      "aid": 4828
+    },
+    {
+      "id": 964153,
+      "date": "2022-10-16T19:00:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Felgueiras 1932",
+      "a": "SC Braga",
+      "hid": 4744,
+      "aid": 217
+    },
+    {
+      "id": 964160,
+      "date": "2022-10-16T21:00:00+03:00",
+      "ref": "Bruno José Costa",
+      "st": "FT",
+      "h": "Varzim",
+      "a": "Sporting CP",
+      "hid": 237,
+      "aid": 228
+    },
+    {
+      "id": 964158,
+      "date": "2022-10-16T22:45:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "FT",
+      "h": "Anadia",
+      "a": "FC Porto",
+      "hid": 4727,
+      "aid": 212
+    },
+    {
+      "id": 967500,
+      "date": "2022-11-08T17:00:00+03:00",
+      "ref": "Pedro Ferreira",
+      "st": "FT",
+      "h": "Vilaverdense",
+      "a": "Oliveira Hospital",
+      "hid": 4814,
+      "aid": 4773
+    },
+    {
+      "id": 967504,
+      "date": "2022-11-08T21:45:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "GIL Vicente",
+      "a": "Arouca",
+      "hid": 762,
+      "aid": 240
+    },
+    {
+      "id": 967513,
+      "date": "2022-11-08T22:00:00+03:00",
+      "ref": "Tiago Neves",
+      "st": "FT",
+      "h": "Varzim",
+      "a": "São João Ver",
+      "hid": 237,
+      "aid": 6367
+    },
+    {
+      "id": 967499,
+      "date": "2022-11-08T23:45:00+03:00",
+      "ref": "Hélder Malheiro",
+      "st": "FT",
+      "h": "Mafra",
+      "a": "FC Porto",
+      "hid": 245,
+      "aid": 212
+    },
+    {
+      "id": 967501,
+      "date": "2022-11-09T14:00:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Academico Viseu",
+      "a": "Camacha",
+      "hid": 238,
+      "aid": 4828
+    },
+    {
+      "id": 967512,
+      "date": "2022-11-09T17:30:00+03:00",
+      "ref": "João Pinto",
+      "st": "FT",
+      "h": "Pêro Pinheiro",
+      "a": "Vitoria Setubal",
+      "hid": 4854,
+      "aid": 219
+    },
+    {
+      "id": 967503,
+      "date": "2022-11-09T18:00:00+03:00",
+      "ref": "Manuel Mota",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Tondela",
+      "hid": 225,
+      "aid": 218
+    },
+    {
+      "id": 967511,
+      "date": "2022-11-09T18:00:00+03:00",
+      "ref": "Manuel Oliveira",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Dumiense",
+      "hid": 242,
+      "aid": 20036
+    },
+    {
+      "id": 967510,
+      "date": "2022-11-09T18:00:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Leixoes",
+      "a": "Farense",
+      "hid": 244,
+      "aid": 231
+    },
+    {
+      "id": 967502,
+      "date": "2022-11-09T18:30:00+03:00",
+      "ref": "António Moreira",
+      "st": "FT",
+      "h": "Rabo Peixe",
+      "a": "Sanjoanense",
+      "hid": 4787,
+      "aid": 4792
+    },
+    {
+      "id": 967514,
+      "date": "2022-11-09T19:00:00+03:00",
+      "ref": "João Bernardino",
+      "st": "FT",
+      "h": "Beira-Mar",
+      "a": "Pevidem",
+      "hid": 4661,
+      "aid": 6362
+    },
+    {
+      "id": 967506,
+      "date": "2022-11-09T20:45:00+03:00",
+      "ref": "André Narciso",
+      "st": "FT",
+      "h": "Casa Pia",
+      "a": "Valadares Gaia",
+      "hid": 4716,
+      "aid": 4805
+    },
+    {
+      "id": 967509,
+      "date": "2022-11-09T21:45:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "AET",
+      "h": "Vitória SC",
+      "a": "Vizela",
+      "hid": 224,
+      "aid": 810
+    },
+    {
+      "id": 967508,
+      "date": "2022-11-09T23:45:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Estoril",
+      "a": "Benfica",
+      "hid": 230,
+      "aid": 211
+    },
+    {
+      "id": 967505,
+      "date": "2022-11-10T14:00:00+03:00",
+      "ref": "Hélder Carvalho",
+      "st": "FT",
+      "h": "Belenenses",
+      "a": "Machico",
+      "hid": 221,
+      "aid": 4764
+    },
+    {
+      "id": 967507,
+      "date": "2022-11-10T22:45:00+03:00",
+      "ref": "Artur Soares Dias",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Moreirense",
+      "hid": 217,
+      "aid": 215
+    },
+    {
+      "id": 973085,
+      "date": "2023-01-10T21:45:00+03:00",
+      "ref": "Ricardo Baixinho",
+      "st": "AET",
+      "h": "Leixoes",
+      "a": "Famalicao",
+      "hid": 244,
+      "aid": 242
+    },
+    {
+      "id": 973088,
+      "date": "2023-01-10T23:45:00+03:00",
+      "ref": "Manuel Oliveira",
+      "st": "FT",
+      "h": "Varzim",
+      "a": "Benfica",
+      "hid": 237,
+      "aid": 211
+    },
+    {
+      "id": 973083,
+      "date": "2023-01-11T17:00:00+03:00",
+      "ref": "Fábio Veríssimo",
+      "st": "FT",
+      "h": "Vilaverdense",
+      "a": "Belenenses",
+      "hid": 4814,
+      "aid": 221
+    },
+    {
+      "id": 973084,
+      "date": "2023-01-11T20:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "Rabo Peixe",
+      "hid": 225,
+      "aid": 4787
+    },
+    {
+      "id": 973082,
+      "date": "2023-01-11T21:45:00+03:00",
+      "ref": "Artur Soares Dias",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Vitória SC",
+      "hid": 217,
+      "aid": 224
+    },
+    {
+      "id": 973081,
+      "date": "2023-01-11T23:15:00+03:00",
+      "ref": "Carlos Macedo",
+      "st": "FT",
+      "h": "Academico Viseu",
+      "a": "Beira-Mar",
+      "hid": 238,
+      "aid": 4661
+    },
+    {
+      "id": 973086,
+      "date": "2023-01-11T23:45:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "FC Porto",
+      "a": "Arouca",
+      "hid": 212,
+      "aid": 240
+    },
+    {
+      "id": 973087,
+      "date": "2023-01-12T22:45:00+03:00",
+      "ref": "António Nobre",
+      "st": "FT",
+      "h": "Vitoria Setubal",
+      "a": "Casa Pia",
+      "hid": 219,
+      "aid": 4716
+    },
+    {
+      "id": 986800,
+      "date": "2023-02-08T21:45:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "Belenenses",
+      "hid": 242,
+      "aid": 221
+    },
+    {
+      "id": 986798,
+      "date": "2023-02-08T23:45:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Academico Viseu",
+      "a": "FC Porto",
+      "hid": 238,
+      "aid": 212
+    },
+    {
+      "id": 993988,
+      "date": "2023-02-09T20:30:00+03:00",
+      "ref": "Miguel Nogueira",
+      "st": "AET",
+      "h": "Casa Pia",
+      "a": "Nacional",
+      "hid": 4716,
+      "aid": 225
+    },
+    {
+      "id": 986799,
+      "date": "2023-02-09T23:30:00+03:00",
+      "ref": "Tiago Martins",
+      "st": "PEN",
+      "h": "SC Braga",
+      "a": "Benfica",
+      "hid": 217,
+      "aid": 211
+    },
+    {
+      "id": 1017414,
+      "date": "2023-04-12T21:30:00+03:00",
+      "ref": "Cláudio Pereira",
+      "st": "FT",
+      "h": "Nacional",
+      "a": "SC Braga",
+      "hid": 225,
+      "aid": 217
+    },
+    {
+      "id": 1017415,
+      "date": "2023-04-25T21:30:00+03:00",
+      "ref": "João Ferreira",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "Nacional",
+      "hid": 217,
+      "aid": 225
+    },
+    {
+      "id": 1004052,
+      "date": "2023-04-26T22:30:00+03:00",
+      "ref": "Gustavo Correia",
+      "st": "FT",
+      "h": "Famalicao",
+      "a": "FC Porto",
+      "hid": 242,
+      "aid": 212
+    },
+    {
+      "id": 1004053,
+      "date": "2023-05-04T22:30:00+03:00",
+      "ref": "Manuel Mota",
+      "st": "AET",
+      "h": "FC Porto",
+      "a": "Famalicao",
+      "hid": 212,
+      "aid": 242
+    },
+    {
+      "id": 1025280,
+      "date": "2023-06-04T19:15:00+03:00",
+      "ref": "João Pedro Pinheiro",
+      "st": "FT",
+      "h": "SC Braga",
+      "a": "FC Porto",
+      "hid": 217,
+      "aid": 212
+    }
+  ]
+}
