@@ -133,6 +133,9 @@ def main() -> None:
         # Gecmis hakem + kadro verisi: yalniz artan API-Football kotasiyla (bugunun ihtiyaci ayrilir)
         if (BASE_DIR / "fetch_history.py").exists() and not args.dry_run:
             run_step("Gecmis hakem/kadro", "fetch_history.py")
+        # Understat xG/PPDA (5 buyuk lig): gecmis sezonlar bir kez, bu sezon 12 saatte bir; sezon basina 1 istek
+        if (BASE_DIR / "fetch_understat.py").exists() and not args.dry_run:
+            run_step("Understat", "fetch_understat.py")
 
         _, scheduled_cnt, resim_cnt, _ = check_matches_status()
         sim_path = BASE_DIR / "sim_engine.py"

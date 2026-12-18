@@ -83,6 +83,7 @@ Her seyin kaydi: pipeline.log
  Elle kullanilabilecek komutlar:
    python backtest.py                    Geriye donuk testi simdi calistir (~30 sn, istek yok)
    python fetch_history.py --status      Gecmis hakem/kadro doldurma durumu
+   python fetch_understat.py             Understat xG/pres verisini simdi cek (5 lig)
    python fetch_odds.py --dry-run        Oran planini ve butceyi goster (0 kredi)
    python grade_results.py               Karneyi simdi guncelle
    python fetch_lineups.py --check       API-Football kontrol

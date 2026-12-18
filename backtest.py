@@ -44,6 +44,7 @@ import match_simulator_pro as msp  # noqa: E402
 import context_features as cf  # noqa: E402
 import style_features as sf  # noqa: E402
 import fatigue_features as ff  # noqa: E402
+import understat_features as uf  # noqa: E402
 
 HIST = BASE_DIR / "history"
 LOCAL = BASE_DIR / "local_data"
@@ -151,6 +152,8 @@ def run_league(code, df, now, cups=None):
     ctxmap = cf.league_context(done)
     stmap = sf.rolling_styles(done)
     sched = ff.Schedule(df, code, cups if cups is not None else {})
+    us = uf.Understat(code)
+    us = us if us.n else None
     for ms in month_starts(first_test, done.Date.max()):
         me = (ms + pd.offsets.MonthBegin(1)).normalize()
         train = done[(done.Date < ms) & (done.Date >= ms - pd.Timedelta(days=3 * 365))]
@@ -183,6 +186,8 @@ def run_league(code, df, now, cups=None):
                    "xh": cf.side_x(fh_, fa_), "xa": cf.side_x(fa_, fh_),
                    "th": ff.side_x(sched.info(r.HomeTeam, r.Date.date()), sched.info(r.AwayTeam, r.Date.date())),
                    "ta": ff.side_x(sched.info(r.AwayTeam, r.Date.date()), sched.info(r.HomeTeam, r.Date.date())),
+                   "uh": uf.side_vec(us.profile(r.HomeTeam, r.Date.strftime("%Y-%m-%d")), us.profile(r.AwayTeam, r.Date.strftime("%Y-%m-%d"))) if us else None,
+                   "ua": uf.side_vec(us.profile(r.AwayTeam, r.Date.strftime("%Y-%m-%d")), us.profile(r.HomeTeam, r.Date.strftime("%Y-%m-%d"))) if us else None,
                    "sh": sf.side_vec(*stmap.get((r.Date.normalize(), r.HomeTeam, r.AwayTeam), (None, None))),
                    "sa": sf.side_vec(*reversed(stmap.get((r.Date.normalize(), r.HomeTeam, r.AwayTeam), (None, None)))),
                    "p": [p1, px, p2], "o25": float(M[tot > 2.5].sum()), "btts": float(M[1:, 1:].sum()),
@@ -423,10 +428,11 @@ def _style_eval(r, kind, fh, fa):
     return ll_bin(nb_total_over(r[kh] * fh, r[ka] * fa, r[kr], line, n), int(tot > line))
 
 
-def style_section(R, P, min_train=1500):
+def std_gate(R, P, hk, ak, names, yes, no, min_train=1500, ridge=20.0):
+    """Olceklenmis ozellik vektoru (hk/ak) icin ileri yuruyen test; pazar basina karar."""
     out = {}
     for kind, (nm, kh, ka, yh, ya, _) in STYLE_KINDS.items():
-        recs = sorted([r for r in R if kh in r and r.get("sh") and r.get("sa")], key=lambda r: r["d"])
+        recs = sorted([r for r in R if kh in r and r.get(hk) and r.get(ak)], key=lambda r: r["d"])
         months = sorted({r["d"][:7] for r in recs})
         base, adj = [], []
         for m in months:
@@ -434,32 +440,50 @@ def style_section(R, P, min_train=1500):
             te = [r for r in recs if r["d"][:7] == m]
             if len(tr) < min_train:
                 continue
-            mu, sd = sf.standardize_fit([r["sh"] for r in tr] + [r["sa"] for r in tr])
-            X = [sf.standardize(r["sh"], mu, sd) for r in tr] + [sf.standardize(r["sa"], mu, sd) for r in tr]
+            mu, sd = sf.standardize_fit([r[hk] for r in tr] + [r[ak] for r in tr])
+            X = [sf.standardize(r[hk], mu, sd) for r in tr] + [sf.standardize(r[ak], mu, sd) for r in tr]
             Y = [r[yh] for r in tr] + [r[ya] for r in tr]
             O = [math.log(max(r[kh], 1e-3)) for r in tr] + [math.log(max(r[ka], 1e-3)) for r in tr]
-            b, _ = cf.fit_offset_poisson(X, Y, O, ridge=20.0)
+            b, _ = cf.fit_offset_poisson(X, Y, O, ridge=ridge)
             for r in te:
-                fh = math.exp(float(np.dot(b, sf.standardize(r["sh"], mu, sd))))
-                fa = math.exp(float(np.dot(b, sf.standardize(r["sa"], mu, sd))))
+                fh = math.exp(float(np.dot(b, sf.standardize(r[hk], mu, sd))))
+                fa = math.exp(float(np.dot(b, sf.standardize(r[ak], mu, sd))))
                 base.append(_style_eval(r, kind, 1.0, 1.0))
                 adj.append(_style_eval(r, kind, fh, fa))
         if len(base) < 150:
-            P(f" {nm:<18} yetersiz veri ({len(base)})")
+            P(f" {nm:<18} yetersiz veri ({len(base)} maç)")
             out[kind] = {"verdict": f"yetersiz veri ({len(base)})"}
             continue
         m_, lo, hi = paired(adj, base)
-        v = verdict(m_, lo, hi, "STİLLİ", "STİLSİZ", len(base))
-        mu, sd = sf.standardize_fit([r["sh"] for r in recs] + [r["sa"] for r in recs])
-        X = [sf.standardize(r["sh"], mu, sd) for r in recs] + [sf.standardize(r["sa"], mu, sd) for r in recs]
+        v = verdict(m_, lo, hi, yes, no, len(base))
+        mu, sd = sf.standardize_fit([r[hk] for r in recs] + [r[ak] for r in recs])
+        X = [sf.standardize(r[hk], mu, sd) for r in recs] + [sf.standardize(r[ak], mu, sd) for r in recs]
         Y = [r[yh] for r in recs] + [r[ya] for r in recs]
         O = [math.log(max(r[kh], 1e-3)) for r in recs] + [math.log(max(r[ka], 1e-3)) for r in recs]
-        b, se = cf.fit_offset_poisson(X, Y, O, ridge=20.0)
-        P(f" {nm:<18} {len(base):>5} maç | stilsiz {np.mean(base):.4f} | stilli {np.mean(adj):.4f} | fark {m_:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
+        b, se = cf.fit_offset_poisson(X, Y, O, ridge=ridge)
+        P(f" {nm:<18} {len(base):>5} maç | yok {np.mean(base):.4f} | var {np.mean(adj):.4f} | fark {m_:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
         P("   1 standart sapma artınca: " + ", ".join(f"{n} ×{math.exp(bb):.2f}" + ("*" if abs(bb) > 2 * ss else "")
-                                                     for n, bb, ss in zip(sf.NAMES, b, se)))
+                                                     for n, bb, ss in zip(names, b, se)))
         out[kind] = {"verdict": v, "beta": [float(x) for x in b], "mu": [float(x) for x in mu], "sd": [float(x) for x in sd]}
+    return out
+
+
+def style_section(R, P, min_train=1500):
+    out = std_gate(R, P, "sh", "sa", sf.NAMES, "STİLLİ", "STİLSİZ", min_train)
     P(" (* = tek başına anlamlı etki) Kural: 'STİLLİ DAHA İYİ' çıkmayan pazarda stil canlı tahmine katılmaz.")
+    return out
+
+
+def understat_section(R, P):
+    n = sum(1 for r in R if r.get("uh"))
+    lgs = sorted({r["lg"] for r in R if r.get("uh")})
+    if n < 300:
+        P(f" Understat verisi henüz yok ya da az ({n} maç). fetch_understat.py 5 büyük ligi indirince test edilir.")
+        return {}
+    P(f" {n} maç, ligler: {', '.join(NAMES.get(c, c) for c in lgs)}")
+    out = std_gate(R, P, "uh", "ua", uf.NAMES, "UNDERSTATLI", "UNDERSTATSIZ", min_train=1200)
+    P(" Ölçülen, PRO'nun şut-bazlı xG vekilinin ÜSTÜNE gerçek xG ve presin katkısıdır.")
+    P(" Kural: 'UNDERSTATLI DAHA İYİ' çıkmayan pazarda canlı tahmine katılmaz.")
     return out
 
 
@@ -700,7 +724,10 @@ def report(R, now, coverage, lineup_info, fat_info=""):
     P(f" Takvim: {fat_info}")
     summ["fatigue"] = fatigue_section(R, P)
     P("")
-    P("10) İLK 11 ETKİSİ")
+    P("10) UNDERSTAT: GERÇEK xG, PRES (PPDA), DEEP (5 büyük lig)")
+    summ["understat"] = understat_section(R, P)
+    P("")
+    P("11) İLK 11 ETKİSİ")
     P(f" Geçmiş kadro verisi: {lineup_info}")
     P(" Kadro etkisi ileriye dönük ölçülür (Karne -> İLK 11 ETKİSİ). Gerekli veri dolana kadar")
     P(" kadro bilgisi tahmini DEĞİŞTİRMEZ; kart/faul pazarlarında kadro etkisi hiç kullanılmaz.")

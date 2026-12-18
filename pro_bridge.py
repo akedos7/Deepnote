@@ -67,7 +67,7 @@ def write_json_atomic(path, payload):
     os.replace(tmp, path)
 
 
-BRIDGE_VERSION = 6          # hesap yontemi degisince eski tahminler yeniden hesaplanir
+BRIDGE_VERSION = 7          # hesap yontemi degisince eski tahminler yeniden hesaplanir
 
 
 def signature(m):
@@ -347,7 +347,7 @@ def style_policy():
     return {k: v for k, v in sm.items() if str(v.get("verdict", "")).startswith("STİLLİ") and v.get("beta")}
 
 
-def patch_style(msp, policy, vecs):
+def patch_style(msp, policy, vecs, tag="stil"):
     """vecs: {(canon ev, canon dep): (ev_ham_vektor, dep_ham_vektor)}. Kanitlanan pazarlara stil eslesmesi carpani."""
     import math
     import style_features as sf
@@ -377,9 +377,14 @@ def patch_style(msp, policy, vecs):
             return M, src
         g = np.arange(M.shape[0])
         lh, la = float((M.sum(axis=1) * g).sum()), float((M.sum(axis=0) * g).sum())
-        return msp.matrix_from_lams(lh * fh, la * fa, rho=-0.05, maxg=M.shape[0] - 1), (src or "") + " + stil"
+        return msp.matrix_from_lams(lh * fh, la * fa, rho=-0.05, maxg=M.shape[0] - 1), (src or "") + f" + {tag}"
 
     msp.rate_lams, msp.goal_matrix = rate_lams, goal_matrix
+
+
+def understat_policy():
+    sm = read_json(BASE_DIR / "history" / "backtest_summary.json", {}).get("understat") or {}
+    return {k: v for k, v in sm.items() if str(v.get("verdict", "")).startswith("UNDERSTATLI") and v.get("beta")}
 
 
 def fatigue_policy():
@@ -655,6 +660,26 @@ def main():
     names = {"goals": "gol", "corners": "korner", "yellow": "sari kart", "fouls": "faul"}
     print("Stil eslesmesi: " + (", ".join(names[k] for k in spol) + " (geriye donuk test kanitladi)" if spol
                                 else "yalniz bilgi (test kanitlamadi)"))
+    import understat_features as uf
+    upol = understat_policy()
+    uvecs, udesc, ustore = {}, {}, {}
+    for m in todo:
+        code = CODE_MAP[m["competition"]]
+        L = ctx.leagues.get(code)
+        if not L or not list((BASE_DIR / "local_data").glob(f"understat_{code}_*.json")):
+            continue
+        hn, an = L.names.find(m["home_team"]), L.names.find(m["away_team"])
+        if not (hn and an):
+            continue
+        if code not in ustore:
+            ustore[code] = uf.Understat(code)
+        day = m["kickoff_utc"][:10]
+        ph, pa = ustore[code].profile(hn, day), ustore[code].profile(an, day)
+        if ph and pa:
+            uvecs[(msp.canon(m["home_team"]), msp.canon(m["away_team"]))] = (uf.side_vec(ph, pa), uf.side_vec(pa, ph))
+        udesc[m["match_id"]] = {"home": uf.describe(ph), "away": uf.describe(pa)}
+    print("Understat (xG/pres): " + (", ".join(names[k] for k in upol) + " (geriye donuk test kanitladi)" if upol
+                                     else f"yalniz bilgi ({len(udesc)} macta veri var)"))
     import fatigue_features as ff
     fpol = fatigue_policy()
     cups, _ = ff.cup_dates()
@@ -681,6 +706,7 @@ def main():
     patch_context(msp, ctx, policy, feats)
     patch_style(msp, spol, svecs)
     patch_multipliers(msp, fpol, fvecs, "yorgunluk")
+    patch_style(msp, upol, uvecs, "Understat")
     for m in todo:
         if m.get("referee"):
             ctx.referees[(msp.canon(m["home_team"]), msp.canon(m["away_team"]))] = m["referee"]
@@ -730,6 +756,8 @@ def main():
             "ctx_applied": [k for k in policy if (standing.get(m["match_id"]) or {}).get("late")],
             "style": sdesc.get(m["match_id"]),
             "fatigue": fdesc.get(m["match_id"]),
+            "understat": udesc.get(m["match_id"]),
+            "understat_applied": [k for k in upol if (msp.canon(m["home_team"]), msp.canon(m["away_team"])) in uvecs],
             "fatigue_applied": [k for k in fpol if (msp.canon(m["home_team"]), msp.canon(m["away_team"])) in fvecs],
             "style_applied": [k for k in spol if svecs.get((msp.canon(m["home_team"]), msp.canon(m["away_team"])), (None, None))[0]],
             "lambdas": {"home": round(S["xg_h"], 3), "away": round(S["xg_a"], 3),
