@@ -555,7 +555,9 @@
       },
       "referee": "Marc Philip Eckermann",
       "sim_hash": "6ef920db0d8f120f",
-      "lineup_try": 2
+      "lineup_try": 2,
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
@@ -617,7 +619,9 @@
       },
       "referee": "Cristian Ballweg",
       "sim_hash": "e5f74b90df19961f",
-      "lineup_try": 2
+      "lineup_try": 2,
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_SA_frosinone_lazio",
@@ -679,7 +683,9 @@
       },
       "referee": "Simone Sozza",
       "sim_hash": "d8ba7cb1c0903401",
-      "lineup_try": 2
+      "lineup_try": 2,
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
@@ -740,7 +746,9 @@
         "away_name": "Waldhof Mannheim"
       },
       "referee": "Leonidas Exuzidis",
-      "sim_hash": "bd7daae494937dd9"
+      "sim_hash": "bd7daae494937dd9",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_BL1_bayern_munich_werder_bremen",
@@ -801,7 +809,9 @@
         "away_name": "Werder Bremen"
       },
       "referee": "Timo Gerach",
-      "sim_hash": "a6d97500fec86345"
+      "sim_hash": "a6d97500fec86345",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_SB_hellas_verona_cremonese",
@@ -862,7 +872,9 @@
         "away_name": "Cremonese"
       },
       "referee": "Simone Galipo",
-      "sim_hash": "cdfeb22fe5af6db0"
+      "sim_hash": "cdfeb22fe5af6db0",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_CDF_aviron_bayonnais_fc_angers",
@@ -923,7 +935,9 @@
         "away_name": "Angers"
       },
       "referee": "P. Gaillouste",
-      "sim_hash": "83624a0db9cfb128"
+      "sim_hash": "83624a0db9cfb128",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_CDF_clermont_red_star",
@@ -984,7 +998,9 @@
         "away_name": "RED Star FC 93"
       },
       "referee": "H. Ben El Hadj Salem",
-      "sim_hash": "879776aecf8fec0f"
+      "sim_hash": "879776aecf8fec0f",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_CDF_fc_versailles_nantes",
@@ -1045,7 +1061,9 @@
         "away_name": "Nantes"
       },
       "referee": "M. Vernice",
-      "sim_hash": "75cdc22e2d2f4182"
+      "sim_hash": "75cdc22e2d2f4182",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_CDF_stade_bordelais_lorient",
@@ -1106,7 +1124,9 @@
         "away_name": "Lorient"
       },
       "referee": "P. Retail",
-      "sim_hash": "119bb3f99ad8fce2"
+      "sim_hash": "119bb3f99ad8fce2",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_CDF_us_oberlauterbach_strasbourg",
@@ -1163,7 +1183,9 @@
         "away_name": "Strasbourg"
       },
       "referee": "T. Vincent",
-      "sim_hash": "a721e228ae014762"
+      "sim_hash": "a721e228ae014762",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_ENG1_cambridge_united_stevenage",
@@ -1224,7 +1246,9 @@
         "away_name": "Stevenage"
       },
       "sim_hash": "cbe2b1e64fdd26d8",
-      "referee": "Blair Harrison"
+      "referee": "Blair Harrison",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_SA_lecce_inter_milan",
@@ -1285,7 +1309,9 @@
         "away_name": "Inter"
       },
       "referee": "Juan Luca Sacchi",
-      "sim_hash": "bd13b118b96871a1"
+      "sim_hash": "bd13b118b96871a1",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_CDF_ca_pontarlier_saint_etienne",
@@ -1346,7 +1372,9 @@
         "away_name": "Saint Etienne"
       },
       "referee": "B. Roffet",
-      "sim_hash": "96e8a5d9951d8264"
+      "sim_hash": "96e8a5d9951d8264",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     },
     {
       "match_id": "2026-12-18_ELC_west_bromwich_albion_sheffield_united",
@@ -1407,8 +1435,10 @@
         "away_name": "Sheffield Utd"
       },
       "sim_hash": "16200ccb2f9cc82a",
-      "referee": "Matt Donohue"
+      "referee": "Matt Donohue",
+      "af_odds_try": 1,
+      "af_odds_last": "2026-12-18T17:22:34.760460+00:00"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T17:07:58.759863Z"
+  "odds_updated_at_utc": "2026-12-18T17:22:34.695488Z"
 }
