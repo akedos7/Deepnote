@@ -1,0 +1,2955 @@
+{
+  "checked_at": "2026-12-18T16:52:37.269912+00:00",
+  "errors": [],
+  "bookmakers": [
+    "10Bet",
+    "Marathonbet",
+    "Betfair",
+    "Pinnacle",
+    "SBO",
+    "Bwin",
+    "William Hill",
+    "Bet365",
+    "Dafabet",
+    "Ladbrokes",
+    "1xBet",
+    "BetFred",
+    "188Bet",
+    "Interwetten",
+    "Unibet",
+    "5Dimes",
+    "Intertops",
+    "Bovada",
+    "Betcris",
+    "888Sport",
+    "Tipico",
+    "Sportingbet",
+    "Betway",
+    "Expekt",
+    "Betsson",
+    "NordicBet",
+    "ComeOn",
+    "Netbet",
+    "Betano",
+    "Fonbet",
+    "Superbet",
+    "BetVictor",
+    null
+  ],
+  "bet_types": [
+    "Match Winner",
+    "Home/Away",
+    "Second Half Winner",
+    "Asian Handicap",
+    "Goals Over/Under",
+    "Goals Over/Under First Half",
+    "HT/FT Double",
+    "Both Teams Score",
+    "Handicap Result",
+    "Exact Score",
+    "Highest Scoring Half",
+    "Double Chance",
+    "First Half Winner",
+    "Team To Score First",
+    "Team To Score Last",
+    "Total - Home",
+    "Total - Away",
+    "Handicap Result - First Half",
+    "Asian Handicap First Half",
+    "Double Chance - First Half",
+    "Odd/Even",
+    "Odd/Even - First Half",
+    "Home Odd/Even",
+    "Results/Both Teams Score",
+    "Result/Total Goals",
+    "Goals Over/Under - Second Half",
+    "Clean Sheet - Home",
+    "Clean Sheet - Away",
+    "Win to Nil - Home",
+    "Win to Nil - Away",
+    "Correct Score - First Half",
+    "Win Both Halves",
+    "Double Chance - Second Half",
+    "Both Teams Score - First Half",
+    "Both Teams To Score - Second Half",
+    "Win To Nil",
+    "Home win both halves",
+    "Exact Goals Number",
+    "To Win Either Half",
+    "Home Team Exact Goals Number",
+    "Away Team Exact Goals Number",
+    "Second Half Exact Goals Number",
+    "Home Team Score a Goal",
+    "Away Team Score a Goal",
+    "Corners Over Under",
+    "Exact Goals Number - First Half",
+    "Winning Margin",
+    "To Score In Both Halves By Teams",
+    "Total Goals/Both Teams To Score",
+    "Goal Line",
+    "Halftime Result/Total Goals",
+    "Halftime Result/Both Teams Score",
+    "Away win both halves",
+    "First 10 min Winner",
+    "Corners 1x2",
+    "Corners Asian Handicap",
+    "Home Corners Over/Under",
+    "Away Corners Over/Under",
+    "Own Goal",
+    "Away Odd/Even",
+    "To Qualify",
+    "Correct Score - Second Half",
+    "Odd/Even - Second Half",
+    "Goal Line (1st Half)",
+    "Both Teams to Score 1st Half - 2nd Half",
+    "10 Over/Under",
+    "Last Corner",
+    "First Corner",
+    "Total Corners (1st Half)",
+    "RTG_H1",
+    "Cards European Handicap",
+    "Cards Over/Under",
+    "Cards Asian Handicap",
+    "Home Team Total Cards",
+    "Away Team Total Cards",
+    "Total Corners (3 way) (1st Half)",
+    "Total Corners (3 way)",
+    "RCARD",
+    "Total ShotOnGoal",
+    "Home Total ShotOnGoal",
+    "Away Total ShotOnGoal",
+    "Total Goals (3 way)",
+    "Anytime Goal Scorer",
+    "First Goal Scorer",
+    "Last Goal Scorer",
+    "To Score Two or More Goals",
+    "Last Goal Scorer",
+    "First Goal Method",
+    "To Score A Penalty",
+    "To Miss A Penalty",
+    "Player to be booked",
+    "Player to be Sent Off",
+    "Asian Handicap (2nd Half)",
+    "Home Team Total Goals(1st Half)",
+    "Away Team Total Goals(1st Half)",
+    "Home Team Total Goals(2nd Half)",
+    "Away Team Total Goals(2nd Half)",
+    "Draw No Bet (1st Half)",
+    "Scoring Draw",
+    "Home team will score in both halves",
+    "Away team will score in both halves",
+    "Both Teams To Score in Both Halves",
+    "Home Team Score a Goal (1st Half)",
+    "Home Team Score a Goal (2nd Half)",
+    "Away Team Score a Goal (1st Half)",
+    "Away Team Score a Goal (2nd Half)",
+    "Home Win/Over",
+    "Home Win/Under",
+    "Away Win/Over",
+    "Away Win/Under",
+    "Home team will win either half",
+    "Away team will win either half",
+    "Home Come From Behind and Win",
+    "Corners Asian Handicap (1st Half)",
+    "Corners Asian Handicap (2nd Half)",
+    "Total Corners (2nd Half)",
+    "Total Corners (3 way) (2nd Half)",
+    "Away Come From Behind and Win",
+    "Corners 1x2 (1st Half)",
+    "Corners 1x2 (2nd Half)",
+    "Home Total Corners (1st Half)",
+    "Home Total Corners (2nd Half)",
+    "Away Total Corners (1st Half)",
+    "Away Total Corners (2nd Half)",
+    "1x2 - 15 minutes",
+    "1x2 - 60 minutes",
+    "1x2 - 75 minutes",
+    "1x2 - 30 minutes",
+    "DC - 30 minutes",
+    "DC - 15 minutes",
+    "DC - 60 minutes",
+    "DC - 75 minutes",
+    "Goal in 1-15 minutes",
+    "Goal in 16-30 minutes",
+    "Goal in 31-45 minutes",
+    "Goal in 46-60 minutes",
+    "Goal in 61-75 minutes",
+    "Goal in 76-90 minutes",
+    "Home Team Yellow Cards",
+    "Away Team Yellow Cards",
+    "Yellow Asian Handicap",
+    "Yellow Over/Under",
+    "Yellow Double Chance",
+    "Yellow Over/Under (1st Half)",
+    "Yellow Over/Under (2nd Half)",
+    "Yellow Odd/Even",
+    "Yellow Cards 1x2",
+    "Yellow Asian Handicap (1st Half)",
+    "Yellow Asian Handicap (2nd Half)",
+    "Yellow Cards 1x2 (1st Half)",
+    "Yellow Cards 1x2 (2nd Half)",
+    "Penalty Awarded",
+    "Offsides Total",
+    "Offsides 1x2",
+    "Offsides Handicap",
+    "Offsides Home Total",
+    "Offsides Away Total",
+    "Offsides Double Chance",
+    "Fouls. Away Total",
+    "Fouls. Home Total",
+    "Fouls. Double Chance",
+    "Fouls. Total",
+    "Fouls. Handicap",
+    "Fouls. 1x2",
+    "ShotOnTarget 1x2",
+    "ShotOnTarget Handicap",
+    "ShotOnTarget Double Chance",
+    "First Team to Score",
+    "Last Team to Score",
+    "European Handicap (2nd Half)",
+    "Draw No Bet (2nd Half)",
+    "Double Chance/Total",
+    "To Score in Both Halves",
+    "First Team to Score (3 way) 1st Half",
+    "Total Goals Number By Ranges",
+    "Total Goals By Ranges (1st Half)",
+    "Clean Sheet",
+    "To Advance Handicap",
+    "Home Exact Goals Number (1st Half)",
+    "Away Exact Goals Number (1st Half)",
+    "Home Highest Scoring Half",
+    "Away Highest Scoring Half",
+    "Result/Total Goals (2nd Half)",
+    "Either Team Wins By 1 Goals",
+    "Either Team Wins By 2 Goals",
+    "Over/Under 15m-30m",
+    "Over/Under 30m-45m",
+    "Home Win To Nill (1st Half)",
+    "Home Win To Nill (2nd Half)",
+    "To Score In 1st Half",
+    "To Score In 2nd Half",
+    "Yellow Cards. Odd/Even (1st Half)",
+    "Yellow Cards. Odd/Even (2nd Half)",
+    "First Team to Score (3 way) 2nd Half",
+    "Home No Bet",
+    "Away No Bet",
+    "Corners. First Corner (3 way)",
+    "Home Come From Behind and Draw",
+    "Away Come From Behind and Draw",
+    "Total Shots",
+    "Player Assists",
+    "Player Triples",
+    "Player Points",
+    "Player Singles",
+    "Multi Touchdown Scorer (2 or More)",
+    "Multi Touchdown Scorer (3 or More)",
+    "Away Anytime Goal Scorer",
+    "Away First Goal Scorer",
+    "Shots. Away Total",
+    "Shots. Home Total",
+    "To Win From Behind",
+    "Number of Goals In Match (Range)",
+    "Game Decided After Penalties",
+    "Game Decided in Extra Time",
+    "Away Last Goal Scorer",
+    "Goal Method Header",
+    "Home Goal Method Header",
+    "Goal Method Outside the Box",
+    "Home Goal Method Outside the Box",
+    "Home Anytime Goal Scorer",
+    "Home First Goal Scorer",
+    "Home Last Goal Scorer",
+    "Home To Score Three or More Goals",
+    "Away To Score Three or More Goals",
+    "Away To Score Two or More Goals",
+    "Home To Score Two or More Goals",
+    "Home Team Goalscorers First",
+    "Corners. European Handicap",
+    "Home Player Shots",
+    "Away Player Shots",
+    "Player Shots On Target",
+    "Home Shots On Target",
+    "Away Shots On Target",
+    "Away Goal Method Header",
+    "Away Goal Method Outside the Box",
+    "Corners Race To",
+    "Time Of 1st Score",
+    "Multicorners",
+    "First Card Received (3 way)",
+    "Player to be booked",
+    "Both Teams to Receive a Card",
+    "Time Of 1st Score",
+    "Team Performances (Range)",
+    "Home Player Assists",
+    "Away Player Assists",
+    "Player to Score or Assist",
+    "Home Player to Score or Assist",
+    "Away Player to Score or Assist",
+    "Team Time Of 1st Score",
+    "Total Goal Minutes (Range)",
+    "Late Goal (Range)",
+    "Early Goal (Range)",
+    "Player Shots On Target Total",
+    "Player Shots Total",
+    "Player Fouls Committed",
+    "Goalkeeper Saves",
+    "Home Goalkeeper Saves",
+    "Home Player Shots On Target Total",
+    "Home Player Shots Total",
+    "Home Player Fouls Committed",
+    "Home Player Tackles",
+    "Home Player Passes",
+    "Away Goalkeeper Saves",
+    "Away Player Shots On Target Total",
+    "Away Player Shots Total",
+    "Away Player Fouls Committed",
+    "Away Player Tackles",
+    "Away Player Passes",
+    "First Set Piece 5 Minutes",
+    "Total Tackles",
+    "Double Chance/Both Teams To Score",
+    "Away Win To Nill (1st Half)",
+    "Away Win To Nill (2nd Half)",
+    "Team To Score (Goals)",
+    "Team Goalscorers First",
+    "Team Goalscorers Last",
+    "Home Team Goalscorers Last",
+    "Away Team Goalscorers First",
+    "Away Team Goalscorers Last",
+    "Time of First Goal Brackets (Range)",
+    "Over/Under between 0 and 10m",
+    "Double Chance 0-15m",
+    "Double Chance 15-30m",
+    "Corners. Total (Range)",
+    "Double Chance 30-45m",
+    "Corners. total between 0 and 10m",
+    "Method of Victory",
+    "Cards over/under between 0 and 10 m",
+    "Both Teams to Receive 2+ Cards",
+    "Tackles. Away Total",
+    "Tackles. Home Total",
+    "Over/Under between 0 and 10 m",
+    "Over/Under between  0 and 10 m",
+    "Race to the 2nd goal?",
+    "Race to the 3rd goal?",
+    "Corners. Double Chance",
+    "Race To",
+    "Yellow Cards. Home Total (1st Half)",
+    "Yellow Cards Away Total (1st Half)",
+    "Which team will score the 1st goal?",
+    "1x2 - 20 minutes",
+    "Offsides Odd/Even",
+    "Fouls Odd/Even",
+    "Saves Total",
+    "Saves 1x2",
+    "Saves Asian H",
+    "Saves O/U Home",
+    "Saves O/U Away",
+    "Saves Double Chance",
+    "Penalty Awarded (1st Half)",
+    "Penalty Awarded (2nd Half)",
+    "Saves Odd/Even",
+    "Corner in 1-15 minutes",
+    "Corner in 16-30 minutes",
+    "Corner in 31-45 minutes",
+    "Corner in 45-60 minutes",
+    "Corner in 60-75 minutes",
+    "Corner in 75-90 minutes",
+    "Home Not lose/Over",
+    "Home Not lose/Under",
+    "Away Not lose/Over",
+    "Away Not lose/Under",
+    "1x2 - 70 minutes",
+    "Red Cards Over/Under",
+    "Goal Line",
+    "Asian Handicap (Sets)",
+    "Corners. Odd/Even",
+    "Corners. Double Chance",
+    "Shots.1x2",
+    null,
+    "Red Card In The Match (1st Half)",
+    "Fouls. Odd/Even",
+    "Odd/Even (1st Set)",
+    "Set Betting",
+    "Extra Point (1st Set)",
+    "Home Winning Margin (1st Set)",
+    "Away Winning Margin (1st Set)",
+    "Number Of Goals In Match",
+    "Player Cards (Booked)",
+    "Player Cards (1st Card)",
+    "Player Cards (Red Card)",
+    "Player to Assist",
+    "Player to Assist"
+  ],
+  "fixtures_tried": [
+    {
+      "match": "Amed SK - Goztepe",
+      "competition": "TSL",
+      "fixture_id": 1584502,
+      "has_odds": true,
+      "bookmakers": {
+        "William Hill": {
+          "n_bets": 33,
+          "bets": [
+            "Match Winner",
+            "Home/Away",
+            "Second Half Winner",
+            "Goals Over/Under First Half",
+            "Goals Over/Under - Second Half",
+            "Both Teams Score",
+            "Exact Score",
+            "Highest Scoring Half",
+            "Correct Score - First Half",
+            "Correct Score - Second Half",
+            "Double Chance",
+            "First Half Winner",
+            "Win Both Halves",
+            "Double Chance - First Half",
+            "Double Chance - Second Half",
+            "Both Teams Score - First Half",
+            "Both Teams To Score - Second Half",
+            "Win To Nil",
+            "Odd/Even",
+            "Odd/Even - First Half",
+            "Exact Goals Number",
+            "To Win Either Half",
+            "Home Team Exact Goals Number",
+            "Away Team Exact Goals Number",
+            "Second Half Exact Goals Number",
+            "Results/Both Teams Score",
+            "Home Team Score a Goal",
+            "Away Team Score a Goal",
+            "Corners 1x2",
+            "Exact Goals Number - First Half",
+            "Odd/Even - Second Half",
+            "Home team will score in both halves",
+            "Away team will score in both halves"
+          ],
+          "sample": {
+            "Match Winner": [
+              [
+                "Home",
+                "2.15"
+              ],
+              [
+                "Draw",
+                "3.30"
+              ],
+              [
+                "Away",
+                "3.00"
+              ]
+            ],
+            "Goals Over/Under First Half": [
+              [
+                "Over 1.5",
+                "2.50"
+              ],
+              [
+                "Under 1.5",
+                "1.50"
+              ],
+              [
+                "Over 2.5",
+                "5.50"
+              ],
+              [
+                "Under 2.5",
+                "1.12"
+              ],
+              [
+                "Over 3.5",
+                "12.00"
+              ],
+              [
+                "Under 3.5",
+                "1.02"
+              ]
+            ],
+            "Goals Over/Under - Second Half": [
+              [
+                "Over 1.5",
+                "1.95"
+              ],
+              [
+                "Under 1.5",
+                "1.80"
+              ],
+              [
+                "Over 2.5",
+                "4.00"
+              ],
+              [
+                "Under 2.5",
+                "1.22"
+              ],
+              [
+                "Over 3.5",
+                "8.00"
+              ],
+              [
+                "Under 3.5",
+                "1.06"
+              ]
+            ],
+            "Both Teams Score": [
+              [
+                "Yes",
+                "1.62"
+              ],
+              [
+                "No",
+                "2.20"
+              ]
+            ],
+            "Exact Score": [
+              [
+                "1:0",
+                "8.00"
+              ],
+              [
+                "2:0",
+                "11.00"
+              ],
+              [
+                "2:1",
+                "8.50"
+              ],
+              [
+                "3:0",
+                "21.00"
+              ],
+              [
+                "3:1",
+                "17.00"
+              ],
+              [
+                "3:2",
+                "23.00"
+              ]
+            ],
+            "Correct Score - First Half": [
+              [
+                "1:0",
+                "4.20"
+              ],
+              [
+                "2:0",
+                "11.00"
+              ],
+              [
+                "2:1",
+                "19.00"
+              ],
+              [
+                "3:0",
+                "41.00"
+              ],
+              [
+                "3:1",
+                "61.00"
+              ],
+              [
+                "3:2",
+                "101.00"
+              ]
+            ],
+            "Double Chance": [
+              [
+                "Home/Draw",
+                "1.36"
+              ],
+              [
+                "Home/Away",
+                "1.30"
+              ],
+              [
+                "Draw/Away",
+                "1.62"
+              ]
+            ],
+            "First Half Winner": [
+              [
+                "Home",
+                "2.62"
+              ],
+              [
+                "Draw",
+                "2.25"
+              ],
+              [
+                "Away",
+                "3.50"
+              ]
+            ],
+            "Double Chance - First Half": [
+              [
+                "Home/Draw",
+                "1.25"
+              ],
+              [
+                "Home/Away",
+                "1.57"
+              ],
+              [
+                "Draw/Away",
+                "1.44"
+              ]
+            ],
+            "Double Chance - Second Half": [
+              [
+                "Home/Draw",
+                "1.30"
+              ],
+              [
+                "Home/Away",
+                "1.50"
+              ],
+              [
+                "Draw/Away",
+                "1.44"
+              ]
+            ],
+            "Both Teams Score - First Half": [
+              [
+                "Yes",
+                "3.75"
+              ],
+              [
+                "No",
+                "1.25"
+              ]
+            ],
+            "Odd/Even - First Half": [
+              [
+                "Odd",
+                "2.00"
+              ],
+              [
+                "Even",
+                "1.75"
+              ]
+            ],
+            "Results/Both Teams Score": [
+              [
+                "Home/Yes",
+                "3.90"
+              ],
+              [
+                "Draw/Yes",
+                "4.00"
+              ],
+              [
+                "Away/Yes",
+                "5.00"
+              ]
+            ],
+            "Corners 1x2": [
+              [
+                "Home",
+                "1.67"
+              ],
+              [
+                "Draw",
+                "8.50"
+              ],
+              [
+                "Away",
+                "2.45"
+              ]
+            ],
+            "Exact Goals Number - First Half": [
+              [
+                0,
+                "3.25"
+              ],
+              [
+                1,
+                "2.50"
+              ],
+              [
+                2,
+                "3.90"
+              ],
+              [
+                3,
+                "9.00"
+              ],
+              [
+                "more 4",
+                "21.00"
+              ]
+            ]
+          }
+        },
+        "Bet365": {
+          "n_bets": 82,
+          "bets": [
+            "Match Winner",
+            "Home/Away",
+            "Second Half Winner",
+            "Asian Handicap",
+            "Goals Over/Under",
+            "Goals Over/Under First Half",
+            "Goals Over/Under - Second Half",
+            "HT/FT Double",
+            "Clean Sheet - Home",
+            "Clean Sheet - Away",
+            "Both Teams Score",
+            "Handicap Result",
+            "Exact Score",
+            "Highest Scoring Half",
+            "Correct Score - First Half",
+            "Double Chance",
+            "First Half Winner",
+            "Team To Score First",
+            "Team To Score Last",
+            "Win Both Halves",
+            "Total - Home",
+            "Total - Away",
+            "Handicap Result - First Half",
+            "Asian Handicap First Half",
+            "Double Chance - First Half",
+            "Both Teams Score - First Half",
+            "Both Teams To Score - Second Half",
+            "Win To Nil",
+            "Odd/Even",
+            "Odd/Even - First Half",
+            "Home Odd/Even",
+            "Away Odd/Even",
+            "Exact Goals Number",
+            "To Win Either Half",
+            "Home Team Exact Goals Number",
+            "Away Team Exact Goals Number",
+            "Second Half Exact Goals Number",
+            "Results/Both Teams Score",
+            "Result/Total Goals",
+            "First 10 min Winner",
+            "Corners 1x2",
+            "Corners Over Under",
+            "Exact Goals Number - First Half",
+            "Odd/Even - Second Half",
+            "Winning Margin",
+            "To Score In Both Halves By Teams",
+            "Total Goals/Both Teams To Score",
+            "Goal Line",
+            "Goal Line (1st Half)",
+            "First Goal Method",
+            "Corners Asian Handicap",
+            "Home Corners Over/Under",
+            "Away Corners Over/Under",
+            "Own Goal",
+            "Anytime Goal Scorer",
+            "First Goal Scorer",
+            "Last Goal Scorer",
+            "Total Corners (3 way)",
+            "Total Corners (1st Half)",
+            "RTG_H1",
+            "Player Singles",
+            "Number Of Goals In Match",
+            "To Score A Penalty",
+            "To Miss A Penalty",
+            "Home Highest Scoring Half",
+            "Away Highest Scoring Half",
+            "Corners. European Handicap",
+            "Away Anytime Goal Scorer",
+            "Away First Goal Scorer",
+            "Away Last Goal Scorer",
+            "Home Player Shots",
+            "Away Player Shots",
+            "Home Anytime Goal Scorer",
+            "Home First Goal Scorer",
+            "Home Last Goal Scorer",
+            "Player to Score or Assist",
+            "To Win From Behind",
+            "Corners. Total (Range)",
+            "Corners Race To",
+            "Multicorners",
+            "Corners. total between 0 and 10m",
+            "Player to Assist"
+          ],
+          "sample": {
+            "Match Winner": [
+              [
+                "Home",
+                "2.15"
+              ],
+              [
+                "Draw",
+                "3.30"
+              ],
+              [
+                "Away",
+                "3.10"
+              ]
+            ],
+            "Asian Handicap": [
+              [
+                "Home -1.25",
+                "3.90"
+              ],
+              [
+                "Away -1.25",
+                "1.24"
+              ],
+              [
+                "Home -1",
+                "3.55"
+              ],
+              [
+                "Away -1",
+                "1.27"
+              ],
+              [
+                "Home -0.75",
+                "2.68"
+              ],
+              [
+                "Away -0.75",
+                "1.45"
+              ]
+            ],
+            "Goals Over/Under": [
+              [
+                "Over 1.5",
+                "1.25"
+              ],
+              [
+                "Under 1.5",
+                "3.75"
+              ],
+              [
+                "Over 2.5",
+                "1.80"
+              ],
+              [
+                "Under 2.5",
+                "2.00"
+              ],
+              [
+                "Over 3.5",
+                "3.00"
+              ],
+              [
+                "Under 3.5",
+                "1.36"
+              ]
+            ],
+            "Goals Over/Under First Half": [
+              [
+                "Over 1.5",
+                "2.62"
+              ],
+              [
+                "Under 1.5",
+                "1.44"
+              ],
+              [
+                "Over 2.5",
+                "7.00"
+              ],
+              [
+                "Under 2.5",
+                "1.10"
+              ],
+              [
+                "Over 3.5",
+                "19.00"
+              ],
+              [
+                "Under 3.5",
+                "1.02"
+              ]
+            ],
+            "Goals Over/Under - Second Half": [
+              [
+                "Over 1.5",
+                "2.00"
+              ],
+              [
+                "Under 1.5",
+                "1.73"
+              ],
+              [
+                "Over 2.5",
+                "4.33"
+              ],
+              [
+                "Under 2.5",
+                "1.20"
+              ],
+              [
+                "Over 3.5",
+                "11.00"
+              ],
+              [
+                "Under 3.5",
+                "1.05"
+              ]
+            ],
+            "Both Teams Score": [
+              [
+                "Yes",
+                "1.62"
+              ],
+              [
+                "No",
+                "2.20"
+              ]
+            ],
+            "Handicap Result": [
+              [
+                "Home -1",
+                "4.50"
+              ],
+              [
+                "Away -1",
+                "1.57"
+              ],
+              [
+                "Draw -1",
+                "4.33"
+              ],
+              [
+                "Home -3",
+                "26.00"
+              ],
+              [
+                "Draw -3",
+                "15.00"
+              ],
+              [
+                "Away -3",
+                "1.05"
+              ]
+            ],
+            "Exact Score": [
+              [
+                "1:0",
+                "9.00"
+              ],
+              [
+                "2:0",
+                "12.00"
+              ],
+              [
+                "2:1",
+                "9.00"
+              ],
+              [
+                "3:0",
+                "21.00"
+              ],
+              [
+                "3:1",
+                "17.00"
+              ],
+              [
+                "3:2",
+                "23.00"
+              ]
+            ],
+            "Correct Score - First Half": [
+              [
+                "1:0",
+                "4.50"
+              ],
+              [
+                "2:0",
+                "12.00"
+              ],
+              [
+                "2:1",
+                "21.00"
+              ],
+              [
+                "3:0",
+                "41.00"
+              ],
+              [
+                "3:1",
+                "51.00"
+              ],
+              [
+                "3:2",
+                "126.00"
+              ]
+            ],
+            "Double Chance": [
+              [
+                "Home/Draw",
+                "1.40"
+              ],
+              [
+                "Home/Away",
+                "1.33"
+              ],
+              [
+                "Draw/Away",
+                "1.57"
+              ]
+            ],
+            "First Half Winner": [
+              [
+                "Home",
+                "3.00"
+              ],
+              [
+                "Draw",
+                "2.25"
+              ],
+              [
+                "Away",
+                "3.40"
+              ]
+            ],
+            "Handicap Result - First Half": [
+              [
+                "Home -1",
+                "10.00"
+              ],
+              [
+                "Away -1",
+                "1.36"
+              ],
+              [
+                "Draw -1",
+                "3.75"
+              ],
+              [
+                "Home -3",
+                "101.00"
+              ],
+              [
+                "Draw -3",
+                "41.00"
+              ],
+              [
+                "Away -3",
+                "1.01"
+              ]
+            ],
+            "Asian Handicap First Half": [
+              [
+                "Home -1",
+                "7.00"
+              ],
+              [
+                "Away -1",
+                "1.10"
+              ],
+              [
+                "Home -0.75",
+                "3.90"
+              ],
+              [
+                "Away -0.75",
+                "1.24"
+              ],
+              [
+                "Home -0.5",
+                "2.85"
+              ],
+              [
+                "Away -0.5",
+                "1.40"
+              ]
+            ],
+            "Double Chance - First Half": [
+              [
+                "Home/Draw",
+                "1.30"
+              ],
+              [
+                "Home/Away",
+                "1.57"
+              ],
+              [
+                "Draw/Away",
+                "1.36"
+              ]
+            ],
+            "Both Teams Score - First Half": [
+              [
+                "Yes",
+                "4.33"
+              ],
+              [
+                "No",
+                "1.20"
+              ]
+            ],
+            "Odd/Even - First Half": [
+              [
+                "Odd",
+                "2.10"
+              ],
+              [
+                "Even",
+                "1.73"
+              ]
+            ],
+            "Results/Both Teams Score": [
+              [
+                "Home/Yes",
+                "4.33"
+              ],
+              [
+                "Draw/Yes",
+                "4.33"
+              ],
+              [
+                "Away/Yes",
+                "5.50"
+              ],
+              [
+                "Home/No",
+                "4.33"
+              ],
+              [
+                "Draw/No",
+                "12.00"
+              ],
+              [
+                "Away/No",
+                "5.50"
+              ]
+            ],
+            "Corners 1x2": [
+              [
+                "Home",
+                "1.62"
+              ],
+              [
+                "Draw",
+                "8.00"
+              ],
+              [
+                "Away",
+                "2.62"
+              ]
+            ],
+            "Corners Over Under": [
+              [
+                "Over 9.5",
+                "1.91"
+              ],
+              [
+                "Under 9.5",
+                "1.80"
+              ]
+            ],
+            "Exact Goals Number - First Half": [
+              [
+                0,
+                "3.00"
+              ],
+              [
+                1,
+                "2.60"
+              ],
+              [
+                2,
+                "4.00"
+              ],
+              [
+                3,
+                "9.00"
+              ],
+              [
+                4,
+                "26.00"
+              ],
+              [
+                "more 5",
+                "51.00"
+              ]
+            ],
+            "Corners Asian Handicap": [
+              [
+                "Home -1",
+                "1.82"
+              ],
+              [
+                "Away -1",
+                "1.98"
+              ],
+              [
+                "Home -1.5",
+                "1.82"
+              ],
+              [
+                "Away -1.5",
+                "1.98"
+              ]
+            ],
+            "Home Corners Over/Under": [
+              [
+                "Over 5.5",
+                "2.10"
+              ],
+              [
+                "Under 5.5",
+                "1.67"
+              ]
+            ],
+            "Away Corners Over/Under": [
+              [
+                "Over 3.5",
+                "1.67"
+              ],
+              [
+                "Under 3.5",
+                "2.10"
+              ]
+            ],
+            "Total Corners (3 way)": [
+              [
+                "Exactly 2",
+                "51.00"
+              ],
+              [
+                "Over 2",
+                "1.00"
+              ],
+              [
+                "Under 2",
+                "67.00"
+              ],
+              [
+                "Exactly 3",
+                "29.00"
+              ],
+              [
+                "Over 3",
+                "1.01"
+              ],
+              [
+                "Under 3",
+                "41.00"
+              ]
+            ],
+            "Total Corners (1st Half)": [
+              [
+                "Exactly 4",
+                "5.00"
+              ],
+              [
+                "Over 4",
+                "2.05"
+              ],
+              [
+                "Under 4",
+                "2.60"
+              ],
+              [
+                "Over 4.5",
+                "2.05"
+              ],
+              [
+                "Under 4.5",
+                "1.75"
+              ]
+            ],
+            "Corners. European Handicap": [
+              [
+                "Home -1",
+                "1.95"
+              ],
+              [
+                "Away -1",
+                "2.10"
+              ],
+              [
+                "Draw -1",
+                "8.00"
+              ],
+              [
+                "Home -2",
+                "2.20"
+              ],
+              [
+                "Draw -2",
+                "8.00"
+              ],
+              [
+                "Away -2",
+                "1.91"
+              ]
+            ],
+            "Corners. Total (Range)": [
+              [
+                "Under 6",
+                "9.00"
+              ],
+              [
+                "6 - 8",
+                "3.00"
+              ],
+              [
+                "9 - 11",
+                "2.62"
+              ],
+              [
+                "12 - 14",
+                "4.50"
+              ],
+              [
+                "Over 14",
+                "11.00"
+              ]
+            ],
+            "Corners Race To": [
+              [
+                "Home 3",
+                "1.57"
+              ],
+              [
+                "Away 3",
+                "2.25"
+              ],
+              [
+                "Draw 3",
+                "34.00"
+              ],
+              [
+                "Home 5",
+                "1.83"
+              ],
+              [
+                "Away 5",
+                "3.10"
+              ],
+              [
+                "Draw 5",
+                "4.00"
+              ]
+            ],
+            "Multicorners": [
+              [
+                "Over 19.5",
+                "1.80"
+              ],
+              [
+                "Under 19.5",
+                "1.91"
+              ]
+            ],
+            "Corners. total between 0 and 10m": [
+              [
+                "Over 0.5",
+                "1.62"
+              ],
+              [
+                "Under 0.5",
+                "2.20"
+              ]
+            ]
+          }
+        },
+        "Marathonbet": {
+          "n_bets": 54,
+          "bets": [
+            "Match Winner",
+            "Second Half Winner",
+            "Asian Handicap",
+            "Goals Over/Under",
+            "Goals Over/Under First Half",
+            "Goals Over/Under - Second Half",
+            "HT/FT Double",
+            "Both Teams Score",
+            "Win to Nil - Home",
+            "Win to Nil - Away",
+            "Handicap Result",
+            "Exact Score",
+            "Double Chance",
+            "First Half Winner",
+            "Team To Score First",
+            "Team To Score Last",
+            "Total - Home",
+            "Total - Away",
+            "Handicap Result - First Half",
+            "Asian Handicap First Half",
+            "Double Chance - First Half",
+            "Double Chance - Second Half",
+            "Both Teams Score - First Half",
+            "Both Teams To Score - Second Half",
+            "Odd/Even",
+            "Odd/Even - First Half",
+            "Home win both halves",
+            "Result/Total Goals",
+            "Home Team Score a Goal",
+            "Away Team Score a Goal",
+            "Corners 1x2",
+            "Corners Over Under",
+            "Asian Handicap (2nd Half)",
+            "Home Team Total Goals(1st Half)",
+            "Away Team Total Goals(1st Half)",
+            "Home Team Total Goals(2nd Half)",
+            "Away Team Total Goals(2nd Half)",
+            "Odd/Even - Second Half",
+            "European Handicap (2nd Half)",
+            "Scoring Draw",
+            "Home team will score in both halves",
+            "Away team will score in both halves",
+            "To Score in Both Halves",
+            "Corners Asian Handicap",
+            "Home Corners Over/Under",
+            "Away Corners Over/Under",
+            "Total Corners (3 way)",
+            "1x2 - 15 minutes",
+            "1x2 - 60 minutes",
+            "1x2 - 75 minutes",
+            "1x2 - 30 minutes",
+            "Both Teams To Score in Both Halves",
+            "First Team to Score (3 way) 1st Half",
+            "Total Corners (1st Half)"
+          ],
+          "sample": {
+            "Match Winner": [
+              [
+                "Home",
+                "2.16"
+              ],
+              [
+                "Draw",
+                "3.52"
+              ],
+              [
+                "Away",
+                "3.05"
+              ]
+            ],
+            "Asian Handicap": [
+              [
+                "Home -1.25",
+                "3.58"
+              ],
+              [
+                "Away -1.25",
+                "1.21"
+              ],
+              [
+                "Home -1",
+                "3.20"
+              ],
+              [
+                "Away -1",
+                "1.26"
+              ],
+              [
+                "Home -0.75",
+                "2.44"
+              ],
+              [
+                "Away -0.75",
+                "1.44"
+              ]
+            ],
+            "Goals Over/Under": [
+              [
+                "Over 1.5",
+                "1.19"
+              ],
+              [
+                "Under 1.5",
+                "3.74"
+              ],
+              [
+                "Over 1.75",
+                "1.25"
+              ],
+              [
+                "Under 1.75",
+                "3.28"
+              ],
+              [
+                "Over 2.0",
+                "1.33"
+              ],
+              [
+                "Under 2.0",
+                "2.88"
+              ]
+            ],
+            "Goals Over/Under First Half": [
+              [
+                "Over 1.5",
+                "2.48"
+              ],
+              [
+                "Under 1.5",
+                "1.46"
+              ],
+              [
+                "Over 2.0",
+                "4.75"
+              ],
+              [
+                "Under 2.0",
+                "1.12"
+              ],
+              [
+                "Over 2.5",
+                "5.75"
+              ],
+              [
+                "Under 2.5",
+                "1.08"
+              ]
+            ],
+            "Goals Over/Under - Second Half": [
+              [
+                "Over 1.5",
+                "1.99"
+              ],
+              [
+                "Under 1.5",
+                "1.74"
+              ],
+              [
+                "Over 2.0",
+                "3.18"
+              ],
+              [
+                "Under 2.0",
+                "1.29"
+              ],
+              [
+                "Over 2.5",
+                "4.15"
+              ],
+              [
+                "Under 2.5",
+                "1.16"
+              ]
+            ],
+            "Both Teams Score": [
+              [
+                "Yes",
+                "1.62"
+              ],
+              [
+                "No",
+                "2.13"
+              ]
+            ],
+            "Handicap Result": [
+              [
+                "Home -1",
+                "4.10"
+              ],
+              [
+                "Away -1",
+                "1.64"
+              ],
+              [
+                "Draw -1",
+                "3.95"
+              ],
+              [
+                "Home -2",
+                "9.00"
+              ],
+              [
+                "Draw -2",
+                "6.55"
+              ],
+              [
+                "Away -2",
+                "1.16"
+              ]
+            ],
+            "Exact Score": [
+              [
+                "1:0",
+                "8.10"
+              ],
+              [
+                "2:0",
+                "11.00"
+              ],
+              [
+                "2:1",
+                "8.20"
+              ],
+              [
+                "3:0",
+                "21.00"
+              ],
+              [
+                "3:1",
+                "16.75"
+              ],
+              [
+                "3:2",
+                "25.00"
+              ]
+            ],
+            "Double Chance": [
+              [
+                "Home/Draw",
+                "1.34"
+              ],
+              [
+                "Home/Away",
+                "1.27"
+              ],
+              [
+                "Draw/Away",
+                "1.64"
+              ]
+            ],
+            "First Half Winner": [
+              [
+                "Home",
+                "2.72"
+              ],
+              [
+                "Draw",
+                "2.17"
+              ],
+              [
+                "Away",
+                "3.62"
+              ]
+            ],
+            "Handicap Result - First Half": [
+              [
+                "Home -1",
+                "8.50"
+              ],
+              [
+                "Away -1",
+                "1.36"
+              ],
+              [
+                "Draw -1",
+                "3.85"
+              ],
+              [
+                "Home +1",
+                "1.21"
+              ],
+              [
+                "Draw +1",
+                "3.45"
+              ],
+              [
+                "Away +1",
+                "7.50"
+              ]
+            ],
+            "Asian Handicap First Half": [
+              [
+                "Home -1",
+                "6.80"
+              ],
+              [
+                "Away -1",
+                "1.05"
+              ],
+              [
+                "Home -0.75",
+                "3.65"
+              ],
+              [
+                "Away -0.75",
+                "1.22"
+              ],
+              [
+                "Home -0.25",
+                "2.18"
+              ],
+              [
+                "Away -0.25",
+                "1.59"
+              ]
+            ],
+            "Double Chance - First Half": [
+              [
+                "Home/Draw",
+                "1.21"
+              ],
+              [
+                "Home/Away",
+                "1.56"
+              ],
+              [
+                "Draw/Away",
+                "1.36"
+              ]
+            ],
+            "Double Chance - Second Half": [
+              [
+                "Home/Draw",
+                "1.26"
+              ],
+              [
+                "Home/Away",
+                "1.41"
+              ],
+              [
+                "Draw/Away",
+                "1.43"
+              ]
+            ],
+            "Both Teams Score - First Half": [
+              [
+                "Yes",
+                "4.10"
+              ],
+              [
+                "No",
+                "1.19"
+              ]
+            ],
+            "Odd/Even - First Half": [
+              [
+                "Odd",
+                "2.01"
+              ],
+              [
+                "Even",
+                "1.70"
+              ]
+            ],
+            "Corners 1x2": [
+              [
+                "Home",
+                "1.62"
+              ],
+              [
+                "Draw",
+                "8.90"
+              ],
+              [
+                "Away",
+                "2.66"
+              ]
+            ],
+            "Corners Over Under": [
+              [
+                "Over 8.5",
+                "1.46"
+              ],
+              [
+                "Under 8.5",
+                "2.41"
+              ],
+              [
+                "Over 9.5",
+                "1.82"
+              ],
+              [
+                "Under 9.5",
+                "1.86"
+              ],
+              [
+                "Over 10.5",
+                "2.31"
+              ],
+              [
+                "Under 10.5",
+                "1.50"
+              ]
+            ],
+            "Asian Handicap (2nd Half)": [
+              [
+                "Home -1",
+                "5.15"
+              ],
+              [
+                "Away -1",
+                "1.10"
+              ],
+              [
+                "Home -0.75",
+                "3.18"
+              ],
+              [
+                "Away -0.75",
+                "1.28"
+              ],
+              [
+                "Home -0.25",
+                "2.05"
+              ],
+              [
+                "Away -0.25",
+                "1.67"
+              ]
+            ],
+            "European Handicap (2nd Half)": [
+              [
+                "Home -1",
+                "6.50"
+              ],
+              [
+                "Away -1",
+                "1.43"
+              ],
+              [
+                "Draw -1",
+                "3.76"
+              ],
+              [
+                "Home +1",
+                "1.26"
+              ],
+              [
+                "Draw +1",
+                "3.38"
+              ],
+              [
+                "Away +1",
+                "6.25"
+              ]
+            ],
+            "Corners Asian Handicap": [
+              [
+                "Home -1",
+                "1.75"
+              ],
+              [
+                "Away -1",
+                "1.92"
+              ],
+              [
+                "Home +0",
+                "1.47"
+              ],
+              [
+                "Away +0",
+                "2.35"
+              ],
+              [
+                "Home -2",
+                "2.15"
+              ],
+              [
+                "Away -2",
+                "1.59"
+              ]
+            ],
+            "Home Corners Over/Under": [
+              [
+                "Over 4.5",
+                "1.53"
+              ],
+              [
+                "Under 4.5",
+                "2.28"
+              ],
+              [
+                "Over 5.0",
+                "1.72"
+              ],
+              [
+                "Under 5.0",
+                "1.98"
+              ],
+              [
+                "Over 5.5",
+                "1.98"
+              ],
+              [
+                "Under 5.5",
+                "1.70"
+              ]
+            ],
+            "Away Corners Over/Under": [
+              [
+                "Over 3.5",
+                "1.55"
+              ],
+              [
+                "Under 3.5",
+                "2.23"
+              ],
+              [
+                "Over 4.5",
+                "2.12"
+              ],
+              [
+                "Under 4.5",
+                "1.61"
+              ],
+              [
+                "Over 4.0",
+                "1.80"
+              ],
+              [
+                "Under 4.0",
+                "1.88"
+              ]
+            ],
+            "Total Corners (3 way)": [
+              [
+                "Exactly 9",
+                "7.40"
+              ],
+              [
+                "Over 9",
+                "1.82"
+              ],
+              [
+                "Under 9",
+                "2.41"
+              ],
+              [
+                "Exactly 10",
+                "7.60"
+              ],
+              [
+                "Over 10",
+                "2.31"
+              ],
+              [
+                "Under 10",
+                "1.86"
+              ]
+            ],
+            "Total Corners (1st Half)": [
+              [
+                "Exactly 4",
+                "5.05"
+              ],
+              [
+                "Over 4",
+                "1.82"
+              ],
+              [
+                "Under 4",
+                "2.84"
+              ],
+              [
+                "Over 5",
+                "2.23"
+              ],
+              [
+                "Under 5",
+                "1.55"
+              ],
+              [
+                "Over 4.5",
+                "1.82"
+              ]
+            ]
+          }
+        },
+        "BetVictor": {
+          "n_bets": 14,
+          "bets": [
+            "Match Winner",
+            "Home/Away",
+            "Asian Handicap",
+            "Goals Over/Under",
+            "Goals Over/Under First Half",
+            "Both Teams Score",
+            "Exact Score",
+            "Correct Score - First Half",
+            "Double Chance",
+            "First Half Winner",
+            "Total - Home",
+            "Total - Away",
+            "Asian Handicap First Half",
+            "Odd/Even"
+          ],
+          "sample": {
+            "Match Winner": [
+              [
+                "Home",
+                "2.10"
+              ],
+              [
+                "Draw",
+                "3.40"
+              ],
+              [
+                "Away",
+                "3.10"
+              ]
+            ],
+            "Asian Handicap": [
+              [
+                "Home -0.75",
+                "2.45"
+              ],
+              [
+                "Away -0.75",
+                "1.47"
+              ],
+              [
+                "Home -0.5",
+                "2.07"
+              ],
+              [
+                "Away -0.5",
+                "1.65"
+              ],
+              [
+                "Home -0.25",
+                "1.81"
+              ],
+              [
+                "Away -0.25",
+                "1.86"
+              ]
+            ],
+            "Goals Over/Under": [
+              [
+                "Over 1.5",
+                "1.26"
+              ],
+              [
+                "Under 1.5",
+                "3.35"
+              ],
+              [
+                "Over 1.75",
+                "1.31"
+              ],
+              [
+                "Under 1.75",
+                "3.05"
+              ],
+              [
+                "Over 2.0",
+                "1.38"
+              ],
+              [
+                "Under 2.0",
+                "2.72"
+              ]
+            ],
+            "Goals Over/Under First Half": [
+              [
+                "Over 1.5",
+                "2.47"
+              ],
+              [
+                "Under 1.5",
+                "1.46"
+              ],
+              [
+                "Over 1.75",
+                "2.91"
+              ],
+              [
+                "Under 1.75",
+                "1.34"
+              ],
+              [
+                "Over 2.5",
+                "7.00"
+              ],
+              [
+                "Under 2.5",
+                "1.07"
+              ]
+            ],
+            "Both Teams Score": [
+              [
+                "Yes",
+                "1.62"
+              ],
+              [
+                "No",
+                "2.15"
+              ]
+            ],
+            "Exact Score": [
+              [
+                "1:0",
+                "8.00"
+              ],
+              [
+                "2:0",
+                "10.50"
+              ],
+              [
+                "2:1",
+                "8.00"
+              ],
+              [
+                "3:0",
+                "20.00"
+              ],
+              [
+                "3:1",
+                "15.00"
+              ],
+              [
+                "3:2",
+                "22.00"
+              ]
+            ],
+            "Correct Score - First Half": [
+              [
+                "1:0",
+                "4.20"
+              ],
+              [
+                "2:0",
+                "11.50"
+              ],
+              [
+                "2:1",
+                "18.00"
+              ],
+              [
+                "3:0",
+                "41.00"
+              ],
+              [
+                "3:1",
+                "67.00"
+              ],
+              [
+                "3:2",
+                "151.00"
+              ]
+            ],
+            "Double Chance": [
+              [
+                "Home/Draw",
+                "1.33"
+              ],
+              [
+                "Home/Away",
+                "1.25"
+              ],
+              [
+                "Draw/Away",
+                "1.62"
+              ]
+            ],
+            "First Half Winner": [
+              [
+                "Home",
+                "2.80"
+              ],
+              [
+                "Draw",
+                "2.15"
+              ],
+              [
+                "Away",
+                "3.60"
+              ]
+            ],
+            "Asian Handicap First Half": [
+              [
+                "Home -0.5",
+                "2.73"
+              ],
+              [
+                "Away -0.5",
+                "1.38"
+              ],
+              [
+                "Home -0.25",
+                "2.19"
+              ],
+              [
+                "Away -0.25",
+                "1.58"
+              ],
+              [
+                "Home +0",
+                "1.62"
+              ],
+              [
+                "Away +0",
+                "2.12"
+              ]
+            ]
+          }
+        },
+        "Pinnacle": {
+          "n_bets": 15,
+          "bets": [
+            "Match Winner",
+            "Asian Handicap",
+            "Goals Over/Under",
+            "Goals Over/Under First Half",
+            "First Half Winner",
+            "Total - Home",
+            "Total - Away",
+            "Asian Handicap First Half",
+            "Corners Over Under",
+            "Home Team Total Goals(1st Half)",
+            "Away Team Total Goals(1st Half)",
+            "Corners Asian Handicap",
+            "Home Corners Over/Under",
+            "Away Corners Over/Under",
+            "Total Corners (1st Half)"
+          ],
+          "sample": {
+            "Match Winner": [
+              [
+                "Home",
+                "2.23"
+              ],
+              [
+                "Draw",
+                "3.61"
+              ],
+              [
+                "Away",
+                "3.28"
+              ]
+            ],
+            "Asian Handicap": [
+              [
+                "Home -1.25",
+                "3.86"
+              ],
+              [
+                "Away -1.25",
+                "1.29"
+              ],
+              [
+                "Home -1",
+                "3.41"
+              ],
+              [
+                "Away -1",
+                "1.35"
+              ],
+              [
+                "Home -0.75",
+                "2.63"
+              ],
+              [
+                "Away -0.75",
+                "1.54"
+              ]
+            ],
+            "Goals Over/Under": [
+              [
+                "Over 1.5",
+                "1.26"
+              ],
+              [
+                "Under 1.5",
+                "4.08"
+              ],
+              [
+                "Over 2.0",
+                "1.41"
+              ],
+              [
+                "Under 2.0",
+                "3.06"
+              ],
+              [
+                "Over 2.25",
+                "1.61"
+              ],
+              [
+                "Under 2.25",
+                "2.42"
+              ]
+            ],
+            "Goals Over/Under First Half": [
+              [
+                "Over 1.5",
+                "2.77"
+              ],
+              [
+                "Under 1.5",
+                "1.45"
+              ],
+              [
+                "Over 1.75",
+                "3.24"
+              ],
+              [
+                "Under 1.75",
+                "1.33"
+              ],
+              [
+                "Over 0.5",
+                "1.36"
+              ],
+              [
+                "Under 0.5",
+                "3.19"
+              ]
+            ],
+            "First Half Winner": [
+              [
+                "Home",
+                "2.84"
+              ],
+              [
+                "Draw",
+                "2.33"
+              ],
+              [
+                "Away",
+                "3.89"
+              ]
+            ],
+            "Asian Handicap First Half": [
+              [
+                "Home -0.75",
+                "3.82"
+              ],
+              [
+                "Away -0.75",
+                "1.28"
+              ],
+              [
+                "Home -0.5",
+                "2.83"
+              ],
+              [
+                "Away -0.5",
+                "1.46"
+              ],
+              [
+                "Home -0.25",
+                "2.26"
+              ],
+              [
+                "Away -0.25",
+                "1.69"
+              ]
+            ],
+            "Corners Over Under": [
+              [
+                "Over 8.5",
+                "1.51"
+              ],
+              [
+                "Under 8.5",
+                "2.47"
+              ],
+              [
+                "Over 9",
+                "1.64"
+              ],
+              [
+                "Under 9",
+                "2.21"
+              ],
+              [
+                "Over 9.5",
+                "1.87"
+              ],
+              [
+                "Under 9.5",
+                "1.94"
+              ]
+            ],
+            "Corners Asian Handicap": [
+              [
+                "Home -1",
+                "1.93"
+              ],
+              [
+                "Away -1",
+                "1.85"
+              ],
+              [
+                "Home -0.5",
+                "1.74"
+              ],
+              [
+                "Away -0.5",
+                "2.03"
+              ],
+              [
+                "Home +0",
+                "1.56"
+              ],
+              [
+                "Away +0",
+                "2.30"
+              ]
+            ],
+            "Home Corners Over/Under": [
+              [
+                "Over 5.5",
+                "2.14"
+              ],
+              [
+                "Under 5.5",
+                "1.67"
+              ]
+            ],
+            "Away Corners Over/Under": [
+              [
+                "Over 3.5",
+                "1.66"
+              ],
+              [
+                "Under 3.5",
+                "2.14"
+              ],
+              [
+                "Over 4.5",
+                "2.10"
+              ],
+              [
+                "Under 4.5",
+                "1.68"
+              ]
+            ],
+            "Total Corners (1st Half)": [
+              [
+                "Over 4",
+                "1.65"
+              ],
+              [
+                "Under 4",
+                "2.16"
+              ],
+              [
+                "Over 5",
+                "2.30"
+              ],
+              [
+                "Under 5",
+                "1.57"
+              ],
+              [
+                "Over 4.5",
+                "1.94"
+              ],
+              [
+                "Under 4.5",
+                "1.83"
+              ]
+            ]
+          }
+        },
+        "1xBet": {
+          "n_bets": 39,
+          "bets": [
+            "Match Winner",
+            "Second Half Winner",
+            "Asian Handicap",
+            "Goals Over/Under",
+            "Goals Over/Under First Half",
+            "Goals Over/Under - Second Half",
+            "HT/FT Double",
+            "Both Teams Score",
+            "Exact Score",
+            "Highest Scoring Half",
+            "Correct Score - First Half",
+            "Correct Score - Second Half",
+            "Double Chance",
+            "First Half Winner",
+            "Total - Home",
+            "Total - Away",
+            "Asian Handicap First Half",
+            "Double Chance - First Half",
+            "Double Chance - Second Half",
+            "Both Teams Score - First Half",
+            "Both Teams To Score - Second Half",
+            "Odd/Even",
+            "Odd/Even - First Half",
+            "Home Odd/Even",
+            "Away Odd/Even",
+            "Corners 1x2",
+            "Corners Over Under",
+            "Asian Handicap (2nd Half)",
+            "Home Team Total Goals(1st Half)",
+            "Away Team Total Goals(1st Half)",
+            "Home Team Total Goals(2nd Half)",
+            "Away Team Total Goals(2nd Half)",
+            "Odd/Even - Second Half",
+            "Corners Asian Handicap",
+            "Home Corners Over/Under",
+            "Away Corners Over/Under",
+            "Total Corners (1st Half)",
+            "Corners. Odd/Even",
+            "Corners. Double Chance"
+          ],
+          "sample": {
+            "Match Winner": [
+              [
+                "Home",
+                "2.25"
+              ],
+              [
+                "Draw",
+                "3.67"
+              ],
+              [
+                "Away",
+                "3.18"
+              ]
+            ],
+            "Asian Handicap": [
+              [
+                "Home -1.25",
+                "3.68"
+              ],
+              [
+                "Away -1.25",
+                "1.25"
+              ],
+              [
+                "Home -1",
+                "3.36"
+              ],
+              [
+                "Away -1",
+                "1.32"
+              ],
+              [
+                "Home -0.75",
+                "2.55"
+              ],
+              [
+                "Away -0.75",
+                "1.50"
+              ]
+            ],
+            "Goals Over/Under": [
+              [
+                "Over 1.5",
+                "1.24"
+              ],
+              [
+                "Under 1.5",
+                "3.87"
+              ],
+              [
+                "Over 1.75",
+                "1.29"
+              ],
+              [
+                "Under 1.75",
+                "3.38"
+              ],
+              [
+                "Over 2.0",
+                "1.39"
+              ],
+              [
+                "Under 2.0",
+                "3.00"
+              ]
+            ],
+            "Goals Over/Under First Half": [
+              [
+                "Over 1.5",
+                "2.48"
+              ],
+              [
+                "Under 1.5",
+                "1.46"
+              ],
+              [
+                "Over 1.75",
+                "3.14"
+              ],
+              [
+                "Under 1.75",
+                "1.29"
+              ],
+              [
+                "Over 2.0",
+                "4.75"
+              ],
+              [
+                "Under 2.0",
+                "1.12"
+              ]
+            ],
+            "Goals Over/Under - Second Half": [
+              [
+                "Over 1.5",
+                "1.99"
+              ],
+              [
+                "Under 1.5",
+                "1.74"
+              ],
+              [
+                "Over 1.75",
+                "2.35"
+              ],
+              [
+                "Under 1.75",
+                "1.52"
+              ],
+              [
+                "Over 2.0",
+                "3.18"
+              ],
+              [
+                "Under 2.0",
+                "1.29"
+              ]
+            ],
+            "Both Teams Score": [
+              [
+                "Yes",
+                "1.62"
+              ],
+              [
+                "No",
+                "2.16"
+              ]
+            ],
+            "Exact Score": [
+              [
+                "1:0",
+                "8.00"
+              ],
+              [
+                "2:0",
+                "10.00"
+              ],
+              [
+                "2:1",
+                "8.00"
+              ],
+              [
+                "3:0",
+                "19.00"
+              ],
+              [
+                "3:1",
+                "14.00"
+              ],
+              [
+                "3:2",
+                "26.00"
+              ]
+            ],
+            "Correct Score - First Half": [
+              [
+                "1:0",
+                "4.50"
+              ],
+              [
+                "2:0",
+                "13.00"
+              ],
+              [
+                "2:1",
+                "21.00"
+              ],
+              [
+                "3:0",
+                "41.00"
+              ],
+              [
+                "3:1",
+                "50.00"
+              ],
+              [
+                "3:2",
+                "100.00"
+              ]
+            ],
+            "Double Chance": [
+              [
+                "Home/Draw",
+                "1.38"
+              ],
+              [
+                "Home/Away",
+                "1.31"
+              ],
+              [
+                "Draw/Away",
+                "1.69"
+              ]
+            ],
+            "First Half Winner": [
+              [
+                "Home",
+                "2.72"
+              ],
+              [
+                "Draw",
+                "2.17"
+              ],
+              [
+                "Away",
+                "3.62"
+              ]
+            ],
+            "Asian Handicap First Half": [
+              [
+                "Home -1",
+                "6.80"
+              ],
+              [
+                "Away -1",
+                "1.05"
+              ],
+              [
+                "Home -0.75",
+                "3.65"
+              ],
+              [
+                "Away -0.75",
+                "1.22"
+              ],
+              [
+                "Home -0.25",
+                "2.18"
+              ],
+              [
+                "Away -0.25",
+                "1.59"
+              ]
+            ],
+            "Double Chance - First Half": [
+              [
+                "Home/Draw",
+                "1.21"
+              ],
+              [
+                "Home/Away",
+                "1.56"
+              ],
+              [
+                "Draw/Away",
+                "1.36"
+              ]
+            ],
+            "Double Chance - Second Half": [
+              [
+                "Home/Draw",
+                "1.26"
+              ],
+              [
+                "Home/Away",
+                "1.41"
+              ],
+              [
+                "Draw/Away",
+                "1.43"
+              ]
+            ],
+            "Both Teams Score - First Half": [
+              [
+                "Yes",
+                "4.10"
+              ],
+              [
+                "No",
+                "1.20"
+              ]
+            ],
+            "Odd/Even - First Half": [
+              [
+                "Odd",
+                "2.01"
+              ],
+              [
+                "Even",
+                "1.70"
+              ]
+            ],
+            "Corners 1x2": [
+              [
+                "Home",
+                "1.60"
+              ],
+              [
+                "Draw",
+                "7.70"
+              ],
+              [
+                "Away",
+                "2.90"
+              ]
+            ],
+            "Corners Over Under": [
+              [
+                "Over 8",
+                "1.31"
+              ],
+              [
+                "Under 8",
+                "2.85"
+              ],
+              [
+                "Over 8.5",
+                "1.47"
+              ],
+              [
+                "Under 8.5",
+                "2.32"
+              ],
+              [
+                "Over 9",
+                "1.61"
+              ],
+              [
+                "Under 9",
+                "2.11"
+              ]
+            ],
+            "Asian Handicap (2nd Half)": [
+              [
+                "Home -1",
+                "5.15"
+              ],
+              [
+                "Away -1",
+                "1.10"
+              ],
+              [
+                "Home -0.75",
+                "3.18"
+              ],
+              [
+                "Away -0.75",
+                "1.28"
+              ],
+              [
+                "Home -0.25",
+                "2.05"
+              ],
+              [
+                "Away -0.25",
+                "1.67"
+              ]
+            ],
+            "Corners Asian Handicap": [
+              [
+                "Home -1",
+                "1.73"
+              ],
+              [
+                "Away -1",
+                "2.00"
+              ],
+              [
+                "Home +0",
+                "1.44"
+              ],
+              [
+                "Away +0",
+                "2.55"
+              ],
+              [
+                "Home -3",
+                "2.65"
+              ],
+              [
+                "Away -3",
+                "1.41"
+              ]
+            ],
+            "Home Corners Over/Under": [
+              [
+                "Over 3.5",
+                "1.24"
+              ],
+              [
+                "Under 3.5",
+                "3.27"
+              ],
+              [
+                "Over 4.5",
+                "1.56"
+              ],
+              [
+                "Under 4.5",
+                "2.22"
+              ],
+              [
+                "Over 4.0",
+                "1.32"
+              ],
+              [
+                "Under 4.0",
+                "2.85"
+              ]
+            ],
+            "Away Corners Over/Under": [
+              [
+                "Over 2.5",
+                "1.19"
+              ],
+              [
+                "Under 2.5",
+                "3.65"
+              ],
+              [
+                "Over 3.5",
+                "1.51"
+              ],
+              [
+                "Under 3.5",
+                "2.32"
+              ],
+              [
+                "Over 3.0",
+                "1.26"
+              ],
+              [
+                "Under 3.0",
+                "3.17"
+              ]
+            ],
+            "Total Corners (1st Half)": [
+              [
+                "Over 3.5",
+                "1.39"
+              ],
+              [
+                "Under 3.5",
+                "2.70"
+              ],
+              [
+                "Over 4",
+                "1.54"
+              ],
+              [
+                "Under 4",
+                "2.25"
+              ],
+              [
+                "Over 5",
+                "2.32"
+              ],
+              [
+                "Under 5",
+                "1.51"
+              ]
+            ],
+            "Corners. Odd/Even": [
+              [
+                "Odd",
+                "1.90"
+              ],
+              [
+                "Even",
+                "1.90"
+              ]
+            ],
+            "Corners. Double Chance": [
+              [
+                "Home/Draw",
+                "1.36"
+              ],
+              [
+                "Home/Away",
+                "1.05"
+              ],
+              [
+                "Draw/Away",
+                "2.20"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

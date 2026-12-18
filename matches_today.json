@@ -555,7 +555,7 @@
       },
       "referee": "Marc Philip Eckermann",
       "sim_hash": "6ef920db0d8f120f",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
@@ -617,7 +617,7 @@
       },
       "referee": "Cristian Ballweg",
       "sim_hash": "e5f74b90df19961f",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_SA_frosinone_lazio",
@@ -679,7 +679,7 @@
       },
       "referee": "Simone Sozza",
       "sim_hash": "d8ba7cb1c0903401",
-      "lineup_try": 1
+      "lineup_try": 2
     },
     {
       "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
@@ -1410,5 +1410,5 @@
       "referee": "Matt Donohue"
     }
   ],
-  "odds_updated_at_utc": "2026-12-18T16:37:31.584117Z"
+  "odds_updated_at_utc": "2026-12-18T16:52:37.185493Z"
 }
