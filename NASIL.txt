@@ -68,6 +68,11 @@ Her seyin kaydi: pipeline.log
      Rehber : paneldeki her etiketin ve iki motor farkinin aciklamasi.
  Kayitlar: history\snapshots\<gun>.json (iki asama), history\predictions_log.jsonl (defter).
 
+ Karne sekmesinin altinda GERIYE DONUK TEST raporu da var (history\backtest_report.txt):
+   PRO vs piyasa, pazar bazinda beceri, "PRO %X dediginde gercekte ne oldu" tablolari,
+   hakem etkisi (hakemli/hakemsiz ayni maclar), lig bazinda sapmalar ve sistemin ogrendigi
+   duzeltmeler. Gunde bir kez ya da yeni veri gelince kendiliginden yenilenir.
+
  Bakilacak dosyalar:
    predictions_today.json        Bugunun tahminleri (tum pazarlar)
    pipeline.log                  Ne zaman ne cekildi, hata var mi
@@ -76,6 +81,8 @@ Her seyin kaydi: pipeline.log
    history\graded_matches.csv    Mac mac sonuclar (Excel'de ac, ayirac ;)
 
  Elle kullanilabilecek komutlar:
+   python backtest.py                    Geriye donuk testi simdi calistir (~30 sn, istek yok)
+   python fetch_history.py --status      Gecmis hakem/kadro doldurma durumu
    python fetch_odds.py --dry-run        Oran planini ve butceyi goster (0 kredi)
    python grade_results.py               Karneyi simdi guncelle
    python fetch_lineups.py --check       API-Football kontrol

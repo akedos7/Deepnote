@@ -1,0 +1,556 @@
+"""
+backtest.py  -  GERIYE DONUK TEST (ileri yuruyen): "o gun bilinenlerle tahmin etseydik ne olurdu?"
+
+Yontem
+  Her lig ve her ay icin: o aydan ONCEKI maclarla PRO modeli kurulur (Dixon-Coles gol modeli,
+  takim korner/kart/faul katsayilari, hakem profili), o ayin maclari tahmin edilir, sonucla
+  karsilastirilir. Gelecekteki hicbir bilgi kullanilmaz.
+  Piyasa: football-data'daki KAPANIS oranlari (marj cikarilmis) -> 1X2 ve 2.5 Alt/Ust.
+
+Ic karsilastirmalar (sistem kendi kendini olcer)
+  - PRO vs piyasa (1X2, 2.5 Ust)
+  - Hakem etkisi: ayni maclar hakem carpaniyla ve carpansiz tahmin edilir; hangisi daha isabetli?
+  - Hakemi bilinen / bilinmeyen maclarda kart tahmininin isabeti (temkin notu icin)
+  - Guvenilirlik: model %X dediginde gercekte ne oldu (pazar pazar)
+  - Lig bazinda piyasa sapmasi (favori dogru fiyatlaniyor mu)
+  - Ilk 11: gecmis kadro verisi henuz dolduruluyor; durum raporlanir (ileriye donuk olcum karnede)
+
+Sinir: ClubElo'nun gecmis tarihli puanlari kullanilmaz (canli PRO'da %20 agirlikli); Motor 1 gecmise
+  donuk calistirilamaz (o gunku veri yapisi yok). Kupa maclari (UEFA, ulusal kupalar) football-data'da yok.
+
+Cikti: history/backtest_report.txt (panelde Karne sekmesinin altinda), history/backtest_summary.json
+Kullanim: python backtest.py            (tam)
+          python backtest.py --auto     (run_cycle: gunde bir kez ya da yeni veri gelince)
+"""
+import argparse
+import hashlib
+import json
+import math
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+BASE_DIR = Path(__file__).resolve().parent
+os.chdir(BASE_DIR)
+sys.path.insert(0, str(BASE_DIR))
+import match_simulator_pro as msp  # noqa: E402
+
+HIST = BASE_DIR / "history"
+LOCAL = BASE_DIR / "local_data"
+REPORT = HIST / "backtest_report.txt"
+SUMMARY = HIST / "backtest_summary.json"
+STATE = HIST / "backtest_state.json"
+TRT = timezone(timedelta(hours=3))
+LEAGUES = ["T1", "E0", "SP1", "I1", "D1", "F1", "N1", "P1", "E1", "E2", "E3", "SP2", "D2", "I2", "F2"]
+NAMES = {"T1": "Süper Lig", "E0": "Premier League", "SP1": "La Liga", "I1": "Serie A", "D1": "Bundesliga",
+         "F1": "Ligue 1", "N1": "Eredivisie", "P1": "Portekiz", "E1": "Championship", "E2": "League One",
+         "E3": "League Two", "SP2": "Segunda", "D2": "2. Bundesliga", "I2": "Serie B", "F2": "Ligue 2"}
+MIN_TRAIN = 250
+EPS = 1e-6
+VERSION = 1
+
+
+def load_league(code):
+    df = msp.load_history(code, 3)
+    if df.empty:
+        return df
+    try:
+        from pro_bridge import fill_referees
+        df, _ = fill_referees(df, code)
+    except Exception:
+        pass
+    odds = []
+    for f in sorted(LOCAL.glob(f"{code}_*.csv")):
+        if not f.stem.split("_")[-1].isdigit():
+            continue
+        try:
+            o = pd.read_csv(f, encoding="utf-8-sig", on_bad_lines="skip", low_memory=False)
+        except Exception:
+            continue
+        o.columns = [str(c).strip() for c in o.columns]
+        pick = lambda *cs: next((c for c in cs if c in o.columns), None)
+        h, d, a = pick("AvgCH", "PSCH", "B365CH", "AvgH"), pick("AvgCD", "PSCD", "B365CD", "AvgD"), pick("AvgCA", "PSCA", "B365CA", "AvgA")
+        ov, un = pick("AvgC>2.5", "B365C>2.5", "Avg>2.5"), pick("AvgC<2.5", "B365C<2.5", "Avg<2.5")
+        if not (h and d and a):
+            continue
+        x = pd.DataFrame({"Date": msp.parse_dates(o["Date"]), "HomeTeam": o["HomeTeam"], "AwayTeam": o["AwayTeam"],
+                          "oh": pd.to_numeric(o[h], errors="coerce"), "od": pd.to_numeric(o[d], errors="coerce"),
+                          "oa": pd.to_numeric(o[a], errors="coerce"),
+                          "oo": pd.to_numeric(o[ov], errors="coerce") if ov else np.nan,
+                          "ou": pd.to_numeric(o[un], errors="coerce") if un else np.nan})
+        odds.append(x)
+    if odds:
+        od = pd.concat(odds, ignore_index=True).drop_duplicates(subset=["Date", "HomeTeam", "AwayTeam"])
+        df = df.merge(od, on=["Date", "HomeTeam", "AwayTeam"], how="left")
+    return df
+
+
+REF_KX = 10.0      # artik hakem modeli: sanal mac sayisi
+
+
+def residual_referee(train, ym):
+    """Hakem carpani = hakemin maclarinda GERCEK sari kart / takimlara gore BEKLENEN sari kart.
+    Ham ortalamadan farki: buyuk/sert maclari yoneten hakem, sadece maclari sert diye 'sert' sayilmaz."""
+    if ym is None:
+        return {}
+    d = train.dropna(subset=["Referee", "HY", "AY"])
+    if len(d) < 100:
+        return {}
+    acc = {}
+    for r in d.itertuples():
+        try:
+            lh, la, _, _ = ym.lams(r.HomeTeam, r.AwayTeam)
+        except Exception:
+            continue
+        a = acc.setdefault(r.Referee, [0.0, 0.0, 0])
+        a[0] += r.HY + r.AY
+        a[1] += lh + la
+        a[2] += 1
+    if not acc:
+        return {}
+    e_avg = sum(v[1] for v in acc.values()) / sum(v[2] for v in acc.values())
+    return {n: (float(np.clip((A + REF_KX * e_avg) / (E + REF_KX * e_avg), 0.7, 1.4)), k) for n, (A, E, k) in acc.items()}
+
+
+def nb_total_over(lh, la, r, line, n=40):
+    ph, pa = msp.pmf_nb(lh, r, n), msp.pmf_nb(la, r, n)
+    tot = np.convolve(ph, pa)
+    return float(tot[int(math.floor(line)) + 1:].sum())
+
+
+def month_starts(first, last):
+    m = pd.Timestamp(first.year, first.month, 1)
+    while m <= last:
+        yield m
+        m = (m + pd.offsets.MonthBegin(1)).normalize()
+
+
+def run_league(code, df, now):
+    recs = []
+    cur_season_start = pd.Timestamp(msp.season_start_year(now.date()), 7, 1)
+    first_test = pd.Timestamp(cur_season_start.year - 1, 8, 1)          # gecen sezon + bu sezon test edilir
+    done = df[df.Date < pd.Timestamp(now.date())]
+    for ms in month_starts(first_test, done.Date.max()):
+        me = (ms + pd.offsets.MonthBegin(1)).normalize()
+        train = done[(done.Date < ms) & (done.Date >= ms - pd.Timedelta(days=3 * 365))]
+        test = done[(done.Date >= ms) & (done.Date < me)]
+        if len(train) < MIN_TRAIN or test.empty:
+            continue
+        try:
+            dc = msp.DixonColes().fit(train, ref_date=ms)
+        except Exception as e:
+            print(f"  {code} {ms:%Y-%m}: model kurulamadi ({e})")
+            continue
+        rates = {k: msp.fit_rate_model(train, h, a, ref_date=ms) for k, (h, a) in msp.STATS.items()}
+        ref = msp.RefereeModel(train)
+        ref = ref if ref.ok else None
+        rres = residual_referee(train, rates.get("yellow"))
+        rd = train.dropna(subset=["HR", "AR"]).tail(600)
+        red = (float(rd.HR.mean()), float(rd.AR.mean())) if len(rd) >= 100 else None
+        foul_line = float(np.floor((train.HF + train.AF).dropna().tail(600).median())) + 0.5 if "HF" in train else 23.5
+        for r in test.itertuples():
+            try:
+                M = dc.matrix(r.HomeTeam, r.AwayTeam, allow_new=True)
+            except Exception:
+                continue
+            g = np.arange(M.shape[0])
+            p1, px, p2 = float(np.tril(M, -1).sum()), float(np.trace(M)), float(np.triu(M, 1).sum())
+            tot = np.add.outer(g, g)
+            rec = {"lg": code, "d": r.Date.strftime("%Y-%m-%d"), "h": r.HomeTeam, "a": r.AwayTeam,
+                   "p": [p1, px, p2], "o25": float(M[tot > 2.5].sum()), "btts": float(M[1:, 1:].sum()),
+                   "y": int(0 if r.FTHG > r.FTAG else 1 if r.FTHG == r.FTAG else 2), "hg": int(r.FTHG), "ag": int(r.FTAG)}
+            oh, od_, oa = getattr(r, "oh", np.nan), getattr(r, "od", np.nan), getattr(r, "oa", np.nan)
+            if all(isinstance(v, float) and v > 1 for v in (oh, od_, oa)):
+                ih, idr, ia = 1 / oh, 1 / od_, 1 / oa
+                s = ih + idr + ia
+                rec["q"] = [ih / s, idr / s, ia / s]
+            oo, ou = getattr(r, "oo", np.nan), getattr(r, "ou", np.nan)
+            if isinstance(oo, float) and isinstance(ou, float) and oo > 1 and ou > 1:
+                rec["qo25"] = (1 / oo) / (1 / oo + 1 / ou)
+            # hakem
+            rname = r.Referee if isinstance(r.Referee, str) and r.Referee.strip() else None
+            rm = ref.mod(rname) if (ref and rname) else {"name": None, "n": 0, "cards": 1.0, "fouls": 1.0}
+            rec["ref"] = rname
+            rec["ref_n"] = rm["n"]
+            rec["ref_c"] = rm["cards"]
+            kx, nx = rres.get(rname, (1.0, 0)) if rname else (1.0, 0)
+            rec["ref_nx"] = nx
+            # korner
+            cm = rates.get("corners")
+            if cm and not np.isnan(getattr(r, "HC", np.nan)):
+                lh, la, _, _ = cm.lams(r.HomeTeam, r.AwayTeam)
+                rec["c95"] = nb_total_over(lh, la, cm.r, 9.5)
+                rec["cn"] = int(r.HC + r.AC)
+            # sari kart: hakemli ve hakemsiz
+            ym = rates.get("yellow")
+            if ym and not np.isnan(getattr(r, "HY", np.nan)):
+                lh, la, _, _ = ym.lams(r.HomeTeam, r.AwayTeam)
+                k = rm["cards"]
+                rec["y35"], rec["y45"] = nb_total_over(lh, la, ym.r, 3.5), nb_total_over(lh, la, ym.r, 4.5)
+                rec["y35r"], rec["y45r"] = nb_total_over(lh * k, la * k, ym.r, 3.5), nb_total_over(lh * k, la * k, ym.r, 4.5)
+                rec["y35x"], rec["y45x"] = nb_total_over(lh * kx, la * kx, ym.r, 3.5), nb_total_over(lh * kx, la * kx, ym.r, 4.5)
+                rec["ye"], rec["yer"], rec["yex"] = lh + la, (lh + la) * k, (lh + la) * kx
+                rec["yn"] = int(r.HY + r.AY)
+            if red and not np.isnan(getattr(r, "HR", np.nan)):
+                lr = red[0] + red[1]
+                rec["red"], rec["redr"] = 1 - math.exp(-lr), 1 - math.exp(-lr * math.sqrt(rm["cards"]))
+                rec["rn"] = int((r.HR + r.AR) > 0)
+            fm = rates.get("fouls")
+            if fm and not np.isnan(getattr(r, "HF", np.nan)):
+                lh, la, _, _ = fm.lams(r.HomeTeam, r.AwayTeam)
+                rec["fl"] = foul_line
+                rec["f"] = nb_total_over(lh, la, fm.r, foul_line, 70)
+                rec["fr"] = nb_total_over(lh * rm["fouls"], la * rm["fouls"], fm.r, foul_line, 70)
+                rec["fn"] = int(r.HF + r.AF)
+            recs.append(rec)
+    return recs
+
+
+# ------------------------------------------------------------------ olculer
+def ll_bin(p, y):
+    p = min(max(p, EPS), 1 - EPS)
+    return -math.log(p if y else 1 - p)
+
+
+def ll_cat(ps, y):
+    return -math.log(max(ps[y], EPS))
+
+
+def paired(a, b):
+    d = np.array(a) - np.array(b)
+    if len(d) < 2:
+        return float("nan"), float("nan"), float("nan")
+    m, se = d.mean(), d.std(ddof=1) / math.sqrt(len(d))
+    return float(m), float(m - 1.96 * se), float(m + 1.96 * se)
+
+
+def verdict(m, lo, hi, a, b, n, min_n=150):
+    if n < min_n:
+        return f"yetersiz veri ({n}<{min_n})"
+    if hi < 0:
+        return f"{a} DAHA İYİ"
+    if lo > 0:
+        return f"{b} DAHA İYİ"
+    return "anlamlı fark yok"
+
+
+def logit(p):
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return math.log(p / (1 - p))
+
+
+def platt_fit(xs):
+    """p' = sigmoid(a + b*logit(p)); Newton ile log-loss en kucuk."""
+    a, b = 0.0, 1.0
+    z = np.array([logit(p) for p, _ in xs])
+    y = np.array([t for _, t in xs], dtype=float)
+    for _ in range(25):
+        q = 1 / (1 + np.exp(-(a + b * z)))
+        w = q * (1 - q) + 1e-9
+        g = np.array([np.sum(q - y), np.sum((q - y) * z)])
+        H = np.array([[np.sum(w), np.sum(w * z)], [np.sum(w * z), np.sum(w * z * z)]]) + 1e-6 * np.eye(2)
+        step = np.linalg.solve(H, g)
+        a, b = a - step[0], b - step[1]
+        if np.abs(step).max() < 1e-7:
+            break
+    return float(a), float(b)
+
+
+def platt(p, ab):
+    return 1 / (1 + math.exp(-(ab[0] + ab[1] * logit(p))))
+
+
+def walk_forward(R, key, yk, min_train=800):
+    """Her ay icin yalniz ONCEKI aylardan ogren, o ayi duzelt. Donus: (ham LL, duzeltilmis LL, n, son parametre)."""
+    xs = sorted([(r["d"], r[key], r[yk]) for r in R if key in r and yk in r])
+    months = sorted({d[:7] for d, _, _ in xs})
+    raw, cal, ab = [], [], None
+    for m in months:
+        tr = [(p, y) for d, p, y in xs if d[:7] < m]
+        te = [(p, y) for d, p, y in xs if d[:7] == m]
+        if len(tr) < min_train:
+            continue
+        ab = platt_fit(tr)
+        raw += [ll_bin(p, y) for p, y in te]
+        cal += [ll_bin(platt(p, ab), y) for p, y in te]
+    full = platt_fit([(p, y) for _, p, y in xs]) if len(xs) >= min_train else None
+    return raw, cal, full
+
+
+def blend_forward(R, min_train=800):
+    xs = sorted([r for r in R if "q" in r], key=lambda r: r["d"])
+    months = sorted({r["d"][:7] for r in xs})
+    grid = [i / 20 for i in range(21)]
+    mix = lambda r, w: [w * a + (1 - w) * b for a, b in zip(r["p"], r["q"])]
+    out_raw, out_mix, out_mkt, w_last = [], [], [], None
+    for m in months:
+        tr = [r for r in xs if r["d"][:7] < m]
+        te = [r for r in xs if r["d"][:7] == m]
+        if len(tr) < min_train:
+            continue
+        w_last = min(grid, key=lambda w: sum(ll_cat(mix(r, w), r["y"]) for r in tr))
+        out_raw += [ll_cat(r["p"], r["y"]) for r in te]
+        out_mix += [ll_cat(mix(r, w_last), r["y"]) for r in te]
+        out_mkt += [ll_cat(r["q"], r["y"]) for r in te]
+    w_full = min(grid, key=lambda w: sum(ll_cat(mix(r, w), r["y"]) for r in xs)) if len(xs) >= min_train else None
+    return out_raw, out_mix, out_mkt, w_full
+
+
+def calib(pairs, bins):
+    out = []
+    for lo, hi in zip(bins[:-1], bins[1:]):
+        xs = [(p, y) for p, y in pairs if lo <= p < hi]
+        if len(xs) >= 20:
+            out.append({"lo": lo, "hi": hi, "n": len(xs), "pred": sum(p for p, _ in xs) / len(xs),
+                        "act": sum(y for _, y in xs) / len(xs)})
+    return out
+
+
+def fmt_cal(rows):
+    return "\n".join(f"   %{r['lo']*100:>3.0f}-%{r['hi']*100:<3.0f} | {r['n']:>5} maç | model %{r['pred']*100:4.1f} -> gerçek %{r['act']*100:4.1f}"
+                     f"  {'✓' if abs(r['pred']-r['act']) <= max(0.03, 1.96*math.sqrt(r['act']*(1-r['act'])/r['n'])) else '!'}"
+                     for r in rows) or "   (yetersiz)"
+
+
+def binary_block(R, key, ykey, name, base_from=None):
+    xs = [(r[key], r[ykey]) for r in R if key in r and ykey in r]
+    if len(xs) < 30:
+        return None, f" {name:<22} yetersiz veri"
+    br = sum(y for _, y in xs) / len(xs)
+    ll = sum(ll_bin(p, y) for p, y in xs) / len(xs)
+    llb = sum(ll_bin(br, y) for _, y in xs) / len(xs)
+    brier = sum((p - y) ** 2 for p, y in xs) / len(xs)
+    skill = (1 - ll / llb) * 100 if llb > 0 else 0.0
+    return xs, f" {name:<22} {len(xs):>6} maç | log-loss {ll:.4f} (taban {llb:.4f}, beceri %{skill:+.1f}) | Brier {brier:.4f}"
+
+
+def report(R, now, coverage, lineup_info):
+    L = []
+    P = L.append
+    P("=" * 78)
+    P(f"GERİYE DÖNÜK TEST  ({now.astimezone(TRT).strftime('%d.%m.%Y %H:%M')} TRT)")
+    P("=" * 78)
+    P("Her ay, o aydan ÖNCEKİ verilerle kurulan PRO modeliyle tahmin edildi (geleceği görmeden).")
+    P("Piyasa = kapanış oranları, marj çıkarılmış. log-loss / Brier: DÜŞÜK = İYİ.")
+    P("Beceri % = herkese aynı ortalama oranı söylemeye göre iyileşme (0 = bilgi yok).")
+    P("Not: ClubElo ve Motor 1 geçmişe dönük çalıştırılamaz; kupa maçları bu testte yok.")
+    P("")
+    P(f"Kapsam: {len(R)} maç, {len({r['lg'] for r in R})} lig, {min(r['d'] for r in R)} - {max(r['d'] for r in R)}")
+    P("")
+    P("1) PRO vs PİYASA")
+    x = [r for r in R if "q" in r]
+    if x:
+        a = [ll_cat(r["p"], r["y"]) for r in x]
+        b = [ll_cat(r["q"], r["y"]) for r in x]
+        m, lo, hi = paired(a, b)
+        P(f" 1X2      {len(x):>6} maç | PRO {np.mean(a):.4f} | piyasa {np.mean(b):.4f} | fark {m:+.4f} [{lo:+.4f}, {hi:+.4f}] -> "
+          f"{verdict(m, lo, hi, 'PRO', 'PİYASA', len(x))}")
+    x = [r for r in R if "qo25" in r]
+    if x:
+        yy = lambda r: int(r["hg"] + r["ag"] > 2.5)
+        a = [ll_bin(r["o25"], yy(r)) for r in x]
+        b = [ll_bin(r["qo25"], yy(r)) for r in x]
+        m, lo, hi = paired(a, b)
+        P(f" 2.5 Üst  {len(x):>6} maç | PRO {np.mean(a):.4f} | piyasa {np.mean(b):.4f} | fark {m:+.4f} [{lo:+.4f}, {hi:+.4f}] -> "
+          f"{verdict(m, lo, hi, 'PRO', 'PİYASA', len(x))}")
+    P(" (fark negatifse PRO daha iyi; köşeli parantez %95 güven aralığı)")
+    P("")
+    P("2) PAZAR BAZINDA PRO İSABETİ")
+    for r in R:
+        r["_o25"] = int(r["hg"] + r["ag"] > 2.5)
+        r["_btts"] = int(r["hg"] > 0 and r["ag"] > 0)
+        if "cn" in r:
+            r["_c95"] = int(r["cn"] > 9.5)
+        if "yn" in r:
+            r["_y35"], r["_y45"] = int(r["yn"] > 3.5), int(r["yn"] > 4.5)
+        if "fn" in r:
+            r["_f"] = int(r["fn"] > r["fl"])
+    blocks = {}
+    for key, yk, nm in (("o25", "_o25", "2.5 Üst"), ("btts", "_btts", "KG Var"), ("c95", "_c95", "Korner 9.5 Üst"),
+                        ("y35r", "_y35", "Sarı 3.5 Üst"), ("y45r", "_y45", "Sarı 4.5 Üst"), ("redr", "rn", "Kırmızı kart var"),
+                        ("fr", "_f", "Faul çizgi üstü")):
+        xs, line = binary_block(R, key, yk, nm)
+        blocks[nm] = xs
+        P(line)
+    P("")
+    P("3) GÜVENİLİRLİK: PRO %X dediğinde gerçekte ne oldu?  (✓ tutarlı, ! sapma var)")
+    summ = {"calibration": {}}
+    fav = [(max(r["p"]), int(r["p"].index(max(r["p"])) == r["y"])) for r in R]
+    bins = [0.3, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 1.01]
+    c = calib(fav, bins)
+    summ["calibration"]["fav"] = c
+    P(" Maç sonucu favorisi:")
+    P(fmt_cal(c))
+    mf = [(max(r["q"]), int(r["q"].index(max(r["q"])) == r["y"])) for r in R if "q" in r]
+    if mf:
+        cm = calib(mf, bins)
+        summ["calibration"]["fav_market"] = cm
+        P(" (karşılaştırma) Piyasanın favorisi:")
+        P(fmt_cal(cm))
+    pb = [0.0, 0.3, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.8, 1.01]
+    for nm, key in (("2.5 Üst", "o25"), ("KG Var", "btts"), ("Korner 9.5 Üst", "c95"), ("Sarı 4.5 Üst", "y45r")):
+        xs = blocks.get(nm) if nm != "Sarı 4.5 Üst" else blocks.get("Sarı 4.5 Üst")
+        if xs:
+            c = calib(xs, pb)
+            summ["calibration"][key] = c
+            P(f" {nm}:")
+            P(fmt_cal(c))
+    P("")
+    P("4) HAKEM ETKİSİ (aynı maçlar, hakem çarpanlı vs çarpansız tahmin)")
+    known = [r for r in R if r.get("ref") and r.get("ref_n", 0) >= 5 and "yn" in r]
+    unknown = [r for r in R if "yn" in r and not (r.get("ref") and r.get("ref_n", 0) >= 5)]
+    P(f" Hakemi bilinen ve geçmişi olan maç: {len(known)} | bilinmeyen/yeni hakem: {len(unknown)}")
+    ref_sig = {}
+    P(" a) Şu anki PRO yöntemi (hakemin ham kart ortalaması / lig ortalaması):")
+    for nm, k0, k1, yk in (("Sarı 3.5 Üst", "y35", "y35r", "_y35"), ("Sarı 4.5 Üst", "y45", "y45r", "_y45"),
+                           ("Kırmızı kart", "red", "redr", "rn"), ("Faul çizgisi", "f", "fr", "_f")):
+        xs = [r for r in known if k0 in r and yk in r]
+        if len(xs) < 50:
+            P(f" {nm:<14} yetersiz veri")
+            continue
+        a = [ll_bin(r[k1], r[yk]) for r in xs]
+        b = [ll_bin(r[k0], r[yk]) for r in xs]
+        m, lo, hi = paired(a, b)
+        v = verdict(m, lo, hi, "HAKEMLİ", "HAKEMSİZ", len(xs))
+        ref_sig[nm] = v
+        P(f" {nm:<14} {len(xs):>5} maç | hakemli {np.mean(a):.4f} | hakemsiz {np.mean(b):.4f} | fark {m:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
+    P(" b) Yeni yöntem (hakemin maçlarında gerçek kart / takımlara göre beklenen kart):")
+    kx = [r for r in R if r.get("ref_nx", 0) >= 5 and "y35x" in r]
+    for nm, k0, k1, yk in (("Sarı 3.5 Üst", "y35", "y35x", "_y35"), ("Sarı 4.5 Üst", "y45", "y45x", "_y45")):
+        xs = [r for r in kx if yk in r]
+        if len(xs) < 50:
+            P(f" {nm:<14} yetersiz veri")
+            continue
+        a = [ll_bin(r[k1], r[yk]) for r in xs]
+        b = [ll_bin(r[k0], r[yk]) for r in xs]
+        m, lo, hi = paired(a, b)
+        v = verdict(m, lo, hi, "HAKEMLİ", "HAKEMSİZ", len(xs))
+        ref_sig[nm + " (yeni)"] = v
+        P(f" {nm:<14} {len(xs):>5} maç | hakemli {np.mean(a):.4f} | hakemsiz {np.mean(b):.4f} | fark {m:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
+    if kx:
+        P(f" Beklenen sarı kart hatası (yeni yöntem): hakemli {np.mean([abs(r['yex'] - r['yn']) for r in kx]):.2f} | "
+          f"hakemsiz {np.mean([abs(r['ye'] - r['yn']) for r in kx]):.2f} kart")
+    if known:
+        mae1 = np.mean([abs(r["yer"] - r["yn"]) for r in known])
+        mae0 = np.mean([abs(r["ye"] - r["yn"]) for r in known])
+        P(f" Beklenen sarı kart hatası (ort. mutlak): hakemli {mae1:.2f} | hakemsiz {mae0:.2f} kart")
+    if known and unknown:
+        k_ll = np.mean([ll_bin(r["y45r"], r["_y45"]) for r in known])
+        u_ll = np.mean([ll_bin(r["y45"], r["_y45"]) for r in unknown])
+        P(f" Sarı 4.5 Üst isabeti: hakemi bilinen maçlarda {k_ll:.4f}, bilinmeyenlerde {u_ll:.4f} (düşük = iyi)")
+    summ["referee"] = ref_sig
+    P(" Hakem verisi kapsamı (lig: hakemli maç / toplam):")
+    P("   " + ", ".join(f"{NAMES.get(c, c)} {v[0]}/{v[1]}" for c, v in sorted(coverage.items())))
+    P("")
+    P("5) LİG BAZINDA")
+    P("   Lig             maç | 1X2 PRO  piyasa   fark   | piyasa favorisi: söylediği -> gerçek")
+    lgsum = {}
+    for lg in sorted({r["lg"] for r in R}):
+        x = [r for r in R if r["lg"] == lg and "q" in r]
+        if len(x) < 40:
+            continue
+        a = np.mean([ll_cat(r["p"], r["y"]) for r in x])
+        b = np.mean([ll_cat(r["q"], r["y"]) for r in x])
+        fp = np.mean([max(r["q"]) for r in x])
+        fh = np.mean([int(r["q"].index(max(r["q"])) == r["y"]) for r in x])
+        se = math.sqrt(fh * (1 - fh) / len(x))
+        flag = "  <- favori DÜŞÜK fiyatlı" if fh - fp > 1.96 * se else ("  <- favori YÜKSEK fiyatlı" if fp - fh > 1.96 * se else "")
+        lgsum[lg] = {"n": len(x), "pro": float(a), "mkt": float(b), "fav_pred": float(fp), "fav_act": float(fh)}
+        P(f"   {NAMES.get(lg, lg):<14}{len(x):>5} | {a:.4f}  {b:.4f}  {a - b:+.4f} | %{fp*100:4.1f} -> %{fh*100:4.1f}{flag}")
+    summ["leagues"] = lgsum
+    P("")
+    P("6) SİSTEMİN KENDİ KENDİNE ÖĞRENDİKLERİ (her ay yalnız önceki aylardan öğrenip o ayda test)")
+    learned = {}
+    for nm, key, yk in (("2.5 Üst", "o25", "_o25"), ("KG Var", "btts", "_btts"), ("Korner 9.5 Üst", "c95", "_c95"),
+                        ("Sarı 3.5 Üst", "y35", "_y35"), ("Sarı 4.5 Üst", "y45", "_y45")):
+        raw, cal, full = walk_forward(R, key, yk)
+        if len(raw) < 150:
+            P(f" {nm:<16} yetersiz veri")
+            continue
+        m, lo, hi = paired(cal, raw)
+        v = verdict(m, lo, hi, "DÜZELTME", "HAM", len(raw))
+        learned[key] = {"platt": full, "verdict": v, "gain": -m}
+        P(f" {nm:<16} {len(raw):>5} maç | ham {np.mean(raw):.4f} -> düzeltilmiş {np.mean(cal):.4f} | fark {m:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {v}")
+    raw, mixd, mkt, w = blend_forward(R)
+    if len(raw) >= 150:
+        m, lo, hi = paired(mixd, mkt)
+        learned["blend_1x2"] = {"w_pro": w, "verdict": verdict(m, lo, hi, "KARIŞIM", "PİYASA", len(raw))}
+        P(f" 1X2 PRO+piyasa karışımı {len(raw)} maç | PRO {np.mean(raw):.4f} | karışım {np.mean(mixd):.4f} | piyasa {np.mean(mkt):.4f}")
+        P(f"   karışım vs piyasa fark {m:+.4f} [{lo:+.4f}, {hi:+.4f}] -> {learned['blend_1x2']['verdict']} | "
+          f"öğrenilen ağırlık: PRO %{(w or 0) * 100:.0f}, piyasa %{(1 - (w or 0)) * 100:.0f}")
+    summ["learned"] = learned
+    P(" Yorum: 'DÜZELTME DAHA İYİ' çıkan pazarlarda PRO'nun ham yüzdesi sistematik olarak fazla/az emin;")
+    P(" düzeltilmiş yüzde daha güvenilir. Piyasa ağırlığı yüksekse PRO'nun piyasaya ekledigi bilgi azdır.")
+    P("")
+    P("7) İLK 11 ETKİSİ")
+    P(f" Geçmiş kadro verisi: {lineup_info}")
+    P(" Kadro etkisi ileriye dönük ölçülür (Karne -> İLK 11 ETKİSİ). Gerekli veri dolana kadar")
+    P(" kadro bilgisi tahmini DEĞİŞTİRMEZ; kart/faul pazarlarında kadro etkisi hiç kullanılmaz.")
+    P("")
+    P("NASIL KULLANILIR")
+    P(" - Bir pazarda 'beceri %' 0'a yakınsa o pazarın yüzdeleri ortalamadan farklı bilgi taşımıyor.")
+    P(" - Güvenilirlik tablosunda '!' olan aralıklarda modelin yüzdesine temkinli yaklaş.")
+    P(" - Hakem etkisi 'anlamlı fark yok' ise hakem çarpanı kart tahminini iyileştirmiyor demektir.")
+    return "\n".join(L), summ
+
+
+def data_sig():
+    h = hashlib.sha1()
+    for f in sorted(LOCAL.glob("*.csv")):
+        st = f.stat()
+        h.update(f"{f.name}{st.st_size}{int(st.st_mtime) // 3600}".encode())
+    h.update(str(VERSION).encode())
+    return h.hexdigest()[:16]
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Geriye donuk test")
+    ap.add_argument("--auto", action="store_true", help="Gunde bir kez / veri degisince calis")
+    args = ap.parse_args()
+    now = datetime.now(timezone.utc)
+    st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    sig = data_sig()
+    if args.auto and REPORT.exists():
+        last = st.get("last_run_utc")
+        fresh = last and (now - datetime.fromisoformat(last)).total_seconds() < 20 * 3600
+        if fresh and st.get("sig") == sig:
+            print("backtest: veri degismedi, son calisma 20 saatten yeni -> atlandi")
+            return
+    t0 = time.time()
+    R, coverage = [], {}
+    for code in LEAGUES:
+        if not list(LOCAL.glob(f"{code}_*.csv")):
+            continue
+        df = load_league(code)
+        if df.empty:
+            continue
+        coverage[code] = (int(df.Referee.notna().sum()), len(df))
+        recs = run_league(code, df, now)
+        R += recs
+        print(f"  {code}: {len(recs)} mac test edildi")
+    if not R:
+        print("backtest: test edilecek veri yok")
+        return
+    db = json.loads((HIST / "player_db.json").read_text(encoding="utf-8")) if (HIST / "player_db.json").exists() else {}
+    hs = json.loads((HIST / "history_state.json").read_text(encoding="utf-8")) if (HIST / "history_state.json").exists() else {}
+    lineup_info = (f"{len(db.get('fixtures_done', []))} maçın oyuncu verisi var, "
+                   f"doldurulacak {hs.get('players_left', '?')} maç (günlük artan API-Football kotasıyla)")
+    txt, summ = report(R, now, coverage, lineup_info)
+    HIST.mkdir(exist_ok=True)
+    REPORT.write_text(txt + "\n", encoding="utf-8")
+    summ.update(generated_utc=now.isoformat(), n=len(R),
+                ref_coverage={k: {"with_ref": v[0], "total": v[1]} for k, v in coverage.items()})
+    SUMMARY.write_text(json.dumps(summ, ensure_ascii=False, indent=1), encoding="utf-8")
+    STATE.write_text(json.dumps({"last_run_utc": now.isoformat(), "sig": sig}), encoding="utf-8")
+    print(f"backtest: {len(R)} mac, {time.time() - t0:.0f} sn -> {REPORT.name}")
+
+
+if __name__ == "__main__":
+    main()

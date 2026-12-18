@@ -130,6 +130,9 @@ def main() -> None:
         # Ilk 11 + hakem + oyuncu veritabani (API-Football, APIFOOTBALL_KEY yoksa kendini atlar)
         if (BASE_DIR / "fetch_lineups.py").exists() and not args.dry_run:
             run_step("Ilk 11 / hakem", "fetch_lineups.py")
+        # Gecmis hakem + kadro verisi: yalniz artan API-Football kotasiyla (bugunun ihtiyaci ayrilir)
+        if (BASE_DIR / "fetch_history.py").exists() and not args.dry_run:
+            run_step("Gecmis hakem/kadro", "fetch_history.py")
 
         _, scheduled_cnt, resim_cnt, _ = check_matches_status()
         sim_path = BASE_DIR / "sim_engine.py"
@@ -153,6 +156,9 @@ def main() -> None:
         # Puanlama: 12 saatte bir sonuclari toplar ve karneyi gunceller (kupa/UEFA icin lig basina 2 kredi)
         if (BASE_DIR / "grade_results.py").exists():
             run_step("Sonuc puanlama", "grade_results.py", ["--auto"] + (["--no-net"] if args.dry_run else []))
+        # Geriye donuk test: gunde bir kez ya da yeni veri gelince (~30 sn, istek harcamaz)
+        if (BASE_DIR / "backtest.py").exists():
+            run_step("Geriye donuk test", "backtest.py", ["--auto"])
         if (BASE_DIR / "build_dashboard.py").exists():
             run_step("Dashboard", "build_dashboard.py")
         # GitHub Pages yayini (GITHUB_TOKEN / GITHUB_REPO yoksa kendini atlar; kod ve anahtar gonderilmez)

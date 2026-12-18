@@ -111,6 +111,24 @@ Neden iki motor: hangisinin daha iyi olduğunu karne ölçsün; tek motora kör�
 
 ---
 
+### 2.8 Geriye dönük test ve kendi kendini ölçme (Aralık 2026)
+
+**`backtest.py`.** 15 lig × 3 sezon football-data verisiyle ileri yürüyen test: her ay, yalnız o aydan önceki maçlarla PRO kurulur ve o ayın maçları tahmin edilir. Piyasa kıyası kapanış oranlarıyla yapılır.
+
+İlk sonuçlar (6.343 maç):
+- 1X2 ve 2.5 Üst'te **piyasa PRO'dan anlamlı olarak daha iyi**. Öğrenilen en iyi PRO+piyasa karışımı: PRO %0. Yani bu pazarlarda PRO kapanış oranına bilgi eklemiyor.
+- Kart (beceri +%2–3), faul (+%4) ve korner (+%1) pazarlarında PRO'nun gerçek becerisi var. Bu pazarlarda piyasa oranı da çekilmiyor.
+- PRO, 2.5 Üst ve KG pazarlarında aşırı emin (kalibrasyon eğimi ~0,6).
+- **Hakem etkisi:** İngiltere'de 1.910 maçta hakem çarpanı sarı kart tahminini iyileştirmedi (ham ortalama da, "takımlara göre beklenene oran" yöntemi de). Yalnız kırmızı kartta küçük bir katkı var.
+  - Bu yüzden PRO hakem çarpanını **yalnız test kanıtlarsa** uygular (`pro_bridge.referee_policy`); aksi halde çarpan bilgi olarak gösterilir.
+  - Kontrol: rastgele hakem adlarıyla test "HAKEMSİZ DAHA İYİ" diyor, yani yöntem gürültüyü reddediyor.
+
+**`fetch_history.py`.** Artan API-Football kotasıyla:
+- Lig-sezon maç listeleri (hakem adlarıyla) çekilir ve football-data satırlarıyla eşleştirilir (`local_data/referees_<KOD>.csv`). Böylece hakem profili her ligde birikir.
+- Bu sezonun oynanmış maçlarının oyuncu verisi (`/fixtures/players`) çekilir. "Düzenli 11" ve ilk 11 etkisi bundan hesaplanır, çünkü ücretsiz planın sezon oyuncu listesi kapalı olabilir.
+
+**Temkin notları.** `pro_bridge` her maç için kart/faul/korner güveni üretir (iyi/orta/düşük) ve nedenlerini listeler: hakem yok, hakem geçmişi yok, hakem etkisi kanıtlanmadı, takımın kart geçmişi yok, kupa maçı, ilk 11 yok.
+
 ## 3. Bir döngüde veri akışı
 
 ```
@@ -118,10 +136,12 @@ run_cycle.py (15 dk)
  ├─ fetch_fixtures.py   gün değişince: maçlar → matches_today.json
  ├─ fetch_odds.py       bütçe planına göre oran → odds_store.json, matches_today.json
  ├─ fetch_lineups.py    hakem, ilk 11, oyuncu verisi → matches_today.json, history/
+ ├─ fetch_history.py    artan kotayla geçmiş hakem + oyuncu verisi → local_data/referees_*.csv
  ├─ sim_engine.py       Motor 1 → predictions_today.json
  ├─ pro_bridge.py       PRO + iddaa pazarları → predictions_pro.json
  ├─ log_predictions.py  maç öncesi kilitli kayıt → history/predictions_log.jsonl
  ├─ grade_results.py    sonuç + karne → history/results.json, grade_report.txt
+ ├─ backtest.py         günde bir: geriye dönük test → history/backtest_report.txt, backtest_summary.json
  ├─ build_dashboard.py  anlık görüntüler + panel → history/snapshots/, dashboard.html, data/
  └─ publish_dashboard.py → GitHub Pages
 ```
@@ -137,6 +157,7 @@ run_cycle.py (15 dk)
 ## 5. Açık işler
 
 - `sim_engine` xG ölçek hatası ve diğer model zayıflıkları (bölüm 1). Düzeltme yapıldıysa karne öncesi/sonrası karşılaştırmasıyla değerlendirilmeli.
-- Geriye dönük test modu ("şu tarihe kadar olan veriyle dünün maçları") henüz yok. football-data CSV'lerindeki kapanış oranlarıyla liglerde piyasa karşılaştırması da yapılabilir.
+- Geriye dönük testte Motor 1 ve ClubElo yok (o günkü veri yapısı saklanmadı); kupa maçları football-data'da olmadığı için testte yok.
+- PRO'nun Alt/Üst ve KG aşırı-eminliği için model düzeyinde düzeltme (gol varyansı) denenmedi.
 - İlk 11 katsayıları karnenin anlamlılık kararını bekliyor.
 - Odds API `/scores` biçimi ve takım adı eşleşmeleri gerçek veriyle izlenmeli. Eşleşmeyen adlar için `local_data/clubelo_aliases.json` kullanılır.

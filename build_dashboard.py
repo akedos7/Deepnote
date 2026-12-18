@@ -169,7 +169,8 @@ def make_row(m, p, q):
               "xg": [L.get("home"), L.get("away")], "corn": L.get("corners_t"), "card": L.get("yellow_t"),
               "top": parse_pro_top(q.get("top_scores")), "src": q.get("model_source"), "note": q.get("note"),
               "late": bool(q.get("simulated_at_utc") and q["simulated_at_utc"] >= (m.get("kickoff_utc") or "z")),
-              "deg": bool(q.get("degraded")), "lvl": q.get("data_level")}
+              "deg": bool(q.get("degraded")), "lvl": q.get("data_level"),
+              "caut": q.get("caution"), "cc": q.get("card_conf")}
     ce = p.get("clubelo") or {}
     return {
         "id": m["match_id"], "ko": m.get("kickoff_utc"), "t": m.get("kickoff_time_trt"), "c": m.get("competition"),
@@ -359,6 +360,9 @@ def status_info():
     return {"odds_left": os_.get("last_remaining"), "af_used": af.get("used"), "graded_at": gs.get("last_run_utc")}
 
 
+BT = BASE_DIR / "history" / "backtest_report.txt"
+
+
 def write_if_changed(path, text):
     if path.exists() and path.read_text(encoding="utf-8") == text:
         return False
@@ -390,7 +394,10 @@ def main():
     cat = [[mid, CAT[mid][0], CAT[mid][1]] for mid in ORDER]
     embed = {days[0]["d"]: hist[days[0]["d"]]} if days else {}        # dosyadan acilinca da en son gun gorunsun
     data = {"generated": now.isoformat(), "day": day, "today": rows, "days": days, "hist": embed, "cat": cat,
-            "report": rep.read_text(encoding="utf-8") if rep.exists() else "Henüz karne yok.", "status": status_info()}
+            "report": (rep.read_text(encoding="utf-8") if rep.exists() else "Henüz karne yok.")
+            + ("\n\n" + BT.read_text(encoding="utf-8") if BT.exists() else ""),
+            "cal": (rj(BASE_DIR / "history" / "backtest_summary.json", {}).get("calibration") or {}),
+            "status": status_info()}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = TEMPLATE.replace("__DATA__", blob)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -514,8 +521,19 @@ const OPEN=new Set(['Maç Sonucu','Çifte Şans','Alt/Üst','Karşılıklı Gol'
 let tab='today',lg='',flt='',q='',eng={};
 const st=D.status||{};
 document.getElementById('meta').textContent=`${trt(D.generated)} · Odds API kalan ${st.odds_left??'?'} · API-Football ${st.af_used??0}/100`;
-const prim=r=>r.pro&&r.pro['1']!=null?r.pro:r.m1;
-const primName=r=>r.pro&&r.pro['1']!=null?'PRO':'Motor 1';
+const hasP=x=>x&&x['1']!=null;
+const engOf=r=>{const k=eng[r.id];if(k==='m1'&&hasP(r.m1))return 'm1';if(k==='pro'&&hasP(r.pro))return 'pro';return hasP(r.pro)?'pro':'m1'};
+const prim=r=>engOf(r)==='pro'?r.pro:r.m1;
+const primName=r=>engOf(r)==='pro'?'PRO':'Motor 1';
+function engBar(r){if(!(hasP(r.pro)&&hasP(r.m1)))return '';const k=engOf(r);
+ return `<span class="stg">${[['pro','PRO'],['m1','Motor 1']].map(([e,n])=>`<button class="${k===e?'on':''}" onclick="event.stopPropagation();eng['${esc(r.id)}']='${e}';render(true)">${n}</button>`).join('')}</span>`}
+function relRow(r){if(engOf(r)!=='pro'||!D.cal)return '';const p=r.pro;const C=D.cal;
+ const look=(k,v)=>{const b=(C[k]||[]).find(x=>v!=null&&v>=x.lo&&v<x.hi);return b?`%${Math.round(v*100)} → geçmişte <b class="${Math.abs(b.act-b.pred)>.04?'miss':'hit'}">%${Math.round(b.act*100)}</b> <span class="mu">(${b.n})</span>`:null};
+ const fv=Math.max(p['1']||0,p['X']||0,p['2']||0);
+ const it=[['Favori',look('fav',fv)],['2.5 Üst',look('o25',p.o25)],['KG Var',look('btts',p.btts)],['Korner 9.5 Ü',look('c95',p.c95)],['Sarı 4.5 Ü',look('y45r',p.y45)]].filter(x=>x[1]);
+ return it.length?`<div class="kv"><span>Geçmiş isabet (PRO bu aralıkta)</span><b class="sm">${it.map(([n,v])=>n+' '+v).join(' · ')}</b></div>`:''}
+function cautBox(r){const c=r.pro&&r.pro.caut;if(!c||!c.length)return '';const lv=r.pro.cc||'';
+ return `<div class="note"><b class="${lv==='iyi'?'hit':lv==='orta'?'':'miss'}">Kart / faul / korner güveni: ${esc(lv)}</b><ul style="margin:4px 0 0 16px;padding:0">${c.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`}
 const SEL={};const STN={A:'İlk 11 öncesi',B:'İlk 11 sonrası',K:'Defter kaydı',N:'Güncel'};
 function view(r){const k=SEL[r.id]&&r.st[SEL[r.id]]?SEL[r.id]:r.def;return Object.assign({},r,r.st[k]||{},{_k:k})}
 function stageBar(r){const ks=['A','B'].filter(k=>r.st[k]);if(!ks.length||(!r.st.A&&!r.st.B))return '';
@@ -532,7 +550,7 @@ function cmpLine(r){const o=[];if(r.pro&&r.pro['1']!=null&&r.m1)o.push(`Motor 1 
 function chip(lbl,v,thr,res){const hi=thr!=null&&v!=null&&v>=thr;return `<div class="chip ${hi?'hi':''} ${res===1?'ok':res===0?'no':''}"><span>${lbl}</span><b class="mono">${typeof v==='number'&&v<=1?pct(v):(v??'–')}</b>${res===1?' <span class="hit">✓</span>':res===0?' <span class="miss">✗</span>':''}</div>`}
 // --- iddaa pazar dokumu (vektor: katalog sirasinda binde olasilik)
 function iddaa(id,r){const e=r.e||{};const have=['pro','m1'].filter(k=>e[k]);if(!have.length)return '';
- const cur=eng[id]&&e[eng[id]]?eng[id]:have[0];const v=e[cur],rs=r.r;const LN=/_(\d+\.5)_[OU]$/;
+ const cur=eng[id]&&e[eng[id]]?eng[id]:(e[engOf(r)]?engOf(r):have[0]);const v=e[cur],rs=r.r;const LN=/_(\d+\.5)_[OU]$/;
  const P=k=>v[k]<0?null:v[k]/1000,R=k=>rs?rs[k]:-1;
  let ok=0,tot=0,h='';
  GROUPS.forEach(G=>{const it=G.it.filter(([k])=>v[k]>=0);if(!it.length)return;const best=new Set();let sum;
@@ -555,7 +573,7 @@ function scores(p){const t=(p&&p.top)||[];if(!t.length)return '<span class="mu">
 function todayCard(r){const p=prim(r)||{},xg=p.xg||[];const tot=xg[0]!=null?xg[0]+xg[1]:null;
  const conf=r.conf==='HIGH'?'YÜKSEK VERİ':r.conf==='MEDIUM'?'ORTA VERİ':r.conf?'DÜŞÜK VERİ':'';
  const proMsg=!r.inpro?'Bu lig PRO kapsamında değil':'PRO tahmini henüz yok (pipeline.log → "PRO motor" satırına bak)';
- return `<div class="card" id="c_${esc(r.id)}"><div class="ch"><span class="tag t mono">${esc(r.t||'')} TRT</span><span class="tag lg">${esc(r.c)}</span><span class="sm mu">${esc(r.cn||'')}</span>${conf?`<span class="tag conf">${conf}</span>`:''}${status(r)}${r.logged?'<span class="tag ok">deftere kaydedildi</span>':''}${r.pro&&r.pro.late?'<span class="tag">PRO maç başladıktan sonra hesaplandı</span>':''}${r.pro&&r.pro.deg?'<span class="tag warn">PRO: lig verisi yok, yalnız Elo</span>':''}${frozenTag(r)}${stageBar(r)}</div>
+ return `<div class="card" id="c_${esc(r.id)}"><div class="ch"><span class="tag t mono">${esc(r.t||'')} TRT</span><span class="tag lg">${esc(r.c)}</span><span class="sm mu">${esc(r.cn||'')}</span>${conf?`<span class="tag conf">${conf}</span>`:''}${status(r)}${r.logged?'<span class="tag ok">deftere kaydedildi</span>':''}${r.pro&&r.pro.late?'<span class="tag">PRO maç başladıktan sonra hesaplandı</span>':''}${r.pro&&r.pro.deg?'<span class="tag warn">PRO: lig verisi yok, yalnız Elo</span>':''}${frozenTag(r)}${engBar(r)}${stageBar(r)}</div>
  <div class="cm" onclick="this.parentNode.classList.toggle('open')">
   <div class="teams"><div class="tm"><b>${esc(r.h)}</b><small class="mono">Elo ${r.eh?Math.round(r.eh):'–'}</small></div><span class="vs">VS</span><div class="tm r"><b>${esc(r.a)}</b><small class="mono">Elo ${r.ea?Math.round(r.ea):'–'}</small></div></div>
   <div class="pb"><div class="top"><span>xG beklentisi · ${primName(r)}</span><span class="mono"><b>${f2(xg[0])} - ${f2(xg[1])}</b> (Top. ${f2(tot)})</span></div>${labs(p)}${bar(p)}${cmpLine(r)}</div>
@@ -566,7 +584,8 @@ function todayCard(r){const p=prim(r)||{},xg=p.xg||[];const tot=xg[0]!=null?xg[0
    <div class="kv"><span>İlk yarı (1 / X / 2)</span><b class="mono">${pct(p.ht1)} / ${pct(p.htX)} / ${pct(p.ht2)}</b></div>
    <div class="kv"><span>Alt/Üst: 1.5 Üst · 2.5 Üst · 2.5 Alt</span><b class="mono">${pct(p.o15)} · ${pct(p.o25)} · ${pct(p.u25)}</b></div>
    <div class="kv"><span>Beklenen korner / ${r.pro?'sarı kart':'kart'}</span><b class="mono">${f1(p.corn)} / ${f1(p.card)}</b></div>
-   ${r.pro?`<div class="kv"><span>Korner 9.5 Üst · Sarı 4.5 Üst · Kırmızı</span><b class="mono">${pct(r.pro.c95)} · ${pct(r.pro.y45)} · ${pct(r.pro.red)}</b></div>`:''}
+   <div class="kv"><span>Korner 9.5 Üst · Sarı 4.5 Üst · Kırmızı</span><b class="mono">${p.c95!=null||p.y45!=null?`${pct(p.c95)} · ${pct(p.y45)} · ${pct(p.red)}`:'<span class="mu">Motor 1 hesaplamıyor</span>'}</b></div>
+   ${relRow(r)}
    ${r.m1&&r.m1.htft?`<div class="pills">${r.m1.htft.map(([k,v])=>`<span class="pill mono">${esc(k.replace('X','0'))}: ${pct(v)}</span>`).join('')}</div>`:''}</div>
   <div class="box"><h4>BAĞLAM & NOTLAR</h4>
    <div class="kv"><span>Hakem</span><b>${esc(r.ref||'açıklanmadı')}${r.refm?` <span class="mu mono">×${f2(r.refm)} kart</span>`:''}</b></div>
@@ -575,21 +594,21 @@ function todayCard(r){const p=prim(r)||{},xg=p.xg||[];const tot=xg[0]!=null?xg[0
    <div class="kv"><span>Oran</span><b class="mono sm">${r.mkt?`${r.mkt.odds.map(f2).join(' / ')} <span class="mu">(${esc(r.mkt.src||'')}, ${trt(r.mkt.upd)})</span>`:'<span class="mu">yok</span>'}</b></div>
    <div style="margin-top:8px">${[['PRO',r.pro],['Motor 1',r.m1],['Piyasa',r.mkt]].map(([n,x])=>`<div class="mini"><span class="mu">${n}</span>${x&&x['1']!=null?bar(x):'<span class="mu sm">'+(n==='PRO'?proMsg:'yok')+'</span>'}<span class="mono sm">${x&&x['1']!=null?pct(x['1'])+' '+pct(x['X'])+' '+pct(x['2']):''}</span></div>`).join('')}</div>
    ${r.pro&&r.pro.src?`<div class="note">PRO kaynağı: ${esc(r.pro.src)}${r.pro.lvl?' · veri: '+esc(r.pro.lvl):''}</div>`:''}${r.pro&&r.pro.note?`<div class="note">${esc(r.pro.note)}</div>`:''}
-   ${r.val?`<div class="note">Motor 1 değer sinyali: ${esc(r.val)} — karne doğrulayana kadar güvenme.</div>`:''}</div>
+   ${r.val?`<div class="note">Motor 1 değer sinyali: ${esc(r.val)} — karne doğrulayana kadar güvenme.</div>`:''}${cautBox(r)}</div>
  </div>${iddaa(r.id,r)}</div></div>`}
 function histCard(r){const x=r.res,done=x&&x.hg!=null;const y=done?(x.hg>x.ag?'1':x.hg==x.ag?'X':'2'):null;
- const p=r.pro&&r.pro['1']!=null?r.pro:r.m1;const fav=p&&p['1']!=null?['1','X','2'].reduce((a,b)=>p[b]>p[a]?b:a):null;
+ const p=prim(r);const fav=p&&p['1']!=null?['1','X','2'].reduce((a,b)=>p[b]>p[a]?b:a):null;
  const o25=done?(x.hg+x.ag>2.5?1:0):null,kg=done?(x.hg>0&&x.ag>0?1:0):null;
  const c95=done&&x.hc!=null?(x.hc+x.ac>9.5?1:0):null;
  const fv=(pp)=>{if(!pp||pp['1']==null||!y)return '';const f=['1','X','2'].reduce((a,b)=>pp[b]>pp[a]?b:a);return f===y?' <span class="hit">✓</span>':' <span class="miss">✗</span>'};
  const lines=[['PRO',r.pro],['Motor 1',r.m1],['Piyasa',r.mkt]].filter(([,v])=>v&&v['1']!=null);
- return `<div class="card" id="h_${esc(r.id)}"><div class="ch"><span class="tag t mono">${trt(r.ko,{hour:'2-digit',minute:'2-digit'})}</span><span class="tag lg">${esc(r.c)}</span>${r.fresh===false?'<span class="tag">toplu (eski) oranla</span>':''}${r.logged?'<span class="tag ok">defterde</span>':''}${r._k==='K'?'<span class="tag">defter kaydı (aşama verisi yok)</span>':''}${r.late?'<span class="tag warn">maç öncesi kayıt yok</span>':''}${r.ref&&r.ref!=='-'?`<span class="sm mu">Hakem: ${esc(r.ref)}</span>`:''}${stageBar(r)}</div>
+ return `<div class="card" id="h_${esc(r.id)}"><div class="ch"><span class="tag t mono">${trt(r.ko,{hour:'2-digit',minute:'2-digit'})}</span><span class="tag lg">${esc(r.c)}</span>${r.fresh===false?'<span class="tag">toplu (eski) oranla</span>':''}${r.logged?'<span class="tag ok">defterde</span>':''}${r._k==='K'?'<span class="tag">defter kaydı (aşama verisi yok)</span>':''}${r.late?'<span class="tag warn">maç öncesi kayıt yok</span>':''}${r.ref&&r.ref!=='-'?`<span class="sm mu">Hakem: ${esc(r.ref)}</span>`:''}${engBar(r)}${stageBar(r)}</div>
  <div class="cm" onclick="this.parentNode.classList.toggle('open')">
   <div class="teams"><div class="tm"><b>${esc(r.h)}</b></div>${done?`<span class="score mono">${x.hg} - ${x.ag}</span>`:'<span class="vs">bekleniyor</span>'}<div class="tm r"><b>${esc(r.a)}</b></div></div>
-  <div class="pb"><div class="top"><span>${STN[r._k]||'Maç öncesi'} · ${r.pro&&r.pro['1']!=null?'PRO':'Motor 1'}</span>${done&&x.hthg!=null?`<span class="mono">İY ${x.hthg}-${x.htag}</span>`:''}</div>${labs(p)}${bar(p,y)}
+  <div class="pb"><div class="top"><span>${STN[r._k]||'Maç öncesi'} · ${primName(r)}</span>${done&&x.hthg!=null?`<span class="mono">İY ${x.hthg}-${x.htag}</span>`:''}</div>${labs(p)}${bar(p,y)}
    <div class="cmp mono">${lines.map(([n,v])=>`${n} ${pct(v['1'])}/${pct(v['X'])}/${pct(v['2'])}${fv(v)}`).join(' · ')}</div></div>
   <div class="chips">${chip('2.5 Üst',p&&p.o25,null,o25)}${chip('KG Var',p&&p.btts,null,kg)}${chip('Korner',done&&x.hc!=null?x.hc+x.ac:null,null,null)}</div><div class="chev">⌄</div></div>
- <div class="det">${iddaa('h'+r.id,r)||'<div class="mu sm">Bu maç için pazar dökümü yok.</div>'}</div></div>`}
+ <div class="det">${iddaa(r.id,r)||'<div class="mu sm">Bu maç için pazar dökümü yok.</div>'}</div></div>`}
 function keep(r){if(lg&&r.c!==lg)return false;if(q&&!(r.h+' '+r.a+' '+r.c).toLowerCase().includes(q.toLowerCase()))return false;
  if(tab==='today'&&flt){const p=prim(r)||{};const xg=p.xg||[];if(flt==='o25'&&!(p.o25>=.58))return false;if(flt==='kg'&&!(p.btts>=.58))return false;if(flt==='xg'&&!((xg[0]||0)+(xg[1]||0)>=3))return false}return true}
 function filters(list){const cs=[...new Set(list.map(r=>r.c))].sort();
@@ -647,6 +666,9 @@ const HELP=`<div class="help" style="margin-top:14px">
 <dt>1/1: 26% · 0/X…</dt><dd>İlk yarı / maç sonu. 1 = ev, 0 veya X = beraberlik, 2 = deplasman. "0/1": ilk yarı berabere, maçı ev kazanır.</dd>
 <dt>Hakem ×0.93 kart</dt><dd>Hakemin geçmiş maçlarında kart ortalamasının lig ortalamasına oranı (az maçı olan hakem 1'e çekilir).</dd>
 <dt>Oran 1.98 / 3.81 / 3.70 (pinnacle, saat)</dt><dd>Kullanılan oran, kaynağı ve çekildiği an.</dd>
+<dt>PRO / Motor 1 (kart başlığında)</dt><dd>Bütün kartı (çubuk, skorlar, İY/MS, toplamlar, pazarlar) seçilen motora göre gösterir.</dd>
+<dt>Geçmiş isabet (PRO bu aralıkta)</dt><dd>Geriye dönük testte PRO bu yüzde aralığını söylediğinde gerçekte ne oldu. Yeşil: söylediğine yakın; kırmızı: 4 puandan fazla sapmış. Parantezde maç sayısı.</dd>
+<dt>Kart / faul / korner güveni</dt><dd>İyi / orta / düşük. Hakem açıklanmadıysa, hakemin geçmişi yoksa, hakem etkisi testte kanıtlanmadıysa, bir takımın kart geçmişi yoksa ya da kupa maçıysa düşer. Altındaki maddeler nedenini yazar; düşükse kart/faul yüzdelerine temkinli yaklaş.</dd>
 <dt>Motor 1 değer sinyali</dt><dd>Motor 1 olasılığı oranın ima ettiğinden yüksek. Motor 1'in piyasayı yendiği Karne'de kanıtlanana kadar bahis gerekçesi değildir.</dd></dl>
 <h3>Tüm iddaa pazarları</h3><dl>
 <dt>en olası 1 49%</dt><dd>O pazardaki en yüksek olasılıklı seçenek.</dd>

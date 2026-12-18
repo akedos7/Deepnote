@@ -440,14 +440,22 @@ def main():
             if stale:
                 teams.append((prio(m.get("sport_key", "")), parse_utc(m["kickoff_utc"]), tid, m["af"].get("season")))
     filled = 0
+    forbidden = set(state.get("players_forbidden", []))       # plan bu sezonun oyuncu listesini vermiyorsa bir daha deneme
     for _, _, tid, season in sorted(teams):
         if af.left() <= reserve + 2:
             break
         season = season or season_of(now)
+        if str(season) in forbidden:
+            continue
         page, pages, n = 1, 1, 0
         while page <= pages and af.left() > reserve:
+            n_err = len(af.errors)
             body = af.get("players", team=tid, season=season, page=page)
             if body is None:
+                if any(("plan" in e.lower() or "season" in e.lower()) for e in af.errors[n_err:]):
+                    forbidden.add(str(season))
+                    state["players_forbidden"] = sorted(forbidden)
+                    log.append(f"Sezon {season} oyuncu listesi ucretsiz planda kapali; duzenli 11 mac sonu verisinden kurulacak")
                 break
             n += ingest_team_season(db, tid, body.get("response"), today_trt)
             pages = int((body.get("paging") or {}).get("total") or 1)

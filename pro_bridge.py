@@ -67,8 +67,12 @@ def write_json_atomic(path, payload):
     os.replace(tmp, path)
 
 
+BRIDGE_VERSION = 3          # hesap yontemi degisince eski tahminler yeniden hesaplanir
+
+
 def signature(m):
-    return hashlib.sha1(f"{m['match_id']}|{m['kickoff_utc']}|{m.get('referee') or ''}".encode()).hexdigest()[:12]
+    raw = f"{BRIDGE_VERSION}|{m['match_id']}|{m['kickoff_utc']}|{m.get('referee') or ''}|{m.get('lineup_status') or ''}"
+    return hashlib.sha1(raw.encode()).hexdigest()[:12]
 
 
 def load_elo_local(msp):
@@ -218,6 +222,81 @@ def ensure_history(msp, code, fetcher, report):
             report.append(f"{code} {sc}: AG YOK, {age_h:.0f} saatlik yerel kopya kullanildi")
         else:
             report.append(f"{code} {sc}: YOK (indirilemedi, yerel kopya yok)")
+
+
+def fill_referees(df, code):
+    """football-data'da hakem kolonu olmayan liglere fetch_history.py'nin eslestirdigi hakem adlarini ekler."""
+    f = LOCAL / f"referees_{code}.csv"
+    if df is None or df.empty or not f.exists():
+        return df, 0
+    import pandas as pd
+    try:
+        r = pd.read_csv(f, dtype=str).dropna(subset=["Referee"])
+    except Exception:
+        return df, 0
+    if r.empty:
+        return df, 0
+    r["Date"] = pd.to_datetime(r["Date"], dayfirst=True, errors="coerce")
+    look = {(d.date(), h, a): ref for d, h, a, ref in zip(r.Date, r.HomeTeam, r.AwayTeam, r.Referee) if pd.notna(d)}
+    df["Referee"] = df["Referee"].astype(object)
+    miss = df["Referee"].isna()
+    vals = [look.get((d.date(), h, a)) for d, h, a in zip(df.Date[miss], df.HomeTeam[miss], df.AwayTeam[miss])]
+    df.loc[miss, "Referee"] = vals
+    return df, int(sum(1 for v in vals if v))
+
+
+def referee_policy():
+    """Geriye donuk test hakem carpaninin sari karti IYILESTIRDIGINI gosterdiyse uygula, yoksa bilgi olarak goster."""
+    sm = read_json(BASE_DIR / "history" / "backtest_summary.json", {})
+    ref = sm.get("referee") or {}
+    proven = any(k.startswith("Sarı") and str(v).startswith("HAKEMLİ") for k, v in ref.items())
+    return proven, bool(sm)
+
+
+def patch_referee(msp, apply):
+    orig = msp.referee_mod
+
+    def referee_mod(code, ref_name, ctx):
+        m = orig(code, ref_name, ctx)
+        m = dict(m)
+        m["raw_cards"], m["raw_fouls"] = m.get("cards", 1.0), m.get("fouls", 1.0)
+        if not apply:
+            m["cards"], m["fouls"] = 1.0, 1.0
+        return m
+    msp.referee_mod = referee_mod
+    return orig
+
+
+def cautions(msp, ctx, code, m, S, ref_apply, bt_done, orig_ref_mod):
+    """Kart/faul/korner tahminlerinde temkin gerektiren durumlar (panelde not olarak gosterilir)."""
+    out = []
+    ref_q = ctx.referees.get((msp.canon(m["home_team"]), msp.canon(m["away_team"])))
+    raw = orig_ref_mod(code, ref_q, ctx) if ref_q else {"name": None, "n": 0, "cards": 1.0}
+    if not ref_q:
+        out.append("Hakem henüz açıklanmadı")
+    elif not raw.get("name"):
+        out.append(f"Hakem {ref_q}: geçmiş veride yok, kart eğilimi bilinmiyor")
+    else:
+        tag = "tahmine katıldı" if ref_apply else "yalnız bilgi, tahmine katılmadı"
+        out.append(f"Hakem kart eğilimi ×{raw['cards']:.2f} ({raw['n']} maç; {tag})")
+    if not ref_apply:
+        out.append("Geçmiş testte hakem etkisi sarı kart tahminini iyileştirmedi" if bt_done
+                   else "Hakem etkisi henüz test edilmedi")
+    note = S.get("note") or ""
+    if "Kart: bir takımın" in note or "Kart verisi yok" in note:
+        out.append("Bir takımın kart geçmişi yok (lig ortalaması kullanıldı)")
+    if "Korner: bir takımın" in note or "Korner verisi yok" in note:
+        out.append("Bir takımın korner geçmişi yok (lig ortalaması kullanıldı)")
+    if code not in ctx.leagues:
+        out.append("Kupa maçı: kart/korner oranları takımların lig maçlarından; kupada farklı olabilir")
+    lu = m.get("lineups") or {}
+    if m.get("lineup_status") != "done":
+        out.append("İlk 11 açıklanmadı / çekilemedi")
+    elif not all((lu.get(s) or {}).get("ok") for s in ("home", "away")):
+        out.append("İlk 11 var ama oyuncu verisi yetersiz (eksik oyuncu etkisi ölçülemedi)")
+    out.append("İlk 11 kart/faul tahminine katılmaz (etkisi henüz kanıtlanmadı)")
+    level = "düşük" if (not raw.get("name") or code not in ctx.leagues) else ("orta" if not ref_apply else "iyi")
+    return out, level
 
 
 def install_guards(msp, fetcher):
@@ -408,12 +487,16 @@ def main():
         df = msp.load_history(code, 3)
         if df.empty:
             continue
+        df, n_ref = fill_referees(df, code)
         ctx.leagues[code] = msp.LeagueData(code, df, need_dc=code in dom_today)
     ctx.compute_pool_base()
     ctx.elo_map, elo_src = load_elo_local(msp)
     added = add_sim_engine_aliases(ctx.elo_map, todo, now)
     ctx.elo_res = msp.Resolver(list(ctx.elo_map)) if ctx.elo_map else None
     ctx.cup_source = "elo"
+    ref_apply, bt_done = referee_policy()
+    orig_ref_mod = patch_referee(msp, ref_apply)
+    print(f"Hakem carpani: {'UYGULANIYOR (geriye donuk test kanitladi)' if ref_apply else 'yalniz bilgi (test kanitlamadi)' if bt_done else 'yalniz bilgi (test henuz yok)'}")
     helper = CupHelper(msp, ctx, load_elo_country())
     patch_cup_logic(msp, helper)
     for m in todo:
@@ -440,6 +523,7 @@ def main():
             continue
         S, mk = r["summary"], r["markets"]
         iddaa = iddaa_for(msp, im, ctx, code, m, S)
+        caut, card_conf = cautions(msp, ctx, code, m, S, ref_apply, bt_done, orig_ref_mod)
         if code in msp.DOMESTIC:
             degraded = code not in ctx.leagues
         else:
@@ -459,6 +543,7 @@ def main():
             "simulated_at_utc": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
             "model_source": S.get("src"), "note": S.get("note"),
             "degraded": degraded, "data_level": data_level,
+            "caution": caut, "card_conf": card_conf,
             "lambdas": {"home": round(S["xg_h"], 3), "away": round(S["xg_a"], 3),
                         "corners_h": _r(S.get("c_h")), "corners_a": _r(S.get("c_a")), "corners_t": _r(S.get("c_t")),
                         "yellow_h": _r(S.get("y_h")), "yellow_a": _r(S.get("y_a")), "yellow_t": _r(S.get("y_t")),
