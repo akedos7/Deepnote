@@ -1,13 +1,13 @@
 {
  "sha": {
-  "index.html": "30519f7d75ba16405e9d71b742fdc0383a9a26a5",
+  "index.html": "f580b5bffb11aeba2f81d737a28ee57391fe404d",
   "manifest.webmanifest": "166f5a1e16942ffa1698f8926a58e03372a625cb",
   "sw.js": "4999da461e6de3636eef762dddbe7b673b751c68",
   "icon.svg": "0c11b39e3c22cf7c86f66369477ccdcb889f6eb4",
   ".nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
   "data/2026-12-17.json": "22250833cf0e05f590fc40ccc5750e5428667bfa",
-  "data/latest.json": "902114806377b84dab7996c653f1328399d2979c",
-  "data/2026-12-18.json": "0a201fe07fa62f5fff6574ed4d46f10c94809db4"
+  "data/latest.json": "08d57e933b319584bae81e37bafa31298af0ffbf",
+  "data/2026-12-18.json": "cdfe725f3c8724e71be8ddb25b9ba7359ecb28a9"
  },
- "last_push_utc": "2026-12-18T19:54:02.335320+00:00"
+ "last_push_utc": "2026-12-18T20:28:07.878985+00:00"
 }
