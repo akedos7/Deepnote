@@ -112,5 +112,17 @@
     "ag": 3,
     "source": "odds_api_scores",
     "graded_at_utc": "2026-12-18T07:44:14.620150Z"
+  },
+  "2026-12-18_TSL_amed_sk_goztepe": {
+    "hg": 3,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T19:53:59.685262Z"
+  },
+  "2026-12-18_TSL_kasimpasa_sk_fenerbahce": {
+    "hg": 0,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-18T19:53:59.685262Z"
   }
 }

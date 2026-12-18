@@ -1,28 +1,32 @@
 ==============================================================================
-TAHMIN KARNESI  (18.12.2026 10:44 TRT)
+TAHMIN KARNESI  (18.12.2026 22:53 TRT)
 ==============================================================================
-Defterdeki mac: 22 | Sonucu olan: 19 | Puanlanan: 19 | Haric (ulusal kupa, uzatma riski): 0
+Defterdeki mac: 42 | Sonucu olan: 21 | Puanlanan: 21 | Haric (ulusal kupa, uzatma riski): 0
 Olcu: log-loss ve Brier -> DUSUK = IYI. 'Fark' = model - piyasa (negatifse model daha iyi).
 Karar icin en az 150 mac ve %95 guven araligi sifiri dislamali.
 
 --- MAC SONUCU (1X2) ---
 Kaynak                        n   log-loss    Brier  favori tuttu
-Motor 1: sim_engine          19     0.8233   0.4865         57.9%
-Motor 1 saf (piyasasiz)      19     0.8430   0.5006         57.9%
-Piyasa (marjsiz)             19     0.8147   0.4799         63.2%
-Motor 1 vs piyasa     : yetersiz veri (n=19, en az 150)
-Motor 1 saf vs piyasa : yetersiz veri (n=19, en az 150)
+Motor 1: sim_engine          21     0.8493   0.5036         57.1%
+Motor 1 saf (piyasasiz)      21     0.8585   0.5087         57.1%
+Motor 2: PRO (piyasasiz)      2     1.3397   0.8520          0.0%
+Piyasa (marjsiz)             21     0.8594   0.5135         61.9%
+Motor 1 vs piyasa     : yetersiz veri (n=21, en az 150)
+Motor 1 saf vs piyasa : yetersiz veri (n=21, en az 150)
+PRO vs piyasa         : yetersiz veri (n=2, en az 150)
+PRO vs Motor 1        : yetersiz veri (n=2, en az 150)
 (PRO vs Motor 1: negatif fark PRO daha iyi demek. Not: Motor 1 piyasa oranini %35-50 karistirir,
  PRO hic kullanmaz; adil kiyas icin 'PRO vs Motor 1 saf' satirina da bak.)
-   Motor 1 - piyasa, Lig          n=1    ortalama fark -0.0960
+PRO vs Motor 1 saf    : yetersiz veri (n=2, en az 150)
+   Motor 1 - piyasa, Lig          n=3    ortalama fark -0.1568
    Motor 1 - piyasa, UEFA         n=18   ortalama fark +0.0144
 
 --- GOL / KORNER / KART PAZARLARI (log-loss, dusuk = iyi) ---
 Pazar               n   Motor1   M1 saf      PRO    Taban   Piyasa  Not
-1.5 Ust            19   0.5423   0.5452        -   0.5147        -  yetersiz veri (n=19)
-2.5 Ust            19   0.6657   0.6843        -   0.6918        -  yetersiz veri (n=19)
-3.5 Ust            19   0.5691   0.5931        -   0.6237        -  yetersiz veri (n=19)
-KG Var             19   0.6990   0.6992        -   0.6581        -  yetersiz veri (n=19)
+1.5 Ust            21   0.5930   0.5973   0.9714   0.5489        -  yetersiz veri (n=21)
+2.5 Ust            21   0.6766   0.6930   0.7573   0.6920        -  yetersiz veri (n=21)
+3.5 Ust            21   0.5668   0.5923   0.4222   0.5983        -  yetersiz veri (n=21)
+KG Var             21   0.7291   0.7334   0.8589   0.6365        -  yetersiz veri (n=21)
 Taban = her maca ayni olasiligi (orneklemdeki gercek siklik) veren saf tahmin. Bir motor bunu
 gecemiyorsa o pazarda bilgi tasimiyor demektir. 'Kart 4.5' = sari+kirmizi adedi (Motor 1);
 'Sari 4.5' = yalniz sari kart (PRO). Kirmizi kart: PRO'nun 'kirmizi var' olasiligi.
@@ -31,32 +35,58 @@ gecemiyorsa o pazarda bilgi tasimiyor demektir. 'Kart 4.5' = sari+kirmizi adedi 
 Aralik         n   Tahmin   Gercek
 % 0-10        7     5.7%     0.0%  <- kucuk orneklem
 %10-20       12    14.7%    16.7%  <- kucuk orneklem
-%20-30       17    25.3%    23.5%  <- kucuk orneklem
-%30-40       18    34.5%    22.2%  <- kucuk orneklem
-%40-50       15    47.2%    46.7%  <- kucuk orneklem
-%50-60       27    55.2%    48.1%  <- kucuk orneklem
-%60-70        7    64.5%    28.6%  <- kucuk orneklem
+%20-30       21    25.0%    23.8%  <- kucuk orneklem
+%30-40       19    34.7%    21.1%  <- kucuk orneklem
+%40-50       17    47.2%    47.1%  <- kucuk orneklem
+%50-60       28    55.2%    46.4%  <- kucuk orneklem
+%60-70       11    64.3%    27.3%  <- kucuk orneklem
 %70-80       17    76.5%    94.1%  <- kucuk orneklem
-%80-90       11    84.5%    63.6%  <- kucuk orneklem
+%80-90       13    84.5%    61.5%  <- kucuk orneklem
 %90-100       2    90.8%   100.0%  <- kucuk orneklem
 (1X2 + 1.5/2.5/3.5 Ust + KG birlikte. Iyi kalibre modelde iki sutun birbirine yakin olur.)
 
 --- 'DEGER' SINYALLERI (1 birim sabit bahis, kaydedilen oranla) ---
 EV 0-5%    n=6    tutan % 33.3 (oranin ima ettigi ~%37.0) | getiri +23.3%
 EV 5-15%   n=6    tutan % 16.7 (oranin ima ettigi ~%28.5) | getiri -62.7%
-EV 15%+    n=4    tutan %  0.0 (oranin ima ettigi ~%11.6) | getiri -100.0%
-TUMU       n=16   tutan % 18.8 (oranin ima ettigi ~%27.4) | getiri -39.8%
+EV 15%+    n=6    tutan % 16.7 (oranin ima ettigi ~%17.1) | getiri -60.8%
+TUMU       n=18   tutan % 22.2 (oranin ima ettigi ~%27.5) | getiri -33.4%
 Kucuk orneklemde getiri cok oynaktir; 200-300 sinyalden once sonuc cikarma.
 
 --- VERI KAYNAGINA GORE (1X2 model log-loss) ---
-   MEDIUM               n=19   log-loss 0.8233
+   HIGH                 n=1    log-loss 1.4957
+   MEDIUM               n=20   log-loss 0.8170
 ('confidence' etiketi veri kaynagini gosterir; burada gercekten isabetle iliskili mi ona bakiliyor.)
 
 --- ORAN TAZELIGINE GORE (1X2 model log-loss) ---
+   Ilk 11 sonrasi oranla  n=2    log-loss 1.0964
    Toplu (eski) oranla    n=19   log-loss 0.8233
 
 --- IDDAA PAZARLARI (PRO motor; her secenek ayri sayilir) ---
-Henuz sonuclanmis iddaa pazari yok.
+Pazar grubu                                   mac favori bekl. favori tuttu      LL   taban  durum
+Alt/Üst                                        12        78.4%        75.0%  0.6585  0.3466  yetersiz
+Ev Sahibi Alt/Üst                               8        80.1%        62.5%  0.6365  0.5199  yetersiz
+Deplasman Alt/Üst                               8        75.2%        62.5%  0.7286  0.0000  yetersiz
+Maç Sonucu                                      2        50.1%         0.0%  0.7695  0.4621  yetersiz
+Çifte Şans                                      2        76.5%       100.0%  0.7695  0.4621  yetersiz
+Handikaplı Maç Sonucu (0:1)                     2        74.3%        50.0%  0.6469  0.4621  yetersiz
+Handikaplı Maç Sonucu (1:0)                     2        49.9%       100.0%  0.4270  0.0000  yetersiz
+Handikaplı Maç Sonucu (0:2)                     2        89.1%        50.0%  0.8901  0.4621  yetersiz
+Handikaplı Maç Sonucu (2:0)                     2        71.8%       100.0%  0.2129  0.0000  yetersiz
+Handikaplı Maç Sonucu (0:3)                     2        96.4%        50.0%  1.0886  0.4621  yetersiz
+Handikaplı Maç Sonucu (3:0)                     2        87.2%       100.0%  0.0905  0.0000  yetersiz
+Toplam Gol Aralığı                              2        45.6%        50.0%  0.5102  0.3466  yetersiz
+Karşılıklı Gol                                  2        57.6%         0.0%  0.8589  0.0000  yetersiz
+Tek / Çift                                      2        51.3%        50.0%  0.6970  0.6931  yetersiz
+Maç Sonucu ve Karşılıklı Gol                    2        25.6%         0.0%  0.5781  0.2310  yetersiz
+Maç Sonucu ve Alt/Üst 1.5                       2        41.6%         0.0%  0.5394  0.2310  yetersiz
+Maç Sonucu ve Alt/Üst 2.5                       2        33.5%         0.0%  0.4515  0.2310  yetersiz
+Maç Sonucu ve Alt/Üst 3.5                       2        30.8%         0.0%  0.4395  0.2310  yetersiz
+Karşılıklı Gol ve Alt/Üst 2.5                   2        46.3%         0.0%  0.6961  0.3466  yetersiz
+Maç Skoru                                       2        11.4%         0.0%  0.1701  0.0533  yetersiz
+favori bekl. = modelin gruptaki en olasi secenege verdigi ortalama olasilik; favori tuttu = gercekte
+ne siklikla tuttu. Ikisi yakinsa o grup iyi kalibre. 'taban' = her secenege orneklemdeki gercek sikligini veren
+tahmin (iyimser). Ilk golu atan, n'inci korner, 1. yari korner ve dakika pazarlari olay sirasi/
+ilk yari korner verisi olmadigi icin puanlanamaz; dashboard'da gosterilir ama burada yoktur.
 
 --- ILK 11 ETKISI (saf model gol beklentisine katki) ---
 Henuz ilk 11 olculu yeterli mac yok (API-Football anahtari ve oyuncu veritabani gerekli).
