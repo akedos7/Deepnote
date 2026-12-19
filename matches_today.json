@@ -4207,28 +4207,28 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 1.14,
-        "draw": 10.44,
-        "away": 15.76,
+        "draw": 10.28,
+        "away": 16.86,
         "median_h2h": {
           "home": 1.13,
           "draw": 9.75,
-          "away": 15.5
+          "away": 15.25
         },
         "pinnacle_h2h": {
           "home": 1.14,
-          "away": 15.76,
-          "draw": 10.44
+          "away": 16.86,
+          "draw": 10.28
         },
         "fair_probs": {
-          "home": 0.8464,
-          "draw": 0.0924,
-          "away": 0.0612
+          "home": 0.8485,
+          "draw": 0.0941,
+          "away": 0.0574
         },
-        "overround": 0.0364,
+        "overround": 0.0338,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T16:37:36.383862Z"
+        "updated_at": "2026-12-19T19:07:37.663290Z"
       },
       "clubelo": {
         "home": null,
@@ -4239,9 +4239,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "87037378e5dfea6e",
+      "data_hash": "9c5107faadb70688",
       "needs_resim": false,
-      "sim_hash": "f0ea7e97037471de"
+      "sim_hash": "d914d18c7d916c01"
     },
     {
       "match_id": "2026-12-19_LL2_almeria_real_valladolid_cf",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T18:52:35.871530Z"
+  "odds_updated_at_utc": "2026-12-19T19:07:37.663290Z"
 }
