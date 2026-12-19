@@ -746,29 +746,29 @@
       "away_team": "SG Sonnenhof Großaspach",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.65,
-        "draw": 3.77,
-        "away": 2.46,
+        "home": 2.63,
+        "draw": 3.94,
+        "away": 2.44,
         "median_h2h": {
-          "home": 2.535,
-          "draw": 3.45,
-          "away": 2.45
+          "home": 2.55,
+          "draw": 3.55,
+          "away": 2.4
         },
         "pinnacle_h2h": {
-          "home": 2.65,
-          "away": 2.46,
-          "draw": 3.77
+          "home": 2.63,
+          "away": 2.44,
+          "draw": 3.94
         },
         "fair_probs": {
-          "home": 0.3597,
-          "draw": 0.2528,
-          "away": 0.3875
+          "home": 0.3642,
+          "draw": 0.2431,
+          "away": 0.3926
         },
-        "overround": 0.0491,
+        "overround": 0.0439,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T17:07:58.759863Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -779,9 +779,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "2c80e96708899312",
+      "data_hash": "d1b92fd123491843",
       "needs_resim": false,
-      "sim_hash": "b1e3138a6539a18e"
+      "sim_hash": "ada34e442afffda5"
     },
     {
       "match_id": "2026-12-19_BL3_hansa_rostock_sc_preuen_munster",
@@ -797,29 +797,29 @@
       "away_team": "SC Preußen Münster",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.72,
-        "draw": 4.1,
-        "away": 4.34,
+        "home": 1.86,
+        "draw": 3.9,
+        "away": 3.95,
         "median_h2h": {
-          "home": 1.675,
-          "draw": 3.875,
-          "away": 4.25
+          "home": 1.82,
+          "draw": 3.7,
+          "away": 3.92
         },
         "pinnacle_h2h": {
-          "home": 1.72,
-          "away": 4.34,
-          "draw": 4.1
+          "home": 1.86,
+          "away": 3.95,
+          "draw": 3.9
         },
         "fair_probs": {
-          "home": 0.5507,
-          "draw": 0.231,
-          "away": 0.2183
+          "home": 0.5134,
+          "draw": 0.2449,
+          "away": 0.2418
         },
-        "overround": 0.0557,
+        "overround": 0.0472,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T17:07:58.759863Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -830,9 +830,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "27295894ed4719c6",
+      "data_hash": "c668079cc2bb448e",
       "needs_resim": false,
-      "sim_hash": "3b6d00a18eb566c4"
+      "sim_hash": "201f7dff55ce655d"
     },
     {
       "match_id": "2026-12-19_BL3_jahn_regensburg_sc_fortuna_koln",
@@ -848,29 +848,29 @@
       "away_team": "SC Fortuna Köln",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.06,
-        "draw": 3.52,
-        "away": 3.54,
+        "home": 2.28,
+        "draw": 3.45,
+        "away": 3.17,
         "median_h2h": {
-          "home": 2.0,
-          "draw": 3.4,
-          "away": 3.375
+          "home": 2.21,
+          "draw": 3.325,
+          "away": 3.05
         },
         "pinnacle_h2h": {
-          "home": 2.06,
-          "away": 3.54,
-          "draw": 3.52
+          "home": 2.28,
+          "away": 3.17,
+          "draw": 3.45
         },
         "fair_probs": {
-          "home": 0.4614,
-          "draw": 0.27,
-          "away": 0.2685
+          "home": 0.4201,
+          "draw": 0.2777,
+          "away": 0.3022
         },
-        "overround": 0.052,
+        "overround": 0.0439,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T17:07:58.759863Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -881,9 +881,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "6dcb5325529d7ba0",
+      "data_hash": "15de041e5e993e6d",
       "needs_resim": false,
-      "sim_hash": "01853a523ebf0f2e"
+      "sim_hash": "353c0cbcecdc4a17"
     },
     {
       "match_id": "2026-12-19_BL3_msv_duisburg_alemannia_aachen",
@@ -899,29 +899,29 @@
       "away_team": "Alemannia Aachen",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.27,
-        "draw": 3.63,
-        "away": 2.99,
+        "home": 2.13,
+        "draw": 3.75,
+        "away": 3.23,
         "median_h2h": {
-          "home": 2.15,
-          "draw": 3.545,
-          "away": 2.93
+          "home": 2.08,
+          "draw": 3.6,
+          "away": 3.0
         },
         "pinnacle_h2h": {
-          "away": 2.99,
-          "home": 2.27,
-          "draw": 3.63
+          "away": 3.23,
+          "home": 2.13,
+          "draw": 3.75
         },
         "fair_probs": {
-          "home": 0.4194,
-          "draw": 0.2622,
-          "away": 0.3184
+          "home": 0.4489,
+          "draw": 0.255,
+          "away": 0.2961
         },
-        "overround": 0.0505,
+        "overround": 0.0457,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T17:07:58.759863Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -932,9 +932,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "b60c5757e3ffc015",
+      "data_hash": "66739c5d34a798c7",
       "needs_resim": false,
-      "sim_hash": "061680f466d6d73f"
+      "sim_hash": "a45c1663142ba35c"
     },
     {
       "match_id": "2026-12-19_BL3_tsg_hoffenheim_ii_wehen_wiesbaden",
@@ -950,29 +950,29 @@
       "away_team": "Wehen Wiesbaden",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.27,
-        "draw": 3.69,
-        "away": 2.96,
+        "home": 2.28,
+        "draw": 3.71,
+        "away": 2.97,
         "median_h2h": {
           "home": 2.2,
-          "draw": 3.55,
+          "draw": 3.6,
           "away": 2.85
         },
         "pinnacle_h2h": {
-          "home": 2.27,
-          "away": 2.96,
-          "draw": 3.69
+          "home": 2.28,
+          "away": 2.97,
+          "draw": 3.71
         },
         "fair_probs": {
           "home": 0.4198,
-          "draw": 0.2583,
-          "away": 0.3219
+          "draw": 0.258,
+          "away": 0.3223
         },
-        "overround": 0.0494,
+        "overround": 0.0448,
         "bookmaker_count": 11,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T17:07:58.759863Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -983,9 +983,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "ee12985dd25f490d",
+      "data_hash": "befdc67a894477a6",
       "needs_resim": false,
-      "sim_hash": "f2ce58028db73f49"
+      "sim_hash": "59d47be1f16a1c39"
     },
     {
       "match_id": "2026-12-19_LL_sevilla_real_racing_club_de_santander",
@@ -1001,29 +1001,29 @@
       "away_team": "Real Racing Club de Santander",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.56,
-        "draw": 4.88,
-        "away": 5.25,
+        "home": 1.47,
+        "draw": 5.02,
+        "away": 6.29,
         "median_h2h": {
-          "home": 1.52,
-          "draw": 4.55,
-          "away": 5.3
+          "home": 1.44,
+          "draw": 5.0,
+          "away": 6.3
         },
         "pinnacle_h2h": {
-          "away": 5.25,
-          "home": 1.56,
-          "draw": 4.88
+          "away": 6.29,
+          "home": 1.47,
+          "draw": 5.02
         },
         "fair_probs": {
-          "home": 0.6185,
-          "draw": 0.1977,
-          "away": 0.1838
+          "home": 0.6551,
+          "draw": 0.1918,
+          "away": 0.1531
         },
-        "overround": 0.0364,
+        "overround": 0.0385,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -1034,9 +1034,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "de9e1dc5bcd5947a",
+      "data_hash": "1c9b19dbeb5c9c18",
       "needs_resim": false,
-      "sim_hash": "6dd5762fa226e073"
+      "sim_hash": "1a399f101b74c64e"
     },
     {
       "match_id": "2026-12-19_LL2_sabadell_fc_las_palmas",
@@ -1052,29 +1052,29 @@
       "away_team": "Las Palmas",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.93,
-        "draw": 3.45,
-        "away": 4.11,
+        "home": 1.89,
+        "draw": 3.47,
+        "away": 4.65,
         "median_h2h": {
-          "home": 1.905,
-          "draw": 3.275,
-          "away": 3.865
+          "home": 1.84,
+          "draw": 3.35,
+          "away": 4.125
         },
         "pinnacle_h2h": {
-          "away": 4.11,
-          "home": 1.93,
-          "draw": 3.45
+          "away": 4.65,
+          "home": 1.89,
+          "draw": 3.47
         },
         "fair_probs": {
-          "home": 0.4929,
-          "draw": 0.2757,
-          "away": 0.2314
+          "home": 0.5125,
+          "draw": 0.2792,
+          "away": 0.2083
         },
-        "overround": 0.0513,
+        "overround": 0.0323,
         "bookmaker_count": 20,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -1085,9 +1085,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "e9bd7b0a845cbdc5",
+      "data_hash": "afaf91d4b1682112",
       "needs_resim": false,
-      "sim_hash": "b21cbc760fbfba69"
+      "sim_hash": "57ef2329d0441b08"
     },
     {
       "match_id": "2026-12-19_TSL_basaksehir_erzurum_bb",
@@ -1103,29 +1103,29 @@
       "away_team": "Erzurum BB",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.55,
-        "draw": 4.61,
-        "away": 5.79,
+        "home": 1.51,
+        "draw": 4.77,
+        "away": 6.09,
         "median_h2h": {
-          "home": 1.535,
-          "draw": 4.3,
-          "away": 5.325
+          "home": 1.5,
+          "draw": 4.365,
+          "away": 5.38
         },
         "pinnacle_h2h": {
-          "home": 1.55,
-          "away": 5.79,
-          "draw": 4.61
+          "home": 1.51,
+          "away": 6.09,
+          "draw": 4.77
         },
         "fair_probs": {
-          "home": 0.6235,
-          "draw": 0.2096,
-          "away": 0.1669
+          "home": 0.6392,
+          "draw": 0.2023,
+          "away": 0.1585
         },
-        "overround": 0.0348,
+        "overround": 0.0361,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T09:37:34.029227Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -1136,9 +1136,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "d414bb3bca3ecad3",
+      "data_hash": "c1cb28ef69c67fe8",
       "needs_resim": false,
-      "sim_hash": "85ee4427faeb3c37"
+      "sim_hash": "946c2b771fdb607b"
     },
     {
       "match_id": "2026-12-19_SA_sassuolo_parma",
@@ -3245,29 +3245,29 @@
       "away_team": "Espanyol",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.19,
-        "draw": 3.41,
-        "away": 3.55,
+        "home": 2.25,
+        "draw": 3.35,
+        "away": 3.54,
         "median_h2h": {
-          "home": 2.15,
+          "home": 2.18,
           "draw": 3.3,
           "away": 3.4
         },
         "pinnacle_h2h": {
-          "away": 3.55,
-          "home": 2.19,
-          "draw": 3.41
+          "away": 3.54,
+          "home": 2.25,
+          "draw": 3.35
         },
         "fair_probs": {
-          "home": 0.4426,
-          "draw": 0.2843,
-          "away": 0.2731
+          "home": 0.4334,
+          "draw": 0.2911,
+          "away": 0.2755
         },
-        "overround": 0.0316,
+        "overround": 0.0254,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -3278,9 +3278,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "1f3696b43aafdc2a",
+      "data_hash": "61a70e81a7dde428",
       "needs_resim": false,
-      "sim_hash": "9c30835dfe01d0ad"
+      "sim_hash": "3deedca7841593c8"
     },
     {
       "match_id": "2026-12-19_LL2_ad_ceuta_fc_sd_eibar",
@@ -3296,29 +3296,29 @@
       "away_team": "SD Eibar",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.56,
-        "draw": 3.54,
-        "away": 2.06,
+        "home": 3.51,
+        "draw": 3.48,
+        "away": 2.18,
         "median_h2h": {
-          "home": 3.35,
+          "home": 3.3,
           "draw": 3.35,
-          "away": 2.04
+          "away": 2.1
         },
         "pinnacle_h2h": {
-          "home": 3.56,
-          "away": 2.06,
-          "draw": 3.54
+          "home": 3.51,
+          "away": 2.18,
+          "draw": 3.48
         },
         "fair_probs": {
-          "home": 0.2678,
-          "draw": 0.2693,
-          "away": 0.4628
+          "home": 0.2763,
+          "draw": 0.2787,
+          "away": 0.4449
         },
-        "overround": 0.0488,
+        "overround": 0.031,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -3329,9 +3329,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "9368c7467d1ca638",
+      "data_hash": "69f2ccc214be4050",
       "needs_resim": false,
-      "sim_hash": "ebea86fe6f2bcee3"
+      "sim_hash": "d8f74a63b04cd549"
     },
     {
       "match_id": "2026-12-19_BL3_sv_meppen_fc_ingolstadt_04",
@@ -3347,29 +3347,29 @@
       "away_team": "FC Ingolstadt 04",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.55,
-        "draw": 3.73,
-        "away": 2.57,
+        "home": 2.4,
+        "draw": 3.94,
+        "away": 2.67,
         "median_h2h": {
-          "home": 2.49,
-          "draw": 3.535,
-          "away": 2.465
+          "home": 2.42,
+          "draw": 3.635,
+          "away": 2.5
         },
         "pinnacle_h2h": {
-          "away": 2.57,
-          "home": 2.55,
-          "draw": 3.73
+          "away": 2.67,
+          "home": 2.4,
+          "draw": 3.94
         },
         "fair_probs": {
-          "home": 0.3737,
-          "draw": 0.2555,
-          "away": 0.3708
+          "home": 0.3987,
+          "draw": 0.2429,
+          "away": 0.3584
         },
-        "overround": 0.0494,
+        "overround": 0.045,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T17:07:58.759863Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -3380,9 +3380,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "427a6a5f0ff37f41",
+      "data_hash": "672f2c09343cbb8b",
       "needs_resim": false,
-      "sim_hash": "6122b00dbd4c5c2a"
+      "sim_hash": "34625c945f03faf3"
     },
     {
       "match_id": "2026-12-19_TSL_galatasaray_alanyaspor",
@@ -3398,29 +3398,29 @@
       "away_team": "Alanyaspor",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.18,
-        "draw": 8.42,
-        "away": 14.32,
+        "home": 1.17,
+        "draw": 8.53,
+        "away": 15.03,
         "median_h2h": {
           "home": 1.17,
-          "draw": 7.12,
-          "away": 13.435
+          "draw": 7.17,
+          "away": 14.0
         },
         "pinnacle_h2h": {
-          "away": 14.32,
-          "home": 1.18,
-          "draw": 8.42
+          "away": 15.03,
+          "home": 1.17,
+          "draw": 8.53
         },
         "fair_probs": {
-          "home": 0.818,
-          "draw": 0.1146,
-          "away": 0.0674
+          "home": 0.823,
+          "draw": 0.1129,
+          "away": 0.0641
         },
-        "overround": 0.0361,
+        "overround": 0.0385,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T09:37:34.029227Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -3431,9 +3431,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "e40d4898af745f1e",
+      "data_hash": "62ed4a5d9c0f5c74",
       "needs_resim": false,
-      "sim_hash": "36af56923fbb3a7d"
+      "sim_hash": "519434ce803e8c3f"
     },
     {
       "match_id": "2026-12-19_SB_empoli_sampdoria",
@@ -3853,29 +3853,29 @@
       "away_team": "Villarreal",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.23,
-        "draw": 3.67,
-        "away": 2.23,
+        "home": 3.44,
+        "draw": 3.66,
+        "away": 2.17,
         "median_h2h": {
-          "home": 3.1,
-          "draw": 3.5,
-          "away": 2.2
+          "home": 3.25,
+          "draw": 3.6,
+          "away": 2.15
         },
         "pinnacle_h2h": {
-          "home": 3.23,
-          "away": 2.23,
-          "draw": 3.67
+          "home": 3.44,
+          "away": 2.17,
+          "draw": 3.66
         },
         "fair_probs": {
-          "home": 0.3004,
-          "draw": 0.2644,
-          "away": 0.4352
+          "home": 0.2837,
+          "draw": 0.2666,
+          "away": 0.4497
         },
-        "overround": 0.0305,
+        "overround": 0.0248,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -3886,9 +3886,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "9f446bcfed738207",
+      "data_hash": "4ee2a74a6660062b",
       "needs_resim": false,
-      "sim_hash": "7669087400fa8247"
+      "sim_hash": "ff7f63919fdf08e4"
     },
     {
       "match_id": "2026-12-19_LL2_burgos_cf_girona_fc",
@@ -3904,29 +3904,29 @@
       "away_team": "Girona FC",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.89,
-        "draw": 3.19,
-        "away": 2.59,
+        "home": 3.18,
+        "draw": 3.2,
+        "away": 2.48,
         "median_h2h": {
-          "home": 2.8,
-          "draw": 3.15,
-          "away": 2.42
+          "home": 2.95,
+          "draw": 3.1,
+          "away": 2.38
         },
         "pinnacle_h2h": {
-          "home": 2.89,
-          "away": 2.59,
-          "draw": 3.19
+          "home": 3.18,
+          "away": 2.48,
+          "draw": 3.2
         },
         "fair_probs": {
-          "home": 0.3309,
-          "draw": 0.2998,
-          "away": 0.3693
+          "home": 0.3052,
+          "draw": 0.3033,
+          "away": 0.3914
         },
-        "overround": 0.0456,
+        "overround": 0.0302,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -3937,9 +3937,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "2dce7349a0d55730",
+      "data_hash": "0362ed2821d7bf6f",
       "needs_resim": false,
-      "sim_hash": "ae32f7a65f35c209"
+      "sim_hash": "cb622eb25ea777b1"
     },
     {
       "match_id": "2026-12-19_LL2_real_sociedad_b_cordoba",
@@ -3955,29 +3955,29 @@
       "away_team": "Córdoba",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.94,
-        "draw": 3.87,
-        "away": 2.23,
+        "home": 3.04,
+        "draw": 3.86,
+        "away": 2.26,
         "median_h2h": {
-          "home": 2.795,
-          "draw": 3.665,
+          "home": 2.8,
+          "draw": 3.675,
           "away": 2.2
         },
         "pinnacle_h2h": {
-          "away": 2.23,
-          "home": 2.94,
-          "draw": 3.87
+          "away": 2.26,
+          "home": 3.04,
+          "draw": 3.86
         },
         "fair_probs": {
-          "home": 0.3249,
-          "draw": 0.2468,
-          "away": 0.4283
+          "home": 0.3192,
+          "draw": 0.2514,
+          "away": 0.4294
         },
-        "overround": 0.047,
+        "overround": 0.0305,
         "bookmaker_count": 20,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -3988,9 +3988,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "c2952fc27cdad471",
+      "data_hash": "c3822a48ef61d6b5",
       "needs_resim": false,
-      "sim_hash": "612b969adac33366"
+      "sim_hash": "cba928705fd36d5a"
     },
     {
       "match_id": "2026-12-19_SB_ascoli_modena",
@@ -4206,29 +4206,29 @@
       "away_team": "Real Sociedad",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.13,
-        "draw": 10.85,
-        "away": 17.64,
+        "home": 1.16,
+        "draw": 9.94,
+        "away": 14.48,
         "median_h2h": {
-          "home": 1.11,
-          "draw": 10.85,
-          "away": 17.25
+          "home": 1.14,
+          "draw": 9.75,
+          "away": 15.0
         },
         "pinnacle_h2h": {
-          "home": 1.13,
-          "away": 17.64,
-          "draw": 10.85
+          "home": 1.16,
+          "away": 14.48,
+          "draw": 9.94
         },
         "fair_probs": {
-          "home": 0.856,
-          "draw": 0.0892,
-          "away": 0.0548
+          "home": 0.8356,
+          "draw": 0.0975,
+          "away": 0.0669
         },
-        "overround": 0.0338,
+        "overround": 0.0317,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -4239,9 +4239,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "3c81e27740c28e41",
+      "data_hash": "c9818bf72bac7bd9",
       "needs_resim": false,
-      "sim_hash": "c8d61f4045421414"
+      "sim_hash": "3c7d5976e6a2b627"
     },
     {
       "match_id": "2026-12-19_LL2_almeria_real_valladolid_cf",
@@ -4257,29 +4257,29 @@
       "away_team": "Real Valladolid CF",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.84,
-        "draw": 3.8,
-        "away": 4.12,
+        "home": 1.78,
+        "draw": 3.87,
+        "away": 4.68,
         "median_h2h": {
-          "home": 1.8,
-          "draw": 3.65,
-          "away": 3.9
+          "home": 1.73,
+          "draw": 3.7,
+          "away": 4.25
         },
         "pinnacle_h2h": {
-          "home": 1.84,
-          "away": 4.12,
-          "draw": 3.8
+          "home": 1.78,
+          "away": 4.68,
+          "draw": 3.87
         },
         "fair_probs": {
-          "home": 0.5179,
-          "draw": 0.2508,
-          "away": 0.2313
+          "home": 0.5434,
+          "draw": 0.2499,
+          "away": 0.2067
         },
-        "overround": 0.0494,
+        "overround": 0.0339,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T05:43:27.176286Z"
+        "updated_at": "2026-12-19T12:07:37.732970Z"
       },
       "clubelo": {
         "home": null,
@@ -4290,10 +4290,10 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "2bc571743c05cbd6",
+      "data_hash": "4b1e5f3b876aa26d",
       "needs_resim": false,
-      "sim_hash": "0d3121a38c3634a5"
+      "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T12:01:50.903341Z"
+  "odds_updated_at_utc": "2026-12-19T12:07:37.732970Z"
 }
