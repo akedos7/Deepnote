@@ -32,29 +32,29 @@
       "away_team": "Eyüpspor",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.3,
-        "draw": 5.49,
-        "away": 11.4,
+        "home": 1.28,
+        "draw": 5.66,
+        "away": 13.09,
         "median_h2h": {
-          "home": 1.295,
-          "draw": 5.05,
-          "away": 9.62
+          "home": 1.265,
+          "draw": 5.25,
+          "away": 11.0
         },
         "pinnacle_h2h": {
-          "away": 11.4,
-          "home": 1.3,
-          "draw": 5.49
+          "away": 13.09,
+          "home": 1.28,
+          "draw": 5.66
         },
         "fair_probs": {
-          "home": 0.7403,
-          "draw": 0.1753,
-          "away": 0.0844
+          "home": 0.7553,
+          "draw": 0.1708,
+          "away": 0.0739
         },
-        "overround": 0.0391,
+        "overround": 0.0343,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
+        "updated_at": "2026-12-19T09:37:34.029227Z"
       },
       "clubelo": {
         "home": null,
@@ -65,9 +65,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "5f650a9af5d7d6de",
+      "data_hash": "c9519f3c5fa9df09",
       "needs_resim": false,
-      "sim_hash": "ce0588746d5bb997"
+      "sim_hash": "4b87fc4c6cee25da"
     },
     {
       "match_id": "2026-12-19_BL2_fc_st_pauli_hertha_berlin",
@@ -1103,29 +1103,29 @@
       "away_team": "Erzurum BB",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.6,
-        "draw": 4.31,
-        "away": 5.48,
+        "home": 1.55,
+        "draw": 4.61,
+        "away": 5.79,
         "median_h2h": {
-          "home": 1.57,
-          "draw": 4.105,
-          "away": 5.235
+          "home": 1.535,
+          "draw": 4.3,
+          "away": 5.325
         },
         "pinnacle_h2h": {
-          "home": 1.6,
-          "away": 5.48,
-          "draw": 4.31
+          "home": 1.55,
+          "away": 5.79,
+          "draw": 4.61
         },
         "fair_probs": {
-          "home": 0.6013,
-          "draw": 0.2232,
-          "away": 0.1755
+          "home": 0.6235,
+          "draw": 0.2096,
+          "away": 0.1669
         },
-        "overround": 0.0395,
+        "overround": 0.0348,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
+        "updated_at": "2026-12-19T09:37:34.029227Z"
       },
       "clubelo": {
         "home": null,
@@ -1136,9 +1136,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "ed4cc7dc54a24859",
+      "data_hash": "d414bb3bca3ecad3",
       "needs_resim": false,
-      "sim_hash": "ed0d619cbca204eb"
+      "sim_hash": "85ee4427faeb3c37"
     },
     {
       "match_id": "2026-12-19_SA_sassuolo_parma",
@@ -3399,28 +3399,28 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 1.18,
-        "draw": 7.82,
-        "away": 12.54,
+        "draw": 8.42,
+        "away": 14.32,
         "median_h2h": {
           "home": 1.17,
-          "draw": 7.0,
-          "away": 13.0
+          "draw": 7.12,
+          "away": 13.435
         },
         "pinnacle_h2h": {
-          "away": 12.54,
+          "away": 14.32,
           "home": 1.18,
-          "draw": 7.82
+          "draw": 8.42
         },
         "fair_probs": {
-          "home": 0.8032,
-          "draw": 0.1212,
-          "away": 0.0756
+          "home": 0.818,
+          "draw": 0.1146,
+          "away": 0.0674
         },
-        "overround": 0.0551,
-        "bookmaker_count": 21,
+        "overround": 0.0361,
+        "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T16:07:36.961865Z"
+        "updated_at": "2026-12-19T09:37:34.029227Z"
       },
       "clubelo": {
         "home": null,
@@ -3431,9 +3431,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "2bed7d5601a23d39",
+      "data_hash": "e40d4898af745f1e",
       "needs_resim": false,
-      "sim_hash": "49b2359b3f4f0d69"
+      "sim_hash": "36af56923fbb3a7d"
     },
     {
       "match_id": "2026-12-19_SB_empoli_sampdoria",
@@ -4291,5 +4291,5 @@
       "sim_hash": "0d3121a38c3634a5"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T09:22:40.916499Z"
+  "odds_updated_at_utc": "2026-12-19T09:37:34.029227Z"
 }

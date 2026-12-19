@@ -4,7 +4,8 @@
     "ko": "2026-12-18T17:00:00Z",
     "comp": "CDF",
     "sk": "soccer_france_coupe_de_france",
-    "name": "Nice - Toulouse"
+    "name": "Nice - Toulouse",
+    "fail": 1
   },
   "2026-12-18_CDF_nimes_olympique_cannes": {
     "fid": 1653663,
