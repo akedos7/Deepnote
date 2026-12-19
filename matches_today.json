@@ -4004,7 +4004,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Ascoli",
       "away_team": "Modena",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.54,
         "draw": 3.27,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T18:22:45.847715Z"
+  "odds_updated_at_utc": "2026-12-19T18:37:38.417323Z"
 }
