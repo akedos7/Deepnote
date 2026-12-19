@@ -124,5 +124,59 @@
     "ag": 0,
     "source": "odds_api_scores",
     "graded_at_utc": "2026-12-18T19:53:59.685262Z"
+  },
+  "2026-12-18_ELC_west_bromwich_albion_sheffield_united": {
+    "hg": 2,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_ENG1_cambridge_united_stevenage": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_BL1_bayern_munich_werder_bremen": {
+    "hg": 2,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck": {
+    "hg": 2,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_SA_frosinone_lazio": {
+    "hg": 2,
+    "ag": 6,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_SA_lecce_inter_milan": {
+    "hg": 1,
+    "ag": 5,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-18_SB_hellas_verona_cremonese": {
+    "hg": 2,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T07:55:50.301526Z"
   }
 }
