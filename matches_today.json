@@ -30,7 +30,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Torku Konyaspor",
       "away_team": "Eyüpspor",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.28,
         "draw": 5.66,
@@ -4291,5 +4291,5 @@
       "sim_hash": "0d3121a38c3634a5"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T10:22:34.034341Z"
+  "odds_updated_at_utc": "2026-12-19T10:37:37.498784Z"
 }
