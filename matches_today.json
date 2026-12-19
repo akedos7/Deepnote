@@ -3396,7 +3396,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Galatasaray",
       "away_team": "Alanyaspor",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.18,
         "draw": 8.38,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T15:52:38.501085Z"
+  "odds_updated_at_utc": "2026-12-19T16:02:32.624235Z"
 }
