@@ -1152,7 +1152,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Sassuolo",
       "away_team": "Parma",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.77,
         "draw": 3.77,
@@ -1203,7 +1203,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Benevento",
       "away_team": "Pisa",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.37,
         "draw": 3.44,
@@ -1254,7 +1254,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Carrarese",
       "away_team": "Avellino",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.14,
         "draw": 3.25,
@@ -1305,7 +1305,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Juve Stabia",
       "away_team": "Mantova",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.27,
         "draw": 3.45,
@@ -1356,7 +1356,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Padova",
       "away_team": "Cesena FC",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.15,
         "draw": 3.21,
@@ -1407,7 +1407,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Vicenza",
       "away_team": "Südtirol",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.96,
         "draw": 3.03,
@@ -1868,29 +1868,29 @@
       "away_team": "Stoke City",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.65,
-        "draw": 3.56,
-        "away": 2.69,
+        "home": 2.76,
+        "draw": 3.48,
+        "away": 2.62,
         "median_h2h": {
-          "home": 2.565,
+          "home": 2.6,
           "draw": 3.345,
-          "away": 2.625
+          "away": 2.6
         },
         "pinnacle_h2h": {
-          "home": 2.65,
-          "away": 2.69,
-          "draw": 3.56
+          "home": 2.76,
+          "away": 2.62,
+          "draw": 3.48
         },
         "fair_probs": {
-          "home": 0.3664,
-          "draw": 0.2727,
-          "away": 0.3609
+          "home": 0.3513,
+          "draw": 0.2786,
+          "away": 0.3701
         },
-        "overround": 0.03,
+        "overround": 0.0314,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -1901,9 +1901,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "ac4787476f421f22",
+      "data_hash": "fd25ab7619b2e128",
       "needs_resim": false,
-      "sim_hash": "015c0a522c8f1a46"
+      "sim_hash": "8ffcf78360e67ffa"
     },
     {
       "match_id": "2026-12-19_ELC_derby_county_lincoln_city",
@@ -1919,29 +1919,29 @@
       "away_team": "Lincoln City",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.43,
-        "draw": 3.38,
-        "away": 3.1,
+        "home": 2.34,
+        "draw": 3.31,
+        "away": 3.32,
         "median_h2h": {
-          "home": 2.38,
-          "draw": 3.225,
-          "away": 2.995
+          "home": 2.3,
+          "draw": 3.2,
+          "away": 3.1
         },
         "pinnacle_h2h": {
-          "home": 2.43,
-          "away": 3.1,
-          "draw": 3.38
+          "home": 2.34,
+          "away": 3.32,
+          "draw": 3.31
         },
         "fair_probs": {
-          "home": 0.3996,
-          "draw": 0.2873,
-          "away": 0.3132
+          "home": 0.4146,
+          "draw": 0.2931,
+          "away": 0.2922
         },
-        "overround": 0.03,
+        "overround": 0.0307,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -1952,9 +1952,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "ccea7649c8c8ece0",
+      "data_hash": "550a4e762ecb7f62",
       "needs_resim": false,
-      "sim_hash": "b8bc05bdeaadf9bd"
+      "sim_hash": "6a47a23c9171f6cf"
     },
     {
       "match_id": "2026-12-19_ELC_middlesbrough_portsmouth",
@@ -1970,29 +1970,29 @@
       "away_team": "Portsmouth",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.43,
-        "draw": 4.87,
-        "away": 7.74,
+        "home": 1.46,
+        "draw": 4.71,
+        "away": 7.36,
         "median_h2h": {
-          "home": 1.4,
-          "draw": 4.585,
-          "away": 7.1
+          "home": 1.425,
+          "draw": 4.5,
+          "away": 6.925
         },
         "pinnacle_h2h": {
-          "home": 1.43,
-          "away": 7.74,
-          "draw": 4.87
+          "home": 1.46,
+          "away": 7.36,
+          "draw": 4.71
         },
         "fair_probs": {
-          "home": 0.6764,
-          "draw": 0.1986,
-          "away": 0.125
+          "home": 0.663,
+          "draw": 0.2055,
+          "away": 0.1315
         },
-        "overround": 0.0338,
+        "overround": 0.0331,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -2003,9 +2003,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "29f032defea6425c",
+      "data_hash": "81a1811f779f7480",
       "needs_resim": false,
-      "sim_hash": "0fc533c8fb150aea"
+      "sim_hash": "2c76bd84a4b59bad"
     },
     {
       "match_id": "2026-12-19_ELC_norwich_city_wolverhampton_wanderers",
@@ -2022,7 +2022,7 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 3.25,
-        "draw": 3.58,
+        "draw": 3.59,
         "away": 2.25,
         "median_h2h": {
           "home": 3.15,
@@ -2032,18 +2032,18 @@
         "pinnacle_h2h": {
           "home": 3.25,
           "away": 2.25,
-          "draw": 3.58
+          "draw": 3.59
         },
         "fair_probs": {
-          "home": 0.2983,
-          "draw": 0.2708,
-          "away": 0.4309
+          "home": 0.2985,
+          "draw": 0.2703,
+          "away": 0.4312
         },
-        "overround": 0.0315,
+        "overround": 0.0307,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -2054,9 +2054,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "0d742cf19a65b1d1",
+      "data_hash": "b1a6ad84d161a348",
       "needs_resim": false,
-      "sim_hash": "992d827a35c63f86"
+      "sim_hash": "a7eef8664f4c99c8"
     },
     {
       "match_id": "2026-12-19_ELC_southampton_blackburn_rovers",
@@ -2072,29 +2072,29 @@
       "away_team": "Blackburn Rovers",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.58,
-        "draw": 4.59,
-        "away": 5.48,
+        "home": 1.49,
+        "draw": 4.98,
+        "away": 6.17,
         "median_h2h": {
-          "home": 1.57,
-          "draw": 4.3,
-          "away": 5.15
+          "home": 1.46,
+          "draw": 4.7,
+          "away": 5.775
         },
         "pinnacle_h2h": {
-          "away": 5.48,
-          "home": 1.58,
-          "draw": 4.59
+          "away": 6.17,
+          "home": 1.49,
+          "draw": 4.98
         },
         "fair_probs": {
-          "home": 0.6125,
-          "draw": 0.2109,
-          "away": 0.1766
+          "home": 0.6491,
+          "draw": 0.1942,
+          "away": 0.1567
         },
-        "overround": 0.0333,
+        "overround": 0.034,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -2105,9 +2105,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "bc8944915bf3667a",
+      "data_hash": "fd4545781828a57b",
       "needs_resim": false,
-      "sim_hash": "e38380fd17613351"
+      "sim_hash": "55ad72262919a9c2"
     },
     {
       "match_id": "2026-12-19_ELC_wrexham_afc_queens_park_rangers",
@@ -2123,7 +2123,7 @@
       "away_team": "Queens Park Rangers",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.49,
+        "home": 2.48,
         "draw": 3.33,
         "away": 3.05,
         "median_h2h": {
@@ -2133,19 +2133,19 @@
         },
         "pinnacle_h2h": {
           "away": 3.05,
-          "home": 2.49,
+          "home": 2.48,
           "draw": 3.33
         },
         "fair_probs": {
-          "home": 0.39,
-          "draw": 0.2916,
-          "away": 0.3184
+          "home": 0.391,
+          "draw": 0.2912,
+          "away": 0.3179
         },
-        "overround": 0.0298,
+        "overround": 0.0314,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -2156,9 +2156,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "0942bfa00c7b398b",
+      "data_hash": "eecce909384ff841",
       "needs_resim": false,
-      "sim_hash": "593bd13bc53c9c85"
+      "sim_hash": "f600d1d05f47d0e5"
     },
     {
       "match_id": "2026-12-19_ENG1_blackpool_burton_albion",
@@ -3093,28 +3093,28 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 1.42,
-        "draw": 5.02,
-        "away": 7.87,
+        "draw": 5.0,
+        "away": 8.05,
         "median_h2h": {
           "home": 1.4,
-          "draw": 4.92,
+          "draw": 4.9,
           "away": 7.5
         },
         "pinnacle_h2h": {
           "home": 1.42,
-          "away": 7.87,
-          "draw": 5.02
+          "away": 8.05,
+          "draw": 5.0
         },
         "fair_probs": {
-          "home": 0.6834,
-          "draw": 0.1933,
-          "away": 0.1233
+          "home": 0.6847,
+          "draw": 0.1945,
+          "away": 0.1208
         },
-        "overround": 0.0305,
+        "overround": 0.0284,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -3125,9 +3125,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "ada4ea5d36dfe3fe",
+      "data_hash": "1dbf1e4565f8c8c5",
       "needs_resim": false,
-      "sim_hash": "ac4facdd32c1f518"
+      "sim_hash": "245ecb7edf333136"
     },
     {
       "match_id": "2026-12-19_EPL_leeds_united_fulham",
@@ -3143,29 +3143,29 @@
       "away_team": "Fulham",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.9,
-        "draw": 3.54,
-        "away": 4.59,
+        "home": 1.91,
+        "draw": 3.37,
+        "away": 4.87,
         "median_h2h": {
           "home": 1.87,
-          "draw": 3.53,
-          "away": 4.4
+          "draw": 3.4,
+          "away": 4.55
         },
         "pinnacle_h2h": {
-          "away": 4.59,
-          "home": 1.9,
-          "draw": 3.54
+          "away": 4.87,
+          "home": 1.91,
+          "draw": 3.37
         },
         "fair_probs": {
-          "home": 0.5126,
-          "draw": 0.2751,
-          "away": 0.2122
+          "home": 0.5105,
+          "draw": 0.2893,
+          "away": 0.2002
         },
-        "overround": 0.0267,
+        "overround": 0.0256,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -3176,9 +3176,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "0b5ba4647a08c2da",
+      "data_hash": "a6a837803719e8ca",
       "needs_resim": false,
-      "sim_hash": "e5d65928e9d3a977"
+      "sim_hash": "b1ddc5e041c6ebc6"
     },
     {
       "match_id": "2026-12-19_EPL_manchester_city_hull_city",
@@ -3195,28 +3195,28 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 1.22,
-        "draw": 7.62,
-        "away": 12.91,
+        "draw": 7.75,
+        "away": 12.0,
         "median_h2h": {
-          "home": 1.22,
-          "draw": 7.4,
-          "away": 12.0
+          "home": 1.2,
+          "draw": 7.5,
+          "away": 12.2
         },
         "pinnacle_h2h": {
-          "away": 12.91,
+          "away": 12.0,
           "home": 1.22,
-          "draw": 7.62
+          "draw": 7.75
         },
         "fair_probs": {
-          "home": 0.7971,
-          "draw": 0.1276,
-          "away": 0.0753
+          "home": 0.7942,
+          "draw": 0.125,
+          "away": 0.0807
         },
-        "overround": 0.0284,
+        "overround": 0.032,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -3227,9 +3227,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "815b3ea235720a82",
+      "data_hash": "ebb58c3c340f9233",
       "needs_resim": false,
-      "sim_hash": "0f6d5a1c7c467b0b"
+      "sim_hash": "5118e7c62665e719"
     },
     {
       "match_id": "2026-12-19_LL_valencia_espanyol",
@@ -3803,8 +3803,8 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 1.93,
-        "draw": 3.91,
-        "away": 3.97,
+        "draw": 3.92,
+        "away": 3.96,
         "median_h2h": {
           "home": 1.9,
           "draw": 3.9,
@@ -3812,19 +3812,19 @@
         },
         "pinnacle_h2h": {
           "home": 1.93,
-          "away": 3.97,
-          "draw": 3.91
+          "away": 3.96,
+          "draw": 3.92
         },
         "fair_probs": {
           "home": 0.5051,
-          "draw": 0.2493,
-          "away": 0.2456
+          "draw": 0.2487,
+          "away": 0.2462
         },
         "overround": 0.0258,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:37:37.666514Z"
+        "updated_at": "2026-12-19T14:05:20.773742Z"
       },
       "clubelo": {
         "home": null,
@@ -3835,9 +3835,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "94627c7cb41ca18d",
+      "data_hash": "3ed897f982b7bfec",
       "needs_resim": false,
-      "sim_hash": "6a663e703460af1d"
+      "sim_hash": "8527cb8c1bd8af00"
     },
     {
       "match_id": "2026-12-19_LL_ca_osasuna_villarreal",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T13:52:41.375246Z"
+  "odds_updated_at_utc": "2026-12-19T14:05:20.773742Z"
 }
