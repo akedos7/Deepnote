@@ -204,7 +204,8 @@ def fd_rows(code, season, allow_net):
                      "hg": int(float(r["FTHG"])), "ag": int(float(r["FTAG"])),
                      "hthg": num("HTHG"), "htag": num("HTAG"),
                      "hc": num("HC"), "ac": num("AC"), "hy": num("HY"), "ay": num("AY"),
-                     "hr": num("HR"), "ar": num("AR"), "referee": r.get("Referee") or None})
+                     "hr": num("HR"), "ar": num("AR"), "referee": r.get("Referee") or None,
+                     "hsh": num("HS"), "ash": num("AS"), "hst": num("HST"), "ast": num("AST"), "hf": num("HF"), "af": num("AF")})
     return rows
 
 
@@ -288,7 +289,7 @@ def collect(recs, results, allow_net, now, include_cup_et=False):
         for r in items:
             m = match_fd(r, rows)
             if m:
-                res = {k: m[k] for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar", "referee")}
+                res = {k: m.get(k) for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar", "referee", "hsh", "ash", "hst", "ast", "hf", "af")}
                 res.update(source="football-data", matched_as=f"{m['home']} - {m['away']}",
                            graded_at_utc=now.isoformat().replace("+00:00", "Z"))
                 results[r["match_id"]] = res
@@ -304,7 +305,7 @@ def collect(recs, results, allow_net, now, include_cup_et=False):
         a = afres.get(r["match_id"])
         if r["match_id"] in results or not a or a.get("hg") is None:
             continue
-        res = {k: a.get(k) for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar")}
+        res = {k: a.get(k) for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar", "hsh", "ash", "hst", "ast", "hf", "af", "gm", "hy1", "ay1")}
         res.update(source="api_football", graded_at_utc=now.isoformat().replace("+00:00", "Z"))
         results[r["match_id"]] = res
         hit += 1
@@ -363,7 +364,7 @@ def enrich_from_af(results):
         if not r or a.get("hg") is None or (r.get("hg"), r.get("ag")) != (a["hg"], a["ag"]):
             continue
         ch = False
-        for k in ("hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar"):
+        for k in ("hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar", "hsh", "ash", "hst", "ast", "hf", "af", "gm", "hy1", "ay1"):
             if r.get(k) is None and a.get(k) is not None:
                 r[k] = a[k]
                 ch = True

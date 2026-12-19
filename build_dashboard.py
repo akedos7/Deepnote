@@ -77,9 +77,9 @@ def results_merged():
             continue
         r = res.get(mid)
         if r is None:
-            res[mid] = {k: a.get(k) for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar")}
+            res[mid] = {k: a.get(k) for k in ("hg", "ag", "hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar", "hsh", "ash", "hst", "ast", "hf", "af", "gm", "hy1", "ay1")}
         elif (r.get("hg"), r.get("ag")) == (a["hg"], a["ag"]):
-            for k in ("hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar"):
+            for k in ("hthg", "htag", "hc", "ac", "hy", "ay", "hr", "ar", "hsh", "ash", "hst", "ast", "hf", "af", "gm", "hy1", "ay1"):
                 if r.get(k) is None and a.get(k) is not None:
                     r[k] = a[k]
     return res

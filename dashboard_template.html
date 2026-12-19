@@ -368,16 +368,21 @@ const TIERS=[{k:'toprak',n:'Toprak',d:'banko',p:[.80,.95],cp:[.35,1]},{k:'su',n:
  {k:'ruzgar',n:'Rüzgâr',d:'ortalama',p:[.50,.65],cp:[.05,.15]},{k:'ates',n:'Ateş',d:'sürpriz',p:[.35,.50],cp:[.01,.05]},
  {k:'simsek',n:'Şimşek',d:'uçuk',p:[.15,.35],cp:[0,.01]}];
 const TBY=Object.fromEntries(TIERS.map(t=>[t.k,t]));
-const FAMS=['Taraf','Gol','Kombo','Yarı','Skor','Korner','Kart'];
+const FAMS=['Taraf','Gol','Kombo','Yarı','Skor','Korner','Kart','İstatistik'];
 const FAMOF={MS:'Taraf',CS:'Taraf',HCP:'Taraf',FG:'Taraf',OU:'Gol',TH:'Gol',TA:'Gol',TG:'Gol',KG:'Gol',TC:'Gol',
  MSKG:'Kombo',MSOU:'Kombo',KGOU:'Kombo',H1MSKG:'Kombo',H1MSOU:'Kombo',
  H1:'Yarı',H1KG:'Yarı',H1OU:'Yarı',H1CS:'Yarı',H1TH:'Yarı',H1TA:'Yarı',H2:'Yarı',H2KG:'Yarı',H2OU:'Yarı',HTFT:'Yarı',MORE:'Yarı',
  SC:'Skor',H1SC:'Skor',CO:'Korner',CR:'Korner',CTC:'Korner',CM:'Korner',CH:'Korner',CA:'Korner',CN1:'Korner',CN3:'Korner',CN5:'Korner',H1CO:'Korner',H1CR:'Korner',
- YO:'Kart',YH:'Kart',YA:'Kart',YM:'Kart',RED:'Kart'};
-const MEASURED=new Set(['MS','CS','OU','KG','CO','YO']);   // geriye donuk testte olculmus aileler
+ YO:'Kart',YH:'Kart',YA:'Kart',YM:'Kart',RED:'Kart',
+ MARG:'Taraf',GM:'Gol',WHH:'Yarı',WHA:'Yarı',WBH:'Yarı',WBA:'Yarı',BHU:'Yarı',BHO:'Yarı',BKG:'Yarı',SBH:'Yarı',SBA:'Yarı',TMH:'Yarı',TMA:'Yarı',H1TC:'Yarı',
+ CHC:'Korner',H1YO:'Kart',KMB:'Kombo',KMTH:'Kombo',KMTA:'Kombo',
+ SHT:'İstatistik',SHH:'İstatistik',SHA:'İstatistik',SHM:'İstatistik',STT:'İstatistik',STH:'İstatistik',STA:'İstatistik',STM:'İstatistik',
+ FLT:'İstatistik',FLH:'İstatistik',FLA:'İstatistik',FLM:'İstatistik'};
+const MEASURED=new Set(['MS','CS','OU','KG','CO','YO','SHT','SHH','SHA','STT','STH','STA','FLT']);   // geriye donuk testte olculmus pazarlar
 let K={view:'kur',mode:'pct',tiers:['toprak','su','ruzgar'],fams:FAMS.slice(),nmin:3,nmax:6,target:'',start:100,coupons:[],shown:[],exported:null};
 try{const o=JSON.parse(localStorage.getItem(KS)||'{}');delete o.prof;delete o.n;Object.assign(K,o)}catch(e){}
 if(!Array.isArray(K.tiers)||!K.tiers.length)K.tiers=['toprak','su','ruzgar'];if(!Array.isArray(K.fams)||!K.fams.length)K.fams=FAMS.slice();
+if(!K.famv){K.famv=2;if(!K.fams.includes('İstatistik'))K.fams.push('İstatistik')}
 const ksave=()=>{try{localStorage.setItem(KS,JSON.stringify(Object.assign({},K,{shown:K.shown.slice(0,12)})))}catch(e){toast('Kayıt yapılamadı: telefon depolaması dolu olabilir')}};
 const KMODE={pct:'Yüzde',mix:'Harman'};
 const tierOfP=p=>TIERS.find(t=>p>=t.p[0]&&(p<t.p[1]||(t.k==='toprak'&&p<=t.p[1])))||null;
@@ -390,7 +395,7 @@ function groupIds(id){const c=catInfo(id);return c?(D.cat||[]).filter(x=>x[1]===
 function kProb(v,id){const pre=id.split('_')[0];const od=v.od||{};
  if(pre==='MS'||pre==='CS'){const m=has(v.mkt)?{MS_1:v.mkt['1'],MS_X:v.mkt['X'],MS_2:v.mkt['2']}:devig(od,['MS_1','MS_X','MS_2']);
   if(m){const p=pre==='MS'?m[id]:id==='CS_1X'?m.MS_1+m.MS_X:id==='CS_12'?m.MS_1+m.MS_2:m.MS_X+m.MS_2;return{p,src:'Piyasa',olc:true}}}
- if(pre!=='MS'&&pre!=='CS'&&!['SC','H1SC','YO','YH','YA','YM','RED'].includes(pre)){const g=groupIds(id);if(g.length<=12&&g.every(i=>od[i]>1)){
+ if(pre!=='MS'&&pre!=='CS'&&!['SC','H1SC','YO','YH','YA','YM','RED','KMB','KMTH','KMTA','MARG'].includes(pre)){const g=groupIds(id);if(g.length<=12&&g.every(i=>od[i]>1)){
   const pairs=/_(O|U)$/.test(id)?[id.replace(/_[OU]$/,'_O'),id.replace(/_[OU]$/,'_U')]:g;const m=devig(od,pairs);if(m&&m[id]!=null)return{p:m[id],src:'Piyasa',olc:true}}}
  if(pre==='YO'||pre==='YH'||pre==='YA'||pre==='YM'||pre==='RED'){const pr=v.pro||{};if(pr.deg)return null}
  const q=engP(v,id);if(!q)return null;const src=q.eng==='pro'?'PRO':'Motor 1';
@@ -555,7 +560,7 @@ HELP_HTML=`<div class="help">
 <dt>PRO ⇄ Motor 1</dt><dd>Üstteki düğmeyle ya da ekranı sağa-sola kaydırarak motorlar arasında geçilir. Her panel yalnız kendi motorunun tahminini gösterir; açtığın maçın detayları ve bütün pazarlar da o motorundur.</dd>
 <dt>Filtreler</dt><dd>Birden fazlasını aynı anda seçebilirsin; seçilen pazar koşullarının hepsine uyan maçlar kalır. Lig ve veri düzeyi seçimlerinde seçtiklerinden herhangi biri yeter. "Temizle" hepsini kaldırır.</dd>
 <dt>☰ Menü</dt><dd>Karne, Rehber, verileri yenile, açık kartları kapat.</dd>
-<dt>Kupon</dt><dd>Beş kademe, ayağın tutma olasılığına göre: <b>Toprak</b> %80–95 (banko), <b>Su</b> %65–80 (standart), <b>Rüzgâr</b> %50–65 (ortalama), <b>Ateş</b> %35–50 (sürpriz), <b>Şimşek</b> %15–35 (uçuk). Birden fazla kademe seçersen kupon her birinden en az bir ayak içerir. Pazar aileleri (Taraf, Gol, Kombo, Yarı, Skor, Korner, Kart) ve maç sayısı (en az–en çok) serbest. <b>Yüzde</b> modu yalnız olasılıkla kurar ve adil oran (1 / olasılık) yazar; <b>Harman</b> oranı gelmiş pazarlarda şirketlerin ortalama oranını da kullanır. "Ölçülmedi" etiketi: motorun o pazardaki isabeti henüz karneyle doğrulanmadı. Arşive kaydedilen kupon maç bitince ✓/✗ alır; haftada bir "Dışa aktar" dosyasını GitHub'da coupons/ klasörüne yükle. Geriye dönük testte hiçbir profil MS/ÇŞ/2.5 ayaklarıyla kâr etmedi; kupon bir veri toplama aracıdır.</dd>
+<dt>Kupon</dt><dd>Beş kademe, ayağın tutma olasılığına göre: <b>Toprak</b> %80–95 (banko), <b>Su</b> %65–80 (standart), <b>Rüzgâr</b> %50–65 (ortalama), <b>Ateş</b> %35–50 (sürpriz), <b>Şimşek</b> %15–35 (uçuk). Birden fazla kademe seçersen kupon her birinden en az bir ayak içerir. Pazar aileleri (Taraf, Gol, Kombo, Yarı, Skor, Korner, Kart, İstatistik: şut, isabetli şut, faul) ve maç sayısı (en az–en çok) serbest. <b>Yüzde</b> modu yalnız olasılıkla kurar ve adil oran (1 / olasılık) yazar; <b>Harman</b> oranı gelmiş pazarlarda şirketlerin ortalama oranını da kullanır. "Ölçülmedi" etiketi: motorun o pazardaki isabeti henüz karneyle doğrulanmadı. Arşive kaydedilen kupon maç bitince ✓/✗ alır; haftada bir "Dışa aktar" dosyasını GitHub'da coupons/ klasörüne yükle. Geriye dönük testte hiçbir profil MS/ÇŞ/2.5 ayaklarıyla kâr etmedi; kupon bir veri toplama aracıdır.</dd>
 <dt>Kaldığın yer</dt><dd>Uygulamadan çıkıp dönünce sekme, motor, filtreler, açık kartlar ve kaydırma yerin korunur; yeni veri varsa sayfa kapanmadan güncellenir.</dd></dl>
 <h3>İki motor</h3>
 <table><tr><th></th><th>Motor 1</th><th>PRO</th></tr>

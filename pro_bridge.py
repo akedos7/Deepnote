@@ -67,7 +67,7 @@ def write_json_atomic(path, payload):
     os.replace(tmp, path)
 
 
-BRIDGE_VERSION = 7          # hesap yontemi degisince eski tahminler yeniden hesaplanir
+BRIDGE_VERSION = 8          # hesap yontemi degisince eski tahminler yeniden hesaplanir
 
 
 def signature(m):
@@ -805,7 +805,14 @@ def iddaa_for(msp, im, ctx, code, m, S):
             rm_ = msp.referee_mod(code, ctx.referees.get((msp.canon(m["home_team"]), msp.canon(m["away_team"]))), ctx)
             f = rm_["cards"] ** 0.5
             red = (L.red[0] * f, L.red[1] * f)
-        return im.compute(M.tolist() if hasattr(M, "tolist") else M, ht, corners, yellow, red)
+        rm_f = msp.referee_mod(code, ctx.referees.get((msp.canon(m["home_team"]), msp.canon(m["away_team"]))), ctx)
+        extra = {}
+        for stat, key in (("shots", "shots"), ("sot", "sot"), ("fouls", "fouls")):
+            q = msp.rate_lams(stat, code, m["home_team"], m["away_team"], ctx)
+            if q and q.get("r"):
+                f = rm_f["fouls"] if stat == "fouls" else 1.0
+                extra[key] = (q["lh"] * f, q["la"] * f, q["r"])
+        return im.compute(M.tolist() if hasattr(M, "tolist") else M, ht, corners, yellow, red, **extra)
     except Exception as e:                       # iddaa pazarlari olmasa da ana tahmin kalsin
         print(f"  UYARI iddaa pazarlari: {m['home_team']} - {m['away_team']}: {e}")
         return []

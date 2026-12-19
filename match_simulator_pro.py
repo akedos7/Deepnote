@@ -88,7 +88,7 @@ ODDS_KEYS = {
 }
 for _c, _k in ODDS_KEYS.items():
     DOMESTIC[_c]["odds"] = _k
-STATS = {"corners": ("HC", "AC"), "yellow": ("HY", "AY"), "fouls": ("HF", "AF")}
+STATS = {"corners": ("HC", "AC"), "yellow": ("HY", "AY"), "fouls": ("HF", "AF"), "shots": ("HS", "AS"), "sot": ("HST", "AST")}
 KEEP_COLS = {"Date", "HomeTeam", "AwayTeam", "Referee", "FTHG", "FTAG", "HTHG", "HTAG", "HS", "AS", "HST", "AST",
              "HF", "AF", "HC", "AC", "HY", "AY", "HR", "AR"}
 NUM_COLS = ["FTHG", "FTAG", "HTHG", "HTAG", "HS", "AS", "HST", "AST", "HF", "AF", "HC", "AC", "HY", "AY", "HR", "AR"]
@@ -1454,7 +1454,7 @@ def backtest(args):
             train = df[df.Date < s]
             blk = test[(test.Date >= s) & (test.Date < s + pd.Timedelta(days=28))]
             dc = DixonColes().fit(train, ref_date=s)
-            rms = {k: fit_rate_model(train, h, a, ref_date=s) for k, (h, a) in STATS.items() if k != "fouls"}
+            rms = {k: fit_rate_model(train, h, a, ref_date=s) for k, (h, a) in STATS.items() if k not in ("fouls", "shots", "sot")}
             tail = train.tail(760)
             base_g = float(((tail.FTHG + tail.FTAG) > 2.5).mean())
             lines = {}

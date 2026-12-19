@@ -214,3 +214,16 @@ run_cycle.py (15 dk)
   - Maç sayısı en az–en çok (1–12), hedef toplam oran isteğe bağlı. Bir maçtan bir ayak.
   - Motorun hesaplamadığı iddaa pazarları: oyuncu, takım istatistiği (şut/faul/taç/ofsayt), özel bahisler, gol+korner+kart kombo; ayrıca hesaplanabilir ama eklenmemiş: kaç farkla kazanır, yarı kazanır, her iki yarıda Alt/Üst 1.5, 1Y&2Y KG, MS+Alt/Üst 4.5, korner handikap, 1Y kart.
 - Arşiv telefonda (localStorage deepnote_kupon_v1); ayaklar gün dosyalarındaki r vektörüyle ✓/✗; sanal kasa her kupon 1 birim. "Dışa aktar" → coupons/*.json → build_dashboard.coupon_ledger() bulutta puanlar (D.ck).
+
+## Pazar kataloğu v2 (19.12.2026)
+- iddaa_markets.compute: 269 → 481 seçenek. YENİ PAZARLAR HEP SONA EKLENİR (panel vektörleri katalog sırasına bağlı; eski 269 kimliğin sırası değişmedi).
+  Yeni: Hangi Takım Kaç Farkla (MARG), MS+Alt/Üst 4.5, Ev/Dep Yarı Kazanır (WHH/WHA), Her İki Yarıyı Kazanır (WBH/WBA), Her İki Yarıda Alt/Üst 1.5 (BHU/BHO),
+  1. ve 2. Yarıda KG (BKG), Ev/Dep Her İki Yarıda Gol (SBH/SBA), Hangi Yarıda Daha Fazla Gol (TMH/TMA), 1. Yarı Tek/Çift (H1TC), Gol Dakika Aralığı 0-5…0-30 (GM, yaklaşık),
+  Korner Handikap (CHC_A/H), 1. Yarı Sarı Kart (H1YO, yaklaşık %40 pay), Karşılaşma Kombo gol+korner+kart (KMB), Takım Kombo gol+korner (KMTH/KMTA),
+  Toplam/Ev/Dep Şut (SHT/SHH/SHA), İsabetli Şut (STT/STH/STA), Faul (FLT/FLH/FLA), Hangi Takım Daha Çok Şut/İsabetli/Faul (SHM/STM/FLM).
+- match_simulator_pro.STATS'a shots (HS/AS) ve sot (HST/AST) eklendi; pro_bridge.iddaa_for şut/isabetli/faul (hakem faul çarpanıyla) dağılımlarını geçirir. BRIDGE_VERSION 8.
+- Geriye dönük beceri (16.672 maç): toplam şut 24.5 %+3.7, isabetli 8.5 %+3.0, ev şut %+7.5, ev isabetli %+5.9, faul %+4.7, korner 9.5 %+1.0. Bu yüzden panelde şut/isabetli/faul "ölçüldü".
+- Sonuç verisi: fetch_lineups.parse_fixture_result artık hsh/ash (şut), hst/ast (isabetli), hf/af (faul), hoff/aoff (ofsayt), gm (90 dk gol dakikaları), hy1/ay1 (ilk yarı sarı) yazar; football-data satırları da HS/HST/HF taşır.
+- Kombo pazarları bileşenleri bağımsız sayar (gol-korner ilişkisi ölçülmedi). Lig verisi olmayan kupa maçlarında şut/faul havuz ortalamasıdır (takıma özel değil; "düşük veri").
+- API-Football koruması: üst üste 3 hatada o turda durur, günlük kota hatasında gün boyu durur, hatalar af_state.json "last_errors"a yazılır; maç sonu isteği bir maç için en fazla 4 kez denenir.
+- 19.12 sabahı tespit: her döngüde ~21 istek hatayla dönüyordu (sayaç 399, API'nin kalanı 99'da sabit), bugünün eşleştirmesi yapılamadı. Hata metni bulut kaydında; nedeni belirlenecek.

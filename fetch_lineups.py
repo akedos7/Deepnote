@@ -77,6 +77,9 @@ class AF:
             state.update(day=day, used=0, remaining=None)
         self.errors = []
         self.blocked, self.n_run, self.t0, self.last_call = False, 0, time.monotonic(), 0.0
+        self.fail_streak = 0
+        if state.get("exhausted_day") == day:         # gunluk kota bitti: 00:00 UTC'ye kadar istek yok
+            self.blocked = True
 
     def left(self):
         if self.blocked or self.n_run >= MAX_PER_RUN or time.monotonic() - self.t0 > MAX_RUN_SEC:
@@ -101,6 +104,20 @@ class AF:
 
     sleep_ok = True
 
+    def _fail(self, msg):
+        """Hata kaydi: durum dosyasina da yazilir (bulut kaydina bakmadan teshis icin). Ust uste 3 hata -> bu turda dur."""
+        self.errors.append(msg)
+        le = self.state.setdefault("last_errors", [])
+        le.append(f"{datetime.now(timezone.utc).strftime('%d.%m %H:%M')}Z {msg}"[:300])
+        del le[:-10]
+        self.fail_streak += 1
+        low = msg.lower()
+        if "request limit for the day" in low or ("requests" in low and "limit" in low and "minute" not in low):
+            self.state["exhausted_day"] = self.state.get("day")
+            self.blocked = True
+        if self.fail_streak >= 3:
+            self.blocked = True
+
     def get(self, path, **params):
         if self.left() <= 0:
             return None
@@ -112,17 +129,17 @@ class AF:
                 if e.code != 429:
                     raise
                 # dakikalik sinir: bir dakika bekle, bir kez daha dene; yine olmazsa bu turda birak
-                self.errors.append(f"{path}: HTTP 429 (dakikalik sinir), 61 sn bekleniyor")
+                self._fail(f"{path}: HTTP 429 (dakikalik sinir), 61 sn bekleniyor")
                 if self.sleep_ok:
                     time.sleep(61)
                 hd, body = self._open(url)
         except urllib.error.HTTPError as e:
-            self.errors.append(f"{path}: HTTP {e.code}" + (" -> bu turda API-Football durduruldu" if e.code == 429 else ""))
+            self._fail(f"{path}: HTTP {e.code}" + (" -> bu turda API-Football durduruldu" if e.code == 429 else ""))
             if e.code == 429:
                 self.blocked = True
             return None
         except Exception as e:
-            self.errors.append(f"{path}: {e}")
+            self._fail(f"{path}: {e}")
             return None
         self.n_run += 1
         self.state["used"] = int(self.state.get("used", 0)) + 1
@@ -130,8 +147,9 @@ class AF:
             self.state["remaining"] = int(hd["x-ratelimit-requests-remaining"])
         errs = body.get("errors")
         if errs and (isinstance(errs, dict) and errs or isinstance(errs, list) and errs):
-            self.errors.append(f"{path}: {errs}")
+            self._fail(f"{path}: {errs}")
             return None
+        self.fail_streak = 0
         return body
 
 
@@ -404,6 +422,29 @@ def parse_fixture_result(f):
             # kart istatistiginde "None" = 0 kart (istatistik listesi doluysa)
             out["hy"], out["ay"] = _stat(hs, "Yellow Cards") or 0, _stat(as_, "Yellow Cards") or 0
             out["hr"], out["ar"] = _stat(hs, "Red Cards") or 0, _stat(as_, "Red Cards") or 0
+            out["hsh"], out["ash"] = _stat(hs, "Total Shots"), _stat(as_, "Total Shots")
+            out["hst"], out["ast"] = _stat(hs, "Shots on Goal"), _stat(as_, "Shots on Goal")
+            out["hf"], out["af"] = _stat(hs, "Fouls"), _stat(as_, "Fouls")
+            out["hoff"], out["aoff"] = _stat(hs, "Offsides"), _stat(as_, "Offsides")
+    # olaylar: gol dakikalari (90 dk; uzatma devresi haric) ve ilk yari sari kartlari
+    ev = f.get("events")
+    if isinstance(ev, list) and ev:
+        gm, y1 = [], {"h": 0, "a": 0}
+        for e in ev:
+            tm = (e.get("time") or {}).get("elapsed")
+            typ, det = (e.get("type") or ""), (e.get("detail") or "")
+            if tm is None:
+                continue
+            if typ == "Goal" and det != "Missed Penalty" and tm <= 90 + 15:
+                if tm <= 120 and not ((e.get("comments") or "") == "Penalty Shootout"):
+                    gm.append(int(tm))
+            if typ == "Card" and det == "Yellow Card" and tm <= 45:
+                y1["h" if (e.get("team") or {}).get("id") == hid else "a"] += 1
+        # yalniz gol sayisi skorla tutarliysa (90 dk) dakika listesini kaydet
+        reg = [x for x in gm if x <= 90 + 10]
+        if len(reg) >= out["hg"] + out["ag"]:
+            out["gm"] = sorted(reg)[: out["hg"] + out["ag"]] if st == "FT" else None
+        out["hy1"], out["ay1"] = y1["h"], y1["a"]
     out["status"] = st
     return out
 
@@ -698,7 +739,7 @@ def main():
             continue
         need_res = mid not in afres
         need_pl = fid in lineup_fids and fid not in done
-        if not (need_res or need_pl):
+        if not (need_res or need_pl) or int(ln.get("fail", 0)) >= 4:
             continue
         # oncelik: football-data'si olmayan (kupa/UEFA) maclar, sonra ilk 11'i cekilmis maclar, sonra ligler
         rank = 0 if ln.get("comp") not in FD_COMPS else (1 if need_pl else 2)
@@ -709,6 +750,8 @@ def main():
             break
         body = af.get("fixtures", id=fid)
         if body is None:
+            if not af.blocked:
+                links[mid]["fail"] = int(links[mid].get("fail", 0)) + 1
             continue
         f = ((body.get("response") or [None])[0]) or {}
         res = parse_fixture_result(f)

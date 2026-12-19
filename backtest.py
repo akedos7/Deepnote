@@ -240,6 +240,16 @@ def run_league(code, df, now, cups=None):
                 rec["fr"] = nb_total_over(lh * rm["fouls"], la * rm["fouls"], fm.r, foul_line, 70)
                 rec["fn"] = int(r.HF + r.AF)
                 rec["flh"], rec["fla"], rec["frr"], rec["hf"], rec["af"] = lh, la, fm.r, int(r.HF), int(r.AF)
+            # sut ve isabetli sut (v2 pazarlari icin olcum)
+            for stat, hc_, ac_, line, key in (("shots", "HS", "AS", 24.5, "sh"), ("sot", "HST", "AST", 8.5, "st")):
+                sm = rates.get(stat)
+                hv, av = getattr(r, hc_, np.nan), getattr(r, ac_, np.nan)
+                if sm and not (np.isnan(hv) or np.isnan(av)):
+                    lh, la, _, _ = sm.lams(r.HomeTeam, r.AwayTeam)
+                    rec[key] = nb_total_over(lh, la, sm.r, line, 80)
+                    rec[f"_{key}"] = int(hv + av > line)
+                    rec[f"{key}h"] = nb_total_over(lh, 0.0, sm.r, line / 2, 60)
+                    rec[f"_{key}h"] = int(hv > line / 2)
             recs.append(rec)
     return recs
 
@@ -601,7 +611,8 @@ def report(R, now, coverage, lineup_info, fat_info=""):
     blocks = {}
     for key, yk, nm in (("o25", "_o25", "2.5 Üst"), ("btts", "_btts", "KG Var"), ("c95", "_c95", "Korner 9.5 Üst"),
                         ("y35r", "_y35", "Sarı 3.5 Üst"), ("y45r", "_y45", "Sarı 4.5 Üst"), ("redr", "rn", "Kırmızı kart var"),
-                        ("fr", "_f", "Faul çizgi üstü")):
+                        ("fr", "_f", "Faul çizgi üstü"), ("sh", "_sh", "Şut 24.5 Üst"), ("st", "_st", "İsabetli şut 8.5 Üst"),
+                        ("shh", "_shh", "Ev şut 12.25 Üst"), ("sth", "_sth", "Ev isabetli 4.25 Üst")):
         xs, line = binary_block(R, key, yk, nm)
         blocks[nm] = xs
         P(line)
