@@ -1460,29 +1460,29 @@
       "away_team": "SC Paderborn",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.6,
-        "draw": 4.76,
-        "away": 5.05,
+        "home": 1.52,
+        "draw": 4.96,
+        "away": 5.83,
         "median_h2h": {
-          "home": 1.59,
-          "draw": 4.5,
-          "away": 4.75
+          "home": 1.5,
+          "draw": 4.96,
+          "away": 5.4
         },
         "pinnacle_h2h": {
-          "home": 1.6,
-          "away": 5.05,
-          "draw": 4.76
+          "home": 1.52,
+          "away": 5.83,
+          "draw": 4.96
         },
         "fair_probs": {
-          "home": 0.605,
-          "draw": 0.2034,
-          "away": 0.1917
+          "home": 0.6381,
+          "draw": 0.1955,
+          "away": 0.1664
         },
-        "overround": 0.0331,
+        "overround": 0.031,
         "bookmaker_count": 23,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:37:39.706855Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1493,9 +1493,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "103aa72f8382aa4f",
+      "data_hash": "60c61a6cebd06e10",
       "needs_resim": false,
-      "sim_hash": "144b40ea3d0daf5b"
+      "sim_hash": "56c76cb9f61c93f5"
     },
     {
       "match_id": "2026-12-19_BL1_bayer_leverkusen_eintracht_frankfurt",
@@ -1511,29 +1511,29 @@
       "away_team": "Eintracht Frankfurt",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.44,
-        "draw": 5.67,
-        "away": 6.01,
+        "home": 1.43,
+        "draw": 5.77,
+        "away": 6.2,
         "median_h2h": {
-          "home": 1.44,
-          "draw": 5.4,
-          "away": 5.75
+          "home": 1.41,
+          "draw": 5.5,
+          "away": 6.0
         },
         "pinnacle_h2h": {
-          "home": 1.44,
-          "away": 6.01,
-          "draw": 5.67
+          "home": 1.43,
+          "away": 6.2,
+          "draw": 5.77
         },
         "fair_probs": {
-          "home": 0.6695,
-          "draw": 0.17,
-          "away": 0.1604
+          "home": 0.6764,
+          "draw": 0.1676,
+          "away": 0.156
         },
-        "overround": 0.0372,
+        "overround": 0.0339,
         "bookmaker_count": 23,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:37:39.706855Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1544,9 +1544,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "577cbeadbc595408",
+      "data_hash": "0c8c0bd4d34ab911",
       "needs_resim": false,
-      "sim_hash": "5c093a7eee762c48"
+      "sim_hash": "ca1fc6e657aa329a"
     },
     {
       "match_id": "2026-12-19_BL1_elversberg_hamburger_sv",
@@ -1562,29 +1562,29 @@
       "away_team": "Hamburger SV",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.75,
-        "draw": 4.31,
-        "away": 4.35,
+        "home": 1.7,
+        "draw": 4.26,
+        "away": 4.8,
         "median_h2h": {
-          "home": 1.73,
-          "draw": 4.15,
-          "away": 4.3
+          "home": 1.68,
+          "draw": 4.2,
+          "away": 4.5
         },
         "pinnacle_h2h": {
-          "home": 1.75,
-          "away": 4.35,
-          "draw": 4.31
+          "home": 1.7,
+          "away": 4.8,
+          "draw": 4.26
         },
         "fair_probs": {
-          "home": 0.553,
-          "draw": 0.2245,
-          "away": 0.2225
+          "home": 0.5704,
+          "draw": 0.2276,
+          "away": 0.202
         },
-        "overround": 0.0333,
+        "overround": 0.0313,
         "bookmaker_count": 23,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:37:39.706855Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1595,9 +1595,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "6c14fa40d644bb4f",
+      "data_hash": "df116ea8a6f3d8e4",
       "needs_resim": false,
-      "sim_hash": "f4e325f930d4b169"
+      "sim_hash": "02ea26cc38ac796d"
     },
     {
       "match_id": "2026-12-19_BL1_fsv_mainz_05_1_fc_koln",
@@ -1613,29 +1613,29 @@
       "away_team": "1. FC Köln",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.07,
+        "home": 2.13,
         "draw": 3.88,
-        "away": 3.44,
+        "away": 3.34,
         "median_h2h": {
-          "home": 2.0,
-          "draw": 3.75,
-          "away": 3.4
+          "home": 2.05,
+          "draw": 3.82,
+          "away": 3.25
         },
         "pinnacle_h2h": {
-          "away": 3.44,
-          "home": 2.07,
+          "away": 3.34,
+          "home": 2.13,
           "draw": 3.88
         },
         "fair_probs": {
-          "home": 0.4683,
-          "draw": 0.2499,
-          "away": 0.2818
+          "home": 0.4573,
+          "draw": 0.251,
+          "away": 0.2916
         },
-        "overround": 0.0315,
+        "overround": 0.0266,
         "bookmaker_count": 23,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:37:39.706855Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1646,9 +1646,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "3921ad97e5936500",
+      "data_hash": "647dcdcc56f41014",
       "needs_resim": false,
-      "sim_hash": "525a789c3c7e77ab"
+      "sim_hash": "47fe0e12d4de4a44"
     },
     {
       "match_id": "2026-12-19_CDF_fc_chambly_oise_sas_epinal",
@@ -1665,28 +1665,28 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 1.98,
-        "draw": 3.46,
-        "away": 3.42,
+        "draw": 3.53,
+        "away": 3.53,
         "median_h2h": {
-          "home": 1.96,
+          "home": 1.98,
           "draw": 3.5,
-          "away": 3.42
+          "away": 3.4
         },
         "pinnacle_h2h": {
           "home": 1.98,
-          "away": 3.42,
-          "draw": 3.46
+          "away": 3.53,
+          "draw": 3.53
         },
         "fair_probs": {
-          "home": 0.4649,
-          "draw": 0.266,
-          "away": 0.2691
+          "home": 0.4713,
+          "draw": 0.2644,
+          "away": 0.2644
         },
-        "overround": 0.0865,
+        "overround": 0.0716,
         "bookmaker_count": 7,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1697,9 +1697,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "120689b4218b11e5",
+      "data_hash": "730825b8513c9ec5",
       "needs_resim": false,
-      "sim_hash": "17018643c53c144d"
+      "sim_hash": "996f41245f11cdef"
     },
     {
       "match_id": "2026-12-19_CDF_fc_limonest_annecy_fc",
@@ -1715,29 +1715,29 @@
       "away_team": "Annecy FC",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.87,
-        "draw": 3.52,
-        "away": 1.75,
+        "home": 3.93,
+        "draw": 3.62,
+        "away": 1.76,
         "median_h2h": {
           "home": 4.1,
-          "draw": 3.55,
+          "draw": 3.575,
           "away": 1.78
         },
         "pinnacle_h2h": {
-          "away": 1.75,
-          "home": 3.87,
-          "draw": 3.52
+          "away": 1.76,
+          "home": 3.93,
+          "draw": 3.62
         },
         "fair_probs": {
-          "home": 0.232,
-          "draw": 0.255,
-          "away": 0.513
+          "home": 0.2316,
+          "draw": 0.2514,
+          "away": 0.5171
         },
-        "overround": 0.1139,
+        "overround": 0.0989,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1748,9 +1748,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "e229ff170e34b411",
+      "data_hash": "0f70e917cbafd4df",
       "needs_resim": false,
-      "sim_hash": "17338d5baed77546"
+      "sim_hash": "3d312c8cbc80d645"
     },
     {
       "match_id": "2026-12-19_CDF_saint_pryve_saint_hilaire_orleans",
@@ -1766,29 +1766,29 @@
       "away_team": "Orléans",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.83,
-        "draw": 3.87,
-        "away": 1.68,
+        "home": 3.9,
+        "draw": 3.94,
+        "away": 1.7,
         "median_h2h": {
-          "home": 4.325,
-          "draw": 3.79,
-          "away": 1.67
+          "home": 4.315,
+          "draw": 3.675,
+          "away": 1.7
         },
         "pinnacle_h2h": {
-          "away": 1.68,
-          "home": 3.83,
-          "draw": 3.87
+          "away": 1.7,
+          "home": 3.9,
+          "draw": 3.94
         },
         "fair_probs": {
-          "home": 0.2342,
-          "draw": 0.2318,
-          "away": 0.534
+          "home": 0.2334,
+          "draw": 0.2311,
+          "away": 0.5355
         },
-        "overround": 0.1147,
+        "overround": 0.0985,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1799,9 +1799,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "ce912570a292ffee",
+      "data_hash": "c36f68fdaac3e80b",
       "needs_resim": false,
-      "sim_hash": "d4f3f84d03e948cb"
+      "sim_hash": "cee2c4049a012acc"
     },
     {
       "match_id": "2026-12-19_CDF_thaon_us_quevilly_rouen",
@@ -1817,29 +1817,29 @@
       "away_team": "US Quevilly-Rouen",
       "status": "SCHEDULED",
       "odds": {
-        "home": 4.38,
-        "draw": 3.94,
-        "away": 1.66,
+        "home": 4.36,
+        "draw": 3.96,
+        "away": 1.69,
         "median_h2h": {
-          "home": 4.7,
-          "draw": 3.875,
-          "away": 1.64
+          "home": 4.5,
+          "draw": 3.85,
+          "away": 1.675
         },
         "pinnacle_h2h": {
-          "home": 4.38,
-          "away": 1.66,
-          "draw": 3.94
+          "home": 4.36,
+          "away": 1.69,
+          "draw": 3.96
         },
         "fair_probs": {
-          "home": 0.2105,
-          "draw": 0.234,
-          "away": 0.5555
+          "home": 0.2136,
+          "draw": 0.2352,
+          "away": 0.5512
         },
-        "overround": 0.0845,
+        "overround": 0.0736,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -1850,9 +1850,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "3f1925debea76e5f",
+      "data_hash": "15f02d057826ec00",
       "needs_resim": false,
-      "sim_hash": "48cc92a11eba6746"
+      "sim_hash": "9b193f824743c452"
     },
     {
       "match_id": "2026-12-19_ELC_burnley_stoke_city",
@@ -3500,29 +3500,29 @@
       "away_team": "Brest",
       "status": "SCHEDULED",
       "odds": {
-        "home": 8.33,
-        "draw": 5.64,
-        "away": 1.26,
+        "home": 8.18,
+        "draw": 5.53,
+        "away": 1.27,
         "median_h2h": {
-          "home": 8.95,
-          "draw": 5.695,
+          "home": 9.225,
+          "draw": 5.515,
           "away": 1.25
         },
         "pinnacle_h2h": {
-          "away": 1.26,
-          "home": 8.33,
-          "draw": 5.64
+          "away": 1.27,
+          "home": 8.18,
+          "draw": 5.53
         },
         "fair_probs": {
-          "home": 0.11,
-          "draw": 0.1625,
-          "away": 0.7275
+          "home": 0.1121,
+          "draw": 0.1658,
+          "away": 0.7221
         },
-        "overround": 0.091,
+        "overround": 0.0905,
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -3533,9 +3533,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "33789f984d6eb967",
+      "data_hash": "535f18334ca534ec",
       "needs_resim": false,
-      "sim_hash": "0d12b03f8cf3aab6"
+      "sim_hash": "eb3bf69da0db4d24"
     },
     {
       "match_id": "2026-12-19_CDF_cosne_ucs_auxerre",
@@ -3569,7 +3569,7 @@
         "bookmaker_count": 11,
         "totals": null,
         "source": "eu_median",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -3582,7 +3582,7 @@
       },
       "data_hash": "1f25b72e78e29b33",
       "needs_resim": false,
-      "sim_hash": "66c7d7da0d842484"
+      "sim_hash": "8f39752b42749bb5"
     },
     {
       "match_id": "2026-12-19_CDF_lannion_fc_le_mans_fc",
@@ -3598,29 +3598,29 @@
       "away_team": "Le Mans FC",
       "status": "SCHEDULED",
       "odds": {
-        "home": 17.73,
-        "draw": 13.54,
+        "home": 18.5,
+        "draw": 14.45,
         "away": 1.03,
         "median_h2h": {
-          "home": 21.0,
-          "draw": 12.25,
-          "away": 1.05
+          "home": 23.0,
+          "draw": 13.0,
+          "away": 1.04
         },
         "pinnacle_h2h": {
-          "home": 17.73,
+          "home": 18.5,
           "away": 1.03,
-          "draw": 13.54
+          "draw": 14.45
         },
         "fair_probs": {
-          "home": 0.0512,
-          "draw": 0.0671,
-          "away": 0.8817
+          "home": 0.0494,
+          "draw": 0.0633,
+          "away": 0.8873
         },
-        "overround": 0.1011,
-        "bookmaker_count": 11,
+        "overround": 0.0941,
+        "bookmaker_count": 13,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -3631,9 +3631,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "538f5462d8e4fc54",
+      "data_hash": "efc96e62fd87a909",
       "needs_resim": false,
-      "sim_hash": "d6f74058c0b817ec"
+      "sim_hash": "292230b3f8175148"
     },
     {
       "match_id": "2026-12-19_CDF_racing_club_de_france_le_havre",
@@ -3655,7 +3655,7 @@
         "median_h2h": {
           "home": 3.825,
           "draw": 3.8,
-          "away": 1.76
+          "away": 1.77
         },
         "pinnacle_h2h": {
           "away": 1.76,
@@ -3671,7 +3671,7 @@
         "bookmaker_count": 14,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -3684,7 +3684,7 @@
       },
       "data_hash": "d85308f5e3172be7",
       "needs_resim": false,
-      "sim_hash": "663dcfbd06b3116d"
+      "sim_hash": "48fbd3f277196c76"
     },
     {
       "match_id": "2026-12-19_SA_ac_milan_como",
@@ -3751,29 +3751,29 @@
       "away_team": "Borussia Dortmund",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.92,
-        "draw": 4.43,
-        "away": 3.51,
+        "home": 1.83,
+        "draw": 4.54,
+        "away": 3.79,
         "median_h2h": {
-          "home": 1.92,
-          "draw": 4.2,
-          "away": 3.27
+          "home": 1.81,
+          "draw": 4.4,
+          "away": 3.6
         },
         "pinnacle_h2h": {
-          "away": 3.51,
-          "home": 1.92,
-          "draw": 4.43
+          "away": 3.79,
+          "home": 1.83,
+          "draw": 4.54
         },
         "fair_probs": {
-          "home": 0.5049,
-          "draw": 0.2188,
-          "away": 0.2762
+          "home": 0.5302,
+          "draw": 0.2137,
+          "away": 0.256
         },
-        "overround": 0.0315,
+        "overround": 0.0306,
         "bookmaker_count": 23,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-18T18:37:39.706855Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -3784,9 +3784,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "c41c928276ca73af",
+      "data_hash": "2f13009947032183",
       "needs_resim": false,
-      "sim_hash": "ac9add74d92d2c20"
+      "sim_hash": "40397ff50fa66ce7"
     },
     {
       "match_id": "2026-12-19_EPL_liverpool_tottenham_hotspur",
@@ -4160,24 +4160,24 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 60.5,
-        "draw": 25.0,
+        "draw": 29.0,
         "away": 1.01,
         "median_h2h": {
           "home": 60.5,
-          "draw": 25.0,
+          "draw": 29.0,
           "away": 1.01
         },
         "pinnacle_h2h": null,
         "fair_probs": {
-          "home": 0.0158,
-          "draw": 0.0382,
-          "away": 0.946
+          "home": 0.0159,
+          "draw": 0.0331,
+          "away": 0.951
         },
-        "overround": 0.0466,
+        "overround": 0.0411,
         "bookmaker_count": 10,
         "totals": null,
         "source": "eu_median",
-        "updated_at": "2026-12-19T11:07:32.803095Z"
+        "updated_at": "2026-12-19T13:37:48.701096Z"
       },
       "clubelo": {
         "home": null,
@@ -4188,9 +4188,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "55aa865171dbb059",
+      "data_hash": "3edd77650a47e8ae",
       "needs_resim": false,
-      "sim_hash": "64c9e6ce4d637f4b"
+      "sim_hash": "2bb19bfb4e252276"
     },
     {
       "match_id": "2026-12-19_LL_barcelona_real_sociedad",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T13:22:39.667594Z"
+  "odds_updated_at_utc": "2026-12-19T13:37:48.701096Z"
 }
