@@ -3243,7 +3243,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Valencia",
       "away_team": "Espanyol",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.27,
         "draw": 3.32,
@@ -3294,7 +3294,7 @@
       "date_trt": "2026-12-19",
       "home_team": "AD Ceuta FC",
       "away_team": "SD Eibar",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.51,
         "draw": 3.48,
@@ -3449,8 +3449,8 @@
       "away_team": "Sampdoria",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.62,
-        "draw": 3.15,
+        "home": 3.66,
+        "draw": 3.13,
         "away": 2.29,
         "median_h2h": {
           "home": 3.25,
@@ -3458,20 +3458,20 @@
           "away": 2.2
         },
         "pinnacle_h2h": {
-          "home": 3.62,
+          "home": 3.66,
           "away": 2.29,
-          "draw": 3.15
+          "draw": 3.13
         },
         "fair_probs": {
-          "home": 0.2681,
-          "draw": 0.3081,
-          "away": 0.4238
+          "home": 0.2654,
+          "draw": 0.3104,
+          "away": 0.4242
         },
-        "overround": 0.0304,
+        "overround": 0.0294,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T13:07:34.770561Z"
+        "updated_at": "2026-12-19T15:22:42.670119Z"
       },
       "clubelo": {
         "home": null,
@@ -3482,9 +3482,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "f01377732e84f672",
+      "data_hash": "2c90e70847ab3271",
       "needs_resim": false,
-      "sim_hash": "4d68cc7f96240c55"
+      "sim_hash": "6a1de94e5dd60e5d"
     },
     {
       "match_id": "2026-12-19_CDF_chateaubriant_brest",
@@ -4006,29 +4006,29 @@
       "away_team": "Modena",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.51,
-        "draw": 3.32,
-        "away": 2.25,
+        "home": 3.54,
+        "draw": 3.27,
+        "away": 2.26,
         "median_h2h": {
           "home": 3.2,
-          "draw": 3.3,
+          "draw": 3.27,
           "away": 2.14
         },
         "pinnacle_h2h": {
-          "home": 3.51,
-          "away": 2.25,
-          "draw": 3.32
+          "home": 3.54,
+          "away": 2.26,
+          "draw": 3.27
         },
         "fair_probs": {
-          "home": 0.2765,
-          "draw": 0.2923,
-          "away": 0.4313
+          "home": 0.2741,
+          "draw": 0.2967,
+          "away": 0.4293
         },
-        "overround": 0.0305,
+        "overround": 0.0308,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T13:07:34.770561Z"
+        "updated_at": "2026-12-19T15:22:42.670119Z"
       },
       "clubelo": {
         "home": null,
@@ -4039,9 +4039,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "dbc582b9fd64f5f0",
+      "data_hash": "83dba4cb8b677eda",
       "needs_resim": false,
-      "sim_hash": "f5d01130185ae52f"
+      "sim_hash": "1021a2d31ffc1616"
     },
     {
       "match_id": "2026-12-19_BL2_vfl_bochum_1_fc_magdeburg",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T15:07:35.838071Z"
+  "odds_updated_at_utc": "2026-12-19T15:22:42.670119Z"
 }
