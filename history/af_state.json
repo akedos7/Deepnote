@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "used": 426,
+  "used": 427,
   "remaining": 99,
   "mapped_day": "2026-12-18",
   "mapped_at": "2026-12-18T16:07:37.829263+00:00",
@@ -15,6 +15,9 @@
     "19.12 09:37Z fixtures: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
     "19.12 09:52Z fixtures: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
     "19.12 09:52Z fixtures: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
-    "19.12 09:52Z fixtures: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"
-  ]
+    "19.12 09:52Z fixtures: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
+    "19.12 10:07Z fixtures: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"
+  ],
+  "suspended_at": "2026-12-19T10:07:30.140613+00:00",
+  "exhausted_day": "2026-12-19"
 }
