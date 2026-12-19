@@ -3498,7 +3498,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Châteaubriant",
       "away_team": "Brest",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 8.18,
         "draw": 5.53,
@@ -3549,7 +3549,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Cosne UCS",
       "away_team": "Auxerre",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 26.0,
         "draw": 13.25,
@@ -3596,7 +3596,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Lannion FC",
       "away_team": "Le Mans FC",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 18.5,
         "draw": 14.45,
@@ -3647,7 +3647,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Racing Club de France",
       "away_team": "Le Havre",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.66,
         "draw": 3.98,
@@ -3698,7 +3698,7 @@
       "date_trt": "2026-12-19",
       "home_team": "AC Milan",
       "away_team": "Como",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.69,
         "draw": 3.54,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T16:52:39.180577Z"
+  "odds_updated_at_utc": "2026-12-19T17:07:31.816607Z"
 }
