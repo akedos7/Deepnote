@@ -1458,7 +1458,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Augsburg",
       "away_team": "SC Paderborn",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.52,
         "draw": 4.96,
@@ -1509,7 +1509,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Bayer Leverkusen",
       "away_team": "Eintracht Frankfurt",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.43,
         "draw": 5.77,
@@ -1560,7 +1560,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Elversberg",
       "away_team": "Hamburger SV",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.7,
         "draw": 4.26,
@@ -1611,7 +1611,7 @@
       "date_trt": "2026-12-19",
       "home_team": "FSV Mainz 05",
       "away_team": "1. FC Köln",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.13,
         "draw": 3.88,
@@ -1662,7 +1662,7 @@
       "date_trt": "2026-12-19",
       "home_team": "FC Chambly Oise",
       "away_team": "SAS Épinal",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.98,
         "draw": 3.53,
@@ -1713,7 +1713,7 @@
       "date_trt": "2026-12-19",
       "home_team": "FC Limonest",
       "away_team": "Annecy FC",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.93,
         "draw": 3.62,
@@ -1764,7 +1764,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Saint-Pryvé Saint-Hilaire",
       "away_team": "Orléans",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.9,
         "draw": 3.94,
@@ -1815,7 +1815,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Thaon",
       "away_team": "US Quevilly-Rouen",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 4.36,
         "draw": 3.96,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T14:22:33.089299Z"
+  "odds_updated_at_utc": "2026-12-19T14:37:37.079681Z"
 }
