@@ -3700,29 +3700,29 @@
       "away_team": "Como",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.66,
-        "draw": 3.63,
-        "away": 2.68,
+        "home": 2.69,
+        "draw": 3.54,
+        "away": 2.69,
         "median_h2h": {
-          "home": 2.62,
-          "draw": 3.5,
-          "away": 2.59
+          "home": 2.61,
+          "draw": 3.45,
+          "away": 2.62
         },
         "pinnacle_h2h": {
-          "home": 2.66,
-          "away": 2.68,
-          "draw": 3.63
+          "home": 2.69,
+          "away": 2.69,
+          "draw": 3.54
         },
         "fair_probs": {
-          "home": 0.3669,
-          "draw": 0.2689,
-          "away": 0.3642
+          "home": 0.3623,
+          "draw": 0.2753,
+          "away": 0.3623
         },
-        "overround": 0.0246,
+        "overround": 0.026,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T13:07:34.770561Z"
+        "updated_at": "2026-12-19T16:07:37.053910Z"
       },
       "clubelo": {
         "home": null,
@@ -3733,9 +3733,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "f65b7566128f888f",
+      "data_hash": "3bce035b6a1f06de",
       "needs_resim": false,
-      "sim_hash": "2ca81b91a60a74ba"
+      "sim_hash": "39df5e2ef1760a87"
     },
     {
       "match_id": "2026-12-19_BL1_rb_leipzig_borussia_dortmund",
@@ -4108,29 +4108,29 @@
       "away_team": "Juventus",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.17,
-        "draw": 3.53,
-        "away": 3.57,
+        "home": 2.13,
+        "draw": 3.55,
+        "away": 3.66,
         "median_h2h": {
           "home": 2.1,
           "draw": 3.5,
-          "away": 3.45
+          "away": 3.48
         },
         "pinnacle_h2h": {
-          "home": 2.17,
-          "away": 3.57,
-          "draw": 3.53
+          "home": 2.13,
+          "away": 3.66,
+          "draw": 3.55
         },
         "fair_probs": {
-          "home": 0.4499,
-          "draw": 0.2766,
-          "away": 0.2735
+          "home": 0.4583,
+          "draw": 0.275,
+          "away": 0.2667
         },
-        "overround": 0.0242,
+        "overround": 0.0244,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T13:07:34.770561Z"
+        "updated_at": "2026-12-19T16:07:37.053910Z"
       },
       "clubelo": {
         "home": null,
@@ -4141,9 +4141,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "e86525668b372e41",
+      "data_hash": "04a8cebbedfafc7c",
       "needs_resim": false,
-      "sim_hash": "0dcc7920963aa375"
+      "sim_hash": "35e4923bb921c4cb"
     },
     {
       "match_id": "2026-12-19_CDF_la_saint_pierre_milizac_paris_saint_germain",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T16:02:32.624235Z"
+  "odds_updated_at_utc": "2026-12-19T16:07:37.053910Z"
 }
