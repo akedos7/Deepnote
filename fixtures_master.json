@@ -1,280 +1,10 @@
 {
-  "generated_at_utc": "2026-12-17T23:26:08.255023Z",
-  "today_trt": "2026-12-18",
-  "total_fixtures": 247,
+  "generated_at_utc": "2026-12-18T21:07:33.167862Z",
+  "today_trt": "2026-12-19",
+  "total_fixtures": 242,
   "leagues_checked": 20,
   "errors": [],
   "matches": [
-    {
-      "match_id": "2026-12-18_CDF_nice_toulouse",
-      "odds_event_id": "4a3565537d396a29ebffa3bfa59b1b41",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Nice",
-      "away_team": "Toulouse",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_CDF_nimes_olympique_cannes",
-      "odds_event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Nîmes Olympique",
-      "away_team": "Cannes",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_CDF_stade_de_reims_fc_rouen",
-      "odds_event_id": "81124b51924f3c37645c39f801e4c687",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Stade de Reims",
-      "away_team": "FC Rouen",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_TSL_amed_sk_goztepe",
-      "odds_event_id": "d1f98c3fc3a70c5b287e38df88abfb23",
-      "sport_key": "soccer_turkey_super_league",
-      "competition": "TSL",
-      "competition_name": "Turkey Super League",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Amed SK",
-      "away_team": "Goztepe",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_TSL_kasimpasa_sk_fenerbahce",
-      "odds_event_id": "f29d1de5158ec45a01d328bf59624bf1",
-      "sport_key": "soccer_turkey_super_league",
-      "competition": "TSL",
-      "competition_name": "Turkey Super League",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_trt": "2026-12-18 20:00",
-      "kickoff_time_trt": "20:00",
-      "date_trt": "2026-12-18",
-      "home_team": "Kasimpasa SK",
-      "away_team": "Fenerbahce",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_BL2_1_fc_nurnberg_vfl_osnabruck",
-      "odds_event_id": "dabea24cefadb8aaa223153c97fa0eb7",
-      "sport_key": "soccer_germany_bundesliga2",
-      "competition": "BL2",
-      "competition_name": "Bundesliga 2",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "kickoff_trt": "2026-12-18 20:30",
-      "kickoff_time_trt": "20:30",
-      "date_trt": "2026-12-18",
-      "home_team": "1. FC Nürnberg",
-      "away_team": "VfL Osnabrück",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_BL2_fc_energie_cottbus_holstein_kiel",
-      "odds_event_id": "55a14bce29704111c3648050324caa1f",
-      "sport_key": "soccer_germany_bundesliga2",
-      "competition": "BL2",
-      "competition_name": "Bundesliga 2",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "kickoff_trt": "2026-12-18 20:30",
-      "kickoff_time_trt": "20:30",
-      "date_trt": "2026-12-18",
-      "home_team": "FC Energie Cottbus",
-      "away_team": "Holstein Kiel",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_SA_frosinone_lazio",
-      "odds_event_id": "a59c135ff20f24b122d68dc19653f8b5",
-      "sport_key": "soccer_italy_serie_a",
-      "competition": "SA",
-      "competition_name": "Serie A",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "kickoff_trt": "2026-12-18 20:30",
-      "kickoff_time_trt": "20:30",
-      "date_trt": "2026-12-18",
-      "home_team": "Frosinone",
-      "away_team": "Lazio",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_BL3_fc_viktoria_koln_1904_waldhof_mannheim",
-      "odds_event_id": "4e8045bd4d6b0f7f06349c1d67e17c7d",
-      "sport_key": "soccer_germany_liga3",
-      "competition": "BL3",
-      "competition_name": "3. Liga",
-      "kickoff_utc": "2026-12-18T18:00:00Z",
-      "kickoff_trt": "2026-12-18 21:00",
-      "kickoff_time_trt": "21:00",
-      "date_trt": "2026-12-18",
-      "home_team": "FC Viktoria Köln 1904",
-      "away_team": "Waldhof Mannheim",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
     {
       "match_id": "2026-12-18_BL1_bayern_munich_werder_bremen",
       "odds_event_id": "026080c40e97796947786400a5843ec9",
@@ -287,7 +17,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Bayern Munich",
       "away_team": "Werder Bremen",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -311,13 +41,13 @@
       "sport_key": "soccer_italy_serie_b",
       "competition": "SB",
       "competition_name": "Serie B",
-      "kickoff_utc": "2026-12-18T19:30:00Z",
-      "kickoff_trt": "2026-12-18 22:30",
-      "kickoff_time_trt": "22:30",
+      "kickoff_utc": "2026-12-18T19:31:00Z",
+      "kickoff_trt": "2026-12-18 22:31",
+      "kickoff_time_trt": "22:31",
       "date_trt": "2026-12-18",
       "home_team": "Hellas Verona",
       "away_team": "Cremonese",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -347,7 +77,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Aviron Bayonnais FC",
       "away_team": "Angers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -377,7 +107,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Clermont",
       "away_team": "Red Star",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -407,7 +137,7 @@
       "date_trt": "2026-12-18",
       "home_team": "FC Versailles",
       "away_team": "Nantes",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -437,37 +167,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Stade Bordelais",
       "away_team": "Lorient",
-      "status": "SCHEDULED",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "source": null,
-        "updated_at": null
-      },
-      "clubelo": {
-        "home": null,
-        "away": null
-      },
-      "context": {
-        "home_motivation": "NEUTRAL",
-        "away_motivation": "NEUTRAL",
-        "source": "default"
-      }
-    },
-    {
-      "match_id": "2026-12-18_CDF_us_oberlauterbach_strasbourg",
-      "odds_event_id": "9fb3ab6869cda00e04b83e55ee535a34",
-      "sport_key": "soccer_france_coupe_de_france",
-      "competition": "CDF",
-      "competition_name": "Coupe de France",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_trt": "2026-12-18 22:45",
-      "kickoff_time_trt": "22:45",
-      "date_trt": "2026-12-18",
-      "home_team": "US Oberlauterbach",
-      "away_team": "Strasbourg",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -497,7 +197,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Cambridge United",
       "away_team": "Stevenage",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -527,7 +227,7 @@
       "date_trt": "2026-12-18",
       "home_team": "Lecce",
       "away_team": "Inter Milan",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -557,7 +257,7 @@
       "date_trt": "2026-12-18",
       "home_team": "CA Pontarlier",
       "away_team": "Saint Etienne",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -581,13 +281,13 @@
       "sport_key": "soccer_efl_champ",
       "competition": "ELC",
       "competition_name": "Championship",
-      "kickoff_utc": "2026-12-18T20:00:00Z",
-      "kickoff_trt": "2026-12-18 23:00",
-      "kickoff_time_trt": "23:00",
+      "kickoff_utc": "2026-12-18T20:02:00Z",
+      "kickoff_trt": "2026-12-18 23:02",
+      "kickoff_time_trt": "23:02",
       "date_trt": "2026-12-18",
       "home_team": "West Bromwich Albion",
       "away_team": "Sheffield United",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": null,
         "draw": null,
@@ -2687,6 +2387,36 @@
       "date_trt": "2026-12-19",
       "home_team": "Cosne UCS",
       "away_team": "Auxerre",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "source": null,
+        "updated_at": null
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      }
+    },
+    {
+      "match_id": "2026-12-19_CDF_lannion_fc_le_mans_fc",
+      "odds_event_id": "724a9fdbbc06a202742f814919025c8f",
+      "sport_key": "soccer_france_coupe_de_france",
+      "competition": "CDF",
+      "competition_name": "Coupe de France",
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "kickoff_trt": "2026-12-19 20:00",
+      "kickoff_time_trt": "20:00",
+      "date_trt": "2026-12-19",
+      "home_team": "Lannion FC",
+      "away_team": "Le Mans FC",
       "status": "SCHEDULED",
       "odds": {
         "home": null,
@@ -5897,6 +5627,126 @@
       "date_trt": "2027-01-10",
       "home_team": "Hamburger SV",
       "away_team": "Bayer Leverkusen",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "source": null,
+        "updated_at": null
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      }
+    },
+    {
+      "match_id": "2027-01-12_EFLC_everton_manchester_city",
+      "odds_event_id": "49428cebd013ee3ef884dab942f05ebb",
+      "sport_key": "soccer_england_efl_cup",
+      "competition": "EFLC",
+      "competition_name": "EFL Cup",
+      "kickoff_utc": "2027-01-12T00:00:00Z",
+      "kickoff_trt": "2027-01-12 03:00",
+      "kickoff_time_trt": "03:00",
+      "date_trt": "2027-01-12",
+      "home_team": "Everton",
+      "away_team": "Manchester City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "source": null,
+        "updated_at": null
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      }
+    },
+    {
+      "match_id": "2027-01-12_EFLC_liverpool_crystal_palace",
+      "odds_event_id": "3c9bfeed0d501c59cf82500d788be418",
+      "sport_key": "soccer_england_efl_cup",
+      "competition": "EFLC",
+      "competition_name": "EFL Cup",
+      "kickoff_utc": "2027-01-12T00:00:00Z",
+      "kickoff_trt": "2027-01-12 03:00",
+      "kickoff_time_trt": "03:00",
+      "date_trt": "2027-01-12",
+      "home_team": "Liverpool",
+      "away_team": "Crystal Palace",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "source": null,
+        "updated_at": null
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      }
+    },
+    {
+      "match_id": "2027-01-12_EFLC_everton_manchester_city",
+      "odds_event_id": "25521d7912ccb9752af7fee6c7420d2e",
+      "sport_key": "soccer_england_efl_cup",
+      "competition": "EFLC",
+      "competition_name": "EFL Cup",
+      "kickoff_utc": "2027-01-12T20:00:00Z",
+      "kickoff_trt": "2027-01-12 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2027-01-12",
+      "home_team": "Everton",
+      "away_team": "Manchester City",
+      "status": "SCHEDULED",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "source": null,
+        "updated_at": null
+      },
+      "clubelo": {
+        "home": null,
+        "away": null
+      },
+      "context": {
+        "home_motivation": "NEUTRAL",
+        "away_motivation": "NEUTRAL",
+        "source": "default"
+      }
+    },
+    {
+      "match_id": "2027-01-12_EFLC_liverpool_crystal_palace",
+      "odds_event_id": "7e870c4ba3264ccf98ca5af28f5b0f34",
+      "sport_key": "soccer_england_efl_cup",
+      "competition": "EFLC",
+      "competition_name": "EFL Cup",
+      "kickoff_utc": "2027-01-12T20:00:00Z",
+      "kickoff_trt": "2027-01-12 23:00",
+      "kickoff_time_trt": "23:00",
+      "date_trt": "2027-01-12",
+      "home_team": "Liverpool",
+      "away_team": "Crystal Palace",
       "status": "SCHEDULED",
       "odds": {
         "home": null,
