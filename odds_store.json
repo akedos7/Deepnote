@@ -3566,29 +3566,29 @@
     "away": "Alanyaspor",
     "commence_time": "2026-12-19T16:00:00Z",
     "odds": {
-      "home": 1.17,
-      "draw": 8.53,
-      "away": 15.03,
+      "home": 1.18,
+      "draw": 8.38,
+      "away": 14.57,
       "median_h2h": {
         "home": 1.17,
-        "draw": 7.17,
+        "draw": 7.275,
         "away": 14.0
       },
       "pinnacle_h2h": {
-        "away": 15.03,
-        "home": 1.17,
-        "draw": 8.53
+        "away": 14.57,
+        "home": 1.18,
+        "draw": 8.38
       },
       "fair_probs": {
-        "home": 0.823,
-        "draw": 0.1129,
-        "away": 0.0641
+        "home": 0.8185,
+        "draw": 0.1152,
+        "away": 0.0663
       },
-      "overround": 0.0385,
+      "overround": 0.0354,
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-19T12:07:37.732970Z"
+      "updated_at": "2026-12-19T15:07:35.838071Z"
     }
   },
   "6fdd4538821eefca9fd66cd4626e5a69": {
@@ -3619,7 +3619,7 @@
       "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-19T12:07:37.732970Z"
+      "updated_at": "2026-12-19T15:07:35.838071Z"
     }
   },
   "cfdbc40962627b9044756e16a0cc7bb0": {
@@ -3628,29 +3628,29 @@
     "away": "Gazişehir Gaziantep",
     "commence_time": "2026-12-20T13:00:00Z",
     "odds": {
-      "home": 2.01,
-      "draw": 3.67,
-      "away": 3.59,
+      "home": 2.03,
+      "draw": 3.72,
+      "away": 3.64,
       "median_h2h": {
         "home": 2.0,
         "draw": 3.55,
-        "away": 3.44
+        "away": 3.445
       },
       "pinnacle_h2h": {
-        "away": 3.59,
-        "home": 2.01,
-        "draw": 3.67
+        "away": 3.64,
+        "home": 2.03,
+        "draw": 3.72
       },
       "fair_probs": {
-        "home": 0.4745,
-        "draw": 0.2599,
-        "away": 0.2657
+        "home": 0.4754,
+        "draw": 0.2594,
+        "away": 0.2651
       },
-      "overround": 0.0485,
-      "bookmaker_count": 21,
+      "overround": 0.0362,
+      "bookmaker_count": 22,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-19T12:07:37.732970Z"
+      "updated_at": "2026-12-19T15:07:35.838071Z"
     }
   },
   "132facbf6ef2a7f8791d6a0b23353b2e": {
@@ -3681,7 +3681,7 @@
       "bookmaker_count": 21,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-19T12:07:37.732970Z"
+      "updated_at": "2026-12-19T15:07:35.838071Z"
     }
   },
   "a05e3e42e31ae8552773d5590ecb1064": {
@@ -3712,7 +3712,7 @@
       "bookmaker_count": 21,
       "totals": null,
       "source": "pinnacle",
-      "updated_at": "2026-12-19T12:07:37.732970Z"
+      "updated_at": "2026-12-19T15:07:35.838071Z"
     }
   },
   "96cbc54c1ea6c6e96fbd93cfab86b736": {

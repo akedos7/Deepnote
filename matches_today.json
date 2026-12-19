@@ -1866,7 +1866,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Burnley",
       "away_team": "Stoke City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.76,
         "draw": 3.48,
@@ -1917,7 +1917,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Derby County",
       "away_team": "Lincoln City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.34,
         "draw": 3.31,
@@ -1968,7 +1968,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Middlesbrough",
       "away_team": "Portsmouth",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.46,
         "draw": 4.71,
@@ -2019,7 +2019,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Norwich City",
       "away_team": "Wolverhampton Wanderers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.25,
         "draw": 3.59,
@@ -2070,7 +2070,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Southampton",
       "away_team": "Blackburn Rovers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.49,
         "draw": 4.98,
@@ -2121,7 +2121,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Wrexham AFC",
       "away_team": "Queens Park Rangers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.48,
         "draw": 3.33,
@@ -2172,7 +2172,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Blackpool",
       "away_team": "Burton Albion",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.02,
         "draw": 3.8,
@@ -2223,7 +2223,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Bromley FC",
       "away_team": "Bradford City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 4.77,
         "draw": 3.7,
@@ -2274,7 +2274,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Leyton Orient",
       "away_team": "Notts County",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.48,
         "draw": 3.53,
@@ -2325,7 +2325,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Plymouth Argyle",
       "away_team": "Mansfield Town",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.28,
         "draw": 3.62,
@@ -2376,7 +2376,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Reading",
       "away_team": "Leicester City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.44,
         "draw": 3.84,
@@ -2427,7 +2427,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Stockport County FC",
       "away_team": "Milton Keynes Dons",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.72,
         "draw": 4.04,
@@ -2478,7 +2478,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Wigan Athletic",
       "away_team": "Peterborough United",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.28,
         "draw": 3.58,
@@ -2529,7 +2529,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Wimbledon",
       "away_team": "Oxford United",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.91,
         "draw": 3.71,
@@ -2580,7 +2580,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Wycombe Wanderers",
       "away_team": "Doncaster Rovers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.91,
         "draw": 3.96,
@@ -2631,7 +2631,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Accrington Stanley",
       "away_team": "Chesterfield FC",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.82,
         "draw": 3.53,
@@ -2682,7 +2682,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Gillingham",
       "away_team": "Cheltenham Town",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.88,
         "draw": 3.49,
@@ -2733,7 +2733,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Grimsby Town",
       "away_team": "Barnet",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.03,
         "draw": 4.08,
@@ -2784,7 +2784,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Newport County",
       "away_team": "Oldham Athletic",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.31,
         "draw": 3.2,
@@ -2835,7 +2835,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Port Vale",
       "away_team": "Rotherham United",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.65,
         "draw": 3.96,
@@ -2886,7 +2886,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Rochdale",
       "away_team": "Bristol Rovers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.37,
         "draw": 3.68,
@@ -2937,7 +2937,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Swindon Town",
       "away_team": "Tranmere Rovers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.72,
         "draw": 3.81,
@@ -2988,7 +2988,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Walsall",
       "away_team": "Shrewsbury Town",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.85,
         "draw": 3.86,
@@ -3039,7 +3039,7 @@
       "date_trt": "2026-12-19",
       "home_team": "York City",
       "away_team": "Crawley Town",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.43,
         "draw": 5.11,
@@ -3090,7 +3090,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Bournemouth",
       "away_team": "Coventry City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.42,
         "draw": 5.0,
@@ -3141,7 +3141,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Leeds United",
       "away_team": "Fulham",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.91,
         "draw": 3.37,
@@ -3192,7 +3192,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Manchester City",
       "away_team": "Hull City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.22,
         "draw": 7.75,
@@ -3398,29 +3398,29 @@
       "away_team": "Alanyaspor",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.17,
-        "draw": 8.53,
-        "away": 15.03,
+        "home": 1.18,
+        "draw": 8.38,
+        "away": 14.57,
         "median_h2h": {
           "home": 1.17,
-          "draw": 7.17,
+          "draw": 7.275,
           "away": 14.0
         },
         "pinnacle_h2h": {
-          "away": 15.03,
-          "home": 1.17,
-          "draw": 8.53
+          "away": 14.57,
+          "home": 1.18,
+          "draw": 8.38
         },
         "fair_probs": {
-          "home": 0.823,
-          "draw": 0.1129,
-          "away": 0.0641
+          "home": 0.8185,
+          "draw": 0.1152,
+          "away": 0.0663
         },
-        "overround": 0.0385,
+        "overround": 0.0354,
         "bookmaker_count": 22,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T12:07:37.732970Z"
+        "updated_at": "2026-12-19T15:07:35.838071Z"
       },
       "clubelo": {
         "home": null,
@@ -3431,9 +3431,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "62ed4a5d9c0f5c74",
+      "data_hash": "ffe4cf5ad6ce29f8",
       "needs_resim": false,
-      "sim_hash": "519434ce803e8c3f"
+      "sim_hash": "41242aa22118e20d"
     },
     {
       "match_id": "2026-12-19_SB_empoli_sampdoria",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T14:52:40.489494Z"
+  "odds_updated_at_utc": "2026-12-19T15:07:35.838071Z"
 }
