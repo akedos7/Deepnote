@@ -3751,29 +3751,29 @@
       "away_team": "Borussia Dortmund",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.83,
-        "draw": 4.54,
-        "away": 3.79,
+        "home": 1.9,
+        "draw": 4.39,
+        "away": 3.62,
         "median_h2h": {
-          "home": 1.81,
-          "draw": 4.4,
-          "away": 3.6
+          "home": 1.85,
+          "draw": 4.39,
+          "away": 3.55
         },
         "pinnacle_h2h": {
-          "away": 3.79,
-          "home": 1.83,
-          "draw": 4.54
+          "away": 3.62,
+          "home": 1.9,
+          "draw": 4.39
         },
         "fair_probs": {
-          "home": 0.5302,
-          "draw": 0.2137,
-          "away": 0.256
+          "home": 0.5108,
+          "draw": 0.2211,
+          "away": 0.2681
         },
-        "overround": 0.0306,
+        "overround": 0.0303,
         "bookmaker_count": 23,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T13:37:48.701096Z"
+        "updated_at": "2026-12-19T16:37:36.383862Z"
       },
       "clubelo": {
         "home": null,
@@ -3784,9 +3784,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "2f13009947032183",
+      "data_hash": "49607c7c4f251652",
       "needs_resim": false,
-      "sim_hash": "40397ff50fa66ce7"
+      "sim_hash": "5ff8e2a973f07153"
     },
     {
       "match_id": "2026-12-19_EPL_liverpool_tottenham_hotspur",
@@ -3802,29 +3802,29 @@
       "away_team": "Tottenham Hotspur",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.93,
-        "draw": 3.92,
-        "away": 3.96,
+        "home": 1.97,
+        "draw": 3.89,
+        "away": 3.82,
         "median_h2h": {
-          "home": 1.9,
+          "home": 1.91,
           "draw": 3.9,
-          "away": 3.8
+          "away": 3.79
         },
         "pinnacle_h2h": {
-          "home": 1.93,
-          "away": 3.96,
-          "draw": 3.92
+          "home": 1.97,
+          "away": 3.82,
+          "draw": 3.89
         },
         "fair_probs": {
-          "home": 0.5051,
-          "draw": 0.2487,
-          "away": 0.2462
+          "home": 0.4945,
+          "draw": 0.2504,
+          "away": 0.255
         },
-        "overround": 0.0258,
+        "overround": 0.0265,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T14:05:20.773742Z"
+        "updated_at": "2026-12-19T16:37:36.383862Z"
       },
       "clubelo": {
         "home": null,
@@ -3835,9 +3835,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "3ed897f982b7bfec",
+      "data_hash": "4d75b46e0c37ac70",
       "needs_resim": false,
-      "sim_hash": "8527cb8c1bd8af00"
+      "sim_hash": "445e2a8eef0baa66"
     },
     {
       "match_id": "2026-12-19_LL_ca_osasuna_villarreal",
@@ -3853,29 +3853,29 @@
       "away_team": "Villarreal",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.5,
-        "draw": 3.7,
-        "away": 2.13,
+        "home": 3.47,
+        "draw": 3.62,
+        "away": 2.17,
         "median_h2h": {
-          "home": 3.4,
+          "home": 3.35,
           "draw": 3.6,
-          "away": 2.1
+          "away": 2.12
         },
         "pinnacle_h2h": {
-          "home": 3.5,
-          "away": 2.13,
-          "draw": 3.7
+          "home": 3.47,
+          "away": 2.17,
+          "draw": 3.62
         },
         "fair_probs": {
-          "home": 0.2786,
-          "draw": 0.2636,
-          "away": 0.4578
+          "home": 0.2811,
+          "draw": 0.2694,
+          "away": 0.4495
         },
-        "overround": 0.0255,
-        "bookmaker_count": 21,
+        "overround": 0.0253,
+        "bookmaker_count": 17,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T14:22:33.089299Z"
+        "updated_at": "2026-12-19T16:37:36.383862Z"
       },
       "clubelo": {
         "home": null,
@@ -3886,9 +3886,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "9591c3cc68d5154f",
+      "data_hash": "ad563d76bf8289a6",
       "needs_resim": false,
-      "sim_hash": "c1d023931a4ae45c"
+      "sim_hash": "eaee4fb62b649050"
     },
     {
       "match_id": "2026-12-19_LL2_burgos_cf_girona_fc",
@@ -4207,8 +4207,8 @@
       "status": "SCHEDULED",
       "odds": {
         "home": 1.14,
-        "draw": 10.43,
-        "away": 15.73,
+        "draw": 10.44,
+        "away": 15.76,
         "median_h2h": {
           "home": 1.13,
           "draw": 9.75,
@@ -4216,19 +4216,19 @@
         },
         "pinnacle_h2h": {
           "home": 1.14,
-          "away": 15.73,
-          "draw": 10.43
+          "away": 15.76,
+          "draw": 10.44
         },
         "fair_probs": {
-          "home": 0.8462,
-          "draw": 0.0925,
-          "away": 0.0613
+          "home": 0.8464,
+          "draw": 0.0924,
+          "away": 0.0612
         },
-        "overround": 0.0366,
+        "overround": 0.0364,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T14:22:33.089299Z"
+        "updated_at": "2026-12-19T16:37:36.383862Z"
       },
       "clubelo": {
         "home": null,
@@ -4239,9 +4239,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "4d7ae733596b9c85",
+      "data_hash": "87037378e5dfea6e",
       "needs_resim": false,
-      "sim_hash": "b8dd593921234902"
+      "sim_hash": "f0ea7e97037471de"
     },
     {
       "match_id": "2026-12-19_LL2_almeria_real_valladolid_cf",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T16:22:39.953729Z"
+  "odds_updated_at_utc": "2026-12-19T16:37:36.383862Z"
 }
