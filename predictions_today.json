@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-19T11:38:30.527012Z",
+  "generated_at_utc": "2026-12-19T11:53:27.274584Z",
   "date_trt": "2026-12-19",
   "match_count": 84,
-  "simulated_this_run": 37,
-  "skipped_cached": 47,
+  "simulated_this_run": 0,
+  "skipped_cached": 84,
   "clubelo_teams_loaded": 1955,
   "predictions": [
     {
