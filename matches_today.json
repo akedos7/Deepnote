@@ -81,7 +81,7 @@
       "date_trt": "2026-12-19",
       "home_team": "FC St. Pauli",
       "away_team": "Hertha Berlin",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.02,
         "draw": 3.83,
@@ -132,7 +132,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Karlsruher SC",
       "away_team": "Dynamo Dresden",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.94,
         "draw": 3.79,
@@ -183,7 +183,7 @@
       "date_trt": "2026-12-19",
       "home_team": "VfL Wolfsburg",
       "away_team": "Arminia Bielefeld",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.93,
         "draw": 3.74,
@@ -234,7 +234,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Les Ulis",
       "away_team": "Saint-Ouen-l'Aumône",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.01,
         "draw": 3.5,
@@ -4295,5 +4295,5 @@
       "sim_hash": "0d3121a38c3634a5"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T11:52:38.647500Z"
+  "odds_updated_at_utc": "2026-12-19T12:01:50.903341Z"
 }
