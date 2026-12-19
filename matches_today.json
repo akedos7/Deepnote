@@ -3447,7 +3447,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Empoli",
       "away_team": "Sampdoria",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.66,
         "draw": 3.13,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T16:07:37.053910Z"
+  "odds_updated_at_utc": "2026-12-19T16:22:39.953729Z"
 }
