@@ -3345,7 +3345,7 @@
       "date_trt": "2026-12-19",
       "home_team": "SV Meppen",
       "away_team": "FC Ingolstadt 04",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.4,
         "draw": 3.94,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T15:22:42.670119Z"
+  "odds_updated_at_utc": "2026-12-19T15:37:39.719287Z"
 }
