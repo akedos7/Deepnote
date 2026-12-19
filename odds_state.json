@@ -6,7 +6,7 @@
     "soccer_uefa_europa_conference_league": "2026-12-17T19:46:33.260766Z",
     "soccer_epl": "2026-12-19T16:37:36.383862Z",
     "soccer_germany_bundesliga": "2026-12-19T16:37:36.383862Z",
-    "soccer_italy_serie_a": "2026-12-19T16:07:37.053910Z",
+    "soccer_italy_serie_a": "2026-12-19T18:52:35.871530Z",
     "soccer_spain_la_liga": "2026-12-19T16:37:36.383862Z",
     "soccer_turkey_super_league": "2026-12-19T15:07:35.838071Z",
     "soccer_efl_champ": "2026-12-19T14:05:20.773742Z",
@@ -17,12 +17,12 @@
     "soccer_england_league1": "2026-12-19T11:37:37.666514Z",
     "soccer_germany_liga3": "2026-12-19T12:07:37.732970Z"
   },
-  "last_remaining": "386",
-  "last_run_utc": "2026-12-19T18:37:38.417323Z",
+  "last_remaining": "385",
+  "last_run_utc": "2026-12-19T18:52:35.871530Z",
   "spent_by_day": {
     "2026-12-17": 4,
     "2026-12-18": 25,
-    "2026-12-19": 24
+    "2026-12-19": 25
   },
   "batch_done": "2026-12-18"
 }

@@ -4108,29 +4108,29 @@
       "away_team": "Juventus",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.13,
-        "draw": 3.55,
-        "away": 3.66,
+        "home": 2.09,
+        "draw": 3.49,
+        "away": 3.83,
         "median_h2h": {
-          "home": 2.1,
-          "draw": 3.5,
-          "away": 3.48
+          "home": 2.08,
+          "draw": 3.45,
+          "away": 3.55
         },
         "pinnacle_h2h": {
-          "home": 2.13,
-          "away": 3.66,
-          "draw": 3.55
+          "home": 2.09,
+          "away": 3.83,
+          "draw": 3.49
         },
         "fair_probs": {
-          "home": 0.4583,
-          "draw": 0.275,
-          "away": 0.2667
+          "home": 0.4663,
+          "draw": 0.2792,
+          "away": 0.2545
         },
-        "overround": 0.0244,
+        "overround": 0.0261,
         "bookmaker_count": 25,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T16:07:37.053910Z"
+        "updated_at": "2026-12-19T18:52:35.871530Z"
       },
       "clubelo": {
         "home": null,
@@ -4141,9 +4141,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "04a8cebbedfafc7c",
+      "data_hash": "c4bb9715098b570c",
       "needs_resim": false,
-      "sim_hash": "35e4923bb921c4cb"
+      "sim_hash": "6d6c22a6f8d9154d"
     },
     {
       "match_id": "2026-12-19_CDF_la_saint_pierre_milizac_paris_saint_germain",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T18:37:38.417323Z"
+  "odds_updated_at_utc": "2026-12-19T18:52:35.871530Z"
 }
