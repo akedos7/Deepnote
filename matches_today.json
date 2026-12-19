@@ -285,7 +285,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Birmingham City",
       "away_team": "West Ham United",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.66,
         "draw": 3.47,
@@ -336,7 +336,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Bristol City",
       "away_team": "Cardiff City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.8,
         "draw": 3.91,
@@ -387,7 +387,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Millwall",
       "away_team": "Charlton Athletic",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.88,
         "draw": 3.76,
@@ -438,7 +438,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Swansea City",
       "away_team": "Preston North End",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.52,
         "draw": 4.68,
@@ -489,7 +489,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Watford",
       "away_team": "Bolton Wanderers",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.53,
         "draw": 3.63,
@@ -540,7 +540,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Barnsley",
       "away_team": "Huddersfield Town",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 4.54,
         "draw": 4.16,
@@ -591,7 +591,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Sheffield Wednesday",
       "away_team": "Luton",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.43,
         "draw": 3.76,
@@ -642,7 +642,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Northampton Town",
       "away_team": "Exeter City",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.26,
         "draw": 3.12,
@@ -693,7 +693,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Brentford",
       "away_team": "Newcastle United",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.04,
         "draw": 3.81,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T12:22:32.817651Z"
+  "odds_updated_at_utc": "2026-12-19T12:37:32.459742Z"
 }
