@@ -4157,7 +4157,7 @@
       "date_trt": "2026-12-19",
       "home_team": "La Saint-Pierre Milizac",
       "away_team": "Paris Saint Germain",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 60.5,
         "draw": 29.0,
@@ -4204,7 +4204,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Barcelona",
       "away_team": "Real Sociedad",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.14,
         "draw": 10.28,
@@ -4255,7 +4255,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Almería",
       "away_team": "Real Valladolid CF",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.78,
         "draw": 3.87,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T19:52:57.948292Z"
+  "odds_updated_at_utc": "2026-12-19T20:00:29.491471Z"
 }

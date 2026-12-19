@@ -178,5 +178,311 @@
     "ag": 2,
     "source": "odds_api_scores",
     "graded_at_utc": "2026-12-19T07:55:50.301526Z"
+  },
+  "2026-12-19_ELC_birmingham_city_west_ham_united": {
+    "hg": 0,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_bristol_city_cardiff_city": {
+    "hg": 1,
+    "ag": 4,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_millwall_charlton_athletic": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_swansea_city_preston_north_end": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_watford_bolton_wanderers": {
+    "hg": 3,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_burnley_stoke_city": {
+    "hg": 3,
+    "ag": 3,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_derby_county_lincoln_city": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_middlesbrough_portsmouth": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_norwich_city_wolverhampton_wanderers": {
+    "hg": 3,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_southampton_blackburn_rovers": {
+    "hg": 3,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ELC_wrexham_afc_queens_park_rangers": {
+    "hg": 2,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_barnsley_huddersfield_town": {
+    "hg": 3,
+    "ag": 4,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_sheffield_wednesday_luton": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_blackpool_burton_albion": {
+    "hg": 0,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_bromley_fc_bradford_city": {
+    "hg": 0,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_leyton_orient_notts_county": {
+    "hg": 0,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_plymouth_argyle_mansfield_town": {
+    "hg": 2,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_reading_leicester_city": {
+    "hg": 2,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_stockport_county_fc_milton_keynes_dons": {
+    "hg": 2,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_wigan_athletic_peterborough_united": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_wimbledon_oxford_united": {
+    "hg": 0,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG1_wycombe_wanderers_doncaster_rovers": {
+    "hg": 0,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_northampton_town_exeter_city": {
+    "hg": 2,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_accrington_stanley_chesterfield_fc": {
+    "hg": 3,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_gillingham_cheltenham_town": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_grimsby_town_barnet": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_newport_county_oldham_athletic": {
+    "hg": 0,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_port_vale_rotherham_united": {
+    "hg": 3,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_rochdale_bristol_rovers": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_swindon_town_tranmere_rovers": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_walsall_shrewsbury_town": {
+    "hg": 1,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_ENG2_york_city_crawley_town": {
+    "hg": 4,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_EPL_brentford_newcastle_united": {
+    "hg": 1,
+    "ag": 4,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_EPL_bournemouth_coventry_city": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_EPL_leeds_united_fulham": {
+    "hg": 3,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_EPL_manchester_city_hull_city": {
+    "hg": 2,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_EPL_liverpool_tottenham_hotspur": {
+    "hg": 2,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL1_augsburg_sc_paderborn": {
+    "hg": 3,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL1_bayer_leverkusen_eintracht_frankfurt": {
+    "hg": 4,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL1_elversberg_hamburger_sv": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL1_fsv_mainz_05_1_fc_koln": {
+    "hg": 2,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL1_rb_leipzig_borussia_dortmund": {
+    "hg": 2,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL3_fc_wurzburger_kickers_sg_sonnenhof_groaspach": {
+    "hg": 1,
+    "ag": 3,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL3_hansa_rostock_sc_preuen_munster": {
+    "hg": 0,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL3_jahn_regensburg_sc_fortuna_koln": {
+    "hg": 1,
+    "ag": 3,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL3_msv_duisburg_alemannia_aachen": {
+    "hg": 3,
+    "ag": 3,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL3_tsg_hoffenheim_ii_wehen_wiesbaden": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_BL3_sv_meppen_fc_ingolstadt_04": {
+    "hg": 0,
+    "ag": 2,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_TSL_torku_konyaspor_eyupspor": {
+    "hg": 1,
+    "ag": 0,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_TSL_basaksehir_erzurum_bb": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
+  },
+  "2026-12-19_TSL_galatasaray_alanyaspor": {
+    "hg": 1,
+    "ag": 1,
+    "source": "odds_api_scores",
+    "graded_at_utc": "2026-12-19T20:01:20.010183Z"
   }
 }
