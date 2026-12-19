@@ -3245,29 +3245,29 @@
       "away_team": "Espanyol",
       "status": "SCHEDULED",
       "odds": {
-        "home": 2.25,
-        "draw": 3.35,
-        "away": 3.54,
+        "home": 2.27,
+        "draw": 3.32,
+        "away": 3.53,
         "median_h2h": {
-          "home": 2.18,
-          "draw": 3.3,
+          "home": 2.2,
+          "draw": 3.25,
           "away": 3.4
         },
         "pinnacle_h2h": {
-          "away": 3.54,
-          "home": 2.25,
-          "draw": 3.35
+          "away": 3.53,
+          "home": 2.27,
+          "draw": 3.32
         },
         "fair_probs": {
-          "home": 0.4334,
-          "draw": 0.2911,
-          "away": 0.2755
+          "home": 0.4298,
+          "draw": 0.2939,
+          "away": 0.2764
         },
-        "overround": 0.0254,
+        "overround": 0.025,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T12:07:37.732970Z"
+        "updated_at": "2026-12-19T14:22:33.089299Z"
       },
       "clubelo": {
         "home": null,
@@ -3278,9 +3278,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "61a70e81a7dde428",
+      "data_hash": "ce9f869489a998b0",
       "needs_resim": false,
-      "sim_hash": "3deedca7841593c8"
+      "sim_hash": "084aa87aab8424b8"
     },
     {
       "match_id": "2026-12-19_LL2_ad_ceuta_fc_sd_eibar",
@@ -3853,29 +3853,29 @@
       "away_team": "Villarreal",
       "status": "SCHEDULED",
       "odds": {
-        "home": 3.44,
-        "draw": 3.66,
-        "away": 2.17,
+        "home": 3.5,
+        "draw": 3.7,
+        "away": 2.13,
         "median_h2h": {
-          "home": 3.25,
+          "home": 3.4,
           "draw": 3.6,
-          "away": 2.15
+          "away": 2.1
         },
         "pinnacle_h2h": {
-          "home": 3.44,
-          "away": 2.17,
-          "draw": 3.66
+          "home": 3.5,
+          "away": 2.13,
+          "draw": 3.7
         },
         "fair_probs": {
-          "home": 0.2837,
-          "draw": 0.2666,
-          "away": 0.4497
+          "home": 0.2786,
+          "draw": 0.2636,
+          "away": 0.4578
         },
-        "overround": 0.0248,
+        "overround": 0.0255,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T12:07:37.732970Z"
+        "updated_at": "2026-12-19T14:22:33.089299Z"
       },
       "clubelo": {
         "home": null,
@@ -3886,9 +3886,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "4ee2a74a6660062b",
+      "data_hash": "9591c3cc68d5154f",
       "needs_resim": false,
-      "sim_hash": "ff7f63919fdf08e4"
+      "sim_hash": "c1d023931a4ae45c"
     },
     {
       "match_id": "2026-12-19_LL2_burgos_cf_girona_fc",
@@ -4206,29 +4206,29 @@
       "away_team": "Real Sociedad",
       "status": "SCHEDULED",
       "odds": {
-        "home": 1.16,
-        "draw": 9.94,
-        "away": 14.48,
+        "home": 1.14,
+        "draw": 10.43,
+        "away": 15.73,
         "median_h2h": {
-          "home": 1.14,
+          "home": 1.13,
           "draw": 9.75,
-          "away": 15.0
+          "away": 15.5
         },
         "pinnacle_h2h": {
-          "home": 1.16,
-          "away": 14.48,
-          "draw": 9.94
+          "home": 1.14,
+          "away": 15.73,
+          "draw": 10.43
         },
         "fair_probs": {
-          "home": 0.8356,
-          "draw": 0.0975,
-          "away": 0.0669
+          "home": 0.8462,
+          "draw": 0.0925,
+          "away": 0.0613
         },
-        "overround": 0.0317,
+        "overround": 0.0366,
         "bookmaker_count": 21,
         "totals": null,
         "source": "pinnacle",
-        "updated_at": "2026-12-19T12:07:37.732970Z"
+        "updated_at": "2026-12-19T14:22:33.089299Z"
       },
       "clubelo": {
         "home": null,
@@ -4239,9 +4239,9 @@
         "away_motivation": "NEUTRAL",
         "source": "default"
       },
-      "data_hash": "c9818bf72bac7bd9",
+      "data_hash": "4d7ae733596b9c85",
       "needs_resim": false,
-      "sim_hash": "3c7d5976e6a2b627"
+      "sim_hash": "b8dd593921234902"
     },
     {
       "match_id": "2026-12-19_LL2_almeria_real_valladolid_cf",
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T14:10:02.051510Z"
+  "odds_updated_at_utc": "2026-12-19T14:22:33.089299Z"
 }
