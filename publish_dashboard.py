@@ -34,7 +34,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 BASE_DIR = Path(__file__).resolve().parent
 STATE = BASE_DIR / "history" / "publish_state.json"
-SECRET_ENV = ("ODDS_API_KEY", "APIFOOTBALL_KEY", "API_FOOTBALL_KEY", "FOOTBALL_DATA_API_KEY", "GITHUB_TOKEN")
+SECRET_ENV = ("ODDS_API_KEY", "APIFOOTBALL_KEY", "API_FOOTBALL_KEY", "FOOTBALL_DATA_API_KEY", "GITHUB_TOKEN", "AF_PROXY")
 FILES = [("dashboard.html", "index.html"), ("manifest.webmanifest", "manifest.webmanifest"),
          ("sw.js", "sw.js"), ("icon.svg", "icon.svg"), (None, ".nojekyll")]
 

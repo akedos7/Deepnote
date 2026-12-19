@@ -93,13 +93,25 @@ class AF:
     t0 = time.monotonic()
     last_call = 0.0
 
+    _opener = None
+
+    @classmethod
+    def opener(cls):
+        """AF_PROXY (ornek: http://kullanici:sifre@1.2.3.4:8899) varsa API-Football istekleri o sabit IP'den cikar.
+        GitHub Actions'in paylasilan IP'leri API-Football'un kotuye kullanim korumasina takiliyor (19.12.2026 askiya alma)."""
+        if cls._opener is None:
+            px = (os.getenv("AF_PROXY") or "").strip()
+            handlers = [urllib.request.ProxyHandler({"https": px, "http": px})] if px else []
+            cls._opener = urllib.request.build_opener(*handlers)
+        return cls._opener
+
     def _open(self, url):
         wait = MIN_INTERVAL_SEC - (time.monotonic() - self.last_call)
         if wait > 0 and self.sleep_ok:
             time.sleep(wait)
         self.last_call = time.monotonic()
         req = urllib.request.Request(url, headers={"x-apisports-key": self.key, "User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=25) as r:
+        with self.opener().open(req, timeout=25) as r:
             return {k.lower(): v for k, v in r.headers.items()}, json.loads(r.read().decode("utf-8"))
 
     sleep_ok = True
@@ -112,7 +124,10 @@ class AF:
         del le[:-10]
         self.fail_streak += 1
         low = msg.lower()
-        if "request limit for the day" in low or ("requests" in low and "limit" in low and "minute" not in low):
+        if ("request limit for the day" in low or ("requests" in low and "limit" in low and "minute" not in low)
+                or "suspended" in low):                      # askiya alinmis hesap: gun boyu istek atma
+            if "suspended" in low:
+                self.state["suspended_at"] = datetime.now(timezone.utc).isoformat()
             self.state["exhausted_day"] = self.state.get("day")
             self.blocked = True
         if self.fail_streak >= 3:
@@ -844,6 +859,7 @@ def main():
     write_json_atomic(mpath, data)
 
     print(f"=== ILK 11 / HAKEM ({now.astimezone(TRT).strftime('%d.%m.%Y %H:%M')} TRT) ===")
+    print(f"API-Football cikis: {'sabit IP (AF_PROXY)' if os.getenv('AF_PROXY') else 'dogrudan (GitHub paylasilan IP!)'}")
     print(f"API-Football bugun kullanilan: {state.get('used', 0)} | kalan: {state.get('remaining', '?')}"
           f" | veritabaninda oyuncu: {len(db['players'])}, takim: {len(db['teams'])}")
     for ln in log:

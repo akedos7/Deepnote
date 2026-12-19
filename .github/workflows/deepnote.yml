@@ -25,6 +25,7 @@ jobs:
       TZ: Europe/Istanbul
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
       APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+      AF_PROXY: ${{ secrets.AF_PROXY }}          # API-Football istekleri sabit IP'li sunucudan (Hetzner) gecsin
       GITHUB_TOKEN: ${{ secrets.PANEL_TOKEN }}        # yalniz panel deposuna yazma izni olan token
       GITHUB_REPO: ${{ vars.PANEL_REPO }}             # ornek: akedos7/deepnote-panel
       PUBLISH_EVERY_MIN: "0"

@@ -227,3 +227,9 @@ run_cycle.py (15 dk)
 - Kombo pazarları bileşenleri bağımsız sayar (gol-korner ilişkisi ölçülmedi). Lig verisi olmayan kupa maçlarında şut/faul havuz ortalamasıdır (takıma özel değil; "düşük veri").
 - API-Football koruması: üst üste 3 hatada o turda durur, günlük kota hatasında gün boyu durur, hatalar af_state.json "last_errors"a yazılır; maç sonu isteği bir maç için en fazla 4 kez denenir.
 - 19.12 sabahı tespit: her döngüde ~21 istek hatayla dönüyordu (sayaç 399, API'nin kalanı 99'da sabit), bugünün eşleştirmesi yapılamadı. Hata metni bulut kaydında; nedeni belirlenecek.
+
+## API-Football askıya alma ve sabit IP (19.12.2026)
+- 19.12 sabahı hesap askıya alındı ("Your account is suspended"). Destek: tek hesap ve düşük kullanımda neden GitHub Actions'ın paylaşılan IP'leri (başka kullanıcıların trafiği). Çözüm: sabit çıkış IP'si.
+- fetch_lineups.AF: AF_PROXY ortam değişkeni varsa (http://kullanici:sifre@IP:port) bütün API-Football istekleri o aktarıcıdan çıkar; fetch_history de aynı sınıfı kullanır. AF_PROXY GitHub Secret'tır; sızıntı taraması (cloud_state, publish_dashboard) onu da arar.
+- hetzner_af_proxy.sh: Hetzner'e tinyproxy kurar; şifreli (BasicAuth), yalnız v3.football.api-sports.io'ya izinli, port 8899. Sonunda AF_PROXY değerini yazar.
+- "suspended" ya da günlük kota hatası görülünce o gün API-Football'a istek atılmaz (af_state.exhausted_day); hatalar af_state.last_errors'ta.
