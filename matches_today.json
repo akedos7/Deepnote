@@ -4055,7 +4055,7 @@
       "date_trt": "2026-12-19",
       "home_team": "VfL Bochum",
       "away_team": "1. FC Magdeburg",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 2.39,
         "draw": 3.62,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T19:22:34.282811Z"
+  "odds_updated_at_utc": "2026-12-19T19:37:33.241746Z"
 }
