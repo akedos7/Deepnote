@@ -3749,7 +3749,7 @@
       "date_trt": "2026-12-19",
       "home_team": "RB Leipzig",
       "away_team": "Borussia Dortmund",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.9,
         "draw": 4.39,
@@ -3800,7 +3800,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Liverpool",
       "away_team": "Tottenham Hotspur",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 1.97,
         "draw": 3.89,
@@ -3851,7 +3851,7 @@
       "date_trt": "2026-12-19",
       "home_team": "CA Osasuna",
       "away_team": "Villarreal",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.47,
         "draw": 3.62,
@@ -3902,7 +3902,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Burgos CF",
       "away_team": "Girona FC",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.18,
         "draw": 3.2,
@@ -3953,7 +3953,7 @@
       "date_trt": "2026-12-19",
       "home_team": "Real Sociedad B",
       "away_team": "Córdoba",
-      "status": "SCHEDULED",
+      "status": "STARTED_OR_LIVE",
       "odds": {
         "home": 3.04,
         "draw": 3.86,
@@ -4295,5 +4295,5 @@
       "sim_hash": "b827bd060032eb6a"
     }
   ],
-  "odds_updated_at_utc": "2026-12-19T17:22:42.696753Z"
+  "odds_updated_at_utc": "2026-12-19T17:37:39.615187Z"
 }
